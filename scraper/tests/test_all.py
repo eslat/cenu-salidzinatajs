@@ -215,3 +215,16 @@ def test_brand_of():
     assert brand_of("GIGABYTE AORUS GeForce RTX 5080") == "Gigabyte"
     assert brand_of("AMD Ryzen 7 9800X3D") == "AMD"
     assert brand_of("Datora korpuss be quiet! Pure Base 500") == "be quiet!"
+
+
+def test_is_junk_gpu_accessories():
+    from scraper.normalize import is_junk
+    for t in ["Corsair CC-8900683 datora korpusa detaļa GPU kronšteins", "Mars Gaming MCA-GCB universāls grafikas kartes turētājs",
+              "HAVN HS 420 vertikālais GPU stiprinājums - balts", "NVIDIA RTX PRO sinhronizācija", "LENOVO grafikas kartes",
+              "MODULĀRAIS VGA/DVI UN USB HID TX"]:
+        assert is_junk(t, "videokartes"), t
+    for t in ["PNY RTX A1000 NVIDIA 8 GB GDDR6", "NVIDIA L40S 48 GB GDDR6 grafikas karte", "HP NVIDIA T400E 4 GB 4mDP Graphics",
+              "Radeon R5 240 4GB DDR3", "GeForce 730 2GB GDDR5 64bit", "Matrox M9148 LP PCIe x16 1 GB GDDR2",
+              "Graphics Card|BIOSTAR|NVIDIA GeForce 210|1 GB|DDR3", "Nvidia H200 NVL-Passive PCIe 141G AI Ent",
+              "Palit GeForce RTX 5070 GamingPro-S NVIDIA 16GB", "Intel Arc Pro B50, 16GB GDDR6"]:
+        assert not is_junk(t, "videokartes"), t

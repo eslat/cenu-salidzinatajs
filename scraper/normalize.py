@@ -109,9 +109,10 @@ _JUNK_RE = re.compile(
 
 # Kategorijām, kur veikalu (piem. m79) sarakstos iemaldās citas preces, prasām atslēgvārdu
 _MUST_RE = {
+    # jābūt atpazīstamam GPU modelim, ne tikai vārdam "GPU"/"grafikas karte" (citādi iekļūst turētāji, korpusa daļas)
     "videokartes": re.compile(
-        r"geforce|radeon|\brtx|\bgtx|\bgt\s?\d|quadro|\barc\b|graphics|grafik|videokart|\bgpu\b|\bvga\b"
-        r"|instinct|nvidia|matrox|\bgv-[nr]\d|\brx\s?\d",
+        r"geforc|radeon|\bada\b|\brtx|\bgtx|\bgt\s?\d|quadro|\barc\b|instinct|firepro|matrox|\bnvs\b"
+        r"|\bgv-[nr]\d|\brx\s?\d|\br[579]\s?\d{3}\b|\b[ahlt]\d{2,4}[es]?\b",
         re.I,
     ),
     "procesori": re.compile(
@@ -122,7 +123,10 @@ _MUST_RE = {
 }
 
 # preces, kas noteikti nepieder kategorijai, pat ja nosaukumā ir kāds atļautais vārds
-_DENY_RE = {"videokartes": re.compile(r"\bxeon\b|\bepyc\b|threadripper", re.I)}
+_DENY_RE = {"videokartes": re.compile(
+    r"\bxeon\b|\bepyc\b|threadripper|stiprinājum|turētāj|holder|\bmount|vertikāl|korpusa detaļ|universāl"
+    r"|sinhronizācij|\bsync\b|adapter|\bkvm\b|extender|\bhid\b|\bstatīv|\bsupport\b|\bcooler\b|waterblock|ūdens bloks",
+    re.I)}
 
 
 def is_junk(title: str, category: str | None = None) -> bool:

@@ -306,6 +306,30 @@ function bindSidebar(cat, f, rerender0, { pMin, pMax }) {
   if (fc) fc.onclick = () => { for (const k of Object.keys(f)) delete f[k]; setFilters(cat, f); rerender(); };
 }
 
+// ---------- kam domāta videokarte (vienkāršs izvēles rinda kategorijas augšā) ----------
+const PRO_RX = /\bPRO\b|\bAda\b|\b[AT]\d{3,4}E?\b|Quadro|Instinct|\bL40|\bH\d00\b|\bNVS\b|Matrox|FirePro/i;
+const gpuInfo = (p) => {
+  const s = state.specs[p.key] || {};
+  const tgb = +((/(\d{1,3})\s*GB?\b/i.exec(p.name) || [])[1] || 0);
+  const vram = Math.max(0, ...(p.vrams || []), s.vram || 0, tgb <= 192 ? tgb : 0);
+  const nv = s.vendor ? s.vendor === "NVIDIA" : /nvidia|geforc|rtx|gtx|quadro|\bgt\s?\d/i.test(p.name);
+  const pro = !state.specs[p.key] && PRO_RX.test(p.name);
+  return { s, vram, nv, pro, perf: s.perf || 0, office: !!s.office };
+};
+const USES = [
+  { id: "", label: "Visas" },
+  { id: "game", label: "🎮 Spēlēm", hint: "Spēļu kartes no aktuālajām paaudzēm, sakārtotas pēc cenas un veiktspējas attiecības.",
+    ok: (g) => !g.pro && !g.office && g.perf >= 15, sort: "value" },
+  { id: "office", label: "💼 Darbam un birojam", hint: "Lētas, klusas kartes birojam, video skatīšanai un vairākiem monitoriem.",
+    ok: (g, p) => !g.pro && (g.office || g.perf < 20) && p.min_price <= 350, sort: "price" },
+  { id: "video", label: "🎬 Video montāžai", hint: "Vismaz 12 GB atmiņas (NVIDIA no 8 GB) un labs video kodētājs; der arī profesionālās kartes.",
+    ok: (g) => !g.office && (g.vram >= 12 || (g.nv && g.vram >= 8 && g.perf >= 25)), sort: "value" },
+  { id: "ai", label: "🤖 AI", hint: "AI modeļiem svarīgākais ir video atmiņas apjoms (vismaz 16 GB), vēlams NVIDIA (CUDA). Lētākās vispirms; kārtot var arī pēc atmiņas.",
+    ok: (g) => g.vram >= 16 && (g.nv || g.pro), sort: "price" },
+  { id: "mine", label: "⛏️ Kriptovalūtām", hint: "Bitcoin ar videokartēm vairs neiegūst, tam vajag ASIC iekārtas. Citām monētām izvēlies energoefektīvu karti ar vismaz 8 GB atmiņas.",
+    ok: (g) => !g.pro && !g.office && g.vram >= 8 && g.s.tdp && g.perf, sort: "eff" },
+];
+
 function viewCategory(cat, sort) {
   nav(cat);
   const meta = CATEGORIES.find((c) => c.id === cat);
@@ -322,8 +346,18 @@ function viewCategory(cat, sort) {
     value: (a, b) => (perfOf(b) / b.min_price || 0) - (perfOf(a) / a.min_price || 0),
     name: (a, b) => a.name.localeCompare(b.name),
   };
-  const ps = all.map((p) => applyFilters(p, f)).filter(Boolean).sort(sorters[sort] || sorters.price);
+  const useId = cat === "videokartes" ? sessionStorage.getItem("use-gpu") || "" : "";
+  const use = USES.find((u) => u.id === useId) || USES[0];
+  sorters.vram = (a, b) => gpuInfo(b).vram - gpuInfo(a).vram || a.min_price - b.min_price;
+  sorters.eff = (a, b) => { const e = (p) => { const g = gpuInfo(p); return g.perf / g.s.tdp / p.min_price; }; return e(b) - e(a); };
+  if (use.id && !sessionStorage.getItem("sort-touched")) sort = use.sort;
+  let ps = all.map((p) => applyFilters(p, f)).filter(Boolean);
+  if (use.ok) ps = ps.filter((p) => use.ok(gpuInfo(p), p));
+  ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
+  const useHtml = cat === "videokartes" ? `<div class="uses"><span class="muted small">Kam būs domāta?</span>
+    ${USES.map((u) => `<button class="use-chip ${u.id === use.id ? "on" : ""}" data-use="${u.id}">${u.label}</button>`).join("")}</div>
+    ${use.hint ? `<p class="use-hint">${esc(use.hint)}</p>` : ""}` : "";
   const sb = filterSidebar(all.flatMap((p) => p.offers), f);
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / ${esc(meta.name)}</div>
@@ -337,15 +371,22 @@ function viewCategory(cat, sort) {
             <option value="price">Lētākās vispirms</option>
             <option value="price-desc">Dārgākās vispirms</option>
             ${cat === "videokartes" ? '<option value="perf">Jaudīgākās vispirms</option><option value="value">Labākā cena/veiktspēja</option>' : ""}
+            ${cat === "videokartes" ? '<option value="vram">Vairāk atmiņas vispirms</option>' : ""}
             <option value="name">Pēc nosaukuma</option>
           </select></div>
+        ${useHtml}
         ${filterChips(f)}
         ${ps.length ? `<div class="grid">${ps.map(productCard).join("")}</div>` : '<p class="empty">Nav preču ar šādiem filtriem.</p>'}
       </div>
     </div>`;
   const sel = document.getElementById("sort");
+  if (!sel.querySelector(`option[value="${sort}"]`)) sel.insertAdjacentHTML("beforeend", `<option value="${sort}">${sort === "vram" ? "Vairāk atmiņas vispirms" : "Energoefektīvākās vispirms"}</option>`);
   sel.value = sorters[sort] ? sort : "price";
-  sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
+  sel.onchange = () => { sessionStorage.setItem("sort", sel.value); sessionStorage.setItem("sort-touched", "1"); viewCategory(cat, sel.value); };
+  $app.querySelectorAll("[data-use]").forEach((b) => (b.onclick = () => {
+    sessionStorage.setItem("use-gpu", b.dataset.use); sessionStorage.removeItem("sort-touched");
+    viewCategory(cat, b.dataset.use ? null : sessionStorage.getItem("sort") || "price");
+  }));
   bindSidebar(cat, f, () => viewCategory(cat, sel.value), sb);
   const qf = document.getElementById("qf");
   qf.oninput = () => {
