@@ -1,30 +1,308 @@
 {
  "_info": "Specifikācijas no ražotāju publiskajiem datiem. 'perf' ir aptuvens relatīvais spēļu ātrums 1440p (RTX 5090 = 100), balstīts uz publiskiem neatkarīgiem testiem; tas ir orientējošs, nevis precīzs mērījums.",
  "models": {
-  "rtx-5090-32gb":    {"vendor":"NVIDIA","arch":"Blackwell","vram":32,"mem":"GDDR7","bus":512,"cores":21760,"tdp":575,"perf":100,"year":2025},
-  "rtx-5080-16gb":    {"vendor":"NVIDIA","arch":"Blackwell","vram":16,"mem":"GDDR7","bus":256,"cores":10752,"tdp":360,"perf":66,"year":2025},
-  "rtx-5070-ti-16gb": {"vendor":"NVIDIA","arch":"Blackwell","vram":16,"mem":"GDDR7","bus":256,"cores":8960,"tdp":300,"perf":57,"year":2025},
-  "rtx-5070-12gb":    {"vendor":"NVIDIA","arch":"Blackwell","vram":12,"mem":"GDDR7","bus":192,"cores":6144,"tdp":250,"perf":46,"year":2025},
-  "rtx-5060-ti-16gb": {"vendor":"NVIDIA","arch":"Blackwell","vram":16,"mem":"GDDR7","bus":128,"cores":4608,"tdp":180,"perf":36,"year":2025},
-  "rtx-5060-ti-8gb":  {"vendor":"NVIDIA","arch":"Blackwell","vram":8,"mem":"GDDR7","bus":128,"cores":4608,"tdp":180,"perf":33,"year":2025},
-  "rtx-5060-8gb":     {"vendor":"NVIDIA","arch":"Blackwell","vram":8,"mem":"GDDR7","bus":128,"cores":3840,"tdp":145,"perf":29,"year":2025},
-  "rtx-5050-8gb":     {"vendor":"NVIDIA","arch":"Blackwell","vram":8,"mem":"GDDR6","bus":128,"cores":2560,"tdp":130,"perf":22,"year":2025},
-  "rtx-4060-8gb":     {"vendor":"NVIDIA","arch":"Ada Lovelace","vram":8,"mem":"GDDR6","bus":128,"cores":3072,"tdp":115,"perf":24,"year":2023},
-  "rtx-3070-8gb":     {"vendor":"NVIDIA","arch":"Ampere","vram":8,"mem":"GDDR6","bus":256,"cores":5888,"tdp":220,"perf":30,"year":2020},
-  "rtx-3060-12gb":    {"vendor":"NVIDIA","arch":"Ampere","vram":12,"mem":"GDDR6","bus":192,"cores":3584,"tdp":170,"perf":21,"year":2021},
-  "rtx-3060-8gb":     {"vendor":"NVIDIA","arch":"Ampere","vram":8,"mem":"GDDR6","bus":128,"cores":3584,"tdp":170,"perf":18,"year":2022},
-  "rtx-3050-8gb":     {"vendor":"NVIDIA","arch":"Ampere","vram":8,"mem":"GDDR6","bus":128,"cores":2560,"tdp":130,"perf":15,"year":2022},
-  "rtx-3050-6gb":     {"vendor":"NVIDIA","arch":"Ampere","vram":6,"mem":"GDDR6","bus":96,"cores":2304,"tdp":70,"perf":11,"year":2024},
-  "gt-1030-2gb":      {"vendor":"NVIDIA","arch":"Pascal","vram":2,"mem":"GDDR5/DDR4","bus":64,"cores":384,"tdp":30,"perf":3,"year":2017,"office":true},
-  "gt-730-2gb":       {"vendor":"NVIDIA","arch":"Kepler","vram":2,"mem":"GDDR5/DDR3","bus":64,"cores":384,"tdp":38,"perf":1,"year":2014,"office":true},
-  "gt-710-2gb":       {"vendor":"NVIDIA","arch":"Kepler","vram":2,"mem":"DDR3","bus":64,"cores":192,"tdp":19,"perf":1,"year":2016,"office":true},
-  "rx-9070-xt-16gb":  {"vendor":"AMD","arch":"RDNA 4","vram":16,"mem":"GDDR6","bus":256,"cores":4096,"tdp":304,"perf":55,"year":2025},
-  "rx-9070-16gb":     {"vendor":"AMD","arch":"RDNA 4","vram":16,"mem":"GDDR6","bus":256,"cores":3584,"tdp":220,"perf":49,"year":2025},
-  "rx-9070-gre-12gb": {"vendor":"AMD","arch":"RDNA 4","vram":12,"mem":"GDDR6","bus":192,"cores":3072,"tdp":220,"perf":41,"year":2025},
-  "rx-9060-xt-16gb":  {"vendor":"AMD","arch":"RDNA 4","vram":16,"mem":"GDDR6","bus":128,"cores":2048,"tdp":160,"perf":33,"year":2025},
-  "rx-9060-xt-8gb":   {"vendor":"AMD","arch":"RDNA 4","vram":8,"mem":"GDDR6","bus":128,"cores":2048,"tdp":150,"perf":30,"year":2025},
-  "rx-7600-8gb":      {"vendor":"AMD","arch":"RDNA 3","vram":8,"mem":"GDDR6","bus":128,"cores":2048,"tdp":165,"perf":23,"year":2023},
-  "arc-b580-12gb":    {"vendor":"Intel","arch":"Battlemage","vram":12,"mem":"GDDR6","bus":192,"cores":20,"cores_label":"Xe kodoli","tdp":190,"perf":25,"year":2024},
-  "arc-b570-10gb":    {"vendor":"Intel","arch":"Battlemage","vram":10,"mem":"GDDR6","bus":160,"cores":18,"cores_label":"Xe kodoli","tdp":150,"perf":22,"year":2025}
+  "rtx-5090": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 32,
+   "mem": "GDDR7",
+   "bus": 512,
+   "cores": 21760,
+   "tdp": 575,
+   "perf": 100,
+   "year": 2025,
+   "vram_opts": [
+    32
+   ]
+  },
+  "rtx-5080": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 16,
+   "mem": "GDDR7",
+   "bus": 256,
+   "cores": 10752,
+   "tdp": 360,
+   "perf": 66,
+   "year": 2025,
+   "vram_opts": [
+    16
+   ]
+  },
+  "rtx-5070-ti": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 16,
+   "mem": "GDDR7",
+   "bus": 256,
+   "cores": 8960,
+   "tdp": 300,
+   "perf": 57,
+   "year": 2025,
+   "vram_opts": [
+    16
+   ]
+  },
+  "rtx-5070": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 12,
+   "mem": "GDDR7",
+   "bus": 192,
+   "cores": 6144,
+   "tdp": 250,
+   "perf": 46,
+   "year": 2025,
+   "vram_opts": [
+    12
+   ]
+  },
+  "rtx-5060-ti": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 16,
+   "mem": "GDDR7",
+   "bus": 128,
+   "cores": 4608,
+   "tdp": 180,
+   "perf": 36,
+   "year": 2025,
+   "vram_opts": [
+    8,
+    16
+   ]
+  },
+  "rtx-5060": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 8,
+   "mem": "GDDR7",
+   "bus": 128,
+   "cores": 3840,
+   "tdp": 145,
+   "perf": 29,
+   "year": 2025,
+   "vram_opts": [
+    8
+   ]
+  },
+  "rtx-5050": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 2560,
+   "tdp": 130,
+   "perf": 22,
+   "year": 2025,
+   "vram_opts": [
+    8
+   ]
+  },
+  "rtx-4060": {
+   "vendor": "NVIDIA",
+   "arch": "Ada Lovelace",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 3072,
+   "tdp": 115,
+   "perf": 24,
+   "year": 2023,
+   "vram_opts": [
+    8
+   ]
+  },
+  "rtx-3070": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 5888,
+   "tdp": 220,
+   "perf": 30,
+   "year": 2020,
+   "vram_opts": [
+    8
+   ]
+  },
+  "rtx-3060": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 12,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 3584,
+   "tdp": 170,
+   "perf": 21,
+   "year": 2021,
+   "vram_opts": [
+    8,
+    12
+   ]
+  },
+  "rtx-3050": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 2560,
+   "tdp": 130,
+   "perf": 15,
+   "year": 2022,
+   "vram_opts": [
+    6,
+    8
+   ]
+  },
+  "gt-1030": {
+   "vendor": "NVIDIA",
+   "arch": "Pascal",
+   "vram": 2,
+   "mem": "GDDR5/DDR4",
+   "bus": 64,
+   "cores": 384,
+   "tdp": 30,
+   "perf": 3,
+   "year": 2017,
+   "office": true,
+   "vram_opts": [
+    2
+   ]
+  },
+  "gt-730": {
+   "vendor": "NVIDIA",
+   "arch": "Kepler",
+   "vram": 2,
+   "mem": "GDDR5/DDR3",
+   "bus": 64,
+   "cores": 384,
+   "tdp": 38,
+   "perf": 1,
+   "year": 2014,
+   "office": true,
+   "vram_opts": [
+    2
+   ]
+  },
+  "gt-710": {
+   "vendor": "NVIDIA",
+   "arch": "Kepler",
+   "vram": 2,
+   "mem": "DDR3",
+   "bus": 64,
+   "cores": 192,
+   "tdp": 19,
+   "perf": 1,
+   "year": 2016,
+   "office": true,
+   "vram_opts": [
+    2
+   ]
+  },
+  "rx-9070-xt": {
+   "vendor": "AMD",
+   "arch": "RDNA 4",
+   "vram": 16,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 4096,
+   "tdp": 304,
+   "perf": 55,
+   "year": 2025,
+   "vram_opts": [
+    16
+   ]
+  },
+  "rx-9070": {
+   "vendor": "AMD",
+   "arch": "RDNA 4",
+   "vram": 16,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 3584,
+   "tdp": 220,
+   "perf": 49,
+   "year": 2025,
+   "vram_opts": [
+    16
+   ]
+  },
+  "rx-9070-gre": {
+   "vendor": "AMD",
+   "arch": "RDNA 4",
+   "vram": 12,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 3072,
+   "tdp": 220,
+   "perf": 41,
+   "year": 2025,
+   "vram_opts": [
+    12
+   ]
+  },
+  "rx-9060-xt": {
+   "vendor": "AMD",
+   "arch": "RDNA 4",
+   "vram": 16,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 2048,
+   "tdp": 160,
+   "perf": 33,
+   "year": 2025,
+   "vram_opts": [
+    8,
+    16
+   ]
+  },
+  "rx-7600": {
+   "vendor": "AMD",
+   "arch": "RDNA 3",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 2048,
+   "tdp": 165,
+   "perf": 23,
+   "year": 2023,
+   "vram_opts": [
+    8
+   ]
+  },
+  "arc-b580": {
+   "vendor": "Intel",
+   "arch": "Battlemage",
+   "vram": 12,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 20,
+   "cores_label": "Xe kodoli",
+   "tdp": 190,
+   "perf": 25,
+   "year": 2024,
+   "vram_opts": [
+    12
+   ]
+  },
+  "arc-b570": {
+   "vendor": "Intel",
+   "arch": "Battlemage",
+   "vram": 10,
+   "mem": "GDDR6",
+   "bus": 160,
+   "cores": 18,
+   "cores_label": "Xe kodoli",
+   "tdp": 150,
+   "perf": 22,
+   "year": 2025,
+   "vram_opts": [
+    10
+   ]
+  }
  }
 }

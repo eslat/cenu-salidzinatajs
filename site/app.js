@@ -23,6 +23,15 @@ const getJSON = (u, fb) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r
 const allProducts = () => Object.entries(state.data.categories).flatMap(([cat, ps]) => ps.map((p) => ({ cat, ...p })));
 const findProduct = (cat, key) => (state.data.categories[cat] || []).find((p) => p.key === key);
 
+// videokartēm viens produkts = viens GPU modelis; atmiņas apjoms (vram) ir filtrs pār piedāvājumiem
+const withVram = (p, v) => {
+  if (!v || !(p.vrams || []).includes(v)) return { ...p, vram: 0, hkey: p.key };
+  const offers = p.offers.filter((o) => o.vram === v);
+  return { ...p, offers, vram: v, hkey: `${p.key}@${v}`, min_price: offers[0].price, shop_count: new Set(offers.map((o) => o.shop)).size };
+};
+const specFor = (p) => { const s = state.specs[p.key]; return s && p.vram ? { ...s, vram: p.vram } : s; };
+const vramTxt = (p, s) => { const v = p.vram ? [p.vram] : (p.vrams || []).length ? p.vrams : s ? s.vram_opts || [s.vram] : []; return v.length ? `${v.join(" / ")} GB` : ""; };
+const pHref = (p) => `#/p/${p.cat}/${p.key}${p.vram ? `/${p.vram}` : ""}`;
 const GPU_ICON = `<svg viewBox="0 0 64 40" width="64" height="40" aria-hidden="true"><rect x="2" y="6" width="56" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 32v4h20v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
 // src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda ikonu
 const imgWell = (src, alt, cls = "") => {
@@ -60,7 +69,7 @@ function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
   window.scrollTo(0, 0);
   if (parts[0] === "k") viewCategory(parts[1]);
-  else if (parts[0] === "p") viewProduct(parts[1], parts[2]);
+  else if (parts[0] === "p") viewProduct(parts[1], parts[2], +parts[3] || 0);
   else if (parts[0] === "meklet") viewSearch(parts.slice(1).join("/"));
   else if (parts[0] === "salidzinat") viewCompare();
   else viewHome();
@@ -111,13 +120,13 @@ function renderCompareBar() {
 // ---------- kartītes ----------
 function productCard(p) {
   const hasCode = p.offers.some((o) => couponsFor(o.shop).some((c) => c.code));
-  const sp = state.specs[p.key];
-  const tr = trend(p.cat, p.key, 30);
-  return `<a class="card" href="#/p/${p.cat}/${p.key}">
+  const sp = specFor(p);
+  const tr = trend(p.cat, p.hkey || p.key, 30);
+  return `<a class="card" href="${pHref(p)}">
     ${imgWell(prodImgs(p), p.name)}
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
-      ${sp ? `<div class="specline">${sp.vram} GB ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : ""}
+      ${sp ? `<div class="specline">${vramTxt(p, sp)} ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : (p.vrams || []).length ? `<div class="specline">${vramTxt(p)}</div>` : ""}
       <div class="price-row"><div><div class="from">sākot no</div><div class="price">${eur(p.min_price)}</div></div>
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
       <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}
@@ -146,8 +155,12 @@ function viewHome() {
 function viewCategory(cat, sort) {
   nav(cat);
   const meta = CATEGORIES.find((c) => c.id === cat);
-  let ps = (state.data.categories[cat] || []).map((p) => ({ cat, ...p }));
+  const all = (state.data.categories[cat] || []).map((p) => ({ cat, ...p }));
+  let ps = all;
   if (!ps.length) { $app.innerHTML = `<h1>${esc(meta?.name || cat)}</h1><p class="empty">Šī kategorija tiks pievienota drīzumā.</p>`; return; }
+  const vopts = [...new Set(all.flatMap((p) => p.vrams || []))].sort((a, b) => a - b);
+  const vsel = +sessionStorage.getItem(`vram-${cat}`) || 0;
+  ps = vsel && vopts.includes(vsel) ? all.filter((p) => (p.vrams || []).includes(vsel)).map((p) => withVram(p, vsel)) : all.map((p) => withVram(p, 0));
   sort = sort || sessionStorage.getItem("sort") || "price";
   const perfOf = (p) => state.specs[p.key]?.perf || 0;
   const sorters = {
@@ -163,6 +176,7 @@ function viewCategory(cat, sort) {
     <h1>${esc(meta.name)}</h1>
     <div class="toolbar"><span class="muted">${ps.length} ${cat === "videokartes" || cat === "procesori" ? "modeļi" : "preces"}</span>
       <input id="qf" class="qf" type="search" placeholder="Filtrēt šajā kategorijā…">
+      ${vopts.length ? `<select id="vram" aria-label="Video atmiņa"><option value="0">Visa video atmiņa</option>${vopts.map((v) => `<option value="${v}">${v} GB VRAM</option>`).join("")}</select>` : ""}
       <select id="sort">
         <option value="price">Lētākās vispirms</option>
         <option value="price-desc">Dārgākās vispirms</option>
@@ -174,6 +188,8 @@ function viewCategory(cat, sort) {
   const sel = document.getElementById("sort");
   sel.value = sort;
   sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
+  const vs = document.getElementById("vram");
+  if (vs) { vs.value = vopts.includes(vsel) ? vsel : 0; vs.onchange = () => { sessionStorage.setItem(`vram-${cat}`, vs.value); viewCategory(cat, sel.value); }; }
   const qf = document.getElementById("qf");
   qf.oninput = () => {
     const t = qf.value.toLowerCase().split(/\s+/).filter(Boolean);
@@ -188,7 +204,7 @@ function medianValue() {
   return vals.length ? vals[Math.floor(vals.length / 2)] : null;
 }
 function explain(p) {
-  const s = state.specs[p.key];
+  const s = specFor(p);
   if (!s) return null;
   const pros = [], cons = [];
   let use;
@@ -274,13 +290,17 @@ function bindChart(root) {
 }
 
 // ---------- produkta lapa ----------
-function viewProduct(cat, key) {
+function viewProduct(cat, key, vram = 0) {
   nav(cat);
   const p0 = findProduct(cat, key);
   if (!p0) { $app.innerHTML = `<p class="empty">Produkts nav atrasts.</p>`; return; }
-  const p = { cat, ...p0 };
+  const p = withVram({ cat, ...p0 }, vram);
+  const hkey = p.hkey;
   const meta = CATEGORIES.find((c) => c.id === cat);
-  const s = state.specs[key];
+  const s = specFor(p);
+  const vrams = p0.vrams || [];
+  const vramSeg = vrams.length > 1 ? `<div class="vram-pick"><span class="muted small">Video atmiņa:</span>
+    <div class="seg"><a href="#/p/${cat}/${key}" class="${p.vram ? "" : "on"}">Visas</a>${vrams.map((v) => `<a href="#/p/${cat}/${key}/${v}" class="${p.vram === v ? "on" : ""}">${v} GB</a>`).join("")}</div></div>` : "";
   const ex = explain(p);
   const best = p.offers[0];
   const shops = [...new Set(p.offers.map((o) => o.shop))];
@@ -304,16 +324,17 @@ function viewProduct(cat, key) {
       ${c.valid_until ? `<div class="muted">Derīgs līdz ${esc(c.valid_until)}</div>` : ""}
       ${c.code ? `<button class="btn ghost" data-copy="${esc(c.code)}">Kopēt kodu</button>` : c.url ? `<a class="muted" href="${safeUrl(c.url)}" target="_blank" rel="nofollow noopener">Skatīt akciju →</a>` : ""}</div>`).join("");
   }).join("");
-  const t30 = trend(cat, key, 30), t365 = trend(cat, key, 365);
+  const t30 = trend(cat, hkey, 30), t365 = trend(cat, hkey, 365);
   const trendTxt = (t, label) => t ? `<div class="stat"><div class="muted">${label}</div><div class="${t.pct < 0 ? "down" : t.pct > 0 ? "up" : ""}">${t.pct > 0 ? "▲ +" : t.pct < 0 ? "▼ " : ""}${t.pct.toFixed(1)}%</div></div>` : `<div class="stat"><div class="muted">${label}</div><div>–</div></div>`;
-  const hs = series(cat, key).map((x) => x.v);
+  const hs = series(cat, hkey).map((x) => x.v);
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / <a href="#/k/${cat}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
     <div class="p-head">
       ${imgWell(prodImgs(p), p.name, "lg")}
       <div class="p-head-info">
         <h1>${esc(p.name)}</h1>
-        ${s ? `<div class="spec-chips"><span class="chip">${s.vram} GB ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
+        ${vramSeg}
+        ${s ? `<div class="spec-chips"><span class="chip">${vramTxt(p, s)} ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
         <div class="best"><div><div class="lbl">Lētākā cena šobrīd</div><div class="p">${eur(best.price)}</div>
           <div class="muted">${esc(shopName(best.shop))} · ${pl(p.offers.length, "piedāvājums", "piedāvājumi")}</div></div>
@@ -332,7 +353,7 @@ function viewProduct(cat, key) {
           <div class="stats">${trendTxt(t30, "Izmaiņas 30 dienās")}${trendTxt(t365, "Izmaiņas gadā")}
             <div class="stat"><div class="muted">Zemākā jebkad</div><div>${hs.length ? eur(Math.min(...hs)) : "–"}</div></div>
             <div class="stat"><div class="muted">Augstākā</div><div>${hs.length ? eur(Math.max(...hs)) : "–"}</div></div></div>
-          <div id="chart-box">${chartHtml(cat, key, 30)}</div>
+          <div id="chart-box">${chartHtml(cat, hkey, 30)}</div>
         </div>
 
         ${ex && (ex.pros.length || ex.cons.length) ? `<div class="panel mt"><h2>Kāpēc izvēlēties (un kam pievērst uzmanību)</h2>
@@ -341,7 +362,7 @@ function viewProduct(cat, key) {
 
         ${s ? `<div class="panel mt"><h2>Specifikācijas</h2><table class="spec">
           <tr><th>Ražotājs / arhitektūra</th><td>${esc(s.vendor)} ${esc(s.arch)}</td></tr>
-          <tr><th>Video atmiņa</th><td>${s.vram} GB ${esc(s.mem)}</td></tr>
+          <tr><th>Video atmiņa</th><td>${vramTxt(p, s)} ${esc(s.mem)}</td></tr>
           <tr><th>Atmiņas kopne</th><td>${s.bus}-bit</td></tr>
           <tr><th>${esc(s.cores_label || "Kodoli (CUDA / stream)")}</th><td>${s.cores.toLocaleString("lv-LV")}</td></tr>
           <tr><th>Enerģijas patēriņš</th><td>${s.tdp} W</td></tr>
@@ -354,7 +375,7 @@ function viewProduct(cat, key) {
   $app.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = () => { navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓"; }));
   $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {
     $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
-    document.getElementById("chart-box").innerHTML = chartHtml(cat, key, +b.dataset.d);
+    document.getElementById("chart-box").innerHTML = chartHtml(cat, hkey, +b.dataset.d);
     bindChart($app);
   }));
   bindChart($app);
@@ -418,11 +439,19 @@ function viewCompare() {
 function viewSearch(q) {
   nav(null);
   const norm = (x) => x.toLowerCase().replace(/(\d)\s*(ti|xt|super|gre)\b/g, "$1 $2");
-  const terms = norm(q).split(/\s+/).filter(Boolean);
-  const hits = allProducts().filter((p) => {
-    const hay = norm(p.name + " " + p.offers.map((o) => o.title).join(" "));
-    return terms.every((t) => hay.includes(t));
-  }).sort((a, b) => a.min_price - b.min_price);
+  // "16gb" / "16 GB" meklējumā = video atmiņas filtrs
+  let vram = 0;
+  const q2 = norm(q).replace(/\b(\d{1,2})\s*gb?\b/, (m, n) => { vram = +n; return " "; });
+  // skaitļi jāsakrīt kā vesels skaitlis: "5060" neatrod "CM8071506036401"
+  const toRx = (str) => str.split(/\s+/).filter(Boolean).map((t) => new RegExp(`${/^\d/.test(t) ? "(?<!\\d)" : ""}${t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}${/\d$/.test(t) ? "(?!\\d)" : ""}`));
+  const rxGpu = toRx(q2), rxAll = toRx(norm(q));
+  const hits = allProducts().map((p) => {
+    const gpu = (p.vrams || []).length > 0;
+    if (vram && gpu && !p.vrams.includes(vram)) return null;
+    const v = gpu ? withVram(p, vram) : p;
+    const hay = norm(p.name + " " + v.offers.map((o) => o.title).join(" "));
+    return (gpu ? rxGpu : rxAll).every((r) => r.test(hay)) ? v : null;
+  }).filter(Boolean).sort((a, b) => a.min_price - b.min_price);
   $app.innerHTML = `<h1>Meklēšana: “${esc(q)}”</h1>
     ${hits.length ? `<div class="grid">${hits.map(productCard).join("")}</div>` : '<p class="empty">Nekas netika atrasts.</p>'}`;
   bindCompareButtons();

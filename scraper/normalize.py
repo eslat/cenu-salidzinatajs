@@ -23,8 +23,17 @@ def parse_price(text: str) -> float | None:
 _PRO_GPU_RE = re.compile(r"RTX\s*PRO|RTX\s*\d{4}\s*PRO\b|PRO\s+Blackwell|Quadro|\bAda\b", re.I)
 
 
+# oficiālie atmiņas apjomi jaunākajiem modeļiem; citus apjomus nosaukumā uzskatām par kļūdu
+_GPU_VRAM = {
+    "rtx-5090": (32,), "rtx-5080": (16,), "rtx-5070-ti": (16,), "rtx-5070": (12,),
+    "rtx-5060-ti": (8, 16), "rtx-5060": (8,), "rtx-5050": (8,),
+    "rx-9070-xt": (16,), "rx-9070": (16,), "rx-9070-gre": (12,), "rx-9060-xt": (8, 16),
+}
+
+
 def gpu_model(title: str) -> dict | None:
-    """Atgriež {'key': 'rtx-5070-ti-16gb', 'name': 'GeForce RTX 5070 Ti 16GB'} vai None."""
+    """Atgriež {'key': 'rtx-5070-ti', 'name': 'GeForce RTX 5070 Ti', 'vram': 16} vai None.
+    Viens produkts katram GPU modelim; atmiņas apjoms (vram) ir piedāvājuma īpašība, pēc kuras var filtrēt."""
     if _PRO_GPU_RE.search(title):
         return None  # darbstaciju kartes (RTX PRO, Quadro, Ada) nejaucam ar spēļu modeļiem
     m = _GPU_RE.search(title)
@@ -51,10 +60,10 @@ def gpu_model(title: str) -> dict | None:
         brand = "GeForce" if fam in ("RTX", "GTX", "GT") else "Radeon"
         name = " ".join(p for p in [brand, fam, num, suf_pretty] if p)
         key_parts = [fam.lower(), num] + ([suf.lower().replace(" ", "-")] if suf else [])
-    if mem:
-        name += f" {mem}GB"
-        key_parts.append(f"{mem}gb")
-    return {"key": "-".join(key_parts), "name": name}
+    key = "-".join(key_parts)
+    if mem and key in _GPU_VRAM and mem not in _GPU_VRAM[key]:
+        mem = None  # veikala kļūda nosaukumā (piem. "RTX 5070 16GB")
+    return {"key": key, "name": name, "vram": mem}
 
 
 _RYZEN_RE = re.compile(r"\bRyzen\s*(?:TM\s*)?(\d)\s+(?:PRO\s+)?(\d{4}[A-Z0-9]*)\b", re.I)
@@ -108,6 +117,9 @@ _MUST_RE = {
     ),
 }
 
+# preces, kas noteikti nepieder kategorijai, pat ja nosaukumā ir kāds atļautais vārds
+_DENY_RE = {"videokartes": re.compile(r"\bxeon\b|\bepyc\b|threadripper", re.I)}
+
 
 def is_junk(title: str, category: str | None = None) -> bool:
     """True, ja nosaukums nav komponente, ir atjaunota prece vai tikai zīmola nosaukums (piem. "AMD")."""
@@ -115,7 +127,10 @@ def is_junk(title: str, category: str | None = None) -> bool:
     if len(t.split()) < 2 or _JUNK_RE.search(t):
         return True
     must = _MUST_RE.get(category or "")
-    return bool(must and not must.search(t))
+    if must and not must.search(t):
+        return True
+    deny = _DENY_RE.get(category or "")
+    return bool(deny and deny.search(t))
 
 
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model}

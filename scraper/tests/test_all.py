@@ -1,4 +1,4 @@
-from scraper.normalize import gpu_model, parse_price
+from scraper.normalize import gpu_model, is_junk, parse_price
 from scraper.run import build
 from scraper.shops.dateks import Dateks
 from scraper.shops.rdveikals import RDVeikals
@@ -13,14 +13,17 @@ def test_parse_price():
 
 
 def test_gpu_model():
-    assert gpu_model("GeForce RTX 5070 Ti Prime OC 16GB GDDR7 256Bit")["key"] == "rtx-5070-ti-16gb"
-    assert gpu_model("MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)")["key"] == "rtx-5070-ti-16gb"
-    assert gpu_model("GeForce RTX5060 Ti Windforce OC 8GB GDDR7 128bit")["key"] == "rtx-5060-ti-8gb"
-    assert gpu_model("Radeon RX9070 XT Mercury OC Gaming 16GB GDDR6 256bit")["key"] == "rx-9070-xt-16gb"
-    assert gpu_model("ASUS Radeon RX 9070 GRE, 12GB GDDR6, Prime EVO OC")["name"] == "Radeon RX 9070 GRE 12GB"
-    assert gpu_model("GeForce RTX 5060 VENTUS 2X OC V1 8G GDDR7 128bit")["key"] == "rtx-5060-8gb"
-    assert gpu_model("Afox GeForce GT 210, 1GB, DDR2, Low Profile")["key"] == "gt-210-1gb"
-    assert gpu_model("ASRock Intel Arc B570, 10GB GDDR6, Challenger OC") == {"key": "arc-b570-10gb", "name": "Intel Arc B570 10GB"}
+    assert gpu_model("GeForce RTX 5070 Ti Prime OC 16GB GDDR7 256Bit")["key"] == "rtx-5070-ti"
+    assert gpu_model("MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)")["key"] == "rtx-5070-ti"
+    assert gpu_model("GeForce RTX5060 Ti Windforce OC 8GB GDDR7 128bit")["key"] == "rtx-5060-ti"
+    assert gpu_model("Radeon RX9070 XT Mercury OC Gaming 16GB GDDR6 256bit")["key"] == "rx-9070-xt"
+    assert gpu_model("ASUS Radeon RX 9070 GRE, 12GB GDDR6, Prime EVO OC")["name"] == "Radeon RX 9070 GRE"
+    assert gpu_model("GeForce RTX 5060 VENTUS 2X OC V1 8G GDDR7 128bit")["key"] == "rtx-5060"
+    assert gpu_model("Afox GeForce GT 210, 1GB, DDR2, Low Profile")["key"] == "gt-210"
+    assert gpu_model("ASRock Intel Arc B570, 10GB GDDR6, Challenger OC") == {"key": "arc-b570", "name": "Intel Arc B570", "vram": 10}
+    assert gpu_model("GeForce RTX5060 Ti Windforce OC 8GB GDDR7 128bit")["vram"] == 8
+    assert gpu_model("Palit GeForce RTX 5070 GamingPro-S NVIDIA 16GB")["vram"] is None
+    assert gpu_model("ZOTAC GeForce RTX 5060 Twin Edge")["vram"] is None
     assert gpu_model("Termopasta Arctic MX-4") is None
     assert gpu_model("PNY GPU NVIDIA RTX 4000 PRO Blackwell PCI-Express x16") is None
     assert gpu_model("NVIDIA RTX PRO 2000 Blackwell, 16GB GDDR7 ECC") is None
@@ -62,7 +65,7 @@ def test_build_groups_and_sorts():
     for i in dt: i["shop"] = "dateks"
     data = build({"videokartes": dt + rd}, {})
     p = data["categories"]["videokartes"][0]
-    assert p["key"] == "rtx-5070-ti-16gb" and p["shop_count"] == 2
+    assert p["key"] == "rtx-5070-ti" and p["shop_count"] == 2
     assert [o["shop"] for o in p["offers"]] == ["rdveikals", "dateks"]
 
 
@@ -133,7 +136,7 @@ def test_balticdata_parser():
     it = items[0]
     assert it["price"] == 1599.95 and it["in_stock"] and it["mpn"] == "90YV0MF0-M0NA00"
     assert it["title"].startswith("Asus Prime")
-    assert gpu_model(it["title"])["key"] == "rtx-5070-ti-16gb"
+    assert gpu_model(it["title"])["key"] == "rtx-5070-ti"
     assert it["image"] == "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124154_1.jpg"
     assert BalticData().page_url("https://www.balticdata.lv/lv/x", 3) == "https://www.balticdata.lv/lv/x/3"
 
@@ -158,7 +161,7 @@ def test_m79_parser():
     assert it["title"] == "GIGABYTE GeForce RTX 5070 Ti GAMING OC graf"
     assert it["mpn"] == "GV-N507TGAMING OC-16GD 1.0"
     assert it["image_fb"] == "https://pictures.m79.lv/img/products/original/x.webp"
-    assert gpu_model(it["model_hint"])["key"] == "rtx-5070-ti-16gb"
+    assert gpu_model(it["model_hint"])["key"] == "rtx-5070-ti"
     assert M79().page_url("https://www.m79.lv/c/category/Videokartes", 2) == "https://www.m79.lv/c/category/Videokartes?page=2"
 
 
@@ -169,3 +172,22 @@ def test_is_junk_category():
     assert not is_junk("AMD Ryz7 7700X3D 5GHz AM5 8/16T 120W kaste", "procesori")
     assert not is_junk("GIGABYTE GV-N5080WF3OCV2-16GD 1.0 - Gigabyte", "videokartes")
     assert not is_junk("H350 Black", "korpusi")
+
+
+def test_is_junk_deny_cpu_in_gpu():
+    assert is_junk("Intel Xeon 6349P Graphics ready CM8071506036401 OEM", "videokartes")
+    assert not is_junk("Intel Xeon 6349P CM8071506036401 OEM", "procesori")
+
+
+def test_build_merges_vram_variants():
+    from scraper.run import build
+    raw = {"videokartes": [
+        {"title": "GeForce RTX 5060 Ti 16GB GDDR7", "price": 500.0, "shop": "a", "url": "https://a/1"},
+        {"title": "GeForce RTX 5060 Ti 8GB GDDR7", "price": 400.0, "shop": "b", "url": "https://b/1"},
+        {"title": "GeForce RTX 5060 Ventus 2X", "price": 300.0, "shop": "a", "url": "https://a/2"},
+        {"title": "GeForce RTX 5060 8GB GDDR7", "price": 310.0, "shop": "b", "url": "https://b/2"},
+    ]}
+    cats = {p["key"]: p for p in build(raw, {})["categories"]["videokartes"]}
+    assert set(cats) == {"rtx-5060-ti", "rtx-5060"}
+    assert cats["rtx-5060-ti"]["vrams"] == [8, 16] and cats["rtx-5060-ti"]["min_price"] == 400.0
+    assert all(o["vram"] == 8 for o in cats["rtx-5060"]["offers"])  # vienīgais zināmais apjoms tiek pielikts visiem

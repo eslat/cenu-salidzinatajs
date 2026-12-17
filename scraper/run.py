@@ -15,7 +15,8 @@ HISTORY_DAYS = 400
 
 
 def update_history(data: dict, path: Path = HISTORY) -> dict:
-    """Katram modelim saglabā dienas zemāko cenu: {"videokartes/rtx-5070-ti-16gb": {"2026-12-17": 1705.86}}."""
+    """Katram modelim saglabā dienas zemāko cenu: {"videokartes/rtx-5070-ti": {"2026-12-17": 1705.86}}.
+    Videokartēm arī katram atmiņas apjomam atsevišķi: "videokartes/rtx-5060-ti@16"."""
     hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     day = data["updated_at"][:10]
     for cat, products in data["categories"].items():
@@ -24,8 +25,24 @@ def update_history(data: dict, path: Path = HISTORY) -> dict:
             series[day] = min(series.get(day, p["min_price"]), p["min_price"])
             for old in sorted(series)[:-HISTORY_DAYS]:
                 del series[old]
+            for v in p.get("vrams", []):
+                price = min(o["price"] for o in p["offers"] if o.get("vram") == v)
+                vs = hist.setdefault(f"{cat}/{p['key']}@{v}", {})
+                vs[day] = min(vs.get(day, price), price)
+                for old in sorted(vs)[:-HISTORY_DAYS]:
+                    del vs[old]
     path.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return hist
+
+
+def fill_vram(p: dict) -> None:
+    """Ja visiem piedāvājumiem ar zināmu atmiņu tā ir viena (piem. RTX 5060 = 8 GB), to pieliek arī pārējiem."""
+    vals = sorted({o["vram"] for o in p["offers"] if o.get("vram")})
+    if len(vals) == 1:
+        for o in p["offers"]:
+            o["vram"] = vals[0]
+    if vals:
+        p["vrams"] = vals
 
 
 def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
@@ -41,12 +58,15 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             if not model:
                 continue
             p = products.setdefault(model["key"], {"key": model["key"], "name": model["name"], "offers": []})
+            if model.get("vram"):
+                o["vram"] = model["vram"]
             p["offers"].append(o)
         for p in products.values():
             p["offers"].sort(key=lambda o: o["price"])
             p["min_price"] = p["offers"][0]["price"]
             p["shop_count"] = len({o["shop"] for o in p["offers"]})
             p["image"] = next((o["image"] for o in p["offers"] if o.get("image")), None)
+            fill_vram(p)
         categories[cat] = sorted(products.values(), key=lambda p: p["name"])
     return {
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
