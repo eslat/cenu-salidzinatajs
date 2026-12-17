@@ -117,21 +117,38 @@ body{padding-bottom:70px}
 .product.no-side{grid-template-columns:1fr}
 /* kategorijas filtri */
 .cat-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px;align-items:start}
-.filters details{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
-.filters summary{font-weight:700;font-size:16px;cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+.filters #fdetails{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.filters #fdetails>summary{font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;margin-bottom:4px}
 .filters summary::-webkit-details-marker{display:none}
 .filters .badge{background:var(--accent);color:#111;border-radius:999px;padding:0 8px;font-size:12px}
-.fgroup{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
-.fgroup h3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 8px}
-.fopts.scroll{max-height:260px;overflow:auto;padding-right:4px}
-.fopt{display:flex;align-items:center;gap:8px;padding:4px 2px;cursor:pointer;font-size:14px}
-.fopt input{accent-color:var(--accent);width:16px;height:16px;flex:none}
+.fgroup{margin-top:14px}
+.fgroup>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;font-size:16px;font-weight:600;margin-bottom:8px}
+.fgroup>summary::before{content:"";width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s;flex:none;margin-left:3px}
+.fgroup:not([open])>summary::before{transform:rotate(-45deg)}
+.fgroup>summary:hover{color:var(--accent2)}
+.fopt{display:flex;align-items:center;gap:10px;padding:5px 2px;cursor:pointer;font-size:14px}
+.fopt[hidden]{display:none}
+.fopt input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border:2px solid var(--muted);border-radius:50%;flex:none;margin:0;cursor:pointer;display:grid;place-items:center;background:transparent}
+.fopt input:checked{border-color:var(--accent)}
+.fopt input:checked::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.fopt input:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .fopt .fname{flex:1;min-width:0;overflow-wrap:anywhere}
-.fopt .fcount{color:var(--muted);font-size:12px;background:var(--panel2);border-radius:999px;padding:1px 8px}
+.fopt .fcount{color:var(--muted)}
 .fopt.zero{opacity:.45}
 .fopt:hover .fname{color:var(--accent2)}
-#fclear{margin-top:12px}
+.fsearch{width:100%;box-sizing:border-box;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:8px 10px;margin:0 0 8px;font:inherit;font-size:14px}
+.prange{padding:2px 4px 4px}
+.dual{position:relative;height:24px;margin:0 8px}
+.dual .track,.dual .fill{position:absolute;top:10px;height:4px;border-radius:2px}
+.dual .track{left:0;right:0;background:var(--line)}
+.dual .fill{background:var(--accent)}
+.dual input[type=range]{position:absolute;left:-8px;right:-8px;width:calc(100% + 16px);top:0;height:24px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+.dual input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:18px;height:18px;border-radius:50%;background:var(--accent);border:2px solid var(--panel);cursor:pointer}
+.dual input[type=range]::-moz-range-thumb{pointer-events:auto;width:16px;height:16px;border-radius:50%;background:var(--accent);border:2px solid var(--panel);cursor:pointer}
+.dual input[type=range]::-moz-range-track{background:none}
+.pboxes{display:flex;align-items:center;gap:6px;margin-top:8px;color:var(--muted)}
+.pboxes input{width:0;flex:1;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:6px;padding:6px 8px;font:inherit;font-size:14px}
 .fchips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .fchip{background:var(--panel2);border:1px solid var(--accent);color:var(--text);border-radius:999px;padding:4px 10px;font-size:13px;cursor:pointer}
 .fnote{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:14px}
-@media(max-width:860px){.cat-layout{grid-template-columns:1fr}.filters details{position:static;max-height:none}}
+@media(max-width:860px){.cat-layout{grid-template-columns:1fr}}
