@@ -15,6 +15,10 @@ jobs:
       - run: pip install -r scraper/requirements.txt
       - run: python -m pytest -q scraper
       - run: python -m scraper.run
+      - name: Atkļūdošanas kopsavilkums
+        if: always()
+        run: |
+          for f in debug/*.html; do [ -f "$f" ] || continue; echo "== $f"; head -c 800 "$f"; echo; echo "-- hrefs:"; grep -oE 'href="[^"]*cenas/[^"]*"' "$f" | head -5; echo "-- euro count: $(grep -o '€' "$f" | wc -l)"; grep -oE '.{120}€.{40}' "$f" | head -3; done
       - name: Atkļūdošanas HTML (ja kāds veikals atgrieza 0 preces)
         if: always()
         uses: actions/upload-artifact@v4
