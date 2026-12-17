@@ -1,0 +1,11 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: python tools/probe.py multicore.lv www.dcp.lv datorium.lv www.pcshop.lv www.techshop.lv www.mobilux.lv www.datortehnika.lv www.bigbox.lv kilobaits.lv www.itlink.lv www.ttc.lv www.gameroom.lv www.elkor.lv www.skytech.lv www.pcmarket.lv www.kurpirkt.lv www.tet.lv www.datorveikals.lv
