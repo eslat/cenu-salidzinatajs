@@ -1,0 +1,9 @@
+name: Veikalu pārbaude (pagaidu)
+on: { workflow_dispatch: {} }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python tools/probe.py https://www.1a.lv https://www.euronics.lv https://www.ksenukai.lv https://220.lv
