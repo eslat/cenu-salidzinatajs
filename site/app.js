@@ -150,7 +150,8 @@ function viewCategory(cat, sort) {
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / ${esc(meta.name)}</div>
     <h1>${esc(meta.name)}</h1>
-    <div class="toolbar"><span class="muted">${ps.length} modeļi</span>
+    <div class="toolbar"><span class="muted">${ps.length} ${cat === "videokartes" || cat === "procesori" ? "modeļi" : "preces"}</span>
+      <input id="qf" class="qf" type="search" placeholder="Filtrēt šajā kategorijā…">
       <select id="sort">
         <option value="price">Lētākās vispirms</option>
         <option value="price-desc">Dārgākās vispirms</option>
@@ -162,6 +163,11 @@ function viewCategory(cat, sort) {
   const sel = document.getElementById("sort");
   sel.value = sort;
   sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
+  const qf = document.getElementById("qf");
+  qf.oninput = () => {
+    const t = qf.value.toLowerCase().split(/\s+/).filter(Boolean);
+    $app.querySelectorAll(".grid .card").forEach((c) => { const h = c.textContent.toLowerCase(); c.hidden = !t.every((x) => h.includes(x)); });
+  };
   bindCompareButtons();
 }
 

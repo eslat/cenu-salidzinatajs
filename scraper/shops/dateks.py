@@ -14,11 +14,24 @@ class Dateks(Shop):
     base_url = "https://www.dateks.lv"
     categories = {
         "videokartes": "https://www.dateks.lv/cenas/videokartes",
+        "procesori": ["https://www.dateks.lv/cenas/procesori-amd", "https://www.dateks.lv/cenas/procesori-intel"],
+        "operativa-atmina": "https://www.dateks.lv/cenas/atmina-ram",
+        "ssd": "https://www.dateks.lv/cenas/cietie-diski-ssd",
+        "matesplates": ["https://www.dateks.lv/cenas/sistemplates-amd-procesoriem", "https://www.dateks.lv/cenas/sistemplates-intel-procesoriem"],
+        "barosanas-bloki": "https://www.dateks.lv/cenas/psu-barosanas-bloki",
+        "korpusi": "https://www.dateks.lv/cenas/korpusi",
     }
 
     def page_url(self, first_url: str, page: int) -> str:
         # 1. lapa = /cenas/videokartes, 2. lapa = /cenas/videokartes/pg/1 ...
         return first_url if page == 1 else f"{first_url}/pg/{page - 1}"
+
+    @staticmethod
+    def _mpn(card) -> str | None:
+        el = card.find(string=re.compile(r"Preces kods:"))
+        if not el:
+            return None
+        return el.split("Preces kods:", 1)[1].strip() or None
 
     def parse_listing(self, html: str) -> list[dict]:
         # Struktūra (2026-12): div.prod > div.top > a.imp[href] (div.name[title]) ; div.mid div.price
@@ -46,5 +59,6 @@ class Dateks(Shop):
                 "shop_sku": sku,
                 "in_stock": bool(re.search(r"(Noliktavā|Birojā)\s*>?\d", text)),
                 "image": image,
+                "mpn": self._mpn(card),
             })
         return out

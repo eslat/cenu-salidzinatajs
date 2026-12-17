@@ -52,4 +52,34 @@ def gpu_model(title: str) -> dict | None:
     return {"key": "-".join(key_parts), "name": name}
 
 
-MODEL_FNS = {"videokartes": gpu_model}
+_RYZEN_RE = re.compile(r"\bRyzen\s*(?:TM\s*)?(\d)\s+(?:PRO\s+)?(\d{4}[A-Z0-9]*)\b", re.I)
+_CORE_RE = re.compile(r"\bCore\s*(?:TM\s*)?(?:(i[3579])\s*-?\s*(\d{4,5}[A-Z]*)|Ultra\s*(\d)\s*(?:Processor\s*)?(\d{3}[A-Z]*))\b", re.I)
+
+
+def cpu_model(title: str) -> dict | None:
+    m = _RYZEN_RE.search(title)
+    if m:
+        tier, num = m.group(1), m.group(2).upper()
+        return {"key": f"ryzen-{tier}-{num.lower()}", "name": f"AMD Ryzen {tier} {num}"}
+    m = _CORE_RE.search(title)
+    if m:
+        if m.group(1):
+            tier, num = m.group(1).lower(), m.group(2).upper()
+            return {"key": f"core-{tier}-{num.lower()}", "name": f"Intel Core {tier}-{num}"}
+        tier, num = m.group(3), m.group(4).upper()
+        return {"key": f"core-ultra-{tier}-{num.lower()}", "name": f"Intel Core Ultra {tier} {num}"}
+    return None
+
+
+def slug(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def mpn_model(title: str, mpn: str | None = None) -> dict | None:
+    """Precēm bez īpaša modeļa nosaukuma grupē pēc ražotāja koda (MPN), citādi pēc nosaukuma."""
+    if mpn:
+        return {"key": "mpn-" + slug(mpn), "name": title}
+    return {"key": slug(title)[:80], "name": title} if title else None
+
+
+MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model}

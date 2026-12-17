@@ -12,7 +12,7 @@ class Shop:
     id = ""
     name = ""
     base_url = ""
-    categories: dict[str, str] = {}  # musu_kategorija -> pirmās lapas URL
+    categories: dict[str, str | list[str]] = {}  # musu_kategorija -> pirmās lapas URL (vai vairāki)
     max_pages = 10
 
     def __init__(self, session: requests.Session | None = None):
@@ -53,10 +53,14 @@ class Shop:
         raise NotImplementedError
 
     def scrape_category(self, category: str) -> list[dict]:
-        first = self.categories.get(category)
-        if not first:
-            return []
+        urls = self.categories.get(category) or []
         out, seen = [], set()
+        for first in [urls] if isinstance(urls, str) else urls:
+            out.extend(self._scrape_listing(first, category, seen))
+        return out
+
+    def _scrape_listing(self, first: str, category: str, seen: set) -> list[dict]:
+        out = []
         for page in range(1, self.max_pages + 1):
             html = self.fetch(self.page_url(first, page))
             if not html:

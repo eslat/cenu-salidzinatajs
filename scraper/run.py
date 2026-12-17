@@ -5,7 +5,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .normalize import MODEL_FNS
+from .normalize import MODEL_FNS, mpn_model
 from .shops.registry import SHOPS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,7 +35,7 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
         fn = MODEL_FNS.get(cat)
         products = {}
         for o in offers:
-            model = fn(o["title"]) if fn else None
+            model = fn(o["title"]) if fn else mpn_model(o["title"], o.get("mpn"))
             if not model:
                 continue
             p = products.setdefault(model["key"], {"key": model["key"], "name": model["name"], "offers": []})

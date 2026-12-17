@@ -37,7 +37,7 @@ DATEKS_HTML = """<div class="list"><div class="page"><div class="prod"> <div cla
 <div class="name" title="MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)"><span>MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)</span></div>
 <img class="badge" alt="Ieteicams"/></a></div>
 <div class="mid"><div class="essence"><div class="price-info"><div class="price">1 729,14 €</div><div class="price_sec"> 1 429,04 € bez PVN</div></div>
-<div>Saņem Dateks birojā šodien Birojā 2 gab.</div></div></div></div></div></div>"""
+<div>Saņem Dateks birojā šodien Birojā 2 gab.</div><div>ID: 1194029</div><div>Preces kods: V531-092R</div><div>0% līzings uz 6 mēnešiem</div></div></div></div></div></div>"""
 
 
 def test_rd_parser():
@@ -81,3 +81,14 @@ def test_history(tmp_path):
     d["categories"]["videokartes"][0]["min_price"] = 12.0
     h = update_history(d, f)
     assert h["videokartes/x"] == {"2026-12-17": 10.0}
+
+
+def test_cpu_model():
+    from scraper.normalize import cpu_model
+    assert cpu_model("AMD Ryzen 7 9800X3D, 4.7GHz, 96MB, BOX")["key"] == "ryzen-7-9800x3d"
+    assert cpu_model("Intel Core i5-14600KF, 3.5GHz, 24MB, BOX")["name"] == "Intel Core i5-14600KF"
+    assert cpu_model("Intel Core Ultra 7 265K, 3.9GHz, BOX")["key"] == "core-ultra-7-265k"
+
+
+def test_dateks_mpn():
+    assert Dateks().parse_listing(DATEKS_HTML)[0]["mpn"] == "V531-092R"
