@@ -1,9 +1,0 @@
-name: Veikalu pārbaude (pagaidu)
-on: { workflow_dispatch: {} }
-jobs:
-  probe:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: pip install requests
-      - run: python tools/probe.py https://220.lv/lv/datortehnika/datoru-komponentes/videokartes-gpu
