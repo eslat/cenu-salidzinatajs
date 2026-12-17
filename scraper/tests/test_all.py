@@ -22,6 +22,8 @@ def test_gpu_model():
     assert gpu_model("Afox GeForce GT 210, 1GB, DDR2, Low Profile")["key"] == "gt-210-1gb"
     assert gpu_model("ASRock Intel Arc B570, 10GB GDDR6, Challenger OC") == {"key": "arc-b570-10gb", "name": "Intel Arc B570 10GB"}
     assert gpu_model("Termopasta Arctic MX-4") is None
+    assert gpu_model("PNY GPU NVIDIA RTX 4000 PRO Blackwell PCI-Express x16") is None
+    assert gpu_model("NVIDIA RTX PRO 2000 Blackwell, 16GB GDDR7 ECC") is None
 
 
 RD_HTML = """<ul><li>

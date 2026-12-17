@@ -20,8 +20,13 @@ def parse_price(text: str) -> float | None:
     return round(float(f"{whole}.{cents}"), 2)
 
 
+_PRO_GPU_RE = re.compile(r"RTX\s*PRO|RTX\s*\d{4}\s*PRO\b|PRO\s+Blackwell|Quadro|\bAda\b", re.I)
+
+
 def gpu_model(title: str) -> dict | None:
     """Atgriež {'key': 'rtx-5070-ti-16gb', 'name': 'GeForce RTX 5070 Ti 16GB'} vai None."""
+    if _PRO_GPU_RE.search(title):
+        return None  # darbstaciju kartes (RTX PRO, Quadro, Ada) nejaucam ar spēļu modeļiem
     m = _GPU_RE.search(title)
     if not m:
         return None
