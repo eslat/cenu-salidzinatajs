@@ -89,7 +89,7 @@ def mpn_model(title: str, mpn: str | None = None) -> dict | None:
 
 # Preces, kas veikala kategorijā iemaldījušās, bet nav komponentes (piem. durvju zvans videokartēs)
 _JUNK_RE = re.compile(
-    r"door\s?bell|\bchime\b|\bcable\b|kabelis|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
+    r"door\s?bell|\bchime\b|modular\s+cable|\bcable-|kabelis|top\s?load|backpack|mugursoma|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
     re.I,
 )
 
