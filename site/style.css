@@ -106,4 +106,4 @@ body{padding-bottom:70px}
 /* garie nosaukumi bez atstarpēm (piem. "Graphics Card|ASUS|...") nedrīkst izstiept lapu */
 .offer>*,.card,.card *{min-width:0}
 .offer .title,.card .name,h1{overflow-wrap:anywhere}
-.offer{grid-template-columns:72px minmax(0,1fr) auto auto}
+@media(min-width:641px){.offer{grid-template-columns:72px minmax(0,1fr) auto auto}}
