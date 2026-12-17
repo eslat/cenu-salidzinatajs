@@ -31,10 +31,12 @@ RD_HTML = """<ul><li>
 <div><span>Juridiskām personām</span><span>1383.46 €</span></div>
 </li></ul>"""
 
-DATEKS_HTML = """<div><div class="card">
-<a href="/cenas/videokartes/1194029-microstar-geforce-rtx-5070-ti" title="MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)"><img><span>MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)</span></a>
-<div><div><span>1 729,14 €</span><span>1 429,04 € bez PVN</span></div><div>Saņem Dateks birojā šodien Birojā 2 gab.</div></div>
-</div></div>"""
+DATEKS_HTML = """<div class="list"><div class="page"><div class="prod"> <div class="top">
+<a class="imp" href="/cenas/videokartes/1194029-microstar-geforce-rtx-5070-ti" data-id="1194029"><div class="gal thumb"><img/></div>
+<div class="name" title="MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)"><span>MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)</span></div>
+<img class="badge" alt="Ieteicams"/></a></div>
+<div class="mid"><div class="essence"><div class="price-info"><div class="price">1 729,14 €</div><div class="price_sec"> 1 429,04 € bez PVN</div></div>
+<div>Saņem Dateks birojā šodien Birojā 2 gab.</div></div></div></div></div></div>"""
 
 
 def test_rd_parser():
