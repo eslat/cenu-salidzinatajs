@@ -1,0 +1,6 @@
+// Cloudflare Workers statiskā lapa: publicē tikai mapi site/
+{
+  "name": "cenu-salidzinatajs",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}
