@@ -1,0 +1,66 @@
+from scraper.normalize import gpu_model, parse_price
+from scraper.run import build
+from scraper.shops.dateks import Dateks
+from scraper.shops.rdveikals import RDVeikals
+
+
+def test_parse_price():
+    assert parse_price("1673.99€") == 1673.99
+    assert parse_price("1 196,14 €") == 1196.14
+    assert parse_price("1\u00a0079,40 €") == 1079.40
+    assert parse_price("45,02 €") == 45.02
+    assert parse_price("bez cenas") is None
+
+
+def test_gpu_model():
+    assert gpu_model("GeForce RTX 5070 Ti Prime OC 16GB GDDR7 256Bit")["key"] == "rtx-5070-ti-16gb"
+    assert gpu_model("MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)")["key"] == "rtx-5070-ti-16gb"
+    assert gpu_model("GeForce RTX5060 Ti Windforce OC 8GB GDDR7 128bit")["key"] == "rtx-5060-ti-8gb"
+    assert gpu_model("Radeon RX9070 XT Mercury OC Gaming 16GB GDDR6 256bit")["key"] == "rx-9070-xt-16gb"
+    assert gpu_model("ASUS Radeon RX 9070 GRE, 12GB GDDR6, Prime EVO OC")["name"] == "Radeon RX 9070 GRE 12GB"
+    assert gpu_model("GeForce RTX 5060 VENTUS 2X OC V1 8G GDDR7 128bit")["key"] == "rtx-5060-8gb"
+    assert gpu_model("Afox GeForce GT 210, 1GB, DDR2, Low Profile")["key"] == "gt-210-1gb"
+    assert gpu_model("Termopasta Arctic MX-4") is None
+
+
+RD_HTML = """<ul><li>
+<a href="products/lv/417/996817/sort/5/filter/0_0_0_0/GeForce-RTX-5070-Ti.html"><img></a>
+<div><nav><a href="categories/lv/417/x.html">videokarte</a></nav>
+<h3><a href="products/lv/417/996817/sort/5/filter/0_0_0_0/GeForce-RTX-5070-Ti.html">GeForce RTX 5070 Ti Prime OC 16GB GDDR7 256Bit <span>Asus</span></a></h3>
+<div><p>1673.99€</p><span>Saņem 21. decembrī</span></div></div>
+<div><span>Juridiskām personām</span><span>1383.46 €</span></div>
+</li></ul>"""
+
+DATEKS_HTML = """<div><div class="card">
+<a href="/cenas/videokartes/1194029-microstar-geforce-rtx-5070-ti" title="MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)"><img><span>MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)</span></a>
+<div><div><span>1 729,14 €</span><span>1 429,04 € bez PVN</span></div><div>Saņem Dateks birojā šodien Birojā 2 gab.</div></div>
+</div></div>"""
+
+
+def test_rd_parser():
+    items = RDVeikals().parse_listing(RD_HTML)
+    assert len(items) == 1
+    assert items[0]["price"] == 1673.99
+    assert items[0]["url"].startswith("https://www.rdveikals.lv/products/")
+    assert "Asus" in items[0]["title"]
+
+
+def test_dateks_parser():
+    items = Dateks().parse_listing(DATEKS_HTML)
+    assert len(items) == 1 and items[0]["price"] == 1729.14 and items[0]["in_stock"]
+
+
+def test_build_groups_and_sorts():
+    rd = RDVeikals().parse_listing(RD_HTML)
+    dt = Dateks().parse_listing(DATEKS_HTML)
+    for i in rd: i["shop"] = "rdveikals"
+    for i in dt: i["shop"] = "dateks"
+    data = build({"videokartes": dt + rd}, {})
+    p = data["categories"]["videokartes"][0]
+    assert p["key"] == "rtx-5070-ti-16gb" and p["shop_count"] == 2
+    assert [o["shop"] for o in p["offers"]] == ["rdveikals", "dateks"]
+
+
+def test_page_urls():
+    assert "/page/3/" in RDVeikals().page_url(RDVeikals.categories["videokartes"], 3)
+    assert Dateks().page_url("https://www.dateks.lv/cenas/videokartes", 2).endswith("/pg/1")

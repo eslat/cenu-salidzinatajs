@@ -1,0 +1,14 @@
+{
+ "_info": "Atlaižu kodi tiek pievienoti manuāli (vai vēlāk no veikalu partneru programmām). Neievieto kodus, kas nav pārbaudīti.",
+ "coupons": [
+  {
+   "shop": "rdveikals",
+   "code": null,
+   "title": "Dāvanu karte līdz 100 € katram pirkumam",
+   "type": "akcija",
+   "url": "https://www.rdveikals.lv/gift_card/lv/",
+   "valid_until": null,
+   "checked_at": "2026-12-17"
+  }
+ ]
+}
