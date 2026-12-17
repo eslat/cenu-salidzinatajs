@@ -24,8 +24,19 @@ const allProducts = () => Object.entries(state.data.categories).flatMap(([cat, p
 const findProduct = (cat, key) => (state.data.categories[cat] || []).find((p) => p.key === key);
 
 const GPU_ICON = `<svg viewBox="0 0 64 40" width="64" height="40" aria-hidden="true"><rect x="2" y="6" width="56" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 32v4h20v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
-const imgWell = (src, alt, cls = "") =>
-  `<div class="img-well ${cls}">${src ? `<img src="${esc(safeUrl(src))}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',innerHTML:window.GPU_ICON}))">` : `<span class="ph">${GPU_ICON}</span>`}</div>`;
+// src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda ikonu
+const imgWell = (src, alt, cls = "") => {
+  const list = [...new Set((Array.isArray(src) ? src : [src]).filter(Boolean).map(safeUrl).filter((u) => u !== "#"))];
+  if (!list.length) return `<div class="img-well ${cls}"><span class="ph">${GPU_ICON}</span></div>`;
+  return `<div class="img-well ${cls}"><img src="${esc(list[0])}" data-fb="${esc(JSON.stringify(list.slice(1)))}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="imgFallback(this)"></div>`;
+};
+window.imgFallback = (img) => {
+  const rest = JSON.parse(img.dataset.fb || "[]");
+  if (rest.length) { img.dataset.fb = JSON.stringify(rest.slice(1)); img.src = rest[0]; return; }
+  img.replaceWith(Object.assign(document.createElement("span"), { className: "ph", innerHTML: GPU_ICON }));
+};
+// produkta bilžu kandidāti: galvenā + visu piedāvājumu bildes (citā veikalā bilde var būt pieejama)
+const prodImgs = (p) => [p.image, ...(p.offers || []).flatMap((o) => [o.image, o.image_fb])].filter(Boolean).slice(0, 8);
 window.GPU_ICON = GPU_ICON;
 
 async function load() {
@@ -103,7 +114,7 @@ function productCard(p) {
   const sp = state.specs[p.key];
   const tr = trend(p.cat, p.key, 30);
   return `<a class="card" href="#/p/${p.cat}/${p.key}">
-    ${imgWell(p.image, p.name)}
+    ${imgWell(prodImgs(p), p.name)}
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
       ${sp ? `<div class="specline">${sp.vram} GB ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : ""}
@@ -276,7 +287,7 @@ function viewProduct(cat, key) {
   const offerRow = (o, i) => {
     const codes = couponsFor(o.shop).filter((c) => c.code);
     return `<div class="offer ${i === 0 ? "first" : ""}">
-      ${imgWell(o.image, o.title, "sm")}
+      ${imgWell([o.image, o.image_fb], o.title, "sm")}
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
         <div class="o-meta"><span class="shop">${esc(shopName(o.shop))}</span>
         <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
@@ -299,7 +310,7 @@ function viewProduct(cat, key) {
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / <a href="#/k/${cat}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
     <div class="p-head">
-      ${imgWell(p.image, p.name, "lg")}
+      ${imgWell(prodImgs(p), p.name, "lg")}
       <div class="p-head-info">
         <h1>${esc(p.name)}</h1>
         ${s ? `<div class="spec-chips"><span class="chip">${s.vram} GB ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
@@ -392,7 +403,7 @@ function viewCompare() {
   $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Salīdzināšana</div><h1>Salīdzināšana</h1>
     ${verdict}
     <div class="cmp-wrap"><table class="cmp">
-      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(i.image, i.name)}<div class="name">${esc(i.name)}</div></a>
+      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(prodImgs(i), i.name)}<div class="name">${esc(i.name)}</div></a>
         <button class="linkbtn" data-remove="${ckey(i.cat, i.key)}">Noņemt ✕</button></td>`).join("")}</tr>
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
       <tr><th>Kam piemērota</th>${items.map((i) => `<td class="small">${esc(i.ex?.use || "–")}</td>`).join("")}</tr>

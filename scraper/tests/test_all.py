@@ -140,7 +140,7 @@ def test_balticdata_parser():
 
 M79_HTML = """<div class="card"><div class="card_cols_part">
 <a href="/p/products/119359/Videokartes/GIGABYTE/GV-N507TGAMING+OC-16GD+1.0" class="card_img_and_title">
-<figure class="card_img need_real_src" data-src-bg="https://pictures.m79.lv/img/products/pic_500x500/x.webp"></figure>
+<figure class="card_img need_real_src" data-src-bg="https://pictures.m79.lv/img/products/pic_500x500/x.webp" data-src-bg-fallback="https://pictures.m79.lv/img/products/original/x.webp"></figure>
 <div class="card_title">GIGABYTE GeForce RTX 5070 Ti GAMING OC graf...</div></a>
 <div class="card_price"><div class="before"><span class="small">1899,00€</span></div><div class="now">1714,<span class="small">02€</span></div></div>
 <div class="card_availability card_availability_1 green">Saņem šodien</div>
@@ -157,6 +157,7 @@ def test_m79_parser():
     assert it["price"] == 1714.02 and it["in_stock"]
     assert it["title"] == "GIGABYTE GeForce RTX 5070 Ti GAMING OC graf"
     assert it["mpn"] == "GV-N507TGAMING OC-16GD 1.0"
+    assert it["image_fb"] == "https://pictures.m79.lv/img/products/original/x.webp"
     assert gpu_model(it["model_hint"])["key"] == "rtx-5070-ti-16gb"
     assert M79().page_url("https://www.m79.lv/c/category/Videokartes", 2) == "https://www.m79.lv/c/category/Videokartes?page=2"
 

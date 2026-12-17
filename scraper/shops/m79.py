@@ -54,7 +54,7 @@ class M79(Shop):
             title = re.sub(r"\s*(\.\.\.|…)\s*$", "", title_el.get_text(" ", strip=True))
             title = re.sub(r"^_\d+\s+", "", title)  # piem. "_8184869 ASUS Turbo ..."
             details = " ".join(d.get_text(" ", strip=True) for d in box.select(".card_details"))
-            fig = a.select_one("figure[data-src-bg]")
+            fig = a.select_one("figure.card_img") or a.select_one("figure")
             avail = box.select_one(".card_availability")
             details = re.sub(r"\s+", " ", details)
             out.append({
@@ -64,7 +64,9 @@ class M79(Shop):
                 "url": self.absolute(a["href"]),
                 "shop_sku": m.group(1),
                 "in_stock": bool(avail and "green" in (avail.get("class") or [])),
-                "image": fig["data-src-bg"] if fig else None,
+                "image": (fig.get("data-src-bg") or fig.get("data-src-bg-fallback")) if fig else None,
+                # pic_500x500 dažām precēm neeksistē; lapa tad izmanto oriģinālo bildi
+                "image_fb": fig.get("data-src-bg-fallback") if fig else None,
                 "mpn": self._mpn(a["href"]),
             })
         return out
