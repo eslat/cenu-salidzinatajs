@@ -108,3 +108,12 @@ def test_multicore_parser():
     assert it["price"] == 484.98 and it["in_stock"] and it["mpn"] == "100-100001084WOF"
     assert cpu_model(it["title"])["key"] == "ryzen-7-9800x3d"
     assert Multicore().page_url("https://multicore.lv/catalog/CPU", 3) == "https://multicore.lv/catalog/CPU?page=3"
+
+
+def test_is_junk():
+    from scraper.normalize import is_junk
+    assert is_junk("VIDEO DOORBELL CHIME/DS1AG DAHUA")
+    assert is_junk("Gamemax - 12VHPWR CABLE-BK - Modular cable")
+    assert is_junk("AMD")
+    assert not is_junk("MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)")
+    assert not is_junk("Aerocool Bolt, RGB, Acrylic, Black")

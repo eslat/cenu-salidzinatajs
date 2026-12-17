@@ -87,4 +87,17 @@ def mpn_model(title: str, mpn: str | None = None) -> dict | None:
     return {"key": slug(title)[:80], "name": title} if title else None
 
 
+# Preces, kas veikala kategorijā iemaldījušās, bet nav komponentes (piem. durvju zvans videokartēs)
+_JUNK_RE = re.compile(
+    r"door\s?bell|\bchime\b|\bcable\b|kabelis|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
+    re.I,
+)
+
+
+def is_junk(title: str) -> bool:
+    """True, ja nosaukums nav komponente vai ir tikai zīmola nosaukums (piem. "AMD")."""
+    t = (title or "").strip()
+    return len(t.split()) < 2 or bool(_JUNK_RE.search(t))
+
+
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model}
