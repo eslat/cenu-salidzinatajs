@@ -1,14 +1,20 @@
-import requests, re, sys
+import requests, re, json
 UA="LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
-def g(u):
-    r=requests.get(u,headers={"User-Agent":UA},timeout=30); return r
-for h in ["https://multicore.lv/","https://datorium.eu/lv","https://datorveikals.lv/"]:
-    r=g(h); print("==",h,r.status_code)
-    for l in sorted(set(re.findall(r'href="([^"#]+)"',r.text))):
-        if re.search(r'video|graf|gpu|procesor|cpu|component|komponent|atmin|ssd|catalog',l,re.I): print("  ",l)
-for u in ["https://bigbox.lv/1476-videokartes","https://multicore.lv/catalog/Graphics_cards","https://multicore.lv/katalogs/videokartes"]:
-    r=g(u); print("==",u,r.status_code,r.url,len(r.text))
-    t=r.text; i=t.find("RTX")
-    if i<0: i=t.find("€")
-    print(t[max(0,i-3000):i+3000] if i>=0 else t[:2000])
-    print("---- pages:",sorted(set(re.findall(r'href="([^"]*(?:page|p=)[^"]*)"',t)))[:10])
+g=lambda u: requests.get(u,headers={"User-Agent":UA},timeout=30)
+print("== bigbox datoru dalas")
+t=g("https://bigbox.lv/1467-datoru-dalas").text
+print(sorted(set(re.findall(r'href="(https://bigbox.lv/\d+-[a-z0-9-]+)"',t)))[:80])
+r=g("https://bigbox.lv/1476-videokartes?page=2"); t=r.text
+print("== bigbox p2",r.status_code,len(t),"product links:",len(set(re.findall(r'/product/\d+-[^"?]+',t))))
+m=re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>',t,re.S)
+if m:
+    d=json.loads(m.group(1)); s=json.dumps(d)
+    i=s.find("RTX"); print("NEXT_DATA len",len(s)); print(s[max(0,i-2500):i+1500])
+else:
+    i=t.find('/product/'); print(t[i-2500:i+2500])
+print("== multicore")
+t=g("https://multicore.lv/catalog").text
+print(sorted(set(re.findall(r'href="(/catalog/[^"]+)"',t)))[:120])
+print("== datorveikals")
+t=g("https://datorveikals.lv/").text
+print(sorted(set(re.findall(r'href="([^"]+)"',t)))[:150])
