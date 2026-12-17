@@ -52,6 +52,7 @@ class M79(Shop):
                 continue
             seen.add(m.group(1))
             title = re.sub(r"\s*(\.\.\.|…)\s*$", "", title_el.get_text(" ", strip=True))
+            title = re.sub(r"^_\d+\s+", "", title)  # piem. "_8184869 ASUS Turbo ..."
             details = " ".join(d.get_text(" ", strip=True) for d in box.select(".card_details"))
             fig = a.select_one("figure[data-src-bg]")
             avail = box.select_one(".card_availability")

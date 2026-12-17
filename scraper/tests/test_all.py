@@ -159,3 +159,12 @@ def test_m79_parser():
     assert it["mpn"] == "GV-N507TGAMING OC-16GD 1.0"
     assert gpu_model(it["model_hint"])["key"] == "rtx-5070-ti-16gb"
     assert M79().page_url("https://www.m79.lv/c/category/Videokartes", 2) == "https://www.m79.lv/c/category/Videokartes?page=2"
+
+
+def test_is_junk_category():
+    from scraper.normalize import is_junk
+    assert is_junk("ELASTĪGA ŠĻŪTENE 20 FF", "videokartes")
+    assert is_junk("10 GB 2 portu 546SFP+ adapteris atjaunots", "procesori")
+    assert not is_junk("AMD Ryz7 7700X3D 5GHz AM5 8/16T 120W kaste", "procesori")
+    assert not is_junk("GIGABYTE GV-N5080WF3OCV2-16GD 1.0 - Gigabyte", "videokartes")
+    assert not is_junk("H350 Black", "korpusi")

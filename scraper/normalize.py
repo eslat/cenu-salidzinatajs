@@ -89,15 +89,33 @@ def mpn_model(title: str, mpn: str | None = None) -> dict | None:
 
 # Preces, kas veikala kategorijā iemaldījušās, bet nav komponentes (piem. durvju zvans videokartēs)
 _JUNK_RE = re.compile(
-    r"door\s?bell|\bchime\b|modular\s+cable|\bcable-|kabelis|top\s?load|backpack|mugursoma|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
+    r"door\s?bell|\bchime\b|modular\s+cable|\bcable-|kabelis|top\s?load|atjaunots|refurb|backpack|mugursoma|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
     re.I,
 )
 
 
-def is_junk(title: str) -> bool:
-    """True, ja nosaukums nav komponente vai ir tikai zīmola nosaukums (piem. "AMD")."""
+# Kategorijām, kur veikalu (piem. m79) sarakstos iemaldās citas preces, prasām atslēgvārdu
+_MUST_RE = {
+    "videokartes": re.compile(
+        r"geforce|radeon|\brtx|\bgtx|\bgt\s?\d|quadro|\barc\b|graphics|grafik|videokart|\bgpu\b|\bvga\b"
+        r"|instinct|nvidia|matrox|\bgv-[nr]\d|\brx\s?\d",
+        re.I,
+    ),
+    "procesori": re.compile(
+        r"ryz|\bcore\b|core\s?i\d|\bi[3579][- ]\d|ultra\s?\d|xeon|epyc|athl|pentium|celeron|threadripper"
+        r"|\bcpu\b|processor|procesor|\ba[468]-\d{4}|\bfx-\d",
+        re.I,
+    ),
+}
+
+
+def is_junk(title: str, category: str | None = None) -> bool:
+    """True, ja nosaukums nav komponente, ir atjaunota prece vai tikai zīmola nosaukums (piem. "AMD")."""
     t = (title or "").strip()
-    return len(t.split()) < 2 or bool(_JUNK_RE.search(t))
+    if len(t.split()) < 2 or _JUNK_RE.search(t):
+        return True
+    must = _MUST_RE.get(category or "")
+    return bool(must and not must.search(t))
 
 
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model}
