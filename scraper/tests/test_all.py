@@ -205,3 +205,13 @@ def test_fix_by_mpn_moves_mislabeled_offer():
     assert ti["min_price"] == 1073.0 and all(o["vram"] == 16 for o in ti["offers"])
     assert [o["price"] for o in cats["rtx-5070"]["offers"]] == [600.0]
     assert all("_doubtful" not in o for p in cats.values() for o in p["offers"])
+
+
+def test_brand_of():
+    from scraper.normalize import brand_of
+    assert brand_of("Graphics Card|PALIT|NVIDIA GeForce RTX 5070 Ti|16 GB") == "Palit"
+    assert brand_of("Asus NVIDIA GeForce RTX 5080 16GB GDDR7") == "ASUS"
+    assert brand_of("GeForce RTX 5080 Gaming Trio OC 16GB", "https://www.m79.lv/p/products/831729/Videokartes/MSI/GEFORCE+RTX") == "MSI"
+    assert brand_of("GIGABYTE AORUS GeForce RTX 5080") == "Gigabyte"
+    assert brand_of("AMD Ryzen 7 9800X3D") == "AMD"
+    assert brand_of("Datora korpuss be quiet! Pure Base 500") == "be quiet!"

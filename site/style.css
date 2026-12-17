@@ -115,3 +115,23 @@ body{padding-bottom:70px}
 .modal label{display:flex;gap:8px;align-items:center;cursor:pointer}
 .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
 .product.no-side{grid-template-columns:1fr}
+/* kategorijas filtri */
+.cat-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:20px;align-items:start}
+.filters details{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}
+.filters summary{font-weight:700;font-size:16px;cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+.filters summary::-webkit-details-marker{display:none}
+.filters .badge{background:var(--accent);color:#111;border-radius:999px;padding:0 8px;font-size:12px}
+.fgroup{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+.fgroup h3{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 8px}
+.fopts.scroll{max-height:260px;overflow:auto;padding-right:4px}
+.fopt{display:flex;align-items:center;gap:8px;padding:4px 2px;cursor:pointer;font-size:14px}
+.fopt input{accent-color:var(--accent);width:16px;height:16px;flex:none}
+.fopt .fname{flex:1;min-width:0;overflow-wrap:anywhere}
+.fopt .fcount{color:var(--muted);font-size:12px;background:var(--panel2);border-radius:999px;padding:1px 8px}
+.fopt.zero{opacity:.45}
+.fopt:hover .fname{color:var(--accent2)}
+#fclear{margin-top:12px}
+.fchips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.fchip{background:var(--panel2);border:1px solid var(--accent);color:var(--text);border-radius:999px;padding:4px 10px;font-size:13px;cursor:pointer}
+.fnote{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:14px}
+@media(max-width:860px){.cat-layout{grid-template-columns:1fr}.filters details{position:static;max-height:none}}

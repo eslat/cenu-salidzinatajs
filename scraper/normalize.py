@@ -138,3 +138,52 @@ def is_junk(title: str, category: str | None = None) -> bool:
 
 
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model}
+
+
+# ---------- ražotājs (zīmols) ----------
+# (kanoniskais nosaukums, regex). Meklē nosaukumā; uzvar agrākā atrastā vieta.
+_BRANDS = [
+    ("ASUS", r"asus|\brog\b|\btuf\b"), ("Gigabyte", r"gigabyte|aorus"), ("MSI", r"\bmsi\b|micro-?star"),
+    ("Palit", r"palit"), ("Gainward", r"gainward"), ("Zotac", r"zotac"), ("PNY", r"\bpny\b"),
+    ("Inno3D", r"inno3d?"), ("Sapphire", r"sap+hire"), ("PowerColor", r"powercolor"), ("XFX", r"\bxfx\b"),
+    ("ASRock", r"asrock"), ("Acer", r"\bacer\b"), ("Lenovo", r"lenovo"), ("HP", r"\bhpe?\b"), ("Dell", r"\bdell\b"),
+    ("Fujitsu", r"fujitsu"), ("Biostar", r"biostar"), ("Manli", r"\bmanli\b"), ("KFA2", r"\bkfa2\b|galax"),
+    ("Afox", r"\bafox\b"), ("Sparkle", r"sparkle"), ("Maxsun", r"maxsun"), ("Matrox", r"matrox"),
+    ("Arktek", r"arktek"), ("Supermicro", r"supermicro"),
+    ("Kingston", r"kingston|\bfury\b"), ("Corsair", r"corsair"), ("G.Skill", r"g\.?\s?skill"), ("Crucial", r"crucial"),
+    ("Patriot", r"patriot|viper"), ("Goodram", r"goodram|\birdm\b"), ("ADATA", r"a-?data|\bxpg\b"),
+    ("Samsung", r"sam?u?sung"), ("Silicon Power", r"silicon\s?power"), ("Lexar", r"lexar"), ("Transcend", r"transcend"),
+    ("TeamGroup", r"team\s?group|\bteam\b"), ("Kioxia", r"kioxia"), ("SanDisk", r"sandisk"),
+    ("Western Digital", r"western\s?digital|\bwd\b"), ("Seagate", r"seagate"), ("Intenso", r"intenso"),
+    ("Verbatim", r"verbatim"), ("Micron", r"micron"), ("Solidigm", r"solidigm"), ("Apacer", r"apacer"),
+    ("Klevv", r"klevv"), ("V-Color", r"v-?color"), ("CoreParts", r"coreparts"), ("AGI", r"\bagi\b"),
+    ("Hiksemi", r"hiksemi"), ("MediaRange", r"mediarange"), ("Emtec", r"emtec"), ("Synology", r"synology"),
+    ("Thermaltake", r"thermaltake|toughpower"), ("Chieftec", r"chieftec"), ("Gamemax", r"gamemax"),
+    ("DeepCool", r"deepcool"), ("FSP", r"\bfsp\b|fortron"), ("Seasonic", r"seasonic"), ("Xilence", r"xilence"),
+    ("Inter-Tech", r"inter-?tech"), ("be quiet!", r"be\s?quiet"), ("Lian Li", r"lian\s?li"),
+    ("Cooler Master", r"cooler\s?master"), ("SilverStone", r"silverstone"), ("Zalman", r"zalman"),
+    ("Akyga", r"akyga"), ("Aerocool", r"aerocool"), ("Argus", r"\bargus\b"), ("Montech", r"montech"),
+    ("Sharkoon", r"sharkoon"), ("iBOX", r"\bibox\b"), ("LC-Power", r"lc-?power"), ("Endorfy", r"endorfy"),
+    ("Enermax", r"enermax"), ("Cougar", r"cougar"), ("NZXT", r"nzxt"), ("Ocypus", r"ocypus"), ("Tacens", r"tacens"),
+    ("Phanteks", r"phanteks"), ("Fractal Design", r"fractal|meshify"), ("Jonsbo", r"jonsbo"), ("Modecom", r"modecom"),
+    ("Gembird", r"gembird"), ("Logic", r"\blogic\b"), ("Genesis", r"genesis"), ("Natec", r"natec"), ("Krux", r"\bkrux\b"),
+    ("Kolink", r"kolink"), ("Akasa", r"akasa"), ("Darkflash", r"darkflash"), ("HYTE", r"\bhyte\b"),
+    ("Raijintek", r"raijintek"), ("Mars Gaming", r"mars\s?gaming|\bmars\b"), ("Qoltec", r"qoltec"),
+    ("Rebeltec", r"rebeltec"), ("Evolveo", r"evolveo"), ("Deqster", r"deqster"),
+]
+# mikroshēmu ražotāji - tikai ja nav atrasts neviens cits (piem. videokartei "NVIDIA" nav kartes ražotājs)
+_CHIP_BRANDS = [("AMD", r"\bamd\b|ryzen|radeon|epyc|athlon"), ("Intel", r"intel|\bcore\s?i\d|xeon|pentium|celeron"),
+                ("NVIDIA", r"nvidia|geforce|quadro")]
+_BRAND_RE = [(n, re.compile(rx, re.I)) for n, rx in _BRANDS]
+_CHIP_RE = [(n, re.compile(rx, re.I)) for n, rx in _CHIP_BRANDS]
+
+
+def brand_of(title: str, url: str | None = None) -> str | None:
+    """Ražotājs no nosaukuma (agrākā atbilstība), tad no saites (piem. M79: /Videokartes/MSI/...)."""
+    from urllib.parse import unquote_plus
+    for text in (title or "", unquote_plus(url or "").replace("/", " ").replace("-", " ")):
+        hits = [(m.start(), n) for n, rx in _BRAND_RE if (m := rx.search(text))]
+        if hits:
+            return min(hits)[1]
+    hits = [(m.start(), n) for n, rx in _CHIP_RE if (m := rx.search(title or ""))]
+    return min(hits)[1] if hits else None

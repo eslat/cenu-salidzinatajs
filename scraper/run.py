@@ -6,7 +6,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .normalize import _GPU_VRAM, MODEL_FNS, is_junk, mpn_model
+from .normalize import _GPU_VRAM, MODEL_FNS, brand_of, is_junk, mpn_model
 from .shops.registry import SHOPS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -99,6 +99,9 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             p = products.setdefault(model["key"], {"key": model["key"], "name": model["name"], "offers": []})
             if model.get("vram"):
                 o["vram"] = model["vram"]
+            b = brand_of(o["title"], o.get("url"))
+            if b:
+                o["brand"] = b
             if model.get("doubtful"):
                 o["_doubtful"] = True
             p["offers"].append(o)

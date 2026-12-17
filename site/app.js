@@ -154,15 +154,32 @@ function viewHome() {
   bindCompareButtons();
 }
 
+// ---------- filtri (kategorijas lapā kreisajā pusē; skaits = piedāvājumi, ņemot vērā pārējos filtrus) ----------
+const FACETS = [
+  { id: "vram", label: "Atmiņas apjoms", val: (o) => o.vram || null, fmt: (v) => `${v} GB`, num: true },
+  { id: "brand", label: "Ražotājs", val: (o) => o.brand || "Cits", fmt: (v) => v },
+  { id: "shop", label: "Veikals", val: (o) => o.shop, fmt: (v) => shopName(v) },
+  { id: "stock", label: "Pieejamība", val: (o) => (o.in_stock ? "y" : null), fmt: () => "Tikai pieejams uzreiz" },
+];
+const getFilters = (cat) => { try { return JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; } catch { return {}; } };
+const setFilters = (cat, f) => sessionStorage.setItem(`flt-${cat}`, JSON.stringify(f));
+const offerPasses = (o, f, skip) => FACETS.every((fc) => fc.id === skip || !(f[fc.id] || []).length || f[fc.id].includes(String(fc.val(o))));
+const filtersActive = (f) => FACETS.some((fc) => (f[fc.id] || []).length);
+// produkts ar tikai tiem piedāvājumiem, kas atbilst filtriem (cena, skaits, vēstures atslēga pārrēķināti)
+function applyFilters(p, f) {
+  const offers = p.offers.filter((o) => offerPasses(o, f));
+  if (!offers.length) return null;
+  const vs = f.vram || [];
+  const vram = vs.length === 1 && (p.vrams || []).includes(+vs[0]) ? +vs[0] : 0;
+  return { ...p, offers, vram, hkey: vram ? `${p.key}@${vram}` : p.key, min_price: offers[0].price, shop_count: new Set(offers.map((o) => o.shop)).size, filtered: filtersActive(f) };
+}
+
 function viewCategory(cat, sort) {
   nav(cat);
   const meta = CATEGORIES.find((c) => c.id === cat);
   const all = (state.data.categories[cat] || []).map((p) => ({ cat, ...p }));
-  let ps = all;
-  if (!ps.length) { $app.innerHTML = `<h1>${esc(meta?.name || cat)}</h1><p class="empty">Šī kategorija tiks pievienota drīzumā.</p>`; return; }
-  const vopts = [...new Set(all.flatMap((p) => p.vrams || []))].sort((a, b) => a - b);
-  const vsel = +sessionStorage.getItem(`vram-${cat}`) || 0;
-  ps = vsel && vopts.includes(vsel) ? all.filter((p) => (p.vrams || []).includes(vsel)).map((p) => withVram(p, vsel)) : all.map((p) => withVram(p, 0));
+  if (!all.length) { $app.innerHTML = `<h1>${esc(meta?.name || cat)}</h1><p class="empty">Šī kategorija tiks pievienota drīzumā.</p>`; return; }
+  const f = getFilters(cat);
   sort = sort || sessionStorage.getItem("sort") || "price";
   const perfOf = (p) => state.specs[p.key]?.perf || 0;
   const sorters = {
@@ -172,26 +189,66 @@ function viewCategory(cat, sort) {
     value: (a, b) => (perfOf(b) / b.min_price || 0) - (perfOf(a) / a.min_price || 0),
     name: (a, b) => a.name.localeCompare(b.name),
   };
-  ps.sort(sorters[sort] || sorters.price);
+  const ps = all.map((p) => applyFilters(p, f)).filter(Boolean).sort(sorters[sort] || sorters.price);
+  const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
+
+  // katram filtram: vērtības un piedāvājumu skaits, ņemot vērā VISUS PĀRĒJOS filtrus
+  const groups = FACETS.map((fc) => {
+    const counts = new Map();
+    for (const p of all) for (const o of p.offers) {
+      const v = fc.val(o);
+      if (v == null || !offerPasses(o, f, fc.id)) continue;
+      counts.set(String(v), (counts.get(String(v)) || 0) + 1);
+    }
+    for (const v of f[fc.id] || []) if (!counts.has(v)) counts.set(v, 0); // izvēlētais paliek redzams
+    let vals = [...counts.entries()];
+    vals.sort(fc.num ? (a, b) => a[0] - b[0] : (a, b) => (a[0] === "Cits") - (b[0] === "Cits") || b[1] - a[1] || a[0].localeCompare(b[0]));
+    return { fc, vals };
+  }).filter((g) => g.vals.length > (g.fc.id === "stock" ? 0 : 1) || (f[g.fc.id] || []).length);
+
+  const groupHtml = ({ fc, vals }) => {
+    const sel = f[fc.id] || [];
+    const many = vals.length > 8;
+    return `<div class="fgroup"><h3>${fc.label}</h3><div class="fopts ${many ? "scroll" : ""}">
+      ${vals.map(([v, n]) => `<label class="fopt ${n ? "" : "zero"}"><input type="checkbox" data-facet="${fc.id}" value="${esc(v)}" ${sel.includes(v) ? "checked" : ""}>
+        <span class="fname">${esc(fc.fmt(v))}</span><span class="fcount">${n}</span></label>`).join("")}</div></div>`;
+  };
+  const activeChips = FACETS.flatMap((fc) => (f[fc.id] || []).map((v) => `<button class="fchip" data-rm="${fc.id}" data-v="${esc(v)}">${esc(fc.fmt(v))} ✕</button>`)).join("");
+
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / ${esc(meta.name)}</div>
     <h1>${esc(meta.name)}</h1>
-    <div class="toolbar"><span class="muted">${ps.length} ${cat === "videokartes" || cat === "procesori" ? "modeļi" : "preces"}</span>
-      <input id="qf" class="qf" type="search" placeholder="Filtrēt šajā kategorijā…">
-      ${vopts.length ? `<select id="vram" aria-label="Video atmiņa"><option value="0">Visa video atmiņa</option>${vopts.map((v) => `<option value="${v}">${v} GB VRAM</option>`).join("")}</select>` : ""}
-      <select id="sort">
-        <option value="price">Lētākās vispirms</option>
-        <option value="price-desc">Dārgākās vispirms</option>
-        <option value="perf">Jaudīgākās vispirms</option>
-        <option value="value">Labākā cena/veiktspēja</option>
-        <option value="name">Pēc nosaukuma</option>
-      </select></div>
-    <div class="grid">${ps.map(productCard).join("")}</div>`;
+    <div class="cat-layout">
+      <aside class="filters"><details open id="fdetails"><summary>Filtri${filtersActive(f) ? ` <span class="badge">${FACETS.reduce((n, fc) => n + (f[fc.id] || []).length, 0)}</span>` : ""}</summary>
+        ${groups.map(groupHtml).join("")}
+        ${filtersActive(f) ? '<button class="linkbtn" id="fclear">Notīrīt visus filtrus</button>' : ""}
+      </details></aside>
+      <div class="cat-main">
+        <div class="toolbar"><span class="muted">${ps.length} ${cat === "videokartes" || cat === "procesori" ? "modeļi" : "preces"} · ${pl(nOffers, "piedāvājums", "piedāvājumi")}</span>
+          <input id="qf" class="qf" type="search" placeholder="Meklēt šajā kategorijā…">
+          <select id="sort">
+            <option value="price">Lētākās vispirms</option>
+            <option value="price-desc">Dārgākās vispirms</option>
+            ${cat === "videokartes" ? '<option value="perf">Jaudīgākās vispirms</option><option value="value">Labākā cena/veiktspēja</option>' : ""}
+            <option value="name">Pēc nosaukuma</option>
+          </select></div>
+        ${activeChips ? `<div class="fchips">${activeChips}</div>` : ""}
+        ${ps.length ? `<div class="grid">${ps.map(productCard).join("")}</div>` : '<p class="empty">Nav preču ar šādiem filtriem.</p>'}
+      </div>
+    </div>`;
+  if (window.matchMedia("(max-width: 860px)").matches && !filtersActive(f)) document.getElementById("fdetails").open = false;
   const sel = document.getElementById("sort");
-  sel.value = sort;
+  sel.value = sorters[sort] ? sort : "price";
   sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
-  const vs = document.getElementById("vram");
-  if (vs) { vs.value = vopts.includes(vsel) ? vsel : 0; vs.onchange = () => { sessionStorage.setItem(`vram-${cat}`, vs.value); viewCategory(cat, sel.value); }; }
+  const rerender = () => { const y = window.scrollY; viewCategory(cat, sel.value); window.scrollTo(0, y); };
+  $app.querySelectorAll("[data-facet]").forEach((cb) => (cb.onchange = () => {
+    const cur = new Set(f[cb.dataset.facet] || []);
+    cb.checked ? cur.add(cb.value) : cur.delete(cb.value);
+    f[cb.dataset.facet] = [...cur]; setFilters(cat, f); rerender();
+  }));
+  $app.querySelectorAll("[data-rm]").forEach((b) => (b.onclick = () => { f[b.dataset.rm] = (f[b.dataset.rm] || []).filter((x) => x !== b.dataset.v); setFilters(cat, f); rerender(); }));
+  const fc = document.getElementById("fclear");
+  if (fc) fc.onclick = () => { setFilters(cat, {}); rerender(); };
   const qf = document.getElementById("qf");
   qf.oninput = () => {
     const t = qf.value.toLowerCase().split(/\s+/).filter(Boolean);
@@ -296,7 +353,18 @@ function viewProduct(cat, key, vram = 0) {
   nav(cat);
   const p0 = findProduct(cat, key);
   if (!p0) { $app.innerHTML = `<p class="empty">Produkts nav atrasts.</p>`; return; }
-  const p = withVram({ cat, ...p0 }, vram);
+  let p = withVram({ cat, ...p0 }, vram);
+  // kategorijas filtri (ražotājs, veikals, pieejamība) attiecas arī uz piedāvājumu sarakstu
+  const cf = { ...getFilters(cat), vram: [] };
+  let fNote = "";
+  if (filtersActive(cf)) {
+    const offs = p.offers.filter((o) => offerPasses(o, cf));
+    if (offs.length && offs.length < p.offers.length) {
+      p = { ...p, offers: offs, min_price: offs[0].price };
+      const names = FACETS.flatMap((fc) => (cf[fc.id] || []).map((v) => fc.fmt(v)));
+      fNote = `<div class="fnote">Rādīti tikai piedāvājumi pēc filtra: <b>${esc(names.join(", "))}</b> (${offs.length} no ${p0.offers.filter((o) => !p.vram || o.vram === p.vram).length}). <button class="linkbtn" id="fnote-clear">Rādīt visus</button></div>`;
+    }
+  }
   const hkey = p.hkey;
   const meta = CATEGORIES.find((c) => c.id === cat);
   const s = specFor(p);
@@ -346,7 +414,7 @@ function viewProduct(cat, key, vram = 0) {
     </div>
     <div class="product${SHOW_COUPONS ? "" : " no-side"}">
       <section>
-        <h2>Visi piedāvājumi – no lētākā</h2>
+        <h2>Visi piedāvājumi – no lētākā</h2>${fNote}
         <div class="offers">${p.offers.map(offerRow).join("")}</div>
 
         <div class="panel mt">
@@ -374,6 +442,8 @@ function viewProduct(cat, key, vram = 0) {
       ${SHOW_COUPONS ? `<aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}
         <p class="side-note">Kodi tiek pārbaudīti manuāli. Ja zini derīgu kodu, dod ziņu!</p></div></aside>` : ""}
     </div>`;
+  const fnc = document.getElementById("fnote-clear");
+  if (fnc) fnc.onclick = () => { const f = getFilters(cat); setFilters(cat, { vram: f.vram || [] }); route(); };
   $app.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = () => { navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓"; }));
   $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {
     $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
