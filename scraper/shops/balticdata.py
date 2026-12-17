@@ -1,0 +1,54 @@
+import re
+
+from bs4 import BeautifulSoup
+
+from ..normalize import parse_price
+from .base import Shop
+
+_PRICE = re.compile(r"(\d[\d\s\u00a0]*[.,]\d{2})\s*€")
+
+
+class BalticData(Shop):
+    """balticdata.lv — robots.txt neko neaizliedz. Kartītes: article.product-card[data-product-code]."""
+
+    id = "balticdata"
+    name = "BalticData.lv"
+    base_url = "https://www.balticdata.lv"
+    categories = {
+        "videokartes": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes",
+        "procesori": "https://www.balticdata.lv/lv/datoru-komponentes/procesori",
+        "operativa-atmina": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram",
+        "ssd": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski",
+        "matesplates": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates",
+        "barosanas-bloki": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu",
+        "korpusi": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi",
+    }
+
+    def page_url(self, first_url: str, page: int) -> str:
+        return first_url if page == 1 else f"{first_url}/{page}"
+
+    def parse_listing(self, html: str) -> list[dict]:
+        soup = BeautifulSoup(html, "html.parser")
+        out, seen = [], set()
+        for card in soup.select("article.product-card"):
+            a = card.select_one("a.catalog-card-title") or card.find("a", href=True)
+            if not a:
+                continue
+            url = self.absolute(a["href"])
+            text = card.get_text(" ", strip=True)
+            prices = [p for p in (parse_price(m + " €") for m in _PRICE.findall(text)) if p]
+            if not prices or url in seen:
+                continue
+            seen.add(url)
+            title = re.sub(r"^Videokarte\s+", "", a.get_text(" ", strip=True))
+            img = card.select_one("img.catalog-card-image")
+            out.append({
+                "title": title,
+                "price": min(prices),
+                "url": url,
+                "shop_sku": card.get("data-product-id") or url.rsplit("/", 1)[-1],
+                "in_stock": bool(re.search(r"Pieejams šodien|Noliktavā|Pieejams", text)),
+                "image": self.absolute(img["src"]) if img and img.get("src") else None,
+                "mpn": card.get("data-product-code") or None,
+            })
+        return out

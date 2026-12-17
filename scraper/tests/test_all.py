@@ -117,3 +117,22 @@ def test_is_junk():
     assert is_junk("AMD")
     assert not is_junk("MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)")
     assert not is_junk("Aerocool Bolt, RGB, Acrylic, Black")
+
+
+BD_HTML = """<div class="bd-product-card-grid"><article class="product-card catalog-product-card" data-product-id="124154" data-product-code="90YV0MF0-M0NA00">
+<a href="/lv/datoru-komponentes/videokartes/videokarte-asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4" class="catalog-card-media"><img src="/Gfx/ProductImages/Info/Product_124154_1.jpg" class="catalog-card-image"></a>
+<div class="catalog-card-body"><span>BD124154</span><a href="/lv/datoru-komponentes/videokartes/videokarte-asus-prime-geforce-rtx-5070-ti-oc-16gb-gddr7-dlss4" class="block catalog-card-title">
+ Videokarte Asus Prime GeForce RTX 5070 Ti OC 16GB GDDR7 DLSS4 </a>
+<ul><li>Atmiņas apjoms: 16 GB</li></ul><a href="#">Pieejams šodien</a><div>1599.95 €</div></div></article></div>"""
+
+
+def test_balticdata_parser():
+    from scraper.shops.balticdata import BalticData
+    items = BalticData().parse_listing(BD_HTML)
+    assert len(items) == 1
+    it = items[0]
+    assert it["price"] == 1599.95 and it["in_stock"] and it["mpn"] == "90YV0MF0-M0NA00"
+    assert it["title"].startswith("Asus Prime")
+    assert gpu_model(it["title"])["key"] == "rtx-5070-ti-16gb"
+    assert it["image"] == "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124154_1.jpg"
+    assert BalticData().page_url("https://www.balticdata.lv/lv/x", 3) == "https://www.balticdata.lv/lv/x/3"
