@@ -59,7 +59,7 @@ class M79(Shop):
             details = re.sub(r"\s+", " ", details)
             out.append({
                 "title": title,
-                "model_hint": f"{title} | {details}",
+                "model_hint": f"{details} | {title}" if details else title,
                 "price": price,
                 "url": self.absolute(a["href"]),
                 "shop_sku": m.group(1),

@@ -2,10 +2,11 @@
 Savāc cenas no visiem veikaliem un ieraksta site/data/offers.json."""
 import argparse
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .normalize import MODEL_FNS, is_junk, mpn_model
+from .normalize import _GPU_VRAM, MODEL_FNS, is_junk, mpn_model
 from .shops.registry import SHOPS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -35,9 +36,47 @@ def update_history(data: dict, path: Path = HISTORY) -> dict:
     return hist
 
 
+def _mpn_norm(mpn: str | None) -> str | None:
+    m = re.sub(r"[^A-Z0-9]", "", (mpn or "").upper())
+    return m if len(m) >= 8 else None
+
+
+def fix_by_mpn(products: dict) -> None:
+    """Veikali dažreiz nosaukumā kļūdās (piem. "RTX 5070 ... 16GB", bet ražotāja kods NE7507T... ir 5070 Ti).
+    Ja tas pats ražotāja kods citos veikalos ir pie cita modeļa ar vismaz divreiz vairāk 'balsu', piedāvājumu pārceļ.
+    Piedāvājums, kura nosaukumā modelis un atmiņa nesaskan, balso ar pusi svara."""
+    votes: dict[str, dict[str, float]] = {}
+    for key, p in products.items():
+        for o in p["offers"]:
+            m = _mpn_norm(o.get("mpn"))
+            if m:
+                votes.setdefault(m, {}).setdefault(key, 0.0)
+                # "mpn-..." grupas (modelis nav atpazīts) nebalso - tās vienmēr pievienojas atpazītam modelim
+                votes[m][key] += 0.0 if key.startswith("mpn-") else 0.5 if o.get("_doubtful") else 1.0
+    for key, p in list(products.items()):
+        keep = []
+        for o in p["offers"]:
+            v = votes.get(_mpn_norm(o.get("mpn")) or "", {})
+            best = max(v, key=v.get) if v else key
+            if best != key and v[best] > 0 and v[best] >= 2 * v.get(key, 0):  # pārceļ tikai ar skaidru pārsvaru
+                o.pop("vram", None)
+                products[best]["offers"].append(o)
+            else:
+                keep.append(o)
+        p["offers"] = keep
+    for key in [k for k, p in products.items() if not p["offers"]]:
+        del products[key]
+    for p in products.values():
+        for o in p["offers"]:
+            o.pop("_doubtful", None)
+
+
 def fill_vram(p: dict) -> None:
     """Ja visiem piedāvājumiem ar zināmu atmiņu tā ir viena (piem. RTX 5060 = 8 GB), to pieliek arī pārējiem."""
     vals = sorted({o["vram"] for o in p["offers"] if o.get("vram")})
+    official = _GPU_VRAM.get(p["key"])
+    if official and len(official) == 1:
+        vals = list(official)
     if len(vals) == 1:
         for o in p["offers"]:
             o["vram"] = vals[0]
@@ -60,7 +99,10 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             p = products.setdefault(model["key"], {"key": model["key"], "name": model["name"], "offers": []})
             if model.get("vram"):
                 o["vram"] = model["vram"]
+            if model.get("doubtful"):
+                o["_doubtful"] = True
             p["offers"].append(o)
+        fix_by_mpn(products)
         for p in products.values():
             p["offers"].sort(key=lambda o: o["price"])
             p["min_price"] = p["offers"][0]["price"]

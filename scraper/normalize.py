@@ -61,9 +61,13 @@ def gpu_model(title: str) -> dict | None:
         name = " ".join(p for p in [brand, fam, num, suf_pretty] if p)
         key_parts = [fam.lower(), num] + ([suf.lower().replace(" ", "-")] if suf else [])
     key = "-".join(key_parts)
-    if mem and key in _GPU_VRAM and mem not in _GPU_VRAM[key]:
+    conflict = bool(mem and key in _GPU_VRAM and mem not in _GPU_VRAM[key])
+    if conflict:
         mem = None  # veikala kļūda nosaukumā (piem. "RTX 5070 16GB")
-    return {"key": key, "name": name, "vram": mem}
+    out = {"key": key, "name": name, "vram": mem}
+    if conflict:
+        out["doubtful"] = True  # modelis un atmiņa nesaskan - varbūt nosaukumā kļūda
+    return out
 
 
 _RYZEN_RE = re.compile(r"\bRyzen\s*(?:TM\s*)?(\d)\s+(?:PRO\s+)?(\d{4}[A-Z0-9]*)\b", re.I)

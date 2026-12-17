@@ -191,3 +191,17 @@ def test_build_merges_vram_variants():
     assert set(cats) == {"rtx-5060-ti", "rtx-5060"}
     assert cats["rtx-5060-ti"]["vrams"] == [8, 16] and cats["rtx-5060-ti"]["min_price"] == 400.0
     assert all(o["vram"] == 8 for o in cats["rtx-5060"]["offers"])  # vienīgais zināmais apjoms tiek pielikts visiem
+
+
+def test_fix_by_mpn_moves_mislabeled_offer():
+    from scraper.run import build
+    raw = {"videokartes": [
+        {"title": "Palit GeForce RTX 5070 GamingPro-S NVIDIA 16GB", "price": 1073.0, "shop": "m79", "url": "https://m/1", "mpn": "NE7507T019T2-GB2031U"},
+        {"title": "Palit GeForce RTX 5070 Ti GamingPro-S", "price": 1970.0, "shop": "bd", "url": "https://b/1", "mpn": "NE7507T019T2-GB2031U"},
+        {"title": "Palit GeForce RTX 5070 Infinity 12GB", "price": 600.0, "shop": "bd", "url": "https://b/2", "mpn": "NE75070019K9-GB2050S"},
+    ]}
+    cats = {p["key"]: p for p in build(raw, {})["categories"]["videokartes"]}
+    ti = cats["rtx-5070-ti"]
+    assert ti["min_price"] == 1073.0 and all(o["vram"] == 16 for o in ti["offers"])
+    assert [o["price"] for o in cats["rtx-5070"]["offers"]] == [600.0]
+    assert all("_doubtful" not in o for p in cats.values() for o in p["offers"])

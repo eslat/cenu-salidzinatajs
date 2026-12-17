@@ -427,26 +427,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/BiostarVN2103NHG6_2630630.webp"
    },
    {
-    "key": "mpn-vn3606rml9",
-    "name": "Biostar VN3606RML9 grafiskā karte NVIDIA GeForc",
-    "offers": [
-     {
-      "title": "Biostar VN3606RML9 grafiskā karte NVIDIA GeForc",
-      "price": 522.0,
-      "url": "https://www.m79.lv/p/products/1252459/Videokartes/Biostar/VN3606RML9",
-      "shop_sku": "1252459",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/BiostarVN3606RML9_12524590.webp",
-      "mpn": "VN3606RML9",
-      "shop": "m79",
-      "image_fb": "https://pictures.m79.lv/img/products/original/BiostarVN3606RML9_12524590.webp"
-     }
-    ],
-    "min_price": 522.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/BiostarVN3606RML9_12524590.webp"
-   },
-   {
     "key": "mpn-vn7313tg46",
     "name": "Biostar VN7313TG46 video karte NVIDIA GeForce G",
     "offers": [
@@ -593,44 +573,6 @@
     "min_price": 1040.93,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/893/1562.jpg"
-   },
-   {
-    "key": "mpn-gv-n3090turbo-24gd",
-    "name": "GIGABYTE GV-N3090TURBO-24GD video karte NVIDIA",
-    "offers": [
-     {
-      "title": "GIGABYTE GV-N3090TURBO-24GD video karte NVIDIA",
-      "price": 3679.0,
-      "url": "https://www.m79.lv/p/products/402971778/Videokartes/GIGABYTE/GV-N3090TURBO-24GD",
-      "shop_sku": "402971778",
-      "in_stock": false,
-      "image": null,
-      "mpn": "GV-N3090TURBO-24GD",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 3679.0,
-    "shop_count": 1,
-    "image": null
-   },
-   {
-    "key": "mpn-gv-n5080wf3ocv2-16gd",
-    "name": "GIGABYTE GV-N5080WF3OCV2-16GD 1.0 - Gigabyte",
-    "offers": [
-     {
-      "title": "GIGABYTE GV-N5080WF3OCV2-16GD 1.0 - Gigabyte",
-      "price": 2641.72,
-      "url": "https://multicore.lv/product/gv-n5080wf3ocv2-16gd_graphics-card-gigabyte-nvidia-2",
-      "shop_sku": "gv-n5080wf3ocv2-16gd_graphics-card-gigabyte-nvidia-2",
-      "in_stock": true,
-      "image": "https://multicore.lv/image/254233537/original.jpg",
-      "mpn": "GV-N5080WF3OCV2-16GD",
-      "shop": "multicore"
-     }
-    ],
-    "min_price": 2641.72,
-    "shop_count": 1,
-    "image": "https://multicore.lv/image/254233537/original.jpg"
    },
    {
     "key": "mpn-gv-n710d3-2gl",
@@ -1264,6 +1206,17 @@
       "mpn": "GV-N710D3-2GL 2.0",
       "shop": "balticdata",
       "vram": 2
+     },
+     {
+      "title": "Zotac GeForce GT 730, 2GB, DDR3, Low Profile Fan Edition",
+      "price": 89.53,
+      "url": "https://www.dateks.lv/cenas/videokartes/868563-zotac-geforce-gt-730-2gb-ddr3-low-profile-fan-edition",
+      "shop_sku": "868563",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/648/1602.jpg",
+      "mpn": "ZT-71310-10L",
+      "shop": "dateks",
+      "vram": 2
      }
     ],
     "min_price": 53.95,
@@ -1323,17 +1276,6 @@
       "vram": 2
      },
      {
-      "title": "Zotac GeForce GT 730, 2GB, DDR3, Low Profile Fan Edition",
-      "price": 89.53,
-      "url": "https://www.dateks.lv/cenas/videokartes/868563-zotac-geforce-gt-730-2gb-ddr3-low-profile-fan-edition",
-      "shop_sku": "868563",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/648/1602.jpg",
-      "mpn": "ZT-71310-10L",
-      "shop": "dateks",
-      "vram": 2
-     },
-     {
       "title": "BioStar GeForce GT 730",
       "price": 93.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-biostar-geforce-gt-730-vn7313th41",
@@ -1352,6 +1294,17 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_14203_1.jpg",
       "mpn": "GT730-2GD5-SL-BRK",
       "shop": "balticdata"
+     },
+     {
+      "title": "Zotac ZT-71115-20L video karte NVIDIA GeForce G",
+      "price": 98.0,
+      "url": "https://www.m79.lv/p/products/992061/Videokartes/Zotac/ZT-71115-20L",
+      "shop_sku": "992061",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZotacZT-71115-20L_9920610.webp",
+      "mpn": "ZT-71115-20L",
+      "shop": "m79",
+      "image_fb": "https://pictures.m79.lv/img/products/original/ZotacZT-71115-20L_9920610.webp"
      },
      {
       "title": "Zotac GeForce GT 730 ZT-71115-20L",
@@ -2185,6 +2138,16 @@
       "vram": 8
      },
      {
+      "title": "Manli N63030600M25210 video karte NVIDIA GeForc",
+      "price": 509.0,
+      "url": "https://www.m79.lv/p/products/403143342/Videokartes/Manli/N63030600M25210",
+      "shop_sku": "403143342",
+      "in_stock": false,
+      "image": null,
+      "mpn": "N63030600M25210",
+      "shop": "m79"
+     },
+     {
       "title": "ASUS Dual-RTX3060-O12G-V2 NVIDIA GeForce RTX 30",
       "price": 517.0,
       "url": "https://www.m79.lv/p/products/402927097/Videokartes/ASUS/90YV0GB2-M0NA10",
@@ -2240,6 +2203,17 @@
       "mpn": "VCG306012DFSXPB1",
       "shop": "m79",
       "vram": 12
+     },
+     {
+      "title": "Biostar VN3606RML9 grafiskā karte NVIDIA GeForc",
+      "price": 522.0,
+      "url": "https://www.m79.lv/p/products/1252459/Videokartes/Biostar/VN3606RML9",
+      "shop_sku": "1252459",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/BiostarVN3606RML9_12524590.webp",
+      "mpn": "VN3606RML9",
+      "shop": "m79",
+      "image_fb": "https://pictures.m79.lv/img/products/original/BiostarVN3606RML9_12524590.webp"
      },
      {
       "title": "Zotac GeForce RTX 3060 Twin Edge NVIDIA 12 GB G",
@@ -2745,6 +2719,17 @@
     "name": "GeForce RTX 3090",
     "offers": [
      {
+      "title": "GIGABYTE GV-N3090TURBO-24GD video karte NVIDIA",
+      "price": 3679.0,
+      "url": "https://www.m79.lv/p/products/402971778/Videokartes/GIGABYTE/GV-N3090TURBO-24GD",
+      "shop_sku": "402971778",
+      "in_stock": false,
+      "image": null,
+      "mpn": "GV-N3090TURBO-24GD",
+      "shop": "m79",
+      "vram": 24
+     },
+     {
       "title": "Gigabyte GeForce RTX 3090 24 GB",
       "price": 3808.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/gigabyte-geforce-rtx-3090-24-gb-gv-n3090turbo-24gd",
@@ -2756,8 +2741,8 @@
       "vram": 24
      }
     ],
-    "min_price": 3808.95,
-    "shop_count": 1,
+    "min_price": 3679.0,
+    "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_84067_1.jpg",
     "vrams": [
      24
@@ -5960,18 +5945,6 @@
       "vram": 12
      },
      {
-      "title": "Palit GeForce RTX 5070 GamingPro-S NVIDIA 16GB",
-      "price": 1073.0,
-      "url": "https://www.m79.lv/p/products/1553283/Videokartes/Palit/NE7507T019T2-GB2031U",
-      "shop_sku": "1553283",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/PalitNE7507T019T2-GB2031U_15532830.webp",
-      "mpn": "NE7507T019T2-GB2031U",
-      "shop": "m79",
-      "image_fb": "https://pictures.m79.lv/img/products/original/PalitNE7507T019T2-GB2031U_15532830.webp",
-      "vram": 12
-     },
-     {
       "title": "Gigabyte GeForce RTX 5070 EAGLE OC ICE SFF 12G",
       "price": 1075.0,
       "url": "https://www.m79.lv/p/products/154022/Videokartes/GIGABYTE/GV-N5070EAGLEOC+ICE-12GD",
@@ -6926,6 +6899,18 @@
     "name": "GeForce RTX 5070 Ti",
     "offers": [
      {
+      "title": "Palit GeForce RTX 5070 GamingPro-S NVIDIA 16GB",
+      "price": 1073.0,
+      "url": "https://www.m79.lv/p/products/1553283/Videokartes/Palit/NE7507T019T2-GB2031U",
+      "shop_sku": "1553283",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/PalitNE7507T019T2-GB2031U_15532830.webp",
+      "mpn": "NE7507T019T2-GB2031U",
+      "shop": "m79",
+      "image_fb": "https://pictures.m79.lv/img/products/original/PalitNE7507T019T2-GB2031U_15532830.webp",
+      "vram": 16
+     },
+     {
       "title": "ZOTAC GAMING GeForce RTX 5070 Ti SOLID SFF OC",
       "price": 1098.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-zotac-gaming-geforce-rtx-5070-ti-solid-sff-oc",
@@ -7546,9 +7531,9 @@
       "vram": 16
      }
     ],
-    "min_price": 1098.95,
+    "min_price": 1073.0,
     "shop_count": 4,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125091_1.jpg",
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/PalitNE7507T019T2-GB2031U_15532830.webp",
     "vrams": [
      16
     ]
@@ -8339,6 +8324,17 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124000_1.png",
       "mpn": "GV-N5080AORUS M-16GD",
       "shop": "balticdata",
+      "vram": 16
+     },
+     {
+      "title": "GIGABYTE GV-N5080WF3OCV2-16GD 1.0 - Gigabyte",
+      "price": 2641.72,
+      "url": "https://multicore.lv/product/gv-n5080wf3ocv2-16gd_graphics-card-gigabyte-nvidia-2",
+      "shop_sku": "gv-n5080wf3ocv2-16gd_graphics-card-gigabyte-nvidia-2",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/254233537/original.jpg",
+      "mpn": "GV-N5080WF3OCV2-16GD",
+      "shop": "multicore",
       "vram": 16
      },
      {
@@ -10257,25 +10253,6 @@
     "min_price": 636.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Black_Box_ACX1MT-VDHID-2S_W126113156_0_Img_38428173.webp"
-   },
-   {
-    "key": "mpn-n63030600m25210",
-    "name": "Manli N63030600M25210 video karte NVIDIA GeForc",
-    "offers": [
-     {
-      "title": "Manli N63030600M25210 video karte NVIDIA GeForc",
-      "price": 509.0,
-      "url": "https://www.m79.lv/p/products/403143342/Videokartes/Manli/N63030600M25210",
-      "shop_sku": "403143342",
-      "in_stock": false,
-      "image": null,
-      "mpn": "N63030600M25210",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 509.0,
-    "shop_count": 1,
-    "image": null
    },
    {
     "key": "mpn-mcagcbw",
@@ -13345,28 +13322,6 @@
     "name": "Radeon RX 9070",
     "offers": [
      {
-      "title": "XFX Swift Radeon RX 9070 12GB",
-      "price": 822.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-xfx-swift-radeon-rx-9070-12gb",
-      "shop_sku": "130240",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130240_1.jpg",
-      "mpn": "RX-97GRE29B7",
-      "shop": "balticdata",
-      "vram": 16
-     },
-     {
-      "title": "XFX Swift Radeon RX 9070 12GB White",
-      "price": 909.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-xfx-swift-radeon-rx-9070-12gb-white",
-      "shop_sku": "130241",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130241_1.jpg",
-      "mpn": "RX-97GRE29W7",
-      "shop": "balticdata",
-      "vram": 16
-     },
-     {
       "title": "PowerColor Radeon RX 9070, 16GB GDDR6, Reaper",
       "price": 960.67,
       "url": "https://www.dateks.lv/cenas/videokartes/1198515-powercolor-radeon-rx-9070-16gb-gddr6-reaper",
@@ -13707,9 +13662,9 @@
       "vram": 16
      }
     ],
-    "min_price": 822.95,
+    "min_price": 960.67,
     "shop_count": 4,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130240_1.jpg",
+    "image": "https://www.dateks.lv/images/pic/400/400/463/1896.jpg",
     "vrams": [
      16
     ]
@@ -13740,6 +13695,17 @@
       "mpn": "11354-01-20G",
       "shop": "m79",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_SAPPHIRE_11354-01-20G_M4895106297777_0_sapphire_pulse_rx_9070_gre_amd_radeon_rx_9070_gre_12_gb_gddr.webp",
+      "vram": 12
+     },
+     {
+      "title": "XFX Swift Radeon RX 9070 12GB",
+      "price": 822.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-xfx-swift-radeon-rx-9070-12gb",
+      "shop_sku": "130240",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130240_1.jpg",
+      "mpn": "RX-97GRE29B7",
+      "shop": "balticdata",
       "vram": 12
      },
      {
@@ -13854,6 +13820,17 @@
       "image": "https://www.dateks.lv/images/pic/400/400/434/2363.jpg",
       "mpn": "RX9070GRE 12G-L/OC",
       "shop": "dateks",
+      "vram": 12
+     },
+     {
+      "title": "XFX Swift Radeon RX 9070 12GB White",
+      "price": 909.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-xfx-swift-radeon-rx-9070-12gb-white",
+      "shop_sku": "130241",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130241_1.jpg",
+      "mpn": "RX-97GRE29W7",
+      "shop": "balticdata",
       "vram": 12
      },
      {
@@ -15231,26 +15208,6 @@
     "min_price": 2457.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_XFX_RX-97XPROAIY_7955654_0_19574492.webp"
-   },
-   {
-    "key": "mpn-zt-71115-20l",
-    "name": "Zotac ZT-71115-20L video karte NVIDIA GeForce G",
-    "offers": [
-     {
-      "title": "Zotac ZT-71115-20L video karte NVIDIA GeForce G",
-      "price": 98.0,
-      "url": "https://www.m79.lv/p/products/992061/Videokartes/Zotac/ZT-71115-20L",
-      "shop_sku": "992061",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZotacZT-71115-20L_9920610.webp",
-      "mpn": "ZT-71115-20L",
-      "shop": "m79",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZotacZT-71115-20L_9920610.webp"
-     }
-    ],
-    "min_price": 98.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZotacZT-71115-20L_9920610.webp"
    }
   ],
   "procesori": [
