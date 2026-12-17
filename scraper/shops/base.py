@@ -13,7 +13,7 @@ class Shop:
     name = ""
     base_url = ""
     categories: dict[str, str | list[str]] = {}  # musu_kategorija -> pirmās lapas URL (vai vairāki)
-    max_pages = 10
+    max_pages = 25
 
     def __init__(self, session: requests.Session | None = None):
         self.session = session or requests.Session()
