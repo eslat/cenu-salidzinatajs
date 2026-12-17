@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .normalize import _GPU_VRAM, MODEL_FNS, brand_of, is_junk, mpn_model
+from .details import update_details
 from .shops.registry import SHOPS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -126,9 +127,10 @@ def main():
     args = ap.parse_args()
 
     raw: dict[str, list[dict]] = {}
-    shops_meta = {}
+    shops_meta, shops = {}, {}
     for cls in SHOPS:
         shop = cls()
+        shops[shop.id] = shop
         shops_meta[shop.id] = {"name": shop.name, "url": shop.base_url}
         for cat in args.category or list(shop.categories):
             print(f"[{shop.id}] {cat} ...")
@@ -149,6 +151,12 @@ def main():
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     update_history(data)
     print(f"Saglabāts {OUT}")
+    if "videokartes" in data["categories"]:
+        print("Videokaršu parametri no preču lapām ...")
+        try:
+            update_details(data, shops)
+        except Exception as e:  # parametri nav obligāti - cenas jau saglabātas
+            print(f"  detaļu KĻŪDA: {e}")
     return 0
 
 

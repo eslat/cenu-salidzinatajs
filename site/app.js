@@ -12,7 +12,7 @@ const MAX_COMPARE = 3;
 // Atlaižu kodu panelis pagaidām izslēgts; kad būs kodi, ieliec true
 const SHOW_COUPONS = false;
 
-const state = { data: null, coupons: [], history: {}, specs: {}, compare: JSON.parse(localStorage.getItem("compare") || "[]") };
+const state = { data: null, coupons: [], history: {}, specs: {}, compare: JSON.parse(localStorage.getItem("compare") || "[]"), ocmp: JSON.parse(localStorage.getItem("ocmp") || "[]") };
 const $app = document.getElementById("app");
 const eur = (n) => n.toLocaleString("lv-LV", { style: "currency", currency: "EUR" });
 const eur0 = (n) => n.toLocaleString("lv-LV", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
@@ -51,12 +51,13 @@ const prodImgs = (p) => [p.image, ...(p.offers || []).flatMap((o) => [o.image, o
 window.GPU_ICON = GPU_ICON;
 
 async function load() {
-  const [offers, coupons, history, specs] = await Promise.all([
+  const [offers, coupons, history, specs, details] = await Promise.all([
     getJSON("data/offers.json", null), getJSON("data/coupons.json", { coupons: [] }),
-    getJSON("data/history.json", {}), getJSON("data/gpu-specs.json", { models: {} }),
+    getJSON("data/history.json", {}), getJSON("data/gpu-specs.json", { models: {} }), getJSON("data/details.json", {}),
   ]);
   if (!offers) throw new Error("nav cenu datu");
   Object.assign(state, { data: offers, coupons: coupons.coupons || [], history, specs: specs.models || {} });
+  for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
   window.addEventListener("hashchange", route);
   document.getElementById("search-form").addEventListener("submit", (e) => {
@@ -74,6 +75,7 @@ function route() {
   else if (parts[0] === "p") viewProduct(parts[1], parts[2], +parts[3] || 0);
   else if (parts[0] === "meklet") viewSearch(parts.slice(1).join("/"));
   else if (parts[0] === "salidzinat") viewCompare();
+  else if (parts[0] === "salidzinat-kartes") viewOfferCompare();
   else viewHome();
   renderCompareBar();
 }
@@ -110,13 +112,20 @@ function renderCompareBar() {
   let bar = document.getElementById("compare-bar");
   if (!bar) { bar = document.createElement("div"); bar.id = "compare-bar"; document.body.appendChild(bar); }
   const items = state.compare.map((id) => { const [c, k] = id.split("/"); return findProduct(c, k); }).filter(Boolean);
-  if (!items.length || location.hash.startsWith("#/salidzinat")) { bar.hidden = true; return; }
+  const offs = (state.ocmp || []).map((id) => findOffer(id)).filter(Boolean);
+  if ((!items.length && !offs.length) || location.hash.startsWith("#/salidzinat")) { bar.hidden = true; return; }
   bar.hidden = false;
-  bar.innerHTML = `<div class="wrap cb-inner"><span class="muted">Salīdzināšanai:</span>
+  bar.innerHTML = `${items.length ? `<div class="wrap cb-inner"><span class="muted">Modeļi salīdzināšanai:</span>
     ${items.map((p) => `<span class="chip">${esc(p.name)}</span>`).join("")}
     <a class="btn" href="#/salidzinat">${items.length >= 2 ? "Salīdzināt" : "Izvēlies vēl vienu"} →</a>
-    <button class="linkbtn" id="cb-clear">Notīrīt</button></div>`;
-  document.getElementById("cb-clear").onclick = () => { state.compare = []; localStorage.setItem("compare", "[]"); route(); };
+    <button class="linkbtn" id="cb-clear">Notīrīt</button></div>` : ""}
+    ${offs.length ? `<div class="wrap cb-inner"><span class="muted">Kartes salīdzināšanai (${offs.length}/${MAX_OCMP}):</span>
+    ${offs.map((x) => `<span class="chip" title="${esc(x.o.title)}">${esc(x.o.brand || "")} ${esc(shopName(x.o.shop))} ${eur0(x.o.price)}</span>`).join("")}
+    <a class="btn" href="#/salidzinat-kartes">${offs.length >= 2 ? "Salīdzināt kartes" : "Izvēlies vēl vienu"} →</a>
+    <button class="linkbtn" id="cb-oclear">Notīrīt</button></div>` : ""}`;
+  const c1 = document.getElementById("cb-clear"), c2 = document.getElementById("cb-oclear");
+  if (c1) c1.onclick = () => { state.compare = []; localStorage.setItem("compare", "[]"); route(); };
+  if (c2) c2.onclick = () => { state.ocmp = []; localStorage.setItem("ocmp", "[]"); route(); };
 }
 
 // ---------- kartītes ----------
@@ -154,12 +163,12 @@ function viewHome() {
   bindCompareButtons();
 }
 
-// ---------- filtri (kategorijas lapā kreisajā pusē; skaits = piedāvājumi, ņemot vērā pārējos filtrus) ----------
+// ---------- filtri (kategorijas un modeļa lapā kreisajā pusē; skaits = piedāvājumi, ņemot vērā pārējos filtrus) ----------
 const memOf = (t) => { const m = /\b(G?DDR\d+X?)\b/i.exec(t || ""); return m ? m[1].toUpperCase() : null; };
 const busOf = (t) => { const m = /\b(32|64|96|128|160|192|256|320|384|512)\s*-?\s*bit/i.exec(t || ""); return m ? +m[1] : null; };
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 function annotate(cat, p) {
-  if (p._ann) return;
+  if (p._ann || p.offers[0]?._ann) return;
   const s = state.specs[p.key];
   const vend = /^GeForce|^Quadro/.test(p.name) ? "NVIDIA " : /^Radeon/.test(p.name) ? "AMD " : "";
   const chip = p.key.startsWith("mpn-") ? null : vend + p.name;
@@ -168,16 +177,23 @@ function annotate(cat, p) {
     o._mem = memOf(o.title) || (s && s.mem && !s.mem.includes("/") ? s.mem : null);
     if (cat === "videokartes" && o._mem && !o._mem.startsWith("G")) o._mem = null;
     o._bus = cat === "videokartes" ? busOf(o.title) || (s && s.bus && (!o.vram || o.vram === s.vram) ? s.bus : null) : null;
+    o._ann = true;
   }
   p._ann = true;
 }
 const alpha = (a, b) => (a[0] === "Cits") - (b[0] === "Cits") || a[0].localeCompare(b[0], "lv", { sensitivity: "base" });
+const port = (k) => (o) => (o.d && o.d[k] != null ? o.d[k] : null);
+const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => o.brand || "Cits", fmt: (v) => v, sort: alpha },
   { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: alpha, search: true },
   { id: "vram", label: "Atmiņas apjoms", val: (o) => o.vram || null, fmt: (v) => `${v} GB`, num: true },
   { id: "mem", label: "Atmiņas veids", val: (o) => o._mem, fmt: (v) => v, sort: alpha },
   { id: "bus", label: "Biti", val: (o) => o._bus, fmt: (v) => `${v} Bit`, num: true },
+  { id: "hdmi", label: "HDMI", val: port("hdmi"), fmt: portFmt, num: true },
+  { id: "dp", label: "DisplayPort", val: port("dp"), fmt: portFmt, num: true },
+  { id: "dvi", label: "DVI", val: port("dvi"), fmt: portFmt, num: true },
+  { id: "vga", label: "VGA (D-Sub)", val: port("vga"), fmt: portFmt, num: true },
   { id: "shop", label: "Veikals", val: (o) => o.shop, fmt: (v) => shopName(v), sort: alpha },
   { id: "stock", label: "Pieejamība", val: (o) => (o.in_stock ? "y" : null), fmt: () => "Tikai pieejams uzreiz", always: true },
 ];
@@ -189,7 +205,6 @@ const offerPasses = (o, f, skip) => (skip === "price" || priceOk(o, f)) &&
 const nActive = (f) => FACETS.reduce((n, fc) => n + (f[fc.id] || []).length, 0) + (f.price ? 1 : 0);
 const filtersActive = (f) => nActive(f) > 0;
 const eurR = (v) => `${Math.round(v)} €`;
-const filterNames = (f) => [...(f.price ? [`${eurR(f.price[0])} – ${eurR(f.price[1])}`] : []), ...FACETS.flatMap((fc) => (f[fc.id] || []).map((v) => fc.fmt(v)))];
 // produkts ar tikai tiem piedāvājumiem, kas atbilst filtriem (cena, skaits, vēstures atslēga pārrēķināti)
 function applyFilters(p, f) {
   const offers = p.offers.filter((o) => offerPasses(o, f));
@@ -199,6 +214,97 @@ function applyFilters(p, f) {
   return { ...p, offers, vram, hkey: vram ? `${p.key}@${vram}` : p.key, min_price: offers[0].price, shop_count: new Set(offers.map((o) => o.shop)).size, filtered: filtersActive(f) };
 }
 const closedGroups = () => { try { return JSON.parse(localStorage.getItem("fclosed")) || []; } catch { return []; } };
+
+// filtru josla: offers = visi piedāvājumi, no kuriem skaita; skip = filtri, ko šeit nerāda
+function filterSidebar(offers, f, skip = []) {
+  const prices = offers.map((o) => o.price);
+  const pMin = Math.floor(Math.min(...prices)), pMax = Math.ceil(Math.max(...prices));
+  const toPos = (v) => Math.round((1000 * Math.log(v / pMin)) / Math.log(pMax / pMin || 2));
+  const [lo, hi] = f.price || [pMin, pMax];
+  const groups = FACETS.filter((fc) => !skip.includes(fc.id)).map((fc) => {
+    const counts = new Map();
+    for (const o of offers) {
+      const v = fc.val(o);
+      if (v == null || !offerPasses(o, f, fc.id)) continue;
+      counts.set(String(v), (counts.get(String(v)) || 0) + 1);
+    }
+    for (const v of f[fc.id] || []) if (!counts.has(v)) counts.set(v, 0); // izvēlētais paliek redzams
+    const vals = [...counts.entries()].sort(fc.num ? (a, b) => a[0] - b[0] : fc.sort || ((a, b) => b[1] - a[1]));
+    return { fc, vals };
+  }).filter((g) => g.vals.length > (g.fc.always ? 0 : 1) || (f[g.fc.id] || []).length);
+  const closed = closedGroups();
+  const sect = (id, label, body) => `<details class="fgroup" data-g="${id}" ${closed.includes(id) ? "" : "open"}><summary>${label}</summary>${body}</details>`;
+  const groupHtml = ({ fc, vals }) => {
+    const sel = f[fc.id] || [];
+    return sect(fc.id, fc.label, `${fc.search && vals.length > 8 ? `<input type="search" class="fsearch" placeholder="Meklēt" data-fs="${fc.id}">` : ""}
+      <div class="fopts" data-fo="${fc.id}">${vals.map(([v, n]) => `<label class="fopt ${n ? "" : "zero"}"><input type="checkbox" data-facet="${fc.id}" value="${esc(v)}" ${sel.includes(v) ? "checked" : ""}>
+        <span class="fname">${esc(fc.fmt(v))} <span class="fcount">(${n})</span></span></label>`).join("")}</div>`);
+  };
+  const priceHtml = pMax > pMin ? sect("price", "Cena", `<div class="prange">
+      <div class="dual"><div class="track"></div><div class="fill" id="pfill"></div>
+        <input type="range" id="plo" min="0" max="1000" value="${toPos(Math.max(lo, pMin))}" aria-label="Minimālā cena">
+        <input type="range" id="phi" min="0" max="1000" value="${toPos(Math.min(hi, pMax))}" aria-label="Maksimālā cena"></div>
+      <div class="pboxes"><input type="number" id="plon" value="${lo}" min="${pMin}" max="${pMax}"> <span>–</span> <input type="number" id="phin" value="${hi}" min="${pMin}" max="${pMax}"> <span>€</span></div></div>`) : "";
+  const html = `<aside class="filters"><details open id="fdetails"><summary>Filtri${filtersActive(f) ? ` <span class="badge">${nActive(f)}</span>` : ""}</summary>
+      ${priceHtml}${groups.map(groupHtml).join("")}
+      ${filtersActive(f) ? '<button class="linkbtn" id="fclear">Notīrīt visus filtrus</button>' : ""}
+    </details></aside>`;
+  return { html, pMin, pMax };
+}
+const filterChips = (f) => {
+  const c = [
+    ...(f.price ? [`<button class="fchip" data-rm="price">${eurR(f.price[0])} – ${eurR(f.price[1])} ✕</button>`] : []),
+    ...FACETS.flatMap((fc) => (f[fc.id] || []).map((v) => `<button class="fchip" data-rm="${fc.id}" data-v="${esc(v)}">${esc(fc.label)}: ${esc(fc.fmt(v))} ✕</button>`)),
+  ].join("");
+  return c ? `<div class="fchips">${c}</div>` : "";
+};
+function bindSidebar(cat, f, rerender0, { pMin, pMax }) {
+  const rerender = () => {
+    const y = window.scrollY, act = document.activeElement?.id;
+    rerender0(); window.scrollTo(0, y);
+    const el = act && document.getElementById(act);
+    if (el && el.type === "number") el.focus();
+  };
+  if (window.matchMedia("(max-width: 860px)").matches && !filtersActive(f)) document.getElementById("fdetails").open = false;
+  $app.querySelectorAll("[data-facet]").forEach((cb) => (cb.onchange = () => {
+    const cur = new Set(f[cb.dataset.facet] || []);
+    cb.checked ? cur.add(cb.value) : cur.delete(cb.value);
+    f[cb.dataset.facet] = [...cur]; setFilters(cat, f); rerender();
+  }));
+  $app.querySelectorAll("[data-rm]").forEach((b) => (b.onclick = () => {
+    if (b.dataset.rm === "price") delete f.price; else f[b.dataset.rm] = (f[b.dataset.rm] || []).filter((x) => x !== b.dataset.v);
+    setFilters(cat, f); rerender();
+  }));
+  $app.querySelectorAll(".fgroup").forEach((d) => d.addEventListener("toggle", () => {
+    const c = new Set(closedGroups()); d.open ? c.delete(d.dataset.g) : c.add(d.dataset.g);
+    localStorage.setItem("fclosed", JSON.stringify([...c]));
+  }));
+  $app.querySelectorAll("[data-fs]").forEach((inp) => (inp.oninput = () => {
+    const t = inp.value.toLowerCase().trim();
+    $app.querySelectorAll(`[data-fo="${inp.dataset.fs}"] .fopt`).forEach((l) => { l.hidden = t && !l.textContent.toLowerCase().includes(t); });
+  }));
+  const plo = document.getElementById("plo");
+  if (plo) {
+    const fromPos = (x) => Math.round(pMin * Math.pow(pMax / pMin, x / 1000));
+    const phi = document.getElementById("phi"), plon = document.getElementById("plon"), phin = document.getElementById("phin"), fill = document.getElementById("pfill");
+    const paint = () => { fill.style.left = `${plo.value / 10}%`; fill.style.right = `${100 - phi.value / 10}%`; };
+    const setPrice = (a, b) => {
+      a = Math.max(pMin, Math.min(a, pMax)); b = Math.max(pMin, Math.min(b, pMax));
+      if (a > b) [a, b] = [b, a];
+      if (a <= pMin && b >= pMax) delete f.price; else f.price = [a, b];
+      setFilters(cat, f); rerender();
+    };
+    plo.oninput = () => { if (+plo.value > +phi.value) plo.value = phi.value; plon.value = fromPos(+plo.value); paint(); };
+    phi.oninput = () => { if (+phi.value < +plo.value) phi.value = plo.value; phin.value = fromPos(+phi.value); paint(); };
+    plo.onchange = phi.onchange = () => setPrice(+plon.value, +phin.value);
+    let tmr;
+    const apply = () => setPrice(+plon.value || pMin, +phin.value || pMax);
+    [plon, phin].forEach((i) => { i.oninput = () => { clearTimeout(tmr); tmr = setTimeout(apply, 900); }; i.onkeydown = (e) => { if (e.key === "Enter") { clearTimeout(tmr); apply(); } }; });
+    paint();
+  }
+  const fc = document.getElementById("fclear");
+  if (fc) fc.onclick = () => { for (const k of Object.keys(f)) delete f[k]; setFilters(cat, f); rerender(); };
+}
 
 function viewCategory(cat, sort) {
   nav(cat);
@@ -218,53 +324,12 @@ function viewCategory(cat, sort) {
   };
   const ps = all.map((p) => applyFilters(p, f)).filter(Boolean).sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
-
-  // cenas diapazons visā kategorijā (slīdnis logaritmiskā skalā, lai lētās preces nesaspiežas)
-  const prices = all.flatMap((p) => p.offers.map((o) => o.price));
-  const pMin = Math.floor(Math.min(...prices)), pMax = Math.ceil(Math.max(...prices));
-  const toPos = (v) => Math.round((1000 * Math.log(v / pMin)) / Math.log(pMax / pMin || 2));
-  const fromPos = (x) => Math.round(pMin * Math.pow(pMax / pMin, x / 1000));
-  const [lo, hi] = f.price || [pMin, pMax];
-
-  // katram filtram: vērtības un piedāvājumu skaits, ņemot vērā VISUS PĀRĒJOS filtrus
-  const groups = FACETS.map((fc) => {
-    const counts = new Map();
-    for (const p of all) for (const o of p.offers) {
-      const v = fc.val(o);
-      if (v == null || !offerPasses(o, f, fc.id)) continue;
-      counts.set(String(v), (counts.get(String(v)) || 0) + 1);
-    }
-    for (const v of f[fc.id] || []) if (!counts.has(v)) counts.set(v, 0); // izvēlētais paliek redzams
-    const vals = [...counts.entries()].sort(fc.num ? (a, b) => a[0] - b[0] : fc.sort || ((a, b) => b[1] - a[1]));
-    return { fc, vals };
-  }).filter((g) => g.vals.length > (g.fc.always ? 0 : 1) || (f[g.fc.id] || []).length);
-
-  const closed = closedGroups();
-  const sect = (id, label, body) => `<details class="fgroup" data-g="${id}" ${closed.includes(id) ? "" : "open"}><summary>${label}</summary>${body}</details>`;
-  const groupHtml = ({ fc, vals }) => {
-    const sel = f[fc.id] || [];
-    return sect(fc.id, fc.label, `${fc.search && vals.length > 8 ? `<input type="search" class="fsearch" placeholder="Meklēt" data-fs="${fc.id}">` : ""}
-      <div class="fopts" data-fo="${fc.id}">${vals.map(([v, n]) => `<label class="fopt ${n ? "" : "zero"}"><input type="checkbox" data-facet="${fc.id}" value="${esc(v)}" ${sel.includes(v) ? "checked" : ""}>
-        <span class="fname">${esc(fc.fmt(v))} <span class="fcount">(${n})</span></span></label>`).join("")}</div>`);
-  };
-  const priceHtml = pMax > pMin ? sect("price", "Cena", `<div class="prange">
-      <div class="dual"><div class="track"></div><div class="fill" id="pfill"></div>
-        <input type="range" id="plo" min="0" max="1000" value="${toPos(lo)}" aria-label="Minimālā cena">
-        <input type="range" id="phi" min="0" max="1000" value="${toPos(hi)}" aria-label="Maksimālā cena"></div>
-      <div class="pboxes"><input type="number" id="plon" value="${lo}" min="${pMin}" max="${pMax}"> <span>–</span> <input type="number" id="phin" value="${hi}" min="${pMin}" max="${pMax}"> <span>€</span></div></div>`) : "";
-  const activeChips = [
-    ...(f.price ? [`<button class="fchip" data-rm="price">${eurR(f.price[0])} – ${eurR(f.price[1])} ✕</button>`] : []),
-    ...FACETS.flatMap((fc) => (f[fc.id] || []).map((v) => `<button class="fchip" data-rm="${fc.id}" data-v="${esc(v)}">${esc(fc.fmt(v))} ✕</button>`)),
-  ].join("");
-
+  const sb = filterSidebar(all.flatMap((p) => p.offers), f);
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / ${esc(meta.name)}</div>
     <h1>${esc(meta.name)}</h1>
     <div class="cat-layout">
-      <aside class="filters"><details open id="fdetails"><summary>Filtri${filtersActive(f) ? ` <span class="badge">${nActive(f)}</span>` : ""}</summary>
-        ${priceHtml}${groups.map(groupHtml).join("")}
-        ${filtersActive(f) ? '<button class="linkbtn" id="fclear">Notīrīt visus filtrus</button>' : ""}
-      </details></aside>
+      ${sb.html}
       <div class="cat-main">
         <div class="toolbar"><span class="muted">${ps.length} ${cat === "videokartes" || cat === "procesori" ? "modeļi" : "preces"} · ${pl(nOffers, "piedāvājums", "piedāvājumi")}</span>
           <input id="qf" class="qf" type="search" placeholder="Meklēt šajā kategorijā…">
@@ -274,58 +339,14 @@ function viewCategory(cat, sort) {
             ${cat === "videokartes" ? '<option value="perf">Jaudīgākās vispirms</option><option value="value">Labākā cena/veiktspēja</option>' : ""}
             <option value="name">Pēc nosaukuma</option>
           </select></div>
-        ${activeChips ? `<div class="fchips">${activeChips}</div>` : ""}
+        ${filterChips(f)}
         ${ps.length ? `<div class="grid">${ps.map(productCard).join("")}</div>` : '<p class="empty">Nav preču ar šādiem filtriem.</p>'}
       </div>
     </div>`;
-  if (window.matchMedia("(max-width: 860px)").matches && !filtersActive(f)) document.getElementById("fdetails").open = false;
   const sel = document.getElementById("sort");
   sel.value = sorters[sort] ? sort : "price";
   sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
-  const rerender = () => {
-    const y = window.scrollY, act = document.activeElement?.id;
-    viewCategory(cat, sel.value); window.scrollTo(0, y);
-    const el = act && document.getElementById(act);
-    if (el && el.type === "number") el.focus();
-  };
-  $app.querySelectorAll("[data-facet]").forEach((cb) => (cb.onchange = () => {
-    const cur = new Set(f[cb.dataset.facet] || []);
-    cb.checked ? cur.add(cb.value) : cur.delete(cb.value);
-    f[cb.dataset.facet] = [...cur]; setFilters(cat, f); rerender();
-  }));
-  $app.querySelectorAll("[data-rm]").forEach((b) => (b.onclick = () => {
-    if (b.dataset.rm === "price") delete f.price; else f[b.dataset.rm] = (f[b.dataset.rm] || []).filter((x) => x !== b.dataset.v);
-    setFilters(cat, f); rerender();
-  }));
-  $app.querySelectorAll(".fgroup").forEach((d) => d.addEventListener("toggle", () => {
-    const c = new Set(closedGroups()); d.open ? c.delete(d.dataset.g) : c.add(d.dataset.g);
-    localStorage.setItem("fclosed", JSON.stringify([...c]));
-  }));
-  $app.querySelectorAll("[data-fs]").forEach((inp) => (inp.oninput = () => {
-    const t = inp.value.toLowerCase().trim();
-    $app.querySelectorAll(`[data-fo="${inp.dataset.fs}"] .fopt`).forEach((l) => { l.hidden = t && !l.textContent.toLowerCase().includes(t); });
-  }));
-  // cenas slīdnis + lauki
-  const plo = document.getElementById("plo");
-  if (plo) {
-    const phi = document.getElementById("phi"), plon = document.getElementById("plon"), phin = document.getElementById("phin"), fill = document.getElementById("pfill");
-    const paint = () => { fill.style.left = `${plo.value / 10}%`; fill.style.right = `${100 - phi.value / 10}%`; };
-    const setPrice = (a, b) => {
-      a = Math.max(pMin, Math.min(a, pMax)); b = Math.max(pMin, Math.min(b, pMax));
-      if (a > b) [a, b] = [b, a];
-      if (a <= pMin && b >= pMax) delete f.price; else f.price = [a, b];
-      setFilters(cat, f); rerender();
-    };
-    plo.oninput = () => { if (+plo.value > +phi.value) plo.value = phi.value; plon.value = fromPos(+plo.value); paint(); };
-    phi.oninput = () => { if (+phi.value < +plo.value) phi.value = plo.value; phin.value = fromPos(+phi.value); paint(); };
-    plo.onchange = phi.onchange = () => setPrice(+plon.value, +phin.value);
-    let tmr;
-    const typed = () => { clearTimeout(tmr); tmr = setTimeout(() => setPrice(+plon.value || pMin, +phin.value || pMax), 900); };
-    [plon, phin].forEach((i) => { i.oninput = typed; i.onkeydown = (e) => { if (e.key === "Enter") { clearTimeout(tmr); setPrice(+plon.value || pMin, +phin.value || pMax); } }; });
-    paint();
-  }
-  const fc = document.getElementById("fclear");
-  if (fc) fc.onclick = () => { setFilters(cat, {}); rerender(); };
+  bindSidebar(cat, f, () => viewCategory(cat, sel.value), sb);
   const qf = document.getElementById("qf");
   qf.oninput = () => {
     const t = qf.value.toLowerCase().split(/\s+/).filter(Boolean);
@@ -430,38 +451,37 @@ function viewProduct(cat, key, vram = 0) {
   nav(cat);
   const p0 = findProduct(cat, key);
   if (!p0) { $app.innerHTML = `<p class="empty">Produkts nav atrasts.</p>`; return; }
-  let p = withVram({ cat, ...p0 }, vram);
-  // kategorijas filtri (ražotājs, veikals, pieejamība) attiecas arī uz piedāvājumu sarakstu
   annotate(cat, p0);
-  const cf = { ...getFilters(cat), vram: [] };
-  let fNote = "";
-  if (filtersActive(cf)) {
-    const offs = p.offers.filter((o) => offerPasses(o, cf));
-    if (offs.length && offs.length < p.offers.length) {
-      p = { ...p, offers: offs, min_price: offs[0].price };
-      const names = filterNames(cf);
-      fNote = `<div class="fnote">Rādīti tikai piedāvājumi pēc filtra: <b>${esc(names.join(", "))}</b> (${offs.length} no ${p0.offers.filter((o) => !p.vram || o.vram === p.vram).length}). <button class="linkbtn" id="fnote-clear">Rādīt visus</button></div>`;
-    }
+  // kategorijas filtri attiecas arī uz šī modeļa piedāvājumiem; /16 adresē = atmiņas filtrs
+  const f = getFilters(cat);
+  if (vram && (p0.vrams || []).includes(vram)) {
+    f.vram = [String(vram)]; setFilters(cat, f);
+    history.replaceState(null, "", `#/p/${cat}/${key}`);
   }
+  const fp = applyFilters({ cat, ...p0 }, f);
+  let p = fp || { cat, ...p0, vram: 0, hkey: p0.key };
+  const shownOffers = fp ? fp.offers : [];
+  const sb = filterSidebar(p0.offers, f, ["chip"]);
   const hkey = p.hkey;
   const meta = CATEGORIES.find((c) => c.id === cat);
   const s = specFor(p);
-  const vrams = p0.vrams || [];
-  const vramSeg = vrams.length > 1 ? `<div class="vram-pick"><span class="muted small">Video atmiņa:</span>
-    <div class="seg"><a href="#/p/${cat}/${key}" class="${p.vram ? "" : "on"}">Visas</a>${vrams.map((v) => `<a href="#/p/${cat}/${key}/${v}" class="${p.vram === v ? "on" : ""}">${v} GB</a>`).join("")}</div></div>` : "";
   const ex = explain(p);
   const best = p.offers[0];
   const shops = [...new Set(p.offers.map((o) => o.shop))];
   const offerRow = (o, i) => {
     const codes = couponsFor(o.shop).filter((c) => c.code);
+    const d = o.d || {};
+    const facts = [o.vram ? `${o.vram} GB` : "", d.boost ? `${d.boost} MHz` : "", d.hdmi != null ? `${d.hdmi}× HDMI` : "", d.dp != null ? `${d.dp}× DP` : "", d.length ? `${d.length} mm` : ""].filter(Boolean);
     return `<div class="offer ${i === 0 ? "first" : ""}">
       ${imgWell([o.image, o.image_fb], o.title, "sm")}
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
         <div class="o-meta"><span class="shop">${esc(shopName(o.shop))}</span>
         <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
-        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}</div></div>
+        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}</div>
+        ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
       <div class="pr">${eur(o.price)}</div>
-      <a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
+      <div class="o-act"><a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
+        <button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button></div>
     </div>`;
   };
   const couponHtml = shops.map((sh) => {
@@ -481,7 +501,6 @@ function viewProduct(cat, key, vram = 0) {
       ${imgWell(prodImgs(p), p.name, "lg")}
       <div class="p-head-info">
         <h1>${esc(p.name)}</h1>
-        ${vramSeg}
         ${s ? `<div class="spec-chips"><span class="chip">${vramTxt(p, s)} ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
         <div class="best"><div><div class="lbl">Lētākā cena šobrīd</div><div class="p">${eur(best.price)}</div>
@@ -490,10 +509,13 @@ function viewProduct(cat, key, vram = 0) {
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
     </div>
+    <div class="cat-layout p-layout">
+    ${sb.html}
     <div class="product${SHOW_COUPONS ? "" : " no-side"}">
       <section>
-        <h2>Visi piedāvājumi – no lētākā</h2>${fNote}
-        <div class="offers">${p.offers.map(offerRow).join("")}</div>
+        <h2>Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
+        ${filterChips(f)}
+        ${shownOffers.length ? `<div class="offers">${shownOffers.map(offerRow).join("")}</div>` : '<p class="empty">Šim modelim nav piedāvājumu ar izvēlētajiem filtriem. <button class="linkbtn" id="fclear2">Notīrīt filtrus</button></p>'}
 
         <div class="panel mt">
           <div class="panel-head"><h2>Cenu vēsture <span class="muted small">(zemākā cena dienā)</span></h2>
@@ -519,9 +541,11 @@ function viewProduct(cat, key, vram = 0) {
       </section>
       ${SHOW_COUPONS ? `<aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}
         <p class="side-note">Kodi tiek pārbaudīti manuāli. Ja zini derīgu kodu, dod ziņu!</p></div></aside>` : ""}
-    </div>`;
-  const fnc = document.getElementById("fnote-clear");
-  if (fnc) fnc.onclick = () => { const f = getFilters(cat); setFilters(cat, { vram: f.vram || [] }); route(); };
+    </div></div>`;
+  bindSidebar(cat, f, () => viewProduct(cat, key), sb);
+  const fc2 = document.getElementById("fclear2");
+  if (fc2) fc2.onclick = () => { setFilters(cat, {}); viewProduct(cat, key); };
+  bindOcmpButtons();
   $app.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = () => { navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓"; }));
   $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {
     $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
@@ -530,6 +554,76 @@ function viewProduct(cat, key, vram = 0) {
   }));
   bindChart($app);
   bindCompareButtons();
+}
+
+// ---------- konkrētu piedāvājumu (karšu) salīdzināšana ----------
+const MAX_OCMP = 4;
+const oid = (cat, key, o) => `${cat}|${key}|${o.url}`;
+function findOffer(id) {
+  const [cat, key, ...rest] = id.split("|");
+  const p = findProduct(cat, key);
+  const o = p && p.offers.find((x) => x.url === rest.join("|"));
+  return o && { cat, key, p, o };
+}
+function toggleOcmp(id) {
+  const i = state.ocmp.indexOf(id);
+  if (i >= 0) state.ocmp.splice(i, 1); else { if (state.ocmp.length >= MAX_OCMP) state.ocmp.shift(); state.ocmp.push(id); }
+  localStorage.setItem("ocmp", JSON.stringify(state.ocmp));
+  bindOcmpButtons(); renderCompareBar();
+}
+function bindOcmpButtons() {
+  $app.querySelectorAll("[data-ocmp]").forEach((b) => {
+    const on = state.ocmp.includes(b.dataset.ocmp);
+    b.classList.toggle("on", on); b.textContent = on ? "✓ Salīdzināšanā" : "+ Salīdzināt";
+    b.onclick = (e) => { e.preventDefault(); toggleOcmp(b.dataset.ocmp); };
+  });
+}
+function viewOfferCompare() {
+  nav(null);
+  const items = state.ocmp.map(findOffer).filter(Boolean);
+  if (items.length < 2) {
+    $app.innerHTML = `<h1>Karšu salīdzināšana</h1><p class="empty">Izvēlies vismaz 2 piedāvājumus, spiežot “+ Salīdzināt” pie konkrētas kartes modeļa lapā. <a href="#/k/videokartes">Uz videokartēm →</a></p>`;
+    return;
+  }
+  const v = (x) => (x == null || x === "" ? "–" : x);
+  const num = (fn, higher) => {
+    const vals = items.map(fn).filter((x) => typeof x === "number");
+    if (vals.length < 2 || Math.max(...vals) === Math.min(...vals)) return () => false;
+    const b = higher ? Math.max(...vals) : Math.min(...vals);
+    return (it) => fn(it) === b;
+  };
+  const sp = (it) => state.specs[it.key] || {};
+  const rows = [
+    ["Cena", (it) => eur(it.o.price), num((it) => it.o.price, false)],
+    ["Veikals", (it) => esc(shopName(it.o.shop)), () => false],
+    ["Pieejamība", (it) => (it.o.in_stock ? '<span class="stock y">● Pieejams</span>' : '<span class="stock n">● Pasūtāms</span>'), () => false],
+    ["Ražotājs", (it) => esc(v(it.o.brand)), () => false],
+    ["Mikroshēma", (it) => esc(v(it.o._chip || it.p.name)), () => false],
+    ["Video atmiņa", (it) => v(it.o.vram ? `${it.o.vram} GB ${it.o._mem || ""}` : null), num((it) => it.o.vram, true)],
+    ["Atmiņas kopne", (it) => v(it.o._bus ? `${it.o._bus}-bit` : null), () => false],
+    ["Bāzes frekvence", (it) => v(it.o.d?.clock ? `${it.o.d.clock} MHz` : null), num((it) => it.o.d?.clock, true)],
+    ["Boost frekvence", (it) => v(it.o.d?.boost ? `${it.o.d.boost} MHz` : null), num((it) => it.o.d?.boost, true)],
+    ["HDMI", (it) => v(it.o.d?.hdmi), () => false],
+    ["DisplayPort", (it) => v(it.o.d?.dp), () => false],
+    ["DVI", (it) => v(it.o.d?.dvi), () => false],
+    ["VGA (D-Sub)", (it) => v(it.o.d?.vga), () => false],
+    ["Garums", (it) => v(it.o.d?.length ? `${it.o.d.length} mm` : null), () => false],
+    ["Aizņem slotus", (it) => v(it.o.d?.slots), () => false],
+    ["Ventilatori", (it) => v(it.o.d?.fans), () => false],
+    ["Barošanas ligzdas", (it) => esc(v(it.o.d?.power)), () => false],
+    ["Enerģijas patēriņš", (it) => v(it.o.d?.tdp || sp(it).tdp ? `${it.o.d?.tdp || sp(it).tdp} W` : null), () => false],
+    ["Ieteicamais barošanas bloks", (it) => v(it.o.d?.psu ? `${it.o.d.psu} W` : null), () => false],
+  ];
+  const missing = items.some((it) => !it.o.d);
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Karšu salīdzināšana</div><h1>Karšu salīdzināšana</h1>
+    <div class="cmp-wrap"><table class="cmp">
+      <tr><th></th>${items.map((it) => `<td class="cmp-head">${imgWell([it.o.image, it.o.image_fb], it.o.title)}<div class="name small">${esc(it.o.title)}</div>
+        <a class="btn" href="${safeUrl(it.o.url)}" data-shop="${esc(it.o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
+        <button class="linkbtn" data-oremove="${esc(oid(it.cat, it.key, it.o))}">Noņemt ✕</button></td>`).join("")}</tr>
+      ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((it) => `<td class="${isBest(it) ? "win" : ""}">${fn(it)}</td>`).join("")}</tr>`).join("")}
+    </table></div>
+    <p class="muted small">Parametri nolasīti no veikalu preču lapām${missing ? "; dažām kartēm tie vēl tiek apkopoti un parādīsies pēc nākamās datu atjaunošanas" : ""}. Pirms pirkuma pārbaudi tos veikala lapā. Zaļi iezīmēta zemākā cena un augstākās frekvences.</p>`;
+  $app.querySelectorAll("[data-oremove]").forEach((b) => (b.onclick = () => { toggleOcmp(b.dataset.oremove); viewOfferCompare(); }));
 }
 
 // ---------- salīdzināšanas lapa ----------

@@ -1,0 +1,166 @@
+"""Videokaršu preču lapu parametri (porti, frekvences, garums, barošana).
+
+Preču lapas nolasām lēnām: tikai tās, kuru vēl nav kešā (site/data/details.json) vai kas ir vecākas
+par REFRESH_DAYS, un ne vairāk kā PER_SHOP_LIMIT vienā palaišanā katram veikalam. Katram veikalam
+ievēro robots.txt un 3 s pauzi (Shop.fetch). Veikali tiek apstrādāti paralēli, bet katrs pa vienai lapai.
+"""
+import json
+import re
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, timedelta
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+
+DETAILS = Path(__file__).resolve().parent.parent / "site" / "data" / "details.json"
+REFRESH_DAYS = 30
+PER_SHOP_LIMIT = 250
+
+_NUM = r"(\d+(?:[.,]\d+)?)"
+
+
+def _f(s: str) -> float:
+    return float(s.replace(",", "."))
+
+
+def _pairs(lines: list[str]):
+    """(atslēga, vērtība) pāri no lapas teksta rindām: "A: B", "A : B", "A - B" vai "A:" + nākamā rinda."""
+    for i, ln in enumerate(lines):
+        nxt = lines[i + 1] if i + 1 < len(lines) else ""
+        parts = [x for x in re.split(r"\s*(?::|\s-\s|\s–\s)\s*", ln)]
+        if len(parts) >= 2 and parts[-1] and len(ln) <= 200:
+            yield parts[-2], parts[-1]  # "Tehniskie dati: Garums - 30 cm" -> ("Garums", "30 cm")
+            if len(parts) > 2:
+                yield parts[0], " ".join(parts[1:])
+        elif ln.endswith(":") and len(ln) <= 80:
+            yield ln[:-1].strip(), nxt
+        elif len(ln) <= 60 and len(nxt) <= 40:
+            yield ln, nxt  # piem. "Pieslēgvieta HDMI" + "1" (atslēga un vērtība atsevišķos elementos)
+
+
+# lauks -> (atslēgas regex, vērtības apstrāde)
+def _count(v):
+    m = re.match(r"^\s*(\d)\b", v)
+    return int(m.group(1)) if m else (0 if re.match(r"^\s*(nav|nē|no|-)\s*$", v, re.I) else None)
+
+
+def _mhz(v):
+    m = re.search(_NUM + r"\s*(MHz|GHz)", v, re.I)
+    if not m:
+        return None
+    x = _f(m.group(1)) * (1000 if m.group(2).lower() == "ghz" else 1)
+    return int(round(x)) if 300 <= x <= 4000 else None
+
+
+def _mm(v):
+    m = re.search(_NUM + r"\s*(mm|cm)\b", v, re.I) or re.fullmatch(r"\s*" + _NUM + r"()\s*", v)
+    if not m:
+        return None
+    x = _f(m.group(1)) * (10 if m.group(2).lower() == "cm" else 1)
+    return int(round(x)) if 120 <= x <= 400 else None
+
+
+def _slots(v):
+    m = re.match(r"^\s*" + _NUM, v)
+    x = _f(m.group(1)) if m else None
+    return x if x and 1 <= x <= 5 else None
+
+
+def _watts(v):
+    m = re.search(r"(\d{2,4})\s*W\b", v)
+    return int(m.group(1)) if m else None
+
+
+def _power(v):
+    v = v.strip()
+    if not re.search(r"pin|\d", v, re.I) or len(v) > 60:
+        return None
+    if re.search(r"16\s*-?\s*pin|12v-?2x6|12vhpwr", v, re.I):
+        n = re.match(r"^\s*(\d)\s*x", v)
+        return f"{n.group(1) if n else 1}x 16-pin"
+    return v.replace(" x ", "x ")
+
+
+def _fans(v):
+    m = re.match(r"^\s*(\d)\b", v)
+    return int(m.group(1)) if m and 0 <= int(m.group(1)) <= 4 else None
+
+
+FIELDS = [
+    ("hdmi", r"hdmi.*(skait|daudz|pieslēgvieta|ports?$|number|quantity)|^pieslēgvieta hdmi$|^hdmi$", _count),
+    ("dp", r"(displayport|display port).*(skait|daudz|pieslēgvieta|ports?$|number|quantity)|^pieslēgvieta displayport$|^displayports?$", _count),
+    ("dvi", r"dvi-?[di]?.*(skait|daudz|pieslēgvieta|number)|^pieslēgvieta dvi", _count),
+    ("vga", r"(d-?sub|vga).*(skait|daudz|pieslēgvieta|number)|^pieslēgvieta d-sub", _count),
+    ("boost", r"boost|veicinātāj|maksimāl\w* kodola|max\w*\.? (core )?clock|paātrinātā", _mhz),
+    ("clock", r"dzinēja ātrums|procesora takts frekvence|^kodola frekvence|core clock|bāzes frekvence|gpu speed", _mhz),
+    ("length", r"^garums|garums \(mm\)|^length|kartes garums|: garums$", _mm),
+    ("slots", r"slotu skaits|slot|aizņemto laika nišu|nišu skaits", _slots),
+    ("power", r"barošanas ligzdas|papildus strāvas savienotāj|strāvas savienotāj|power connector|papildu barošana", _power),
+    ("psu", r"barošanas bloka.*jauda|energoapgāde|ieteicamā jauda|recommended psu|min\w*\.? psu", _watts),
+    ("tdp", r"tdp|strāvas patēriņš|enerģijas patēriņš|power consumption", _watts),
+    ("fans", r"ventilatoru skaits|number of fans", _fans),
+]
+_FIELD_RX = [(k, re.compile(rx, re.I), fn) for k, rx, fn in FIELDS]
+
+
+def extract_specs(html: str) -> dict:
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript", "header", "footer", "nav"]):
+        t.decompose()
+    lines = [ln.strip() for ln in soup.get_text("\n").splitlines()]
+    lines = [ln for ln in lines if ln]
+    out: dict = {}
+    for key, val in _pairs(lines):
+        k = key.lower().rstrip(" :")
+        for field, rx, fn in _FIELD_RX:
+            if field in out or not rx.search(k):
+                continue
+            v = fn(val)
+            if v is not None:
+                out[field] = v
+            break
+    # porti no teksta "3 x DisplayPort", "1x HDMI" (ja tabulā nebija)
+    text = "\n".join(lines)
+    for field, rx in (("hdmi", r"(\d)\s*x\s*HDMI"), ("dp", r"(\d)\s*x\s*(?:DisplayPort|Display Port|DP)\b")):
+        if field not in out:
+            m = re.search(rx, text, re.I)
+            if m:
+                out[field] = int(m.group(1))
+    if "clock" in out and "boost" in out and out["clock"] > out["boost"]:
+        out["clock"], out["boost"] = out["boost"], out["clock"]
+    return out
+
+
+def update_details(data: dict, shops: dict, category: str = "videokartes",
+                   path: Path = DETAILS, limit: int = PER_SHOP_LIMIT) -> dict:
+    cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    today = date.today()
+    stale = (today - timedelta(days=REFRESH_DAYS)).isoformat()
+    offers = [o for p in data["categories"].get(category, []) for o in p["offers"]]
+    live = {o["url"] for o in offers}
+    cache = {u: v for u, v in cache.items() if u in live}  # izņem vairs neesošās preces
+    todo: dict[str, list[str]] = {}
+    for o in offers:
+        c = cache.get(o["url"])
+        if (not c or c.get("t", "") < stale) and o["shop"] in shops:
+            todo.setdefault(o["shop"], []).append(o["url"])
+
+    def work(shop_id):
+        shop, got = shops[shop_id], {}
+        for url in todo[shop_id][:limit]:
+            try:
+                html = shop.fetch(url)
+            except Exception as e:  # tīkla kļūda vienai lapai nedrīkst apturēt pārējās
+                print(f"  [{shop_id}] detaļas kļūda: {e}")
+                continue
+            if html:
+                got[url] = {"t": today.isoformat(), **extract_specs(html)}
+        return shop_id, got
+
+    with ThreadPoolExecutor(max_workers=max(1, len(todo))) as ex:
+        for shop_id, got in ex.map(work, list(todo)):
+            cache.update(got)
+            ports = sum(1 for v in got.values() if "hdmi" in v or "dp" in v)
+            print(f"  [{shop_id}] detaļas: {len(got)} lapas ({ports} ar portiem), vēl gaida {max(0, len(todo[shop_id]) - limit)}")
+    path.write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return cache
