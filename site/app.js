@@ -316,19 +316,31 @@ const gpuInfo = (p) => {
   const pro = !state.specs[p.key] && PRO_RX.test(p.name);
   return { s, vram, nv, pro, perf: s.perf || 0, office: !!s.office };
 };
+const ICONS = {
+  game: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 20h28c8 0 12 7 13 16l1 8c1 7-6 10-10 5l-6-7H20l-6 7c-4 5-11 2-10-5l1-8c1-9 5-16 13-16z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 28v10M15 33h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="30" r="2.5" fill="currentColor"/><circle cx="49" cy="36" r="2.5" fill="currentColor"/></svg>',
+  office: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="20" width="48" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 20v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6M8 33h48" fill="none" stroke="currentColor" stroke-width="3"/><rect x="28" y="30" width="8" height="7" rx="1.5" fill="currentColor"/></svg>',
+  mine: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="3"/><path d="M27 20v24M33 20v4M33 40v4M25 24h11a5 5 0 0 1 0 10H25h12a5 5 0 0 1 0 10H25" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  visas: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="23" cy="25" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="41" cy="25" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 38v6h22v-6M12 50h40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>',
+};
 const USES = [
-  { id: "", label: "Visas" },
-  { id: "game", label: "🎮 Spēlēm", hint: "Spēļu kartes no aktuālajām paaudzēm, sakārtotas pēc cenas un veiktspējas attiecības.",
-    ok: (g) => !g.pro && !g.office && g.perf >= 15, sort: "value" },
-  { id: "office", label: "💼 Darbam un birojam", hint: "Lētas, klusas kartes birojam, video skatīšanai un vairākiem monitoriem.",
-    ok: (g, p) => !g.pro && (g.office || g.perf < 20) && p.min_price <= 350, sort: "price" },
-  { id: "video", label: "🎬 Video montāžai", hint: "Vismaz 12 GB atmiņas (NVIDIA no 8 GB) un labs video kodētājs; der arī profesionālās kartes.",
-    ok: (g) => !g.office && (g.vram >= 12 || (g.nv && g.vram >= 8 && g.perf >= 25)), sort: "value" },
-  { id: "ai", label: "🤖 AI", hint: "AI modeļiem svarīgākais ir video atmiņas apjoms (vismaz 16 GB), vēlams NVIDIA (CUDA). Lētākās vispirms; kārtot var arī pēc atmiņas.",
-    ok: (g) => g.vram >= 16 && (g.nv || g.pro), sort: "price" },
-  { id: "mine", label: "⛏️ Kriptovalūtām", hint: "Bitcoin ar videokartēm vairs neiegūst, tam vajag ASIC iekārtas. Citām monētām izvēlies energoefektīvu karti ar vismaz 8 GB atmiņas.",
+  { id: "game", label: "Gaming", sub: "Kartes spēlēm – no budžeta līdz 4K", hint: "Spēļu kartes no aktuālajām paaudzēm, sakārtotas pēc cenas un veiktspējas attiecības.",
+    ok: (g, p) => !g.pro && !g.office && (g.perf >= 15 || (!g.perf && !p.key.startsWith("mpn-") && /rtx|gtx\s?1[6-9]|rx\s?[5-9]\d{3}|arc\s?[ab]\d/i.test(p.name))), sort: "value" },
+  { id: "office", label: "Darbam", sub: "Birojam, video skatīšanai, vairākiem monitoriem, profesionālās kartes", hint: "Lētas un klusas kartes birojam un vairākiem monitoriem, kā arī profesionālās darba kartes (NVIDIA RTX PRO / A sērija, Radeon PRO).",
+    ok: (g, p) => g.pro || (!g.pro && (g.office || g.perf < 20) && p.min_price <= 350), sort: "price" },
+  { id: "mine", label: "Kriptovalūtai", sub: "Energoefektīvas kartes ar vismaz 8 GB", hint: "Bitcoin ar videokartēm vairs neiegūst, tam vajag ASIC iekārtas. Citām monētām izvēlies energoefektīvu karti ar vismaz 8 GB atmiņas.",
     ok: (g) => !g.pro && !g.office && g.vram >= 8 && g.s.tdp && g.perf, sort: "eff" },
+  { id: "visas", label: "Viss komplektā", sub: "Visas videokartes bez atlases", hint: "" },
 ];
+const gpuUseHref = () => `#/k/videokartes/${sessionStorage.getItem("use-gpu") || ""}`;
+
+function viewGpuChooser() {
+  nav("videokartes");
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Videokartes</div>
+    <h1>Kam tev vajag videokarti?</h1>
+    <p class="muted">Izvēlies, un parādīsim piemērotākās kartes. Izvēli vēlāk var mainīt.</p>
+    <div class="use-tiles">${USES.map((u) => `<a class="use-tile" href="#/k/videokartes/${u.id}">
+      <span class="use-ic">${ICONS[u.id]}</span><span class="use-name">${u.label}</span><span class="use-sub">${esc(u.sub)}</span></a>`).join("")}</div>`;
+}
 
 function viewCategory(cat, sort) {
   nav(cat);
@@ -346,18 +358,19 @@ function viewCategory(cat, sort) {
     value: (a, b) => (perfOf(b) / b.min_price || 0) - (perfOf(a) / a.min_price || 0),
     name: (a, b) => a.name.localeCompare(b.name),
   };
-  const useId = cat === "videokartes" ? sessionStorage.getItem("use-gpu") || "" : "";
-  const use = USES.find((u) => u.id === useId) || USES[0];
+  const useId = cat === "videokartes" ? location.hash.split("/")[3] || "" : "visas";
+  if (cat === "videokartes" && !USES.some((u) => u.id === useId)) { viewGpuChooser(); return; }
+  if (cat === "videokartes" && sessionStorage.getItem("use-gpu") !== useId) { sessionStorage.setItem("use-gpu", useId); sessionStorage.removeItem("sort-touched"); }
+  const use = USES.find((u) => u.id === useId);
   sorters.vram = (a, b) => gpuInfo(b).vram - gpuInfo(a).vram || a.min_price - b.min_price;
   sorters.eff = (a, b) => { const e = (p) => { const g = gpuInfo(p); return g.perf / g.s.tdp / p.min_price; }; return e(b) - e(a); };
-  if (use.id && !sessionStorage.getItem("sort-touched")) sort = use.sort;
+  if (use.sort && !sessionStorage.getItem("sort-touched")) sort = use.sort;
   let ps = all.map((p) => applyFilters(p, f)).filter(Boolean);
   if (use.ok) ps = ps.filter((p) => use.ok(gpuInfo(p), p));
   ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
-  const useHtml = cat === "videokartes" ? `<div class="uses"><span class="muted small">Kam būs domāta?</span>
-    ${USES.map((u) => `<button class="use-chip ${u.id === use.id ? "on" : ""}" data-use="${u.id}">${u.label}</button>`).join("")}</div>
-    ${use.hint ? `<p class="use-hint">${esc(use.hint)}</p>` : ""}` : "";
+  const useHtml = cat === "videokartes" ? `<div class="use-bar"><span class="use-cur">${ICONS[use.id]}<b>${use.label}</b></span>
+    <a class="linkbtn" href="#/k/videokartes">Mainīt izvēli</a>${use.hint ? `<span class="use-hint">${esc(use.hint)}</span>` : ""}</div>` : "";
   const sb = filterSidebar(all.flatMap((p) => p.offers), f);
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / ${esc(meta.name)}</div>
@@ -380,13 +393,9 @@ function viewCategory(cat, sort) {
       </div>
     </div>`;
   const sel = document.getElementById("sort");
-  if (!sel.querySelector(`option[value="${sort}"]`)) sel.insertAdjacentHTML("beforeend", `<option value="${sort}">${sort === "vram" ? "Vairāk atmiņas vispirms" : "Energoefektīvākās vispirms"}</option>`);
+  if (sorters[sort] && !sel.querySelector(`option[value="${sort}"]`)) sel.insertAdjacentHTML("beforeend", `<option value="${sort}">${sort === "vram" ? "Vairāk atmiņas vispirms" : "Energoefektīvākās vispirms"}</option>`);
   sel.value = sorters[sort] ? sort : "price";
   sel.onchange = () => { sessionStorage.setItem("sort", sel.value); sessionStorage.setItem("sort-touched", "1"); viewCategory(cat, sel.value); };
-  $app.querySelectorAll("[data-use]").forEach((b) => (b.onclick = () => {
-    sessionStorage.setItem("use-gpu", b.dataset.use); sessionStorage.removeItem("sort-touched");
-    viewCategory(cat, b.dataset.use ? null : sessionStorage.getItem("sort") || "price");
-  }));
   bindSidebar(cat, f, () => viewCategory(cat, sel.value), sb);
   const qf = document.getElementById("qf");
   qf.oninput = () => {
@@ -537,7 +546,7 @@ function viewProduct(cat, key, vram = 0) {
   const trendTxt = (t, label) => t ? `<div class="stat"><div class="muted">${label}</div><div class="${t.pct < 0 ? "down" : t.pct > 0 ? "up" : ""}">${t.pct > 0 ? "▲ +" : t.pct < 0 ? "▼ " : ""}${t.pct.toFixed(1)}%</div></div>` : `<div class="stat"><div class="muted">${label}</div><div>–</div></div>`;
   const hs = series(cat, hkey).map((x) => x.v);
   $app.innerHTML = `
-    <div class="crumbs"><a href="#/">Sākums</a> / <a href="#/k/${cat}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
+    <div class="crumbs"><a href="#/">Sākums</a> / <a href="${cat === "videokartes" ? gpuUseHref() : `#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
     <div class="p-head">
       ${imgWell(prodImgs(p), p.name, "lg")}
       <div class="p-head-info">
