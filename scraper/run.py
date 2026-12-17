@@ -37,7 +37,7 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
         for o in offers:
             if is_junk(o["title"]):
                 continue
-            model = (fn(o["title"]) if fn else None) or mpn_model(o["title"], o.get("mpn"))
+            model = (fn(o.pop("model_hint", None) or o["title"]) if fn else None) or mpn_model(o["title"], o.get("mpn"))
             if not model:
                 continue
             p = products.setdefault(model["key"], {"key": model["key"], "name": model["name"], "offers": []})

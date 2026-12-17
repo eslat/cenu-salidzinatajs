@@ -136,3 +136,26 @@ def test_balticdata_parser():
     assert gpu_model(it["title"])["key"] == "rtx-5070-ti-16gb"
     assert it["image"] == "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124154_1.jpg"
     assert BalticData().page_url("https://www.balticdata.lv/lv/x", 3) == "https://www.balticdata.lv/lv/x/3"
+
+
+M79_HTML = """<div class="card"><div class="card_cols_part">
+<a href="/p/products/119359/Videokartes/GIGABYTE/GV-N507TGAMING+OC-16GD+1.0" class="card_img_and_title">
+<figure class="card_img need_real_src" data-src-bg="https://pictures.m79.lv/img/products/pic_500x500/x.webp"></figure>
+<div class="card_title">GIGABYTE GeForce RTX 5070 Ti GAMING OC graf...</div></a>
+<div class="card_price"><div class="before"><span class="small">1899,00€</span></div><div class="now">1714,<span class="small">02€</span></div></div>
+<div class="card_availability card_availability_1 green">Saņem šodien</div>
+<div class="card_details_block"><div class="card_details">Grafiskais procesors: <span>GeForce RTX 5070 Ti</span></div>
+<div class="card_details">Grafiskā adaptera atmiņa: <span>16 GB</span></div></div>
+</div></div>"""
+
+
+def test_m79_parser():
+    from scraper.shops.m79 import M79
+    items = M79().parse_listing(M79_HTML)
+    assert len(items) == 1
+    it = items[0]
+    assert it["price"] == 1714.02 and it["in_stock"]
+    assert it["title"] == "GIGABYTE GeForce RTX 5070 Ti GAMING OC graf"
+    assert it["mpn"] == "GV-N507TGAMING OC-16GD 1.0"
+    assert gpu_model(it["model_hint"])["key"] == "rtx-5070-ti-16gb"
+    assert M79().page_url("https://www.m79.lv/c/category/Videokartes", 2) == "https://www.m79.lv/c/category/Videokartes?page=2"

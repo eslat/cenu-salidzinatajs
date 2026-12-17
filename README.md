@@ -10,6 +10,7 @@ scraper/            Python skrāperi (requests + BeautifulSoup)
   shops/dateks.py     Dateks.lv
   shops/multicore.py  Multicore.lv (schema.org JSON-LD saraksta lapās)
   shops/balticdata.py BalticData.lv
+  shops/m79.py        M79.lv
   normalize.py        cenu un modeļu atpazīšana (RTX 5070 Ti 16GB u.c.)
   run.py              savāc visu -> site/data/offers.json
 site/               statiska mājaslapa (HTML/CSS/JS, bez build soļa)
