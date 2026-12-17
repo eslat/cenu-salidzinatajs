@@ -10,6 +10,22 @@ from .shops.registry import SHOPS
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "data" / "offers.json"
+HISTORY = ROOT / "site" / "data" / "history.json"
+HISTORY_DAYS = 400
+
+
+def update_history(data: dict, path: Path = HISTORY) -> dict:
+    """Katram modelim saglabā dienas zemāko cenu: {"videokartes/rtx-5070-ti-16gb": {"2026-12-17": 1705.86}}."""
+    hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    day = data["updated_at"][:10]
+    for cat, products in data["categories"].items():
+        for p in products:
+            series = hist.setdefault(f"{cat}/{p['key']}", {})
+            series[day] = min(series.get(day, p["min_price"]), p["min_price"])
+            for old in sorted(series)[:-HISTORY_DAYS]:
+                del series[old]
+    path.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return hist
 
 
 def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
@@ -28,6 +44,7 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             p["offers"].sort(key=lambda o: o["price"])
             p["min_price"] = p["offers"][0]["price"]
             p["shop_count"] = len({o["shop"] for o in p["offers"]})
+            p["image"] = next((o["image"] for o in p["offers"] if o.get("image")), None)
         categories[cat] = sorted(products.values(), key=lambda p: p["name"])
     return {
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -63,6 +80,7 @@ def main():
         return 1
     data = build(raw, shops_meta)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    update_history(data)
     print(f"Saglabāts {OUT}")
     return 0
 

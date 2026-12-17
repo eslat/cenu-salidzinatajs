@@ -20,6 +20,7 @@ def test_gpu_model():
     assert gpu_model("ASUS Radeon RX 9070 GRE, 12GB GDDR6, Prime EVO OC")["name"] == "Radeon RX 9070 GRE 12GB"
     assert gpu_model("GeForce RTX 5060 VENTUS 2X OC V1 8G GDDR7 128bit")["key"] == "rtx-5060-8gb"
     assert gpu_model("Afox GeForce GT 210, 1GB, DDR2, Low Profile")["key"] == "gt-210-1gb"
+    assert gpu_model("ASRock Intel Arc B570, 10GB GDDR6, Challenger OC") == {"key": "arc-b570-10gb", "name": "Intel Arc B570 10GB"}
     assert gpu_model("Termopasta Arctic MX-4") is None
 
 
@@ -32,7 +33,7 @@ RD_HTML = """<ul><li>
 </li></ul>"""
 
 DATEKS_HTML = """<div class="list"><div class="page"><div class="prod"> <div class="top">
-<a class="imp" href="/cenas/videokartes/1194029-microstar-geforce-rtx-5070-ti" data-id="1194029"><div class="gal thumb"><img/></div>
+<a class="imp" href="/cenas/videokartes/1194029-microstar-geforce-rtx-5070-ti" data-id="1194029"><div class="gal thumb"><img src="/images/pic/1200/1200/169/2071.jpg"/></div>
 <div class="name" title="MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)"><span>MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)</span></div>
 <img class="badge" alt="Ieteicams"/></a></div>
 <div class="mid"><div class="essence"><div class="price-info"><div class="price">1 729,14 €</div><div class="price_sec"> 1 429,04 € bez PVN</div></div>
@@ -66,3 +67,17 @@ def test_build_groups_and_sorts():
 def test_page_urls():
     assert "/page/3/" in RDVeikals().page_url(RDVeikals.categories["videokartes"], 3)
     assert Dateks().page_url("https://www.dateks.lv/cenas/videokartes", 2).endswith("/pg/1")
+
+
+def test_dateks_image():
+    assert Dateks().parse_listing(DATEKS_HTML)[0]["image"] == "https://www.dateks.lv/images/pic/400/400/169/2071.jpg"
+
+
+def test_history(tmp_path):
+    from scraper.run import update_history
+    f = tmp_path / "h.json"
+    d = {"updated_at": "2026-12-17T09:00:00+00:00", "categories": {"videokartes": [{"key": "x", "min_price": 10.0}]}}
+    update_history(d, f)
+    d["categories"]["videokartes"][0]["min_price"] = 12.0
+    h = update_history(d, f)
+    assert h["videokartes/x"] == {"2026-12-17": 10.0}

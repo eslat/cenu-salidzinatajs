@@ -38,9 +38,14 @@ def gpu_model(title: str) -> dict | None:
             mem = val
             break
 
-    brand = "GeForce" if fam in ("RTX", "GTX", "GT") else ("Radeon" if fam == "RX" else "Intel")
-    name = " ".join(p for p in [brand, fam.replace("ARC", "Arc"), num, suf_pretty] if p)
-    key_parts = [fam.lower().replace(" ", ""), num] + ([suf.lower().replace(" ", "-")] if suf else [])
+    if fam.startswith("ARC"):
+        series = fam[-1]  # A vai B
+        name = f"Intel Arc {series}{num}"
+        key_parts = ["arc", f"{series.lower()}{num}"]
+    else:
+        brand = "GeForce" if fam in ("RTX", "GTX", "GT") else "Radeon"
+        name = " ".join(p for p in [brand, fam, num, suf_pretty] if p)
+        key_parts = [fam.lower(), num] + ([suf.lower().replace(" ", "-")] if suf else [])
     if mem:
         name += f" {mem}GB"
         key_parts.append(f"{mem}gb")

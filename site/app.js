@@ -1,4 +1,4 @@
-// CenuRadars – vienkāršs statisks frontends, kas lasa data/offers.json un data/coupons.json
+// CenuRadars – statisks frontends: data/offers.json, coupons.json, history.json, gpu-specs.json
 const CATEGORIES = [
   { id: "videokartes", name: "Videokartes" },
   { id: "procesori", name: "Procesori" },
@@ -8,25 +8,34 @@ const CATEGORIES = [
   { id: "barosanas-bloki", name: "Barošanas bloki" },
   { id: "korpusi", name: "Korpusi" },
 ];
+const MAX_COMPARE = 3;
 
-const state = { data: null, coupons: [] };
+const state = { data: null, coupons: [], history: {}, specs: {}, compare: JSON.parse(localStorage.getItem("compare") || "[]") };
 const $app = document.getElementById("app");
 const eur = (n) => n.toLocaleString("lv-LV", { style: "currency", currency: "EUR" });
+const eur0 = (n) => n.toLocaleString("lv-LV", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pl = (n, one, many) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? one : many}`;
+const safeUrl = (u) => (/^https:\/\//.test(u || "") ? u : "#");
 const shopName = (id) => state.data.shops[id]?.name || id;
 const couponsFor = (shopId) => state.coupons.filter((c) => c.shop === shopId);
-const pl = (n, one, many) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? one : many}`;
-const safeUrl = (u) => (/^https:\/\//.test(u) ? u : "#");
+const getJSON = (u, fb) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : fb)).catch(() => fb);
+const allProducts = () => Object.entries(state.data.categories).flatMap(([cat, ps]) => ps.map((p) => ({ cat, ...p })));
+const findProduct = (cat, key) => (state.data.categories[cat] || []).find((p) => p.key === key);
+
+const GPU_ICON = `<svg viewBox="0 0 64 40" width="64" height="40" aria-hidden="true"><rect x="2" y="6" width="56" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 32v4h20v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
+const imgWell = (src, alt, cls = "") =>
+  `<div class="img-well ${cls}">${src ? `<img src="${esc(safeUrl(src))}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph',innerHTML:window.GPU_ICON}))">` : `<span class="ph">${GPU_ICON}</span>`}</div>`;
+window.GPU_ICON = GPU_ICON;
 
 async function load() {
-  const [offers, coupons] = await Promise.all([
-    fetch("data/offers.json", { cache: "no-cache" }).then((r) => r.json()),
-    fetch("data/coupons.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({ coupons: [] })),
+  const [offers, coupons, history, specs] = await Promise.all([
+    getJSON("data/offers.json", null), getJSON("data/coupons.json", { coupons: [] }),
+    getJSON("data/history.json", {}), getJSON("data/gpu-specs.json", { models: {} }),
   ]);
-  state.data = offers;
-  state.coupons = coupons.coupons || [];
-  const d = new Date(offers.updated_at);
-  document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${d.toLocaleString("lv-LV")}.`;
+  if (!offers) throw new Error("nav cenu datu");
+  Object.assign(state, { data: offers, coupons: coupons.coupons || [], history, specs: specs.models || {} });
+  document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
   window.addEventListener("hashchange", route);
   document.getElementById("search-form").addEventListener("submit", (e) => {
     e.preventDefault();
@@ -36,6 +45,17 @@ async function load() {
   route();
 }
 
+function route() {
+  const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  window.scrollTo(0, 0);
+  if (parts[0] === "k") viewCategory(parts[1]);
+  else if (parts[0] === "p") viewProduct(parts[1], parts[2]);
+  else if (parts[0] === "meklet") viewSearch(parts.slice(1).join("/"));
+  else if (parts[0] === "salidzinat") viewCompare();
+  else viewHome();
+  renderCompareBar();
+}
+
 function nav(active) {
   document.getElementById("cat-nav").innerHTML = CATEGORIES.map((c) => {
     const has = (state.data.categories[c.id] || []).length > 0;
@@ -43,54 +63,90 @@ function nav(active) {
   }).join("");
 }
 
-function route() {
-  const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
-  window.scrollTo(0, 0);
-  if (parts[0] === "k") return viewCategory(parts[1]);
-  if (parts[0] === "p") return viewProduct(parts[1], parts[2]);
-  if (parts[0] === "meklet") return viewSearch(parts.slice(1).join("/"));
-  return viewHome();
+// ---------- salīdzināšana ----------
+const ckey = (cat, key) => `${cat}/${key}`;
+function toggleCompare(id) {
+  const i = state.compare.indexOf(id);
+  if (i >= 0) state.compare.splice(i, 1);
+  else { if (state.compare.length >= MAX_COMPARE) state.compare.shift(); state.compare.push(id); }
+  localStorage.setItem("compare", JSON.stringify(state.compare));
+  document.querySelectorAll(`[data-compare="${CSS.escape(id)}"]`).forEach((b) => setCompareBtn(b));
+  renderCompareBar();
+}
+function setCompareBtn(b) {
+  const on = state.compare.includes(b.dataset.compare);
+  b.classList.toggle("on", on);
+  b.textContent = on ? "✓ Salīdzināšanā" : "+ Salīdzināt";
+}
+function bindCompareButtons() {
+  $app.querySelectorAll("[data-compare]").forEach((b) => {
+    setCompareBtn(b);
+    b.onclick = (e) => { e.preventDefault(); e.stopPropagation(); toggleCompare(b.dataset.compare); };
+  });
+}
+function renderCompareBar() {
+  let bar = document.getElementById("compare-bar");
+  if (!bar) { bar = document.createElement("div"); bar.id = "compare-bar"; document.body.appendChild(bar); }
+  const items = state.compare.map((id) => { const [c, k] = id.split("/"); return findProduct(c, k); }).filter(Boolean);
+  if (!items.length || location.hash.startsWith("#/salidzinat")) { bar.hidden = true; return; }
+  bar.hidden = false;
+  bar.innerHTML = `<div class="wrap cb-inner"><span class="muted">Salīdzināšanai:</span>
+    ${items.map((p) => `<span class="chip">${esc(p.name)}</span>`).join("")}
+    <a class="btn" href="#/salidzinat">${items.length >= 2 ? "Salīdzināt" : "Izvēlies vēl vienu"} →</a>
+    <button class="linkbtn" id="cb-clear">Notīrīt</button></div>`;
+  document.getElementById("cb-clear").onclick = () => { state.compare = []; localStorage.setItem("compare", "[]"); route(); };
 }
 
-function productCard(cat, p) {
+// ---------- kartītes ----------
+function productCard(p) {
   const hasCode = p.offers.some((o) => couponsFor(o.shop).some((c) => c.code));
-  return `<a class="card" href="#/p/${cat}/${p.key}">
-    <div class="name">${esc(p.name)}</div>
-    <div class="from">sākot no</div>
-    <div class="price">${eur(p.min_price)}</div>
-    <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}</div>
-    <div>${hasCode ? '<span class="chip code">Ir atlaižu kods</span>' : ""}</div>
-  </a>`;
+  const sp = state.specs[p.key];
+  const tr = trend(p.cat, p.key, 30);
+  return `<a class="card" href="#/p/${p.cat}/${p.key}">
+    ${imgWell(p.image, p.name)}
+    <div class="card-body">
+      <div class="name">${esc(p.name)}</div>
+      ${sp ? `<div class="specline">${sp.vram} GB ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : ""}
+      <div class="price-row"><div><div class="from">sākot no</div><div class="price">${eur(p.min_price)}</div></div>
+        ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
+      <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}
+        ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}</div>
+      <button class="cmp-btn" data-compare="${ckey(p.cat, p.key)}"></button>
+    </div></a>`;
 }
 
 function viewHome() {
   nav(null);
-  const all = Object.entries(state.data.categories).flatMap(([cat, ps]) => ps.map((p) => [cat, p]));
-  const popular = all.filter(([, p]) => p.shop_count > 1).slice(0, 12);
+  const popular = allProducts().filter((p) => state.specs[p.key] && !state.specs[p.key].office)
+    .sort((a, b) => b.offers.length - a.offers.length).slice(0, 8);
   $app.innerHTML = `
     <section class="hero"><h1>Atrodi lētāko cenu Latvijā</h1>
-      <p>Izvēlies kategoriju un uzreiz redzi, kurš veikals piedāvā lētāk, un vai ir atlaižu kods.</p></section>
-    <div class="grid">${CATEGORIES.map((c) => {
+      <p>Izvēlies kategoriju un uzreiz redzi, kurš veikals piedāvā lētāk, kā cena mainījusies un vai ir atlaižu kods.</p></section>
+    <div class="cat-grid">${CATEGORIES.map((c) => {
       const n = (state.data.categories[c.id] || []).length;
-      return `<a class="card" href="#/k/${c.id}"><div class="name">${c.name}</div>
+      return `<a class="cat-tile ${n ? "" : "soon"}" href="#/k/${c.id}"><div class="name">${c.name}</div>
         <div class="shops">${n ? `${n} modeļi` : "Drīzumā"}</div></a>`;
     }).join("")}</div>
-    <h2>Salīdzināmi vairākos veikalos</h2>
-    <div class="grid">${popular.map(([cat, p]) => productCard(cat, p)).join("")}</div>`;
+    <h2>Populārākās videokartes</h2>
+    <div class="grid">${popular.map(productCard).join("")}</div>`;
+  bindCompareButtons();
 }
 
 function viewCategory(cat, sort) {
   nav(cat);
   const meta = CATEGORIES.find((c) => c.id === cat);
-  let ps = [...(state.data.categories[cat] || [])];
-  if (!ps.length) {
-    $app.innerHTML = `<h1>${esc(meta?.name || cat)}</h1><p class="empty">Šī kategorija tiks pievienota drīzumā.</p>`;
-    return;
-  }
+  let ps = (state.data.categories[cat] || []).map((p) => ({ cat, ...p }));
+  if (!ps.length) { $app.innerHTML = `<h1>${esc(meta?.name || cat)}</h1><p class="empty">Šī kategorija tiks pievienota drīzumā.</p>`; return; }
   sort = sort || sessionStorage.getItem("sort") || "price";
-  if (sort === "price") ps.sort((a, b) => a.min_price - b.min_price);
-  if (sort === "price-desc") ps.sort((a, b) => b.min_price - a.min_price);
-  if (sort === "name") ps.sort((a, b) => a.name.localeCompare(b.name));
+  const perfOf = (p) => state.specs[p.key]?.perf || 0;
+  const sorters = {
+    price: (a, b) => a.min_price - b.min_price,
+    "price-desc": (a, b) => b.min_price - a.min_price,
+    perf: (a, b) => perfOf(b) - perfOf(a),
+    value: (a, b) => (perfOf(b) / b.min_price || 0) - (perfOf(a) / a.min_price || 0),
+    name: (a, b) => a.name.localeCompare(b.name),
+  };
+  ps.sort(sorters[sort] || sorters.price);
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / ${esc(meta.name)}</div>
     <h1>${esc(meta.name)}</h1>
@@ -98,71 +154,261 @@ function viewCategory(cat, sort) {
       <select id="sort">
         <option value="price">Lētākās vispirms</option>
         <option value="price-desc">Dārgākās vispirms</option>
+        <option value="perf">Jaudīgākās vispirms</option>
+        <option value="value">Labākā cena/veiktspēja</option>
         <option value="name">Pēc nosaukuma</option>
       </select></div>
-    <div class="grid">${ps.map((p) => productCard(cat, p)).join("")}</div>`;
+    <div class="grid">${ps.map(productCard).join("")}</div>`;
   const sel = document.getElementById("sort");
   sel.value = sort;
   sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
+  bindCompareButtons();
 }
 
+// ---------- paskaidrojumi ----------
+function medianValue() {
+  const vals = allProducts().map((p) => state.specs[p.key] && !state.specs[p.key].office ? p.min_price / state.specs[p.key].perf : null).filter(Boolean).sort((a, b) => a - b);
+  return vals.length ? vals[Math.floor(vals.length / 2)] : null;
+}
+function explain(p) {
+  const s = state.specs[p.key];
+  if (!s) return null;
+  const pros = [], cons = [];
+  let use;
+  if (s.office) use = "Paredzēta birojam, video skatīšanai un papildu monitoriem. Mūsdienu spēlēm tā nav piemērota.";
+  else if (s.perf >= 55) use = "Ļoti jaudīga karte: 4K spēlēm un 1440p ar augstu kadru skaitu un staru izsekošanu (ray tracing).";
+  else if (s.perf >= 40) use = "Lieliski piemērota 1440p spēlēm ar augstiem iestatījumiem, iespējama arī 4K ar upscaling.";
+  else if (s.perf >= 28) use = "Laba 1080p spēlēm ar augstiem iestatījumiem un vieglākām 1440p spēlēm.";
+  else if (s.perf >= 15) use = "Budžeta karte 1080p spēlēm ar vidējiem iestatījumiem.";
+  else use = "Ieejas līmeņa karte vieglām un vecākām spēlēm.";
+  if (!s.office) {
+    if (s.vram >= 16) pros.push(`${s.vram} GB video atmiņa – pietiks arī nākamo gadu spēlēm ar augstas kvalitātes tekstūrām.`);
+    else if (s.vram >= 12) pros.push(`${s.vram} GB video atmiņa – pietiekami 1440p spēlēm.`);
+    else if (s.vram <= 8) cons.push(`Tikai ${s.vram} GB video atmiņas – jaunākajās spēlēs ar augstām tekstūrām tās var pietrūkt.`);
+    if (s.arch === "Blackwell") pros.push("Atbalsta DLSS 4 ar Multi Frame Generation – ievērojami vairāk kadru atbalstītās spēlēs.");
+    if (s.arch === "RDNA 4") pros.push("Atbalsta FSR 4 un ievērojami uzlabotu ray tracing salīdzinājumā ar iepriekšējo AMD paaudzi.");
+    if (s.vendor === "Intel") pros.push("Atbalsta XeSS; laba cena par atmiņas apjomu, bet draiveri vecākās spēlēs var būt mazāk stabili.");
+    if (s.year <= 2021) cons.push(`Vecāka paaudze (${s.arch}, ${s.year}) – nav jaunāko upscaling un kadru ģenerēšanas funkciju.`);
+    const med = medianValue();
+    if (med) {
+      const v = p.min_price / s.perf;
+      if (v < med * 0.9) pros.push("Laba cena attiecībā pret veiktspēju (lētāka par vidējo par katru veiktspējas punktu).");
+      else if (v > med * 1.15) cons.push("Dārgāka attiecībā pret veiktspēju nekā vidēji šobrīd tirgū.");
+    }
+    if (s.tdp >= 300) cons.push(`Liels enerģijas patēriņš (${s.tdp} W) – vajag jaudīgu barošanas bloku un labu korpusa ventilāciju.`);
+    else if (s.tdp <= 150) pros.push(`Zems enerģijas patēriņš (${s.tdp} W) – klusa un vēsa, der arī mazākiem korpusiem.`);
+  }
+  const psu = Math.ceil((s.tdp + 300) / 50) * 50;
+  return { use, pros, cons, psu };
+}
+
+// ---------- cenu vēsture ----------
+function series(cat, key) {
+  const h = state.history[`${cat}/${key}`] || {};
+  return Object.entries(h).map(([d, v]) => ({ d: new Date(d + "T12:00:00"), v })).sort((a, b) => a.d - b.d);
+}
+function trend(cat, key, days) {
+  const s = series(cat, key);
+  if (s.length < 2) return null;
+  const last = s[s.length - 1], cutoff = new Date(last.d - days * 864e5);
+  const base = s.find((x) => x.d >= cutoff) || s[0];
+  if (base === last) return null;
+  return { pct: ((last.v - base.v) / base.v) * 100, from: base, to: last };
+}
+function chartHtml(cat, key, days) {
+  let s = series(cat, key);
+  if (days) { const cut = Date.now() - days * 864e5; s = s.filter((x) => x.d >= cut); }
+  if (s.length < 2) {
+    const first = series(cat, key)[0];
+    return `<div class="chart-empty">Cenu vēsture tiek krāta kopš ${first ? first.d.toLocaleDateString("lv-LV").replace(/\.$/, "") : "šodienas"}. Grafiks parādīsies pēc dažām dienām, kad būs vairāk datu punktu.</div>`;
+  }
+  const W = 720, H = 220, L = 56, R = 12, T = 12, B = 28;
+  const xs = s.map((p) => +p.d), ys = s.map((p) => p.v);
+  let y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const pad = Math.max((y1 - y0) * 0.15, y1 * 0.02); y0 -= pad; y1 += pad;
+  const X = (t) => L + ((t - xs[0]) / (xs[xs.length - 1] - xs[0] || 1)) * (W - L - R);
+  const Y = (v) => T + (1 - (v - y0) / (y1 - y0)) * (H - T - B);
+  const path = s.map((p, i) => `${i ? "L" : "M"}${X(+p.d).toFixed(1)},${Y(p.v).toFixed(1)}`).join("");
+  const ticks = [0, 1, 2, 3].map((i) => y0 + ((y1 - y0) * i) / 3);
+  const fmtD = (d) => d.toLocaleDateString("lv-LV", { day: "2-digit", month: "2-digit", year: "2-digit" });
+  return `<div class="chart" data-points='${JSON.stringify(s.map((p) => [X(+p.d), Y(p.v), p.v, fmtD(p.d)]))}'>
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Zemākās cenas vēsture">
+      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="${L - 8}" y="${Y(v) + 4}" class="ax" text-anchor="end">${eur0(v)}</text>`).join("")}
+      <text x="${L}" y="${H - 6}" class="ax">${fmtD(s[0].d)}</text>
+      <text x="${W - R}" y="${H - 6}" class="ax" text-anchor="end">${fmtD(s[s.length - 1].d)}</text>
+      <path d="${path}" class="line"/>
+      <line class="xh" y1="${T}" y2="${H - B}" x1="-10" x2="-10"/>
+      <circle class="dot" r="4" cx="-10" cy="-10"/>
+    </svg><div class="tip" hidden></div></div>`;
+}
+function bindChart(root) {
+  root.querySelectorAll(".chart").forEach((c) => {
+    const pts = JSON.parse(c.dataset.points), svg = c.querySelector("svg"), tip = c.querySelector(".tip");
+    const xh = svg.querySelector(".xh"), dot = svg.querySelector(".dot");
+    svg.onmousemove = (e) => {
+      const r = svg.getBoundingClientRect(), vx = ((e.clientX - r.left) / r.width) * 720;
+      const p = pts.reduce((a, b) => (Math.abs(b[0] - vx) < Math.abs(a[0] - vx) ? b : a));
+      xh.setAttribute("x1", p[0]); xh.setAttribute("x2", p[0]); dot.setAttribute("cx", p[0]); dot.setAttribute("cy", p[1]);
+      tip.hidden = false; tip.innerHTML = `<b>${eur(p[2])}</b><br><span class="muted">${p[3]}</span>`;
+      tip.style.left = `${(p[0] / 720) * r.width}px`; tip.style.top = `${(p[1] / 220) * r.height}px`;
+    };
+    svg.onmouseleave = () => { tip.hidden = true; xh.setAttribute("x1", -10); xh.setAttribute("x2", -10); dot.setAttribute("cx", -10); };
+  });
+}
+
+// ---------- produkta lapa ----------
 function viewProduct(cat, key) {
   nav(cat);
-  const p = (state.data.categories[cat] || []).find((x) => x.key === key);
-  if (!p) { $app.innerHTML = `<p class="empty">Produkts nav atrasts.</p>`; return; }
+  const p0 = findProduct(cat, key);
+  if (!p0) { $app.innerHTML = `<p class="empty">Produkts nav atrasts.</p>`; return; }
+  const p = { cat, ...p0 };
   const meta = CATEGORIES.find((c) => c.id === cat);
+  const s = state.specs[key];
+  const ex = explain(p);
   const best = p.offers[0];
   const shops = [...new Set(p.offers.map((o) => o.shop))];
   const offerRow = (o, i) => {
     const codes = couponsFor(o.shop).filter((c) => c.code);
     return `<div class="offer ${i === 0 ? "first" : ""}">
-      <div><div class="shop">${esc(shopName(o.shop))}</div>
-        <div class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</div></div>
-      <div class="title">${esc(o.title)} ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}</div>
+      ${imgWell(o.image, o.title, "sm")}
+      <div class="o-main"><div class="o-title">${esc(o.title)}</div>
+        <div class="o-meta"><span class="shop">${esc(shopName(o.shop))}</span>
+        <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
+        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}</div></div>
       <div class="pr">${eur(o.price)}</div>
       <a class="btn" href="${safeUrl(o.url)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
     </div>`;
   };
-  const couponHtml = shops.map((s) => {
-    const cs = couponsFor(s);
-    if (!cs.length) return `<div class="coupon"><div class="shop">${esc(shopName(s))}</div><div class="muted">Atlaižu koda nav</div></div>`;
-    return cs.map((c) => `<div class="coupon"><div class="shop">${esc(shopName(s))}</div>
-      ${c.code ? `<div class="code">${esc(c.code)}</div>` : ""}
-      <div>${esc(c.title)}</div>
+  const couponHtml = shops.map((sh) => {
+    const cs = couponsFor(sh);
+    if (!cs.length) return `<div class="coupon"><div class="shop">${esc(shopName(sh))}</div><div class="muted">Atlaižu koda nav</div></div>`;
+    return cs.map((c) => `<div class="coupon"><div class="shop">${esc(shopName(sh))}</div>
+      ${c.code ? `<div class="code">${esc(c.code)}</div>` : ""}<div>${esc(c.title)}</div>
       ${c.valid_until ? `<div class="muted">Derīgs līdz ${esc(c.valid_until)}</div>` : ""}
-      ${c.code ? `<button class="btn ghost" data-copy="${esc(c.code)}">Kopēt kodu</button>` : c.url ? `<a class="muted" href="${safeUrl(c.url)}" target="_blank" rel="nofollow noopener">Skatīt akciju →</a>` : ""}
-    </div>`).join("");
+      ${c.code ? `<button class="btn ghost" data-copy="${esc(c.code)}">Kopēt kodu</button>` : c.url ? `<a class="muted" href="${safeUrl(c.url)}" target="_blank" rel="nofollow noopener">Skatīt akciju →</a>` : ""}</div>`).join("");
   }).join("");
+  const t30 = trend(cat, key, 30), t365 = trend(cat, key, 365);
+  const trendTxt = (t, label) => t ? `<div class="stat"><div class="muted">${label}</div><div class="${t.pct < 0 ? "down" : t.pct > 0 ? "up" : ""}">${t.pct > 0 ? "▲ +" : t.pct < 0 ? "▼ " : ""}${t.pct.toFixed(1)}%</div></div>` : `<div class="stat"><div class="muted">${label}</div><div>–</div></div>`;
+  const hs = series(cat, key).map((x) => x.v);
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / <a href="#/k/${cat}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
-    <h1>${esc(p.name)}</h1>
+    <div class="p-head">
+      ${imgWell(p.image, p.name, "lg")}
+      <div class="p-head-info">
+        <h1>${esc(p.name)}</h1>
+        ${s ? `<div class="spec-chips"><span class="chip">${s.vram} GB ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
+        ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
+        <div class="best"><div><div class="lbl">Lētākā cena šobrīd</div><div class="p">${eur(best.price)}</div>
+          <div class="muted">${esc(shopName(best.shop))} · ${pl(p.offers.length, "piedāvājums", "piedāvājumi")}</div></div>
+          <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
+          <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
+      </div>
+    </div>
     <div class="product">
       <section>
-        <div class="best"><div><div class="lbl">Lētākā cena</div><div class="p">${eur(best.price)}</div>
-          <div class="muted">${esc(shopName(best.shop))} · ${esc(best.title)}</div></div>
-          <a class="btn" href="${safeUrl(best.url)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a></div>
-        <h2>Visi piedāvājumi (${p.offers.length}) – no lētākā</h2>
+        <h2>Visi piedāvājumi – no lētākā</h2>
         <div class="offers">${p.offers.map(offerRow).join("")}</div>
+
+        <div class="panel mt">
+          <div class="panel-head"><h2>Cenu vēsture <span class="muted small">(zemākā cena dienā)</span></h2>
+            <div class="seg" id="range"><button data-d="30" class="on">30 d.</button><button data-d="365">1 gads</button><button data-d="0">Viss</button></div></div>
+          <div class="stats">${trendTxt(t30, "Izmaiņas 30 dienās")}${trendTxt(t365, "Izmaiņas gadā")}
+            <div class="stat"><div class="muted">Zemākā jebkad</div><div>${hs.length ? eur(Math.min(...hs)) : "–"}</div></div>
+            <div class="stat"><div class="muted">Augstākā</div><div>${hs.length ? eur(Math.max(...hs)) : "–"}</div></div></div>
+          <div id="chart-box">${chartHtml(cat, key, 30)}</div>
+        </div>
+
+        ${ex && (ex.pros.length || ex.cons.length) ? `<div class="panel mt"><h2>Kāpēc izvēlēties (un kam pievērst uzmanību)</h2>
+          <ul class="pc">${ex.pros.map((x) => `<li class="pro">${esc(x)}</li>`).join("")}${ex.cons.map((x) => `<li class="con">${esc(x)}</li>`).join("")}</ul>
+          <p class="muted small">Ieteicamais barošanas bloks: vismaz ${ex.psu} W.</p></div>` : ""}
+
+        ${s ? `<div class="panel mt"><h2>Specifikācijas</h2><table class="spec">
+          <tr><th>Ražotājs / arhitektūra</th><td>${esc(s.vendor)} ${esc(s.arch)}</td></tr>
+          <tr><th>Video atmiņa</th><td>${s.vram} GB ${esc(s.mem)}</td></tr>
+          <tr><th>Atmiņas kopne</th><td>${s.bus}-bit</td></tr>
+          <tr><th>${esc(s.cores_label || "Kodoli (CUDA / stream)")}</th><td>${s.cores.toLocaleString("lv-LV")}</td></tr>
+          <tr><th>Enerģijas patēriņš</th><td>${s.tdp} W</td></tr>
+          <tr><th>Relatīvā veiktspēja*</th><td><div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100</td></tr>
+          </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100, pēc publiskiem neatkarīgiem testiem.</p></div>` : ""}
       </section>
-      <aside class="panel"><h2>Atlaižu kodi</h2>${couponHtml}
-        <p class="side-note">Kodi tiek pārbaudīti manuāli. Ja zini derīgu kodu, dod ziņu!</p></aside>
+      <aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}
+        <p class="side-note">Kodi tiek pārbaudīti manuāli. Ja zini derīgu kodu, dod ziņu!</p></div></aside>
     </div>`;
-  $app.querySelectorAll("[data-copy]").forEach((b) => b.onclick = () => {
-    navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓";
-  });
+  $app.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = () => { navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓"; }));
+  $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {
+    $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
+    document.getElementById("chart-box").innerHTML = chartHtml(cat, key, +b.dataset.d);
+    bindChart($app);
+  }));
+  bindChart($app);
+  bindCompareButtons();
+}
+
+// ---------- salīdzināšanas lapa ----------
+function viewCompare() {
+  nav(null);
+  const items = state.compare.map((id) => { const [c, k] = id.split("/"); const p = findProduct(c, k); return p && { cat: c, ...p, s: state.specs[k], ex: explain({ cat: c, ...p }) }; }).filter(Boolean);
+  if (items.length < 2) {
+    $app.innerHTML = `<h1>Salīdzināšana</h1><p class="empty">Izvēlies vismaz 2 videokartes, spiežot “+ Salīdzināt” pie produkta. <a href="#/k/videokartes">Uz videokartēm →</a></p>`;
+    return;
+  }
+  const withS = items.filter((i) => i.s);
+  const bestBy = (fn, higher = true) => { const v = withS.map(fn); const b = higher ? Math.max(...v) : Math.min(...v); return (i) => i.s && fn(i) === b && withS.length > 1; };
+  const rows = [
+    ["Lētākā cena", (i) => eur(i.min_price), (i) => i.min_price === Math.min(...items.map((x) => x.min_price))],
+    ["Relatīvā veiktspēja", (i) => (i.s ? `<div class="bar"><span style="width:${i.s.perf}%"></span></div> ${i.s.perf}/100` : "–"), bestBy((i) => i.s.perf)],
+    ["Cena par veiktspējas punktu", (i) => (i.s && !i.s.office ? eur(i.min_price / i.s.perf) : "–"), bestBy((i) => i.min_price / i.s.perf, false)],
+    ["Video atmiņa", (i) => (i.s ? `${i.s.vram} GB ${esc(i.s.mem)}` : "–"), bestBy((i) => i.s.vram)],
+    ["Atmiņas kopne", (i) => (i.s ? `${i.s.bus}-bit` : "–"), bestBy((i) => i.s.bus)],
+    ["Enerģijas patēriņš", (i) => (i.s ? `${i.s.tdp} W` : "–"), bestBy((i) => i.s.tdp, false)],
+    ["Arhitektūra", (i) => (i.s ? `${esc(i.s.vendor)} ${esc(i.s.arch)} (${i.s.year})` : "–"), () => false],
+    ["Piedāvājumi", (i) => pl(i.offers.length, "piedāvājums", "piedāvājumi"), () => false],
+  ];
+  // secinājums
+  let verdict = "";
+  if (withS.length >= 2) {
+    const fastest = [...withS].sort((a, b) => b.s.perf - a.s.perf)[0];
+    const cheapest = [...items].sort((a, b) => a.min_price - b.min_price)[0];
+    const value = [...withS].filter((i) => !i.s.office).sort((a, b) => a.min_price / a.s.perf - b.min_price / b.s.perf)[0];
+    const parts = [];
+    const slow = [...withS].sort((a, b) => a.s.perf - b.s.perf)[0];
+    if (fastest !== slow) {
+      const diff = Math.round((fastest.s.perf / slow.s.perf - 1) * 100);
+      const pdiff = fastest.min_price - slow.min_price;
+      parts.push(`<b>${esc(fastest.name)}</b> ir jaudīgākā – aptuveni par ${diff}% ātrāka nekā ${esc(slow.name)}${pdiff > 0 ? `, bet maksā par ${eur0(pdiff)} vairāk` : pdiff < 0 ? ` un turklāt ir lētāka` : ""}.`);
+    }
+    if (value) parts.push(`Labākā cena par veiktspēju ir <b>${esc(value.name)}</b> (${eur(value.min_price / value.s.perf)} par punktu).`);
+    if (cheapest !== value && cheapest !== fastest) parts.push(`Ja svarīgākais ir zemākā cena, izvēlies <b>${esc(cheapest.name)}</b>.`);
+    const vr = [...withS].sort((a, b) => b.s.vram - a.s.vram);
+    if (vr[0].s.vram > vr[vr.length - 1].s.vram) parts.push(`${esc(vr[0].name)} ir vairāk video atmiņas (${vr[0].s.vram} GB pret ${vr[vr.length - 1].s.vram} GB), kas ilgtermiņā ir svarīgi jaunām spēlēm.`);
+    verdict = `<div class="panel verdict"><h2>Secinājums</h2><p>${parts.join(" ")}</p></div>`;
+  }
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Salīdzināšana</div><h1>Salīdzināšana</h1>
+    ${verdict}
+    <div class="cmp-wrap"><table class="cmp">
+      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(i.image, i.name)}<div class="name">${esc(i.name)}</div></a>
+        <button class="linkbtn" data-remove="${ckey(i.cat, i.key)}">Noņemt ✕</button></td>`).join("")}</tr>
+      ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
+      <tr><th>Kam piemērota</th>${items.map((i) => `<td class="small">${esc(i.ex?.use || "–")}</td>`).join("")}</tr>
+      <tr><th>Plusi</th>${items.map((i) => `<td><ul class="pc">${(i.ex?.pros || []).map((x) => `<li class="pro">${esc(x)}</li>`).join("")}</ul></td>`).join("")}</tr>
+      <tr><th>Mīnusi</th>${items.map((i) => `<td><ul class="pc">${(i.ex?.cons || []).map((x) => `<li class="con">${esc(x)}</li>`).join("")}</ul></td>`).join("")}</tr>
+      <tr><th></th>${items.map((i) => `<td><a class="btn" href="#/p/${i.cat}/${i.key}">Skatīt cenas →</a></td>`).join("")}</tr>
+    </table></div>
+    <p class="muted small">Zaļi iezīmēts labākais rādītājs katrā rindā. Veiktspēja ir aptuvena, pēc publiskiem testiem 1440p izšķirtspējā.</p>`;
+  $app.querySelectorAll("[data-remove]").forEach((b) => (b.onclick = () => { toggleCompare(b.dataset.remove); viewCompare(); }));
 }
 
 function viewSearch(q) {
   nav(null);
-  const terms = q.toLowerCase().replace(/(\d)\s*(ti|xt|super)/g, "$1 $2").split(/\s+/).filter(Boolean);
-  const hits = Object.entries(state.data.categories).flatMap(([cat, ps]) => ps.map((p) => [cat, p]))
-    .filter(([, p]) => {
-      const hay = (p.name + " " + p.offers.map((o) => o.title).join(" ")).toLowerCase().replace(/(\d)(ti|xt|super)/g, "$1 $2");
-      return terms.every((t) => hay.includes(t));
-    })
-    .sort((a, b) => a[1].min_price - b[1].min_price);
+  const norm = (x) => x.toLowerCase().replace(/(\d)\s*(ti|xt|super|gre)\b/g, "$1 $2");
+  const terms = norm(q).split(/\s+/).filter(Boolean);
+  const hits = allProducts().filter((p) => {
+    const hay = norm(p.name + " " + p.offers.map((o) => o.title).join(" "));
+    return terms.every((t) => hay.includes(t));
+  }).sort((a, b) => a.min_price - b.min_price);
   $app.innerHTML = `<h1>Meklēšana: “${esc(q)}”</h1>
-    ${hits.length ? `<div class="grid">${hits.map(([c, p]) => productCard(c, p)).join("")}</div>` : '<p class="empty">Nekas netika atrasts.</p>'}`;
+    ${hits.length ? `<div class="grid">${hits.map(productCard).join("")}</div>` : '<p class="empty">Nekas netika atrasts.</p>'}`;
+  bindCompareButtons();
 }
 
 load().catch((e) => { $app.innerHTML = `<p class="empty">Neizdevās ielādēt datus: ${esc(e.message)}</p>`; });

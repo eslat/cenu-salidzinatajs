@@ -58,7 +58,8 @@
      }
     ],
     "min_price": 116.54,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "gt-1030-4gb",
@@ -74,7 +75,8 @@
      }
     ],
     "min_price": 173.28,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "gt-210-1gb",
@@ -90,7 +92,8 @@
      }
     ],
     "min_price": 45.02,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "gt-710-2gb",
@@ -122,7 +125,8 @@
      }
     ],
     "min_price": 78.51,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "gt-730-2gb",
@@ -154,7 +158,8 @@
      }
     ],
     "min_price": 89.53,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "gt-730-4gb",
@@ -170,7 +175,8 @@
      }
     ],
     "min_price": 113.49,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-2000-16gb",
@@ -226,7 +232,8 @@
      }
     ],
     "min_price": 957.08,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-3050-6gb",
@@ -298,7 +305,8 @@
      }
     ],
     "min_price": 346.15,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-3050-8gb",
@@ -322,7 +330,8 @@
      }
     ],
     "min_price": 447.9,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-3060-12gb",
@@ -410,7 +419,8 @@
      }
     ],
     "min_price": 496.82,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-3060-8gb",
@@ -426,7 +436,8 @@
      }
     ],
     "min_price": 588.72,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-3070-8gb",
@@ -442,7 +453,8 @@
      }
     ],
     "min_price": 580.76,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-5060-8gb",
@@ -658,7 +670,8 @@
      }
     ],
     "min_price": 583.79,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-5060-ti-16gb",
@@ -842,7 +855,8 @@
      }
     ],
     "min_price": 950.0,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-5060-ti-8gb",
@@ -1018,7 +1032,8 @@
      }
     ],
     "min_price": 665.0,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-5070-12gb",
@@ -1242,7 +1257,8 @@
      }
     ],
     "min_price": 1065.26,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-5070-ti-16gb",
@@ -1274,7 +1290,8 @@
      }
     ],
     "min_price": 1705.86,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rtx-5080-16gb",
@@ -1298,11 +1315,12 @@
      }
     ],
     "min_price": 2210.71,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
-    "key": "arcb-570-10gb",
-    "name": "Intel Arc B 570 10GB",
+    "key": "arc-b570-10gb",
+    "name": "Intel Arc B570 10GB",
     "offers": [
      {
       "title": "ASRock Intel Arc B570, 10GB GDDR6, Challenger OC",
@@ -1314,7 +1332,8 @@
      }
     ],
     "min_price": 413.03,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rx-7600-8gb",
@@ -1370,7 +1389,8 @@
      }
     ],
     "min_price": 509.4,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rx-9060-xt-16gb",
@@ -1522,7 +1542,8 @@
      }
     ],
     "min_price": 854.74,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rx-9060-xt-8gb",
@@ -1554,7 +1575,8 @@
      }
     ],
     "min_price": 623.56,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rx-9070-16gb",
@@ -1634,7 +1656,8 @@
      }
     ],
     "min_price": 960.67,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rx-9070-gre-12gb",
@@ -1706,7 +1729,8 @@
      }
     ],
     "min_price": 836.3,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "rx-9070-xt-16gb",
@@ -1930,7 +1954,8 @@
      }
     ],
     "min_price": 1185.01,
-    "shop_count": 1
+    "shop_count": 1,
+    "image": null
    }
   ]
  }

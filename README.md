@@ -13,6 +13,8 @@ scraper/            Python skrāperi (requests + BeautifulSoup)
 site/               statiska mājaslapa (HTML/CSS/JS, bez build soļa)
   data/offers.json    cenas (ģenerē skrāperis)
   data/coupons.json   atlaižu kodi (pievieno manuāli)
+  data/history.json   cenu vēsture (zemākā cena dienā katram modelim, ģenerē skrāperis)
+  data/gpu-specs.json videokaršu specifikācijas un aptuvenā veiktspēja salīdzināšanai
 .github/workflows/scrape.yml   automātiska cenu atjaunošana ik 6 h
 ```
 
@@ -35,7 +37,7 @@ un pievieno to `shops/registry.py`. Uzraksti testu ar HTML fragmentu `scraper/te
 
 ## Juridiskās un ētiskās piezīmes (svarīgi pirms publiskošanas)
 - Skrāperis ievēro katra veikala `robots.txt` (pārbauda automātiski), identificē sevi ar savu User-Agent un gaida 3 s starp pieprasījumiem.
-- Tiek ņemta tikai publiska faktu informācija (nosaukums, cena, saite). Bildes un aprakstus nekopējam – tie ir veikalu/ražotāju autortiesības.
+- Tiek ņemta publiska faktu informācija (nosaukums, cena, saite). Produktu bildes netiek kopētas – lapa tās rāda tieši no veikala servera (hotlink). Pirms publiskas palaišanas labāk vienoties ar veikaliem vai izmantot ražotāju preses bildes.
 - Pirms publiskas palaišanas izlasi katra veikala lietošanas noteikumus; daži aizliedz automātisku datu vākšanu. Labākais ilgtermiņa ceļš ir
   **oficiāla cenu plūsma (XML/CSV feed)** vai partneru programma – tā strādā arī salidzini.lv. Uzraksti veikaliem un piedāvā sadarbību.
 - Atlaižu kodus publicē tikai pārbaudītus (no veikala vai partneru programmas). Ja izmanto partneru saites, tas jānorāda lapā.

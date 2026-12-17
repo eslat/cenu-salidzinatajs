@@ -43,11 +43,14 @@ class RDVeikals(Shop):
             seen.add(sku)
             title = " ".join(a.stripped_strings)
             card_text = card.get_text(" ", strip=True).lower()
+            img = card.find("img", src=True)
+            image = self.absolute(img["src"]) if img else None
             out.append({
                 "title": title,
                 "price": price,
                 "url": self.absolute(a["href"]),
                 "shop_sku": sku,
                 "in_stock": "nav pieejams" not in card_text,
+                "image": image,
             })
         return out

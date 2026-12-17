@@ -37,11 +37,14 @@ class Dateks(Shop):
             name_el = card.select_one(".name")
             title = (name_el.get("title") if name_el else None) or a.get_text(" ", strip=True)
             text = card.get_text(" ", strip=True)
+            img = card.select_one("img[src*='/images/pic/']")
+            image = self.absolute(img["src"].replace("/1200/1200/", "/400/400/")) if img else None
             out.append({
                 "title": title.strip(),
                 "price": price,
                 "url": self.absolute(a["href"]),
                 "shop_sku": sku,
                 "in_stock": bool(re.search(r"(Noliktavā|Birojā)\s*>?\d", text)),
+                "image": image,
             })
         return out
