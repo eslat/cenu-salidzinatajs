@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T09:00:00+00:00",
+ "updated_at": "2026-12-17T09:06:18+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -23,9 +23,105 @@
       "shop_sku": "1314608",
       "in_stock": false,
       "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce GT 1030, 2GB GDDR5, Low Profile",
+      "price": 116.72,
+      "url": "https://www.dateks.lv/cenas/videokartes/834073-inno3d-geforce-gt-1030-2gb-gddr5-low-profile",
+      "shop_sku": "834073",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce GT 1030, 2GB GDDR5, Silent, LP",
+      "price": 149.15,
+      "url": "https://www.dateks.lv/cenas/videokartes/148572-asus-geforce-gt-1030-2gb-gddr5-silent-lp",
+      "shop_sku": "148572",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce GT 1030, 2GB GDDR5, Low Profile",
+      "price": 156.2,
+      "url": "https://www.dateks.lv/cenas/videokartes/158026-asus-geforce-gt-1030-2gb-gddr5-low-profile",
+      "shop_sku": "158026",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce GT 1030, 2GB GDDR4, LP",
+      "price": 302.45,
+      "url": "https://www.dateks.lv/cenas/videokartes/698140-gigabyte-geforce-gt-1030-2gb-gddr4-lp",
+      "shop_sku": "698140",
+      "in_stock": false,
+      "shop": "dateks"
      }
     ],
     "min_price": 116.54,
+    "shop_count": 1
+   },
+   {
+    "key": "gt-1030-4gb",
+    "name": "GeForce GT 1030 4GB",
+    "offers": [
+     {
+      "title": "MSI GeForce GT 1030, 4GB DDR4, LP OC",
+      "price": 173.28,
+      "url": "https://www.dateks.lv/cenas/videokartes/1129977-microstar-geforce-gt-1030-4gb-ddr4-lp-oc",
+      "shop_sku": "1129977",
+      "in_stock": false,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 173.28,
+    "shop_count": 1
+   },
+   {
+    "key": "gt-210-1gb",
+    "name": "GeForce GT 210 1GB",
+    "offers": [
+     {
+      "title": "Afox GeForce GT 210, 1GB, DDR2, Low Profile",
+      "price": 45.02,
+      "url": "https://www.dateks.lv/cenas/videokartes/568144-afox-geforce-gt-210-1gb-ddr2-low-profile",
+      "shop_sku": "568144",
+      "in_stock": false,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 45.02,
+    "shop_count": 1
+   },
+   {
+    "key": "gt-710-2gb",
+    "name": "GeForce GT 710 2GB",
+    "offers": [
+     {
+      "title": "ASUS GeForce GT 710, 2GB GDDR5, EVO LP",
+      "price": 78.51,
+      "url": "https://www.dateks.lv/cenas/videokartes/1131288-asus-geforce-gt-710-2gb-gddr5-evo-lp",
+      "shop_sku": "1131288",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce GT 710, 2GB SDDR3, VGA, DVI, HDMI",
+      "price": 84.61,
+      "url": "https://www.dateks.lv/cenas/videokartes/913465-inno3d-geforce-gt-710-2gb-sddr3-vga-dvi-hdmi",
+      "shop_sku": "913465",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce GT710, 2GB DDR3, 2GD3H LP",
+      "price": 85.98,
+      "url": "https://www.dateks.lv/cenas/videokartes/1002539-microstar-geforce-gt710-2gb-ddr3-2gd3h-lp",
+      "shop_sku": "1002539",
+      "in_stock": false,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 78.51,
     "shop_count": 1
    },
    {
@@ -33,15 +129,103 @@
     "name": "GeForce GT 730 2GB",
     "offers": [
      {
+      "title": "Zotac GeForce GT 730, 2GB, DDR3, Low Profile Fan Edition",
+      "price": 89.53,
+      "url": "https://www.dateks.lv/cenas/videokartes/868563-zotac-geforce-gt-730-2gb-ddr3-low-profile-fan-edition",
+      "shop_sku": "868563",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
       "title": "ASUS GeForce GT 730, 2GB, GDDR5, Silent LP",
       "price": 111.01,
       "url": "https://www.dateks.lv/cenas/videokartes/751022-asus-geforce-gt-730-2gb-gddr5-silent-lp",
       "shop_sku": "751022",
       "in_stock": false,
       "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce GT 730, 2GB GDDR5, Silent (4 x HDMI)",
+      "price": 134.17,
+      "url": "https://www.dateks.lv/cenas/videokartes/756057-asus-geforce-gt-730-2gb-gddr5-silent-4-x-hdmi-",
+      "shop_sku": "756057",
+      "in_stock": false,
+      "shop": "dateks"
      }
     ],
-    "min_price": 111.01,
+    "min_price": 89.53,
+    "shop_count": 1
+   },
+   {
+    "key": "gt-730-4gb",
+    "name": "GeForce GT 730 4GB",
+    "offers": [
+     {
+      "title": "Zotac GeForce GT 730, 4GB, DDR3, LP, Zone Edition",
+      "price": 113.49,
+      "url": "https://www.dateks.lv/cenas/videokartes/121149-zotac-geforce-gt-730-4gb-ddr3-lp-zone-edition",
+      "shop_sku": "121149",
+      "in_stock": false,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 113.49,
+    "shop_count": 1
+   },
+   {
+    "key": "rtx-2000-16gb",
+    "name": "GeForce RTX 2000 16GB",
+    "offers": [
+     {
+      "title": "Lenovo RTX 2000 Ada Generation, 16GB GDDR6 ECC",
+      "price": 957.08,
+      "url": "https://www.dateks.lv/cenas/videokartes/1108984-lenovo-rtx-2000-ada-generation-16gb-gddr6-ecc",
+      "shop_sku": "1108984",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Dell RTX 2000 Ada Generation, 16GB GDDR6, Low Profile",
+      "price": 1040.93,
+      "url": "https://www.dateks.lv/cenas/videokartes/1298064-dell-rtx-2000-ada-generation-16gb-gddr6-low-profile",
+      "shop_sku": "1298064",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "NVIDIA RTX 2000 Ada Gen, 16GB GDDR6 ECC",
+      "price": 1246.21,
+      "url": "https://www.dateks.lv/cenas/videokartes/1210986-nvidia-rtx-2000-ada-gen-16gb-gddr6-ecc",
+      "shop_sku": "1210986",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies RTX 2000 Ada Generation, 16GB GDDR6 ECC (Retail Box)",
+      "price": 1255.49,
+      "url": "https://www.dateks.lv/cenas/videokartes/1075391-pny-technologies-rtx-2000-ada-generation-16gb-gddr6-ecc-retail-box-",
+      "shop_sku": "1075391",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies RTX 2000 Ada Generation, 16GB GDDR6 ECC (OEM, No Accessories)",
+      "price": 1285.34,
+      "url": "https://www.dateks.lv/cenas/videokartes/1075392-pny-technologies-rtx-2000-ada-generation-16gb-gddr6-ecc-oem-no-accessories-",
+      "shop_sku": "1075392",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies RTX 2000 Ada Generation, 16GB GDDR6 ECC (Small Box)",
+      "price": 1348.63,
+      "url": "https://www.dateks.lv/cenas/videokartes/1165122-pny-technologies-rtx-2000-ada-generation-16gb-gddr6-ecc-small-box-",
+      "shop_sku": "1165122",
+      "in_stock": false,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 957.08,
     "shop_count": 1
    },
    {
@@ -49,15 +233,95 @@
     "name": "GeForce RTX 3050 6GB",
     "offers": [
      {
-      "title": "GeForce RTX 3050 WindForce OC V2 6GB GDDR6 96bit Gigabyte",
-      "price": 327.49,
-      "url": "https://www.rdveikals.lv/products/lv/417/891393/sort/5/filter/0_0_0_0/GeForce-RTX-3050-WindForce-OC-V2-6GB-GDDR6-96bit-videokarte.html",
-      "shop_sku": "891393",
+      "title": "Gigabyte GeForce RTX 3050, 6GB GDDR6, WindForce OC V2",
+      "price": 346.15,
+      "url": "https://www.dateks.lv/cenas/videokartes/1172253-gigabyte-geforce-rtx-3050-6gb-gddr6-windforce-oc-v2",
+      "shop_sku": "1172253",
       "in_stock": true,
-      "shop": "rdveikals"
+      "shop": "dateks"
+     },
+     {
+      "title": "Gainward GeForce RTX 3050, 6GB GDDR6, Pegasus",
+      "price": 354.4,
+      "url": "https://www.dateks.lv/cenas/videokartes/1307460-gainward-geforce-rtx-3050-6gb-gddr6-pegasus",
+      "shop_sku": "1307460",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 3050, 6GB GDDR6, TWIN X2",
+      "price": 365.78,
+      "url": "https://www.dateks.lv/cenas/videokartes/1241727-inno3d-geforce-rtx-3050-6gb-gddr6-twin-x2",
+      "shop_sku": "1241727",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 3050, 6GB GDDR6, LP E",
+      "price": 367.84,
+      "url": "https://www.dateks.lv/cenas/videokartes/1284286-microstar-geforce-rtx-3050-6gb-gddr6-lp-e",
+      "shop_sku": "1284286",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 3050, 6GB GDDR6, VENTUS 2X E OC",
+      "price": 367.84,
+      "url": "https://www.dateks.lv/cenas/videokartes/1158909-microstar-geforce-rtx-3050-6gb-gddr6-ventus-2e-oc",
+      "shop_sku": "1158909",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 3050, 6GB GDDR6, Low Profile Edition",
+      "price": 372.45,
+      "url": "https://www.dateks.lv/cenas/videokartes/1082805-asus-geforce-rtx-3050-6gb-gddr6-low-profile-edition",
+      "shop_sku": "1082805",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 3050, 6GB GDDR6, Dual OC Edition",
+      "price": 387.29,
+      "url": "https://www.dateks.lv/cenas/videokartes/1071445-asus-geforce-rtx-3050-6gb-gddr6-dual-oc-edition",
+      "shop_sku": "1071445",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 3050, 6GB GDDR6, LP 6G OC",
+      "price": 440.2,
+      "url": "https://www.dateks.lv/cenas/videokartes/1281543-microstar-geforce-rtx-3050-6gb-gddr6-lp-6g-oc",
+      "shop_sku": "1281543",
+      "in_stock": false,
+      "shop": "dateks"
      }
     ],
-    "min_price": 327.49,
+    "min_price": 346.15,
+    "shop_count": 1
+   },
+   {
+    "key": "rtx-3050-8gb",
+    "name": "GeForce RTX 3050 8GB",
+    "offers": [
+     {
+      "title": "Gigabyte GeForce RTX 3050, 8GB GDDR6, WINDFORCE OC V2",
+      "price": 447.9,
+      "url": "https://www.dateks.lv/cenas/videokartes/1281214-gigabyte-geforce-rtx-3050-8gb-gddr6-windforce-oc-v2",
+      "shop_sku": "1281214",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 3050, 8GB GDDR6, Dual OC V2",
+      "price": 479.95,
+      "url": "https://www.dateks.lv/cenas/videokartes/966728-asus-geforce-rtx-3050-8gb-gddr6-dual-oc-v2",
+      "shop_sku": "966728",
+      "in_stock": true,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 447.9,
     "shop_count": 1
    },
    {
@@ -65,37 +329,125 @@
     "name": "GeForce RTX 3060 12GB",
     "offers": [
      {
-      "title": "RTX 3060 INFINITY 2 OC 12GB GDDR6 192bit Palit",
-      "price": 539.69,
-      "url": "https://www.rdveikals.lv/products/lv/417/1042080/sort/5/filter/0_0_0_0/RTX-3060-INFINITY-2-OC-12GB-GDDR6-192bit-videokarte.html",
-      "shop_sku": "1042080",
-      "in_stock": true,
-      "shop": "rdveikals"
+      "title": "Gainward GeForce RTX 3060, 12GB GDDR6, Python II OC",
+      "price": 496.82,
+      "url": "https://www.dateks.lv/cenas/videokartes/1443082-gainward-geforce-rtx-3060-12gb-gddr6-python-ii-oc",
+      "shop_sku": "1443082",
+      "in_stock": false,
+      "shop": "dateks"
      },
      {
-      "title": "GeForce RTX 3060 WindForce OC 12GB GDDR6 192bit rev. 2.0 Gigabyte",
-      "price": 560.69,
-      "url": "https://www.rdveikals.lv/products/lv/417/977705/sort/5/filter/0_0_0_0/GeForce-RTX-3060-WindForce-OC-12GB-GDDR6-192bit-rev.-2.0-videokarte.html",
-      "shop_sku": "977705",
+      "title": "PNY Technologies GeForce RTX 3060, 12GB GDDR6, Dual Fan",
+      "price": 545.07,
+      "url": "https://www.dateks.lv/cenas/videokartes/1532231-pny-technologies-geforce-rtx-3060-12gb-gddr6-dual-fan",
+      "shop_sku": "1532231",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 3060, 12GB GDDR6, Overclocked Dual Fan",
+      "price": 550.46,
+      "url": "https://www.dateks.lv/cenas/videokartes/1527853-pny-technologies-geforce-rtx-3060-12gb-gddr6-overclocked-dual-fan",
+      "shop_sku": "1527853",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 3060, 12GB GDDR6, Infinity 2 OC",
+      "price": 560.24,
+      "url": "https://www.dateks.lv/cenas/videokartes/1444187-palit-geforce-rtx-3060-12gb-gddr6-infinity-2-oc",
+      "shop_sku": "1444187",
       "in_stock": true,
-      "shop": "rdveikals"
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 3060, 12GB GDDR6, WindForce OC rev. 2.0",
+      "price": 562.22,
+      "url": "https://www.dateks.lv/cenas/videokartes/966206-gigabyte-geforce-rtx-3060-12gb-gddr6-windforce-oc-rev-2-0",
+      "shop_sku": "966206",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 3060, 12GB GDDR6, TWIN X2",
+      "price": 584.07,
+      "url": "https://www.dateks.lv/cenas/videokartes/1514280-inno3d-geforce-rtx-3060-12gb-gddr6-twin-x2",
+      "shop_sku": "1514280",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 3060, 12GB GDDR6, GAMING OC",
+      "price": 589.91,
+      "url": "https://www.dateks.lv/cenas/videokartes/1506712-gigabyte-geforce-rtx-3060-12gb-gddr6-gaming-oc",
+      "shop_sku": "1506712",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 3060, 12GB GDDR6, WindForce OC",
+      "price": 607.06,
+      "url": "https://www.dateks.lv/cenas/videokartes/885477-gigabyte-geforce-rtx-3060-12gb-gddr6-windforce-oc",
+      "shop_sku": "885477",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 3060, 12GB GDDR6, Dual OC V2 (LHR)",
+      "price": 610.47,
+      "url": "https://www.dateks.lv/cenas/videokartes/713732-asus-geforce-rtx-3060-12gb-gddr6-dual-oc-v2-lhr-",
+      "shop_sku": "713732",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 3060, 12GB GDDR6, Twin Edge",
+      "price": 623.29,
+      "url": "https://www.dateks.lv/cenas/videokartes/1457391-zotac-geforce-rtx-3060-12gb-gddr6-twin-edge",
+      "shop_sku": "1457391",
+      "in_stock": true,
+      "shop": "dateks"
      }
     ],
-    "min_price": 539.69,
+    "min_price": 496.82,
+    "shop_count": 1
+   },
+   {
+    "key": "rtx-3060-8gb",
+    "name": "GeForce RTX 3060 8GB",
+    "offers": [
+     {
+      "title": "Gigabyte GeForce RTX 3060, 8GB GDDR6, GAMING OC",
+      "price": 588.72,
+      "url": "https://www.dateks.lv/cenas/videokartes/1532414-gigabyte-geforce-rtx-3060-8gb-gddr6-gaming-oc",
+      "shop_sku": "1532414",
+      "in_stock": true,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 588.72,
+    "shop_count": 1
+   },
+   {
+    "key": "rtx-3070-8gb",
+    "name": "GeForce RTX 3070 8GB",
+    "offers": [
+     {
+      "title": "Biostar GeForce RTX 3070, 8GB GDDR6",
+      "price": 580.76,
+      "url": "https://www.dateks.lv/cenas/videokartes/1458822-biostar-geforce-rtx-3070-8gb-gddr6",
+      "shop_sku": "1458822",
+      "in_stock": true,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 580.76,
     "shop_count": 1
    },
    {
     "key": "rtx-5060-8gb",
     "name": "GeForce RTX 5060 8GB",
     "offers": [
-     {
-      "title": "GeForce RTX 5060 DUAL OC 8GB GDDR7 128 bit Asus",
-      "price": 539.69,
-      "url": "https://www.rdveikals.lv/products/lv/417/803914/sort/5/filter/0_0_0_0/GeForce-RTX-5060-DUAL-OC-8GB-GDDR7-128-bit-videokarte.html",
-      "shop_sku": "803914",
-      "in_stock": true,
-      "shop": "rdveikals"
-     },
      {
       "title": "ASUS GeForce RTX 5060, 8GB GDDR7, Dual OC White (DLSS 4)",
       "price": 583.79,
@@ -113,24 +465,200 @@
       "shop": "dateks"
      },
      {
-      "title": "GeForce RTX 5060 VENTUS 2X OC V1 8G GDDR7 128bit MSI",
-      "price": 613.13,
-      "url": "https://www.rdveikals.lv/products/lv/417/1042057/sort/5/filter/0_0_0_0/GeForce-RTX-5060-VENTUS-2X-OC-V1-8G-GDDR7-128bit-videokarte.html",
-      "shop_sku": "1042057",
-      "in_stock": true,
-      "shop": "rdveikals"
-     },
-     {
       "title": "ASUS GeForce RTX 5060, 8GB GDDR7, Dual OC Advanced Edition (DLSS 4)",
       "price": 614.99,
       "url": "https://www.dateks.lv/cenas/videokartes/1437935-asus-geforce-rtx-5060-8gb-gddr7-dual-oc-advanced-edition-dlss-4-",
       "shop_sku": "1437935",
       "in_stock": true,
       "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060, 8GB GDDR7, Twin Edge OC (DLSS 4)",
+      "price": 632.25,
+      "url": "https://www.dateks.lv/cenas/videokartes/1235634-zotac-geforce-rtx-5060-8gb-gddr7-twin-edge-oc-dlss-4-",
+      "shop_sku": "1235634",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060, 8GB GDDR7, Twin X2 OC White (DLSS 4)",
+      "price": 637.37,
+      "url": "https://www.dateks.lv/cenas/videokartes/1273486-inno3d-geforce-rtx-5060-8gb-gddr7-twin-x2-oc-white-dlss-4-",
+      "shop_sku": "1273486",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5060, 8GB GDDR7, White OC (DLSS 4)",
+      "price": 642.82,
+      "url": "https://www.dateks.lv/cenas/videokartes/1304942-palit-geforce-rtx-5060-8gb-gddr7-white-oc-dlss-4-",
+      "shop_sku": "1304942",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060, 8GB GDDR7, TWIN X2 V2 (DLSS 4)",
+      "price": 650.92,
+      "url": "https://www.dateks.lv/cenas/videokartes/1493270-inno3d-geforce-rtx-5060-8gb-gddr7-twin-x2-v2-dlss-4-",
+      "shop_sku": "1493270",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060, 8GB GDDR7, TWIN X2 OC (DLSS 4)",
+      "price": 657.38,
+      "url": "https://www.dateks.lv/cenas/videokartes/1289665-inno3d-geforce-rtx-5060-8gb-gddr7-twin-x2-oc-dlss-4-",
+      "shop_sku": "1289665",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gainward GeForce RTX 5060, 8GB GDDR7, Ghost (DLSS 4)",
+      "price": 659.51,
+      "url": "https://www.dateks.lv/cenas/videokartes/1242685-gainward-geforce-rtx-5060-8gb-gddr7-ghost-dlss-4-",
+      "shop_sku": "1242685",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, WINDFORCE MAX OC (DLSS 4)",
+      "price": 664.59,
+      "url": "https://www.dateks.lv/cenas/videokartes/1254970-gigabyte-geforce-rtx-5060-8gb-gddr7-windforce-max-oc-dlss-4-",
+      "shop_sku": "1254970",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 5060, 8GB GDDR7, Dual OC (DLSS 4)",
+      "price": 665.19,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227068-asus-geforce-rtx-5060-8gb-gddr7-dual-oc-dlss-4-",
+      "shop_sku": "1227068",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 5060, 8GB GDDR7, GAMING OC (DLSS 4)",
+      "price": 665.71,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227106-microstar-geforce-rtx-5060-8gb-gddr7-gaming-oc-dlss-4-",
+      "shop_sku": "1227106",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060, 8GB GDDR7, Low Profile (DLSS 4)",
+      "price": 668.33,
+      "url": "https://www.dateks.lv/cenas/videokartes/1303267-inno3d-geforce-rtx-5060-8gb-gddr7-low-profile-dlss-4-",
+      "shop_sku": "1303267",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gainward GeForce RTX 5060, 8GB GDRR7, Ghost OC (DLSS 4)",
+      "price": 672.99,
+      "url": "https://www.dateks.lv/cenas/videokartes/1228562-gainward-geforce-rtx-5060-8gb-gdrr7-ghost-oc-dlss-4-",
+      "shop_sku": "1228562",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 5060, 8GB GDDR7, VENTUS 2X OC (DLSS 4)",
+      "price": 697.25,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227107-microstar-geforce-rtx-5060-8gb-gddr7-ventus-2x-oc-dlss-4-",
+      "shop_sku": "1227107",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, EAGLE OC ICE (DLSS 4)",
+      "price": 701.01,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227849-gigabyte-geforce-rtx-5060-8gb-gddr7-eagle-oc-ice-dlss-4-",
+      "shop_sku": "1227849",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, EAGLE MAX OC (DLSS 4)",
+      "price": 702.34,
+      "url": "https://www.dateks.lv/cenas/videokartes/1260552-gigabyte-geforce-rtx-5060-8gb-gddr7-eagle-max-oc-dlss-4-",
+      "shop_sku": "1260552",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, WINDFORCE MAX OC V2 (DLSS 4)",
+      "price": 706.05,
+      "url": "https://www.dateks.lv/cenas/videokartes/1442382-gigabyte-geforce-rtx-5060-8gb-gddr7-windforce-max-oc-v2-dlss-4-",
+      "shop_sku": "1442382",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, GAMING OC (DLSS 4)",
+      "price": 707.68,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227746-gigabyte-geforce-rtx-5060-8gb-gddr7-gaming-oc-dlss-4-",
+      "shop_sku": "1227746",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, GAMING OC V2 (DLSS 4)",
+      "price": 715.66,
+      "url": "https://www.dateks.lv/cenas/videokartes/1454937-gigabyte-geforce-rtx-5060-8gb-gddr7-gaming-oc-v2-dlss-4-",
+      "shop_sku": "1454937",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 5060, 8GB GDDR7, VENTUS 2X OC WHITE (DLSS 4)",
+      "price": 717.59,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227162-microstar-geforce-rtx-5060-8gb-gddr7-ventus-2x-oc-white-dlss-4-",
+      "shop_sku": "1227162",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, AORUS ARI (DLSS 4)",
+      "price": 742.76,
+      "url": "https://www.dateks.lv/cenas/videokartes/1462051-gigabyte-geforce-rtx-5060-8gb-gddr7-aorus-ari-dlss-4-",
+      "shop_sku": "1462051",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, OC Low Profile (DLSS 4)",
+      "price": 772.51,
+      "url": "https://www.dateks.lv/cenas/videokartes/1229752-gigabyte-geforce-rtx-5060-8gb-gddr7-oc-low-profile-dlss-4-",
+      "shop_sku": "1229752",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 5060, 8GB GDDR7, Prime OC (DLSS 4)",
+      "price": 821.13,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227067-asus-geforce-rtx-5060-8gb-gddr7-prime-oc-dlss-4-",
+      "shop_sku": "1227067",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060, 8GB GDDR7, AERO OC (DLSS 4)",
+      "price": 834.43,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227906-gigabyte-geforce-rtx-5060-8gb-gddr7-aero-oc-dlss-4-",
+      "shop_sku": "1227906",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Lenovo GeForce RTX 5060, 8GB GDDR7",
+      "price": 943.1,
+      "url": "https://www.dateks.lv/cenas/videokartes/1291994-lenovo-geforce-rtx-5060-8gb-gddr7",
+      "shop_sku": "1291994",
+      "in_stock": false,
+      "shop": "dateks"
      }
     ],
-    "min_price": 539.69,
-    "shop_count": 2
+    "min_price": 583.79,
+    "shop_count": 1
    },
    {
     "key": "rtx-5060-ti-16gb",
@@ -141,6 +669,174 @@
       "price": 950.0,
       "url": "https://www.dateks.lv/cenas/videokartes/1216117-asus-geforce-rtx-5060-ti-16gb-gddr7-dual-oc-dlss-4-",
       "shop_sku": "1216117",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060 Ti, 16GB GDDR7, TWIN X2 (DLSS 4)",
+      "price": 975.11,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215560-inno3d-geforce-rtx-5060-ti-16gb-gddr7-twin-x2-dlss-4-",
+      "shop_sku": "1215560",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5060 Ti, 16GB GDDR7, Infinity 3 (DLSS 4)",
+      "price": 986.31,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215711-palit-geforce-rtx-5060-ti-16gb-gddr7-infinity-3-dlss-4-",
+      "shop_sku": "1215711",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 5060 Ti, 16GB GDDR7, Dual Fan (DLSS 4)",
+      "price": 986.99,
+      "url": "https://www.dateks.lv/cenas/videokartes/1243797-pny-technologies-geforce-rtx-5060-ti-16gb-gddr7-dual-fan-dlss-4-",
+      "shop_sku": "1243797",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 16GB GDDR7, EAGLE OC (DLSS 4)",
+      "price": 988.08,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215559-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-eagle-oc-dlss-4-",
+      "shop_sku": "1215559",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5060 Ti, 16GB GDDR7, Infinity 3 OC (DLSS 4)",
+      "price": 989.5,
+      "url": "https://www.dateks.lv/cenas/videokartes/1219555-palit-geforce-rtx-5060-ti-16gb-gddr7-infinity-3-oc-dlss-4-",
+      "shop_sku": "1219555",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 5060 Ti, 16GB GDDR7, Overclocked (DLSS 4)",
+      "price": 989.98,
+      "url": "https://www.dateks.lv/cenas/videokartes/1223474-pny-technologies-geforce-rtx-5060-ti-16gb-gddr7-overclocked-dlss-4-",
+      "shop_sku": "1223474",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 5060 Ti, 16GB GDDR7, ARGB OC (DLSS 4)",
+      "price": 990.25,
+      "url": "https://www.dateks.lv/cenas/videokartes/1229277-pny-technologies-geforce-rtx-5060-ti-16gb-gddr7-argb-oc-dlss-4-",
+      "shop_sku": "1229277",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060 Ti, 16GB GDDR7, X3 OC (DLSS 4)",
+      "price": 997.14,
+      "url": "https://www.dateks.lv/cenas/videokartes/1223741-inno3d-geforce-rtx-5060-ti-16gb-gddr7-x3-oc-dlss-4-",
+      "shop_sku": "1223741",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060 Ti, 16GB GDDR7, TWIN X2 OC (DLSS 4)",
+      "price": 999.94,
+      "url": "https://www.dateks.lv/cenas/videokartes/1216369-inno3d-geforce-rtx-5060-ti-16gb-gddr7-twin-x2-oc-dlss-4-",
+      "shop_sku": "1216369",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 16GB GDDR7, WINDFORCE OC (DLSS 4)",
+      "price": 1004.32,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215774-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-windforce-oc-dlss-4-",
+      "shop_sku": "1215774",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 16GB GDDR7, WINDFORCE MAX OC (DLSS 4)",
+      "price": 1015.87,
+      "url": "https://www.dateks.lv/cenas/videokartes/1262003-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-windforce-max-oc-dlss-4-",
+      "shop_sku": "1262003",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti, 16GB GDDR7, Twin Edge OC White Edition (DLSS 4)",
+      "price": 1017.55,
+      "url": "https://www.dateks.lv/cenas/videokartes/1262587-zotac-geforce-rtx-5060-ti-16gb-gddr7-twin-edge-oc-white-edition-dlss-4-",
+      "shop_sku": "1262587",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 16GB GDDR7, AERO OC (DLSS 4)",
+      "price": 1025.16,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215775-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-aero-oc-dlss-4-",
+      "shop_sku": "1215775",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 16GB GDDR7, GAMING OC (DLSS 4)",
+      "price": 1033.86,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215557-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-gaming-oc-dlss-4-",
+      "shop_sku": "1215557",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060 Ti, 16GB GDDR7, PRO (DLSS 4)",
+      "price": 1045.2,
+      "url": "https://www.dateks.lv/cenas/videokartes/1508152-inno3d-geforce-rtx-5060-ti-16gb-gddr7-pro-dlss-4-",
+      "shop_sku": "1508152",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti, 16GB GDDR7, Twin Edge OC (DLSS 4)",
+      "price": 1047.09,
+      "url": "https://www.dateks.lv/cenas/videokartes/1220239-zotac-geforce-rtx-5060-ti-16gb-gddr7-twin-edge-oc-dlss-4-",
+      "shop_sku": "1220239",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 16GB GDDR7, EAGLE MAX OC (DLSS 4)",
+      "price": 1051.91,
+      "url": "https://www.dateks.lv/cenas/videokartes/1246971-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-eagle-max-oc-dlss-4-",
+      "shop_sku": "1246971",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 16GB GDDR7, EAGLE OC ICE (DLSS 4)",
+      "price": 1051.91,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215558-gigabyte-geforce-rtx-5060-ti-16gb-gddr7-eagle-oc-ice-dlss-4-",
+      "shop_sku": "1215558",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 5060 Ti, 16GB GDDR7, Prime OC (DLSS 4)",
+      "price": 1076.78,
+      "url": "https://www.dateks.lv/cenas/videokartes/1216116-asus-geforce-rtx-5060-ti-16gb-gddr7-prime-oc-dlss-4-",
+      "shop_sku": "1216116",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti, 16GB GDDR7, AMP (DLSS 4)",
+      "price": 1121.42,
+      "url": "https://www.dateks.lv/cenas/videokartes/1223224-zotac-geforce-rtx-5060-ti-16gb-gddr7-amp-dlss-4-",
+      "shop_sku": "1223224",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 5060 Ti, 16GB GDDR7, Dual White OC (DLSS 4)",
+      "price": 1151.01,
+      "url": "https://www.dateks.lv/cenas/videokartes/1253810-asus-geforce-rtx-5060-ti-16gb-gddr7-dual-white-oc-dlss-4-",
+      "shop_sku": "1253810",
       "in_stock": true,
       "shop": "dateks"
      }
@@ -161,28 +857,268 @@
       "shop": "dateks"
      },
      {
-      "title": "GeForce RTX5060 Ti Windforce OC 8GB GDDR7 128bit Gigabyte",
-      "price": 674.72,
-      "url": "https://www.rdveikals.lv/products/lv/417/803882/sort/5/filter/0_0_0_0/GeForce-RTX5060-Ti-Windforce-OC-8GB-GDDR7-128bit-videokarte.html",
-      "shop_sku": "803882",
+      "title": "Inno3d GeForce RTX 5060 Ti, 8GB GDDR7, TWIN X2 (DLSS 4)",
+      "price": 670.19,
+      "url": "https://www.dateks.lv/cenas/videokartes/1220318-inno3d-geforce-rtx-5060-ti-8gb-gddr7-twin-x2-dlss-4-",
+      "shop_sku": "1220318",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 5060 Ti, 8GB GDDR7, VENTUS 2X OC PLUS (DLSS 4)",
+      "price": 670.53,
+      "url": "https://www.dateks.lv/cenas/videokartes/1227245-microstar-geforce-rtx-5060-ti-8gb-gddr7-ventus-2x-oc-plus-dlss-4-",
+      "shop_sku": "1227245",
       "in_stock": true,
-      "shop": "rdveikals"
+      "shop": "dateks"
+     },
+     {
+      "title": "Gainward GeForce RTX 5060 Ti, 8GB GDDR7, Ghost (DLSS 4)",
+      "price": 696.06,
+      "url": "https://www.dateks.lv/cenas/videokartes/1242439-gainward-geforce-rtx-5060-ti-8gb-gddr7-ghost-dlss-4-",
+      "shop_sku": "1242439",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060 Ti, 8GB GDDR7, TWIN X2 OC (DLSS 4)",
+      "price": 698.7,
+      "url": "https://www.dateks.lv/cenas/videokartes/1220317-inno3d-geforce-rtx-5060-ti-8gb-gddr7-twin-x2-oc-dlss-4-",
+      "shop_sku": "1220317",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti, 8GB GDDR7, Twin Edge OC (DLSS 4)",
+      "price": 703.4,
+      "url": "https://www.dateks.lv/cenas/videokartes/1217281-zotac-geforce-rtx-5060-ti-8gb-gddr7-twin-edge-oc-dlss-4-",
+      "shop_sku": "1217281",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti, 8GB GDDR7, AMP (DLSS 4)",
+      "price": 706.56,
+      "url": "https://www.dateks.lv/cenas/videokartes/1223225-zotac-geforce-rtx-5060-ti-8gb-gddr7-amp-dlss-4-",
+      "shop_sku": "1223225",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti, 8GB GDDR7, Twin Edge (DLSS 4)",
+      "price": 707.49,
+      "url": "https://www.dateks.lv/cenas/videokartes/1218824-zotac-geforce-rtx-5060-ti-8gb-gddr7-twin-edge-dlss-4-",
+      "shop_sku": "1218824",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5060 Ti, 8GB GDDR7, TWIN X2 OC WHITE (DLSS 4)",
+      "price": 713.01,
+      "url": "https://www.dateks.lv/cenas/videokartes/1220316-inno3d-geforce-rtx-5060-ti-8gb-gddr7-twin-x2-oc-white-dlss-4-",
+      "shop_sku": "1220316",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gainward GeForce RTX 5060 Ti, 8GB GDDR7, Ghost OC (DLSS 4)",
+      "price": 721.6,
+      "url": "https://www.dateks.lv/cenas/videokartes/1297910-gainward-geforce-rtx-5060-ti-8gb-gddr7-ghost-oc-dlss-4-",
+      "shop_sku": "1297910",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti, 8GB GDDR7, Twin Edge OC White Edition (DLSS 4)",
+      "price": 728.19,
+      "url": "https://www.dateks.lv/cenas/videokartes/1388067-zotac-geforce-rtx-5060-ti-8gb-gddr7-twin-edge-oc-white-edition-dlss-4-",
+      "shop_sku": "1388067",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5060 Ti, 8GB GDDR7, Dual OC (DLSS 4)",
+      "price": 732.27,
+      "url": "https://www.dateks.lv/cenas/videokartes/1225903-palit-geforce-rtx-5060-ti-8gb-gddr7-dual-oc-dlss-4-",
+      "shop_sku": "1225903",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 8GB GDDR7, WINDFORCE MAX OC (DLSS 4)",
+      "price": 735.28,
+      "url": "https://www.dateks.lv/cenas/videokartes/1270580-gigabyte-geforce-rtx-5060-ti-8gb-gddr7-windforce-max-oc-dlss-4-",
+      "shop_sku": "1270580",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 8GB GDDR7, EAGLE OC (DLSS 4)",
+      "price": 738.12,
+      "url": "https://www.dateks.lv/cenas/videokartes/1225026-gigabyte-geforce-rtx-5060-ti-8gb-gddr7-eagle-oc-dlss-4-",
+      "shop_sku": "1225026",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5060 Ti, 8GB GDDR7, White OC (DLSS 4)",
+      "price": 754.07,
+      "url": "https://www.dateks.lv/cenas/videokartes/1262572-palit-geforce-rtx-5060-ti-8gb-gddr7-white-oc-dlss-4-",
+      "shop_sku": "1262572",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 8GB GDDR7, EAGLE MAX OC (DLSS 4)",
+      "price": 755.7,
+      "url": "https://www.dateks.lv/cenas/videokartes/1275072-gigabyte-geforce-rtx-5060-ti-8gb-gddr7-eagle-max-oc-dlss-4-",
+      "shop_sku": "1275072",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 8GB GDDR7, GAMING OC (DLSS 4)",
+      "price": 757.0,
+      "url": "https://www.dateks.lv/cenas/videokartes/1223588-gigabyte-geforce-rtx-5060-ti-8gb-gddr7-gaming-oc-dlss-4-",
+      "shop_sku": "1223588",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 8GB GDDR7, EAGLE OC ICE (DLSS 4)",
+      "price": 762.1,
+      "url": "https://www.dateks.lv/cenas/videokartes/1225994-gigabyte-geforce-rtx-5060-ti-8gb-gddr7-eagle-oc-ice-dlss-4-",
+      "shop_sku": "1225994",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5060 Ti, 8GB GDDR7, WINDFORCE OC (DLSS 4)",
+      "price": 782.32,
+      "url": "https://www.dateks.lv/cenas/videokartes/1222067-gigabyte-geforce-rtx-5060-ti-8gb-gddr7-windforce-oc-dlss-4-",
+      "shop_sku": "1222067",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5060 Ti, 8GB GDDR7, Dual (DLSS 4)",
+      "price": 834.8,
+      "url": "https://www.dateks.lv/cenas/videokartes/1224000-palit-geforce-rtx-5060-ti-8gb-gddr7-dual-dlss-4-",
+      "shop_sku": "1224000",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5060 Ti, 8GB GDDR7, RiTONA OC (DLSS 4)",
+      "price": 843.38,
+      "url": "https://www.dateks.lv/cenas/videokartes/1508425-palit-geforce-rtx-5060-ti-8gb-gddr7-ritona-oc-dlss-4-",
+      "shop_sku": "1508425",
+      "in_stock": true,
+      "shop": "dateks"
      }
     ],
     "min_price": 665.0,
-    "shop_count": 2
+    "shop_count": 1
    },
    {
     "key": "rtx-5070-12gb",
     "name": "GeForce RTX 5070 12GB",
     "offers": [
      {
-      "title": "GeForce RTX 5070 EAGLE OC ICE 12GB GDDR7 192bit Gigabyte",
-      "price": 1105.36,
-      "url": "https://www.rdveikals.lv/products/lv/417/1091066/sort/5/filter/0_0_0_0/GeForce-RTX-5070-EAGLE-OC-ICE-12GB-GDDR7-192bit-videokarte.html",
-      "shop_sku": "1091066",
+      "title": "Zotac GeForce RTX 5070, 12GB GDDR7, Twin Edge OC White Edition (DLSS 4)",
+      "price": 1065.26,
+      "url": "https://www.dateks.lv/cenas/videokartes/1291673-zotac-geforce-rtx-5070-12gb-gddr7-twin-edge-oc-white-edition-dlss-4-",
+      "shop_sku": "1291673",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 5070, 12GB GDDR7, VENTUS 2X OC (DLSS 4)",
+      "price": 1065.93,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202586-microstar-geforce-rtx-5070-12gb-gddr7-ventus-2x-oc-dlss-4-",
+      "shop_sku": "1202586",
       "in_stock": true,
-      "shop": "rdveikals"
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5070, 12GB GDDR7, SOLID OC (DLSS 4)",
+      "price": 1087.52,
+      "url": "https://www.dateks.lv/cenas/videokartes/1201716-zotac-geforce-rtx-5070-12gb-gddr7-solid-oc-dlss-4-",
+      "shop_sku": "1201716",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5070, 12GB GDDR7, Twin Edge OC (DLSS 4)",
+      "price": 1099.0,
+      "url": "https://www.dateks.lv/cenas/videokartes/1223614-zotac-geforce-rtx-5070-12gb-gddr7-twin-edge-oc-dlss-4-",
+      "shop_sku": "1223614",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5070, 12GB GDDR7, Infinity 3 (DLSS 4)",
+      "price": 1105.21,
+      "url": "https://www.dateks.lv/cenas/videokartes/1205165-palit-geforce-rtx-5070-12gb-gddr7-infinity-3-dlss-4-",
+      "shop_sku": "1205165",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 5070, 12GB GDDR7, Triple Fan (DLSS 4)",
+      "price": 1105.22,
+      "url": "https://www.dateks.lv/cenas/videokartes/1225995-pny-technologies-geforce-rtx-5070-12gb-gddr7-triple-fan-dlss-4-",
+      "shop_sku": "1225995",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gainward GeForce RTX 5070, 12GB GDDR7, Python III (DLSS 4)",
+      "price": 1110.73,
+      "url": "https://www.dateks.lv/cenas/videokartes/1206190-gainward-geforce-rtx-5070-12gb-gddr7-python-iii-dlss-4-",
+      "shop_sku": "1206190",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Palit GeForce RTX 5070, 12GB GDDR7, Infinity 3 OC (DLSS 4)",
+      "price": 1135.38,
+      "url": "https://www.dateks.lv/cenas/videokartes/1214010-palit-geforce-rtx-5070-12gb-gddr7-infinity-3-oc-dlss-4-",
+      "shop_sku": "1214010",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5070, 12GB GDDR7, TWIN X2 (DLSS 4)",
+      "price": 1138.83,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202339-inno3d-geforce-rtx-5070-12gb-gddr7-twin-x2-dlss-4-",
+      "shop_sku": "1202339",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5070, 12GB GDDR7, WINDFORCE OC SFF (DLSS 4)",
+      "price": 1143.35,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202409-gigabyte-geforce-rtx-5070-12gb-gddr7-windforce-oc-sff-dlss-4-",
+      "shop_sku": "1202409",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5070, 12GB GDDR7, TWIN X2 OC WHITE (DLSS 4)",
+      "price": 1147.15,
+      "url": "https://www.dateks.lv/cenas/videokartes/1201586-inno3d-geforce-rtx-5070-12gb-gddr7-twin-x2-oc-white-dlss-4-",
+      "shop_sku": "1201586",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5070, 12GB GDDR7, X3 OC (DLSS 4)",
+      "price": 1147.15,
+      "url": "https://www.dateks.lv/cenas/videokartes/1211495-inno3d-geforce-rtx-5070-12gb-gddr7-x3-oc-dlss-4-",
+      "shop_sku": "1211495",
+      "in_stock": false,
+      "shop": "dateks"
      },
      {
       "title": "ASUS GeForce RTX 5070, 12GB GDDR7, Dual OC (DLSS 4)",
@@ -191,22 +1127,142 @@
       "shop_sku": "1229234",
       "in_stock": true,
       "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 5070, 12GB GDDR6, OC Triple Fan (DLSS 4)",
+      "price": 1153.0,
+      "url": "https://www.dateks.lv/cenas/videokartes/1204405-pny-technologies-geforce-rtx-5070-12gb-gddr6-oc-triple-fan-dlss-4-",
+      "shop_sku": "1204405",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 5070, 12GB GDDR7, EPIC-X RGB OC Triple Fan (DLSS 4)",
+      "price": 1154.33,
+      "url": "https://www.dateks.lv/cenas/videokartes/1203195-pny-technologies-geforce-rtx-5070-12gb-gddr7-epic-x-rgb-oc-triple-fan-dlss-4-",
+      "shop_sku": "1203195",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PNY Technologies GeForce RTX 5070, 12GB GDDR7, Slim OC (DLSS 4)",
+      "price": 1156.34,
+      "url": "https://www.dateks.lv/cenas/videokartes/1409694-pny-technologies-geforce-rtx-5070-12gb-gddr7-slim-oc-dlss-4-",
+      "shop_sku": "1409694",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5070, 12GB GDDR7, TWIN X2 OC (DLSS 4)",
+      "price": 1159.02,
+      "url": "https://www.dateks.lv/cenas/videokartes/1201587-inno3d-geforce-rtx-5070-12gb-gddr7-twin-x2-oc-dlss-4-",
+      "shop_sku": "1201587",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5070, 12GB GDDR7, EAGLE OC ICE SFF (DLSS 4)",
+      "price": 1164.06,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202359-gigabyte-geforce-rtx-5070-12gb-gddr7-eagle-oc-ice-sff-dlss-4-",
+      "shop_sku": "1202359",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5070, 12GB GDDR7, GAMING OC (DLSS 4)",
+      "price": 1175.72,
+      "url": "https://www.dateks.lv/cenas/videokartes/1200968-gigabyte-geforce-rtx-5070-12gb-gddr7-gaming-oc-dlss-4-",
+      "shop_sku": "1200968",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "MSI GeForce RTX 5070, 12GB GDDR7, GAMING TRIO OC (DLSS 4)",
+      "price": 1185.37,
+      "url": "https://www.dateks.lv/cenas/videokartes/1211042-microstar-geforce-rtx-5070-12gb-gddr7-gaming-trio-oc-dlss-4-",
+      "shop_sku": "1211042",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Zotac GeForce RTX 5070, 12GB GDDR7, AMP White Edition (DLSS 4)",
+      "price": 1196.02,
+      "url": "https://www.dateks.lv/cenas/videokartes/1218636-zotac-geforce-rtx-5070-12gb-gddr7-amp-white-edition-dlss-4-",
+      "shop_sku": "1218636",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5070, 12GB GDDR7, EAGLE OC SFF (DLSS 4)",
+      "price": 1234.49,
+      "url": "https://www.dateks.lv/cenas/videokartes/1201631-gigabyte-geforce-rtx-5070-12gb-gddr7-eagle-oc-sff-dlss-4-",
+      "shop_sku": "1201631",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 5070, 12GB GDDR7, Prime OC (DLSS 4)",
+      "price": 1235.51,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198508-asus-geforce-rtx-5070-12gb-gddr7-prime-oc-dlss-4-",
+      "shop_sku": "1198508",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS GeForce RTX 5070, 12GB GDDR7, Prime OC White (DLSS 4)",
+      "price": 1237.84,
+      "url": "https://www.dateks.lv/cenas/videokartes/1237017-asus-geforce-rtx-5070-12gb-gddr7-prime-oc-white-dlss-4-",
+      "shop_sku": "1237017",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5070, 12GB GDDR7, AORUS INFINITY (DLSS 4)",
+      "price": 1244.15,
+      "url": "https://www.dateks.lv/cenas/videokartes/1448056-gigabyte-geforce-rtx-5070-12gb-gddr7-aorus-infinity-dlss-4-",
+      "shop_sku": "1448056",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte GeForce RTX 5070, 12GB GDDR7, AERO OC (DLSS 4)",
+      "price": 1254.02,
+      "url": "https://www.dateks.lv/cenas/videokartes/1201630-gigabyte-geforce-rtx-5070-12gb-gddr7-aero-oc-dlss-4-",
+      "shop_sku": "1201630",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Lenovo GeForce RTX 5070, 12GB GDDR7",
+      "price": 1536.99,
+      "url": "https://www.dateks.lv/cenas/videokartes/1283600-lenovo-geforce-rtx-5070-12gb-gddr7",
+      "shop_sku": "1283600",
+      "in_stock": true,
+      "shop": "dateks"
      }
     ],
-    "min_price": 1105.36,
-    "shop_count": 2
+    "min_price": 1065.26,
+    "shop_count": 1
    },
    {
     "key": "rtx-5070-ti-16gb",
     "name": "GeForce RTX 5070 Ti 16GB",
     "offers": [
      {
-      "title": "GeForce RTX 5070 Ti Prime OC 16GB GDDR7 256Bit Asus",
-      "price": 1673.99,
-      "url": "https://www.rdveikals.lv/products/lv/417/996817/sort/5/filter/0_0_0_0/GeForce-RTX-5070-Ti-Prime-OC-16GB-GDDR7-256Bit-videokarte.html",
-      "shop_sku": "996817",
-      "in_stock": true,
-      "shop": "rdveikals"
+      "title": "PNY Technologies GeForce RTX 5070 Ti, 16GB GDDR7, Triple Fan OC (DLSS 4)",
+      "price": 1705.86,
+      "url": "https://www.dateks.lv/cenas/videokartes/1194033-pny-technologies-geforce-rtx-5070-ti-16gb-gddr7-triple-fan-oc-dlss-4-",
+      "shop_sku": "1194033",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Inno3d GeForce RTX 5070 Ti, 16GB GDDR7, X3 OC (DLSS 4)",
+      "price": 1707.23,
+      "url": "https://www.dateks.lv/cenas/videokartes/1196620-inno3d-geforce-rtx-5070-ti-16gb-gddr7-x3-oc-dlss-4-",
+      "shop_sku": "1196620",
+      "in_stock": false,
+      "shop": "dateks"
      },
      {
       "title": "MSI GeForce RTX 5070 Ti, 16GB GDDR7, VENTUS 3X OC (DLSS 4)",
@@ -217,8 +1273,8 @@
       "shop": "dateks"
      }
     ],
-    "min_price": 1673.99,
-    "shop_count": 2
+    "min_price": 1705.86,
+    "shop_count": 1
    },
    {
     "key": "rtx-5080-16gb",
@@ -245,9 +1301,177 @@
     "shop_count": 1
    },
    {
+    "key": "arcb-570-10gb",
+    "name": "Intel Arc B 570 10GB",
+    "offers": [
+     {
+      "title": "ASRock Intel Arc B570, 10GB GDDR6, Challenger OC",
+      "price": 413.03,
+      "url": "https://www.dateks.lv/cenas/videokartes/1180020-asrock-intel-arc-b570-10gb-gddr6-challenger-oc",
+      "shop_sku": "1180020",
+      "in_stock": true,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 413.03,
+    "shop_count": 1
+   },
+   {
+    "key": "rx-7600-8gb",
+    "name": "Radeon RX 7600 8GB",
+    "offers": [
+     {
+      "title": "XFX Radeon RX 7600, 8GB GDDR6, Speedster SWFT 210 Core Edition",
+      "price": 509.4,
+      "url": "https://www.dateks.lv/cenas/videokartes/970278-xfx-radeon-rx-7600-8gb-gddr6-speedster-swft-210-core-edition",
+      "shop_sku": "970278",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 7600, 8GB GDDR6, Fighter",
+      "price": 552.75,
+      "url": "https://www.dateks.lv/cenas/videokartes/1288929-powercolor-radeon-rx-7600-8gb-gddr6-fighter",
+      "shop_sku": "1288929",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 7600, 8GB GDDR6, PULSE",
+      "price": 568.57,
+      "url": "https://www.dateks.lv/cenas/videokartes/970111-sapphire-radeon-rx-7600-8gb-gddr6-pulse",
+      "shop_sku": "970111",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS Radeon RX 7600, 8GB GDDR6, Dual EVO OC",
+      "price": 579.78,
+      "url": "https://www.dateks.lv/cenas/videokartes/1165150-asus-radeon-rx-7600-8gb-gddr6-dual-evo-oc",
+      "shop_sku": "1165150",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 7600, 8GB GDDR6, Gaming OC",
+      "price": 585.64,
+      "url": "https://www.dateks.lv/cenas/videokartes/970262-gigabyte-radeon-rx-7600-8gb-gddr6-gaming-oc",
+      "shop_sku": "970262",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 7600, 8GB GDDR6, Hellhound",
+      "price": 631.04,
+      "url": "https://www.dateks.lv/cenas/videokartes/971370-powercolor-radeon-rx-7600-8gb-gddr6-hellhound",
+      "shop_sku": "971370",
+      "in_stock": false,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 509.4,
+    "shop_count": 1
+   },
+   {
     "key": "rx-9060-xt-16gb",
     "name": "Radeon RX 9060 XT 16GB",
     "offers": [
+     {
+      "title": "PowerColor Radeon RX 9060 XT, 16GB GDDR6, Hellhound",
+      "price": 854.74,
+      "url": "https://www.dateks.lv/cenas/videokartes/1231471-powercolor-radeon-rx-9060-xt-16gb-gddr6-hellhound",
+      "shop_sku": "1231471",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9060 XT, 16GB GDDR6, OC Gaming Edition",
+      "price": 871.52,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233727-xfx-radeon-rx-9060-xt-16gb-gddr6-oc-gaming-edition",
+      "shop_sku": "1233727",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 9060 XT, 16GB GDDR6, Reaper",
+      "price": 885.95,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233721-powercolor-radeon-rx-9060-xt-16gb-gddr6-reaper",
+      "shop_sku": "1233721",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9060 XT, 16GB GDDR6, GAMING OC ICE",
+      "price": 931.46,
+      "url": "https://www.dateks.lv/cenas/videokartes/1295854-gigabyte-radeon-rx-9060-xt-16gb-gddr6-gaming-oc-ice",
+      "shop_sku": "1295854",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASRock Radeon RX 9060 XT, 16GB GDDR6, Challenger OC",
+      "price": 954.74,
+      "url": "https://www.dateks.lv/cenas/videokartes/1235035-asrock-radeon-rx-9060-xt-16gb-gddr6-challenger-oc",
+      "shop_sku": "1235035",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9060 XT, 16GB GDDR6, OC White Triple Fan Gaming Edition",
+      "price": 955.4,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233726-xfx-radeon-rx-9060-xt-16gb-gddr6-oc-white-triple-fan-gaming-edition",
+      "shop_sku": "1233726",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9060 XT, 16GB GDDR6, OC Triple Fan Gaming Edition",
+      "price": 955.4,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233725-xfx-radeon-rx-9060-xt-16gb-gddr6-oc-triple-fan-gaming-edition",
+      "shop_sku": "1233725",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9060 XT, 16GB GDDR6, GAMING",
+      "price": 966.6,
+      "url": "https://www.dateks.lv/cenas/videokartes/1250423-gigabyte-radeon-rx-9060-xt-16gb-gddr6-gaming",
+      "shop_sku": "1250423",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASRock Radeon RX 9060 XT, 16GB GDDR6, Steel Legend OC",
+      "price": 977.78,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233709-asrock-radeon-rx-9060-xt-16gb-gddr6-steel-legend-oc",
+      "shop_sku": "1233709",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS Radeon RX 9060 XT, 16GB GDDR6, Prime OC",
+      "price": 1017.9,
+      "url": "https://www.dateks.lv/cenas/videokartes/1231517-asus-radeon-rx-9060-xt-16gb-gddr6-prime-oc",
+      "shop_sku": "1231517",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9060 XT, 16GB GDDR6, PULSE",
+      "price": 1064.26,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233707-sapphire-radeon-rx-9060-xt-16gb-gddr6-pulse",
+      "shop_sku": "1233707",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS Radeon RX 9060 XT, 16GB GDDR6, Dual",
+      "price": 1068.8,
+      "url": "https://www.dateks.lv/cenas/videokartes/1258154-asus-radeon-rx-9060-xt-16gb-gddr6-dual",
+      "shop_sku": "1258154",
+      "in_stock": true,
+      "shop": "dateks"
+     },
      {
       "title": "Sapphire Radeon RX 9060 XT, 16GB GDDR6, PURE",
       "price": 1079.4,
@@ -255,9 +1479,81 @@
       "shop_sku": "1233708",
       "in_stock": true,
       "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9060 XT, 16GB GDDR6, GAMING OC",
+      "price": 1093.57,
+      "url": "https://www.dateks.lv/cenas/videokartes/1230646-gigabyte-radeon-rx-9060-xt-16gb-gddr6-gaming-oc",
+      "shop_sku": "1230646",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9060 XT, 16GB GDDR6, NITRO+",
+      "price": 1107.77,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233736-sapphire-radeon-rx-9060-xt-16gb-gddr6-nitro-",
+      "shop_sku": "1233736",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9060 XT, 16GB GDDR6, Mercury OC Gaming Edition",
+      "price": 1158.22,
+      "url": "https://www.dateks.lv/cenas/videokartes/1243338-xfx-radeon-rx-9060-xt-16gb-gddr6-mercury-oc-gaming-edition",
+      "shop_sku": "1243338",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS Radeon RX 9060 XT, 16GB GDDR6, Dual White Edition",
+      "price": 1165.94,
+      "url": "https://www.dateks.lv/cenas/videokartes/1267722-asus-radeon-rx-9060-xt-16gb-gddr6-dual-white-edition",
+      "shop_sku": "1267722",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9060 XT, 16GB GDDR6, Mercury OC White Gaming Edition",
+      "price": 1318.37,
+      "url": "https://www.dateks.lv/cenas/videokartes/1243339-xfx-radeon-rx-9060-xt-16gb-gddr6-mercury-oc-white-gaming-edition",
+      "shop_sku": "1243339",
+      "in_stock": false,
+      "shop": "dateks"
      }
     ],
-    "min_price": 1079.4,
+    "min_price": 854.74,
+    "shop_count": 1
+   },
+   {
+    "key": "rx-9060-xt-8gb",
+    "name": "Radeon RX 9060 XT 8GB",
+    "offers": [
+     {
+      "title": "PowerColor Radeon RX 9060 XT, 8GB GDDR6, Reaper",
+      "price": 623.56,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233723-powercolor-radeon-rx-9060-xt-8gb-gddr6-reaper",
+      "shop_sku": "1233723",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9060 XT, 8GB GDDR6, PULSE",
+      "price": 639.65,
+      "url": "https://www.dateks.lv/cenas/videokartes/1233724-sapphire-radeon-rx-9060-xt-8gb-gddr6-pulse",
+      "shop_sku": "1233724",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9060 XT, 8GB GDDR6, GAMING OC",
+      "price": 676.57,
+      "url": "https://www.dateks.lv/cenas/videokartes/1230647-gigabyte-radeon-rx-9060-xt-8gb-gddr6-gaming-oc",
+      "shop_sku": "1230647",
+      "in_stock": true,
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 623.56,
     "shop_count": 1
    },
    {
@@ -271,6 +1567,70 @@
       "shop_sku": "1198515",
       "in_stock": true,
       "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070, 16GB GDDR6, OC White Triple Fan Gaming Edition",
+      "price": 1087.22,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202212-xfx-radeon-rx-9070-16gb-gddr6-oc-white-triple-fan-gaming-edition",
+      "shop_sku": "1202212",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070, 16GB GDDR6, OC Triple Fan Gaming Edition",
+      "price": 1144.87,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202211-xfx-radeon-rx-9070-16gb-gddr6-oc-triple-fan-gaming-edition",
+      "shop_sku": "1202211",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9070, 16GB GDDR6, GAMING",
+      "price": 1154.13,
+      "url": "https://www.dateks.lv/cenas/videokartes/1401317-gigabyte-radeon-rx-9070-16gb-gddr6-gaming",
+      "shop_sku": "1401317",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASRock Radeon RX 9070, 16GB GDDR6, Challenger",
+      "price": 1167.92,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198451-asrock-radeon-rx-9070-16gb-gddr6-challenger",
+      "shop_sku": "1198451",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9070, 16GB GDDR6, GAMING OC",
+      "price": 1180.45,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198527-gigabyte-radeon-rx-9070-16gb-gddr6-gaming-oc",
+      "shop_sku": "1198527",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070, 16GB GDDR6, PURE",
+      "price": 1318.37,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198517-sapphire-radeon-rx-9070-16gb-gddr6-pure",
+      "shop_sku": "1198517",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070, 16GB GDDR6, NITRO+",
+      "price": 1345.05,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198455-sapphire-radeon-rx-9070-16gb-gddr6-nitro-",
+      "shop_sku": "1198455",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070, 16GB GDDR6, PULSE",
+      "price": 1362.41,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198456-sapphire-radeon-rx-9070-16gb-gddr6-pulse",
+      "shop_sku": "1198456",
+      "in_stock": false,
+      "shop": "dateks"
      }
     ],
     "min_price": 960.67,
@@ -281,15 +1641,71 @@
     "name": "Radeon RX 9070 GRE 12GB",
     "offers": [
      {
+      "title": "XFX Radeon RX 9070 GRE, 12GB GDDR6, Swift Triple Fan",
+      "price": 836.3,
+      "url": "https://www.dateks.lv/cenas/videokartes/1421984-xfx-radeon-rx-9070-gre-12gb-gddr6-swift-triple-fan",
+      "shop_sku": "1421984",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 9070 GRE, 12GB GDDR6, Reaper",
+      "price": 877.07,
+      "url": "https://www.dateks.lv/cenas/videokartes/1422150-powercolor-radeon-rx-9070-gre-12gb-gddr6-reaper",
+      "shop_sku": "1422150",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 9070 GRE, 12GB GDDR6, Hellhound",
+      "price": 902.56,
+      "url": "https://www.dateks.lv/cenas/videokartes/1422232-powercolor-radeon-rx-9070-gre-12gb-gddr6-hellhound",
+      "shop_sku": "1422232",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
       "title": "ASUS Radeon RX 9070 GRE, 12GB GDDR6, Prime EVO OC",
       "price": 916.64,
       "url": "https://www.dateks.lv/cenas/videokartes/1504842-asus-radeon-rx-9070-gre-12gb-gddr6-prime-evo-oc",
       "shop_sku": "1504842",
       "in_stock": true,
       "shop": "dateks"
+     },
+     {
+      "title": "ASUS Radeon RX 9070 GRE, 12GB GDDR6, Prime OC",
+      "price": 1022.0,
+      "url": "https://www.dateks.lv/cenas/videokartes/1421954-asus-radeon-rx-9070-gre-12gb-gddr6-prime-oc",
+      "shop_sku": "1421954",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASRock RX 9070 GRE, 12GB GDDR6, Challenger",
+      "price": 1032.39,
+      "url": "https://www.dateks.lv/cenas/videokartes/1529828-asrock-rx-9070-gre-12gb-gddr6-challenger",
+      "shop_sku": "1529828",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9070 GRE, 12GB GDDR6, GAMING OC",
+      "price": 1048.3,
+      "url": "https://www.dateks.lv/cenas/videokartes/1423765-gigabyte-radeon-rx-9070-gre-12gb-gddr6-gaming-oc",
+      "shop_sku": "1423765",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070 GRE, 12GB GDDR6, PULSE",
+      "price": 1055.71,
+      "url": "https://www.dateks.lv/cenas/videokartes/1421769-sapphire-radeon-rx-9070-gre-12gb-gddr6-pulse",
+      "shop_sku": "1421769",
+      "in_stock": true,
+      "shop": "dateks"
      }
     ],
-    "min_price": 916.64,
+    "min_price": 836.3,
     "shop_count": 1
    },
    {
@@ -297,12 +1713,12 @@
     "name": "Radeon RX 9070 XT 16GB",
     "offers": [
      {
-      "title": "Radeon RX 9070 XT Swift Gaming 16GB GDDR6 256bit XFX",
-      "price": 1166.67,
-      "url": "https://www.rdveikals.lv/products/lv/417/745865/sort/5/filter/0_0_0_0/Radeon-RX-9070-XT-Swift-Gaming-16GB-GDDR6-256bit-videokarte.html",
-      "shop_sku": "745865",
+      "title": "ASRock Radeon RX 9070 XT, 16GB GDDR6, Challenger",
+      "price": 1185.01,
+      "url": "https://www.dateks.lv/cenas/videokartes/1283550-asrock-radeon-rx-9070-xt-16gb-gddr6-challenger",
+      "shop_sku": "1283550",
       "in_stock": true,
-      "shop": "rdveikals"
+      "shop": "dateks"
      },
      {
       "title": "ASUS Radeon RX 9070 XT, 16GB GDDR6, Prime OC",
@@ -313,20 +1729,140 @@
       "shop": "dateks"
      },
      {
-      "title": "Mercury Radeon RX 9070 XT OC AMD 16 GB XFX",
-      "price": 1262.99,
-      "url": "https://www.rdveikals.lv/products/lv/417/747453/sort/5/filter/0_0_0_0/Mercury-Radeon-RX-9070-XT-OC-AMD-16-GB-videokarte.html",
-      "shop_sku": "747453",
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, Swift Triple Fan Gaming Edition",
+      "price": 1225.9,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202376-xfx-radeon-rx-9070-xt-16gb-gddr6-swift-triple-fan-gaming-edition",
+      "shop_sku": "1202376",
       "in_stock": true,
-      "shop": "rdveikals"
+      "shop": "dateks"
      },
      {
-      "title": "Radeon RX9070 XT Mercury OC Gaming 16GB GDDR6 256bit XFX",
-      "price": 1309.99,
-      "url": "https://www.rdveikals.lv/products/lv/417/996849/sort/5/filter/0_0_0_0/Radeon-RX9070-XT-Mercury-OC-Gaming-16GB-GDDR6-256bit-videokarte.html",
-      "shop_sku": "996849",
+      "title": "PowerColor Radeon RX 9070 XT, 16GB GDDR6, Reaper",
+      "price": 1241.33,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198512-powercolor-radeon-rx-9070-xt-16gb-gddr6-reaper",
+      "shop_sku": "1198512",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, Mercury OC Magnetic Air Edition",
+      "price": 1252.16,
+      "url": "https://www.dateks.lv/cenas/videokartes/1203034-xfx-radeon-rx-9070-xt-16gb-gddr6-mercury-oc-magnetic-air-edition",
+      "shop_sku": "1203034",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, Swift Triple Fan Gaming Edition White",
+      "price": 1253.49,
+      "url": "https://www.dateks.lv/cenas/videokartes/1199445-xfx-radeon-rx-9070-xt-16gb-gddr6-swift-triple-fan-gaming-edition-white",
+      "shop_sku": "1199445",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9070 XT, 16GB GDDR6, GAMING OC ICE",
+      "price": 1278.67,
+      "url": "https://www.dateks.lv/cenas/videokartes/1299321-gigabyte-radeon-rx-9070-xt-16gb-gddr6-gaming-oc-ice",
+      "shop_sku": "1299321",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASRock Radeon RX 9070 XT, 16GB GDDR6, Steel Legend",
+      "price": 1284.1,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198449-asrock-radeon-rx-9070-xt-16gb-gddr6-steel-legend",
+      "shop_sku": "1198449",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 9070 XT, 16GB GDDR6, Hellhound Reva Edition",
+      "price": 1286.1,
+      "url": "https://www.dateks.lv/cenas/videokartes/1288928-powercolor-radeon-rx-9070-xt-16gb-gddr6-hellhound-reva-edition",
+      "shop_sku": "1288928",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 9070 XT, 16GB GDDR6, Hellhound",
+      "price": 1287.43,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198511-powercolor-radeon-rx-9070-xt-16gb-gddr6-hellhound",
+      "shop_sku": "1198511",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, Mercury OC Gaming Edition",
+      "price": 1291.43,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202374-xfx-radeon-rx-9070-xt-16gb-gddr6-mercury-oc-gaming-edition",
+      "shop_sku": "1202374",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, Mercury White OC Gaming Edition",
+      "price": 1309.39,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202375-xfx-radeon-rx-9070-xt-16gb-gddr6-mercury-white-oc-gaming-edition",
+      "shop_sku": "1202375",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9070 XT, 16GB GDDR6, GAMING OC",
+      "price": 1325.75,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198526-gigabyte-radeon-rx-9070-xt-16gb-gddr6-gaming-oc",
+      "shop_sku": "1198526",
       "in_stock": true,
-      "shop": "rdveikals"
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS Radeon RX 9070 XT, 16GB GDDR6, Prime OC White Edition",
+      "price": 1336.61,
+      "url": "https://www.dateks.lv/cenas/videokartes/1270172-asus-radeon-rx-9070-xt-16gb-gddr6-prime-oc-white-edition",
+      "shop_sku": "1270172",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, QuickSilver White Gaming Edition",
+      "price": 1339.34,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202373-xfx-radeon-rx-9070-xt-16gb-gddr6-quicksilver-white-gaming-edition",
+      "shop_sku": "1202373",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, Mercury OC Magnetic Air Edition White",
+      "price": 1339.34,
+      "url": "https://www.dateks.lv/cenas/videokartes/1203625-xfx-radeon-rx-9070-xt-16gb-gddr6-mercury-oc-magnetic-air-edition-white",
+      "shop_sku": "1203625",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "XFX Radeon RX 9070 XT, 16GB GDDR6, QuickSilver Gaming Edition",
+      "price": 1409.39,
+      "url": "https://www.dateks.lv/cenas/videokartes/1202372-xfx-radeon-rx-9070-xt-16gb-gddr6-quicksilver-gaming-edition",
+      "shop_sku": "1202372",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070 XT, 16GB GDDR6, PULSE",
+      "price": 1479.66,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198454-sapphire-radeon-rx-9070-xt-16gb-gddr6-pulse",
+      "shop_sku": "1198454",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Gigabyte Radeon RX 9070 XT, 16GB GDDR6, AORUS ELITE",
+      "price": 1537.23,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198525-gigabyte-radeon-rx-9070-xt-16gb-gddr6-aorus-elite",
+      "shop_sku": "1198525",
+      "in_stock": true,
+      "shop": "dateks"
      },
      {
       "title": "Sapphire Radeon RX 9070 XT, 16GB GDDR6, NITRO+",
@@ -335,12 +1871,67 @@
       "shop_sku": "1198452",
       "in_stock": true,
       "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070 XT, 16GB GDDR6, PURE",
+      "price": 1568.33,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198453-sapphire-radeon-rx-9070-xt-16gb-gddr6-pure",
+      "shop_sku": "1198453",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 9070 XT, 16GB GDDR6, Hellhound Spectral White",
+      "price": 1574.29,
+      "url": "https://www.dateks.lv/cenas/videokartes/1203241-powercolor-radeon-rx-9070-xt-16gb-gddr6-hellhound-spectral-white",
+      "shop_sku": "1203241",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "PowerColor Radeon RX 9070 XT, 16GB GDDR6, Red Devil",
+      "price": 1587.36,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198510-powercolor-radeon-rx-9070-xt-16gb-gddr6-red-devil",
+      "shop_sku": "1198510",
+      "in_stock": false,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070 XT, 16GB GDDR6, NITRO+ PhantomLink Edition",
+      "price": 1626.28,
+      "url": "https://www.dateks.lv/cenas/videokartes/1410168-sapphire-radeon-rx-9070-xt-16gb-gddr6-nitro-phantomlink-edition",
+      "shop_sku": "1410168",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "ASUS Radeon RX 9070 XT, 16GB GDDR6, TUF Gaming OC",
+      "price": 1642.68,
+      "url": "https://www.dateks.lv/cenas/videokartes/1198806-asus-radeon-rx-9070-xt-16gb-gddr6-tuf-gaming-oc",
+      "shop_sku": "1198806",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070 XT, 16GB GDDR6, NITRO+ Valor Mortis Edition",
+      "price": 1646.66,
+      "url": "https://www.dateks.lv/cenas/videokartes/1498122-sapphire-radeon-rx-9070-xt-16gb-gddr6-nitro-valor-mortis-edition",
+      "shop_sku": "1498122",
+      "in_stock": true,
+      "shop": "dateks"
+     },
+     {
+      "title": "Sapphire Radeon RX 9070 XT, 16GB GDDR6, NITRO+ PhantomLink Polar Edition",
+      "price": 1687.36,
+      "url": "https://www.dateks.lv/cenas/videokartes/1410167-sapphire-radeon-rx-9070-xt-16gb-gddr6-nitro-phantomlink-polar-edition",
+      "shop_sku": "1410167",
+      "in_stock": true,
+      "shop": "dateks"
      }
     ],
-    "min_price": 1166.67,
-    "shop_count": 2
+    "min_price": 1185.01,
+    "shop_count": 1
    }
   ]
- },
- "note": "Sākuma dati, nolasīti manuāli 17.12.2026. Pēc pirmās skrāpera palaišanas tiek aizstāti."
+ }
 }
