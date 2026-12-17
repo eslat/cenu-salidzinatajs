@@ -9,6 +9,8 @@ const CATEGORIES = [
   { id: "korpusi", name: "Korpusi" },
 ];
 const MAX_COMPARE = 3;
+// Atlaižu kodu panelis pagaidām izslēgts; kad būs kodi, ieliec true
+const SHOW_COUPONS = false;
 
 const state = { data: null, coupons: [], history: {}, specs: {}, compare: JSON.parse(localStorage.getItem("compare") || "[]") };
 const $app = document.getElementById("app");
@@ -342,7 +344,7 @@ function viewProduct(cat, key, vram = 0) {
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
     </div>
-    <div class="product">
+    <div class="product${SHOW_COUPONS ? "" : " no-side"}">
       <section>
         <h2>Visi piedāvājumi – no lētākā</h2>
         <div class="offers">${p.offers.map(offerRow).join("")}</div>
@@ -369,8 +371,8 @@ function viewProduct(cat, key, vram = 0) {
           <tr><th>Relatīvā veiktspēja*</th><td><div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100</td></tr>
           </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100, pēc publiskiem neatkarīgiem testiem.</p></div>` : ""}
       </section>
-      <aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}
-        <p class="side-note">Kodi tiek pārbaudīti manuāli. Ja zini derīgu kodu, dod ziņu!</p></div></aside>
+      ${SHOW_COUPONS ? `<aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}
+        <p class="side-note">Kodi tiek pārbaudīti manuāli. Ja zini derīgu kodu, dod ziņu!</p></div></aside>` : ""}
     </div>`;
   $app.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = () => { navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓"; }));
   $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {

@@ -114,3 +114,4 @@ body{padding-bottom:70px}
 .modal h2{margin:0 0 10px;font-size:19px}.modal p{line-height:1.55;margin:0 0 14px}
 .modal label{display:flex;gap:8px;align-items:center;cursor:pointer}
 .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.product.no-side{grid-template-columns:1fr}
