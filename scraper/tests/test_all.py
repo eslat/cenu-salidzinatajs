@@ -92,3 +92,17 @@ def test_cpu_model():
 
 def test_dateks_mpn():
     assert Dateks().parse_listing(DATEKS_HTML)[0]["mpn"] == "V531-092R"
+
+
+MULTICORE_HTML = """<script type="application/ld+json" inertia>[{"@context":"https://schema.org","@type":"ItemList","numberOfItems":1,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"AMD Ryzen 7 9800X3D - 5.2 GHz - AM5","image":"https://multicore.lv/image/254171750/original.png","url":"https://multicore.lv/product/100-100001084wof_cpu-amd-desktop-ryzen-7-r7-2","offers":{"@type":"Offer","priceCurrency":"EUR","price":"484.98","availability":"https://schema.org/InStock"}}}]}]</script>"""
+
+
+def test_multicore_parser():
+    from scraper.normalize import cpu_model
+    from scraper.shops.multicore import Multicore
+    items = Multicore().parse_listing(MULTICORE_HTML)
+    assert len(items) == 1
+    it = items[0]
+    assert it["price"] == 484.98 and it["in_stock"] and it["mpn"] == "100-100001084WOF"
+    assert cpu_model(it["title"])["key"] == "ryzen-7-9800x3d"
+    assert Multicore().page_url("https://multicore.lv/catalog/CPU", 3) == "https://multicore.lv/catalog/CPU?page=3"
