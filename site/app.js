@@ -313,7 +313,7 @@ function viewProduct(cat, key, vram = 0) {
         <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
         ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}</div></div>
       <div class="pr">${eur(o.price)}</div>
-      <a class="btn" href="${safeUrl(o.url)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
+      <a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
     </div>`;
   };
   const couponHtml = shops.map((sh) => {
@@ -338,7 +338,7 @@ function viewProduct(cat, key, vram = 0) {
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
         <div class="best"><div><div class="lbl">Lētākā cena šobrīd</div><div class="p">${eur(best.price)}</div>
           <div class="muted">${esc(shopName(best.shop))} · ${pl(p.offers.length, "piedāvājums", "piedāvājumi")}</div></div>
-          <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
+          <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
     </div>
@@ -456,5 +456,35 @@ function viewSearch(q) {
     ${hits.length ? `<div class="grid">${hits.map(productCard).join("")}</div>` : '<p class="empty">Nekas netika atrasts.</p>'}`;
   bindCompareButtons();
 }
+
+// ---------- piezīme pirms pārejas uz veikalu ----------
+// Dažiem veikaliem nosaukumi ne vienmēr precīzi atbilst modelim; pirms pārejas parādām neitrālu atgādinājumu.
+const SHOP_NOTES = {
+  m79: "Šī veikala preču nosaukumos modelis vai atmiņas apjoms ne vienmēr ir norādīts precīzi. CenuRadars preci piesaista pēc ražotāja preces koda, nevis tikai pēc nosaukuma. Pirms pirkuma lūdzu pārbaudi preces kodu un tehniskos parametrus veikala lapā.",
+};
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[data-shop]");
+  const note = a && SHOP_NOTES[a.dataset.shop];
+  if (!note || e.ctrlKey || e.metaKey || e.shiftKey || localStorage.getItem(`note-ok-${a.dataset.shop}`)) return;
+  e.preventDefault();
+  const dlg = document.createElement("div");
+  dlg.className = "modal-bg";
+  dlg.innerHTML = `<div class="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+    <h2 id="mtitle">Pirms pārejas uz ${esc(shopName(a.dataset.shop))}</h2><p>${esc(note)}</p>
+    <label class="muted small"><input type="checkbox" id="m-hide"> Vairs nerādīt šo piezīmi</label>
+    <div class="modal-actions"><button class="btn ghost" id="m-cancel">Atpakaļ</button>
+    <a class="btn" id="m-go" href="${esc(a.href)}" target="_blank" rel="nofollow noopener">Turpināt uz veikalu →</a></div></div>`;
+  const close = () => { dlg.remove(); document.removeEventListener("keydown", onKey); };
+  const onKey = (ev) => { if (ev.key === "Escape") close(); };
+  dlg.onclick = (ev) => { if (ev.target === dlg) close(); };
+  document.body.appendChild(dlg);
+  document.addEventListener("keydown", onKey);
+  dlg.querySelector("#m-cancel").onclick = close;
+  dlg.querySelector("#m-go").onclick = () => {
+    if (dlg.querySelector("#m-hide").checked) localStorage.setItem(`note-ok-${a.dataset.shop}`, "1");
+    setTimeout(close, 0);
+  };
+  dlg.querySelector("#m-go").focus();
+});
 
 load().catch((e) => { $app.innerHTML = `<p class="empty">Neizdevās ielādēt datus: ${esc(e.message)}</p>`; });
