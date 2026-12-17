@@ -21,7 +21,7 @@ class Dateks(Shop):
     def parse_listing(self, html: str) -> list[dict]:
         soup = BeautifulSoup(html, "html.parser")
         out, seen = [], set()
-        for a in soup.find_all("a", href=re.compile(r"^/cenas/[^/]+/(\d+)-")):
+        for a in soup.find_all("a", href=re.compile(r"(?:^|dateks\.lv)/cenas/[^/]+/(\d+)-")):
             sku = re.search(r"/(\d+)-", a["href"]).group(1)
             if sku in seen:
                 continue

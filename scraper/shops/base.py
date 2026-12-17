@@ -62,6 +62,12 @@ class Shop:
             if not html:
                 break
             items = [i for i in self.parse_listing(html) if i["url"] not in seen]
+            if not items and page == 1:
+                import os, pathlib
+                d = pathlib.Path(os.environ.get("SCRAPE_DEBUG_DIR", "debug"))
+                d.mkdir(exist_ok=True)
+                (d / f"{self.id}-{category}.html").write_text(html, encoding="utf-8")
+                print(f"  [{self.id}] 0 preces 1. lapā, HTML saglabāts atkļūdošanai ({len(html)} baiti)")
             if not items:
                 break
             for i in items:

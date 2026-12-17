@@ -15,6 +15,10 @@ jobs:
       - run: pip install -r scraper/requirements.txt
       - run: python -m pytest -q scraper
       - run: python -m scraper.run
+      - name: Atkļūdošanas HTML (ja kāds veikals atgrieza 0 preces)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: debug-html, path: debug/, if-no-files-found: ignore }
       - name: Saglabāt jaunās cenas
         run: |
           git config user.name "cenu-bots"
