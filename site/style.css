@@ -172,3 +172,9 @@ body{padding-bottom:70px}
 .best .small{font-size:12px;margin-top:4px}.best-warn{margin-top:6px}
 #toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--panel2);color:var(--text);border:1px solid var(--accent);border-radius:10px;padding:10px 16px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:100;max-width:90vw}
 #toast.show{opacity:1;transform:translateX(-50%)}
+/* modeļa lapa: izvēlētā karte augšā, info paneļi virs piedāvājumiem */
+.offer[data-pick]{cursor:pointer}.offer[data-pick]:hover{border-color:var(--accent,#ff7a1a)}
+.offer.picked{border-color:var(--accent,#ff7a1a);box-shadow:0 0 0 2px rgba(255,122,26,.35)}
+.picked-line{margin:6px 0 4px;font-size:14px;color:var(--muted)}.picked-line b{color:var(--text,#fff)}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.info-grid>.panel{margin-top:14px}
+@media(max-width:900px){.info-grid{grid-template-columns:1fr}}

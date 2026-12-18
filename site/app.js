@@ -972,7 +972,10 @@ function viewProduct(cat, key, vram = 0) {
   const meta = CATEGORIES.find((c) => c.id === cat);
   const s = specFor(p);
   const ex = explain(p);
-  const best = p.offers[0];
+  // augšā rāda izvēlēto konkrēto karti (klikšķis uz piedāvājuma) vai lētāko no filtrētajiem (piem. tikai Palit)
+  const pick = (state.pick && state.pick.k === `${cat}/${key}` && shownOffers.find((o) => o.url === state.pick.url)) || null;
+  const best = pick || shownOffers[0] || p.offers[0];
+  const headImgs = pick || (shownOffers.length && filtersActive(f)) ? [...offerImgs(cat, p, best), ...prodImgs(p)].filter(Boolean) : prodImgs(p);
   const shops = [...new Set(p.offers.map((o) => o.shop))];
   // neparasti zema cena salīdzinājumā ar citiem tā paša modeļa (un atmiņas) piedāvājumiem: var būt veikala kļūda vai jau mainījusies
   const lowPrice = (o) => {
@@ -986,7 +989,7 @@ function viewProduct(cat, key, vram = 0) {
     const codes = couponsFor(o.shop).filter((c) => c.code);
     const d = o.d || {};
     const facts = [o.vram ? `${o.vram} GB` : "", d.boost ? `${d.boost} MHz` : "", d.hdmi != null ? `${d.hdmi}× HDMI` : "", d.dp != null ? `${d.dp}× DP` : "", d.length ? `${d.length} mm` : ""].filter(Boolean);
-    return `<div class="offer ${i === 0 ? "first" : ""}">
+    return `<div class="offer ${i === 0 ? "first" : ""} ${pick === o ? "picked" : ""}" data-pick="${esc(o.url)}" title="Uzspied, lai šo karti parādītu augšā">
       ${imgWell(offerImgs(cat, p, o), o.title, "sm", cat)}
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
         <div class="o-meta"><span class="shop">${esc(shopName(o.shop))}</span>
@@ -1012,14 +1015,15 @@ function viewProduct(cat, key, vram = 0) {
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / <a href="${`#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
     <div class="p-head">
-      ${imgWell(prodImgs(p), p.name, "lg", cat)}
+      ${imgWell(headImgs, best.title || p.name, "lg", cat)}
       <div class="p-head-info">
         <h1>${esc(p.name)}</h1>
+        ${pick ? `<div class="picked-line">Izvēlēts: <b>${esc(pick.title)}</b> <button class="linkbtn" id="unpick">✕ rādīt lētāko</button></div>` : ""}
         ${s ? `<div class="spec-chips"><span class="chip">${vramTxt(p, s)} ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
-        <div class="best"><div><div class="lbl">Lētākā cena šobrīd</div><div class="p">${eur(best.price)}</div>
-          <div class="muted">${esc(shopName(best.shop))} · ${pl(p.offers.length, "piedāvājums", "piedāvājumi")}</div>
-          <div class="muted small">${agoTxt}</div>${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
+        <div class="best"><div><div class="lbl">${pick ? "Izvēlētās kartes cena" : filtersActive(f) ? "Lētākā cena ar izvēlētajiem filtriem" : "Lētākā cena šobrīd"}</div><div class="p">${eur(best.price)}</div>
+          <div class="muted">${esc(shopName(best.shop))}${pick ? "" : ` · ${pl(shownOffers.length || p.offers.length, "piedāvājums", "piedāvājumi")}`}</div>
+          <div class="muted small">${agoTxt} · <button class="linkbtn" id="to-offers">↓ Visi ${shownOffers.length || p.offers.length} piedāvājumi</button></div>${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
@@ -1028,11 +1032,7 @@ function viewProduct(cat, key, vram = 0) {
     ${sb.html}
     <div class="product${SHOW_COUPONS ? "" : " no-side"}">
       <section>
-        <h2>Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
-        ${filterChips(f)}
-        ${shownOffers.length ? `<div class="offers">${shownOffers.map(offerRow).join("")}</div>` : '<p class="empty">Šim modelim nav piedāvājumu ar izvēlētajiem filtriem. <button class="linkbtn" id="fclear2">Notīrīt filtrus</button></p>'}
-
-        <div class="panel mt">
+        <div class="panel">
           <div class="panel-head"><h2>Cenu vēsture <span class="muted small">(zemākā cena dienā)</span></h2>
             <div class="seg" id="range"><button data-d="30" class="on">30 d.</button><button data-d="365">1 gads</button><button data-d="0">Viss</button></div></div>
           <div class="stats">${trendTxt(t30, "Izmaiņas 30 dienās")}${trendTxt(t365, "Izmaiņas gadā")}
@@ -1041,7 +1041,7 @@ function viewProduct(cat, key, vram = 0) {
           <div id="chart-box">${chartHtml(cat, hkey, 30)}</div>
         </div>
 
-        ${ex && (ex.pros.length || ex.cons.length) ? `<div class="panel mt"><h2>Kāpēc izvēlēties (un kam pievērst uzmanību)</h2>
+        <div class="info-grid">${ex && (ex.pros.length || ex.cons.length) ? `<div class="panel mt"><h2>Kāpēc izvēlēties (un kam pievērst uzmanību)</h2>
           <ul class="pc">${ex.pros.map((x) => `<li class="pro">${esc(x)}</li>`).join("")}${ex.cons.map((x) => `<li class="con">${esc(x)}</li>`).join("")}</ul>
           <p class="muted small">Ieteicamais barošanas bloks: vismaz ${ex.psu} W.</p></div>` : ""}
 
@@ -1052,7 +1052,11 @@ function viewProduct(cat, key, vram = 0) {
           <tr><th>${esc(s.cores_label || "Kodoli (CUDA / stream)")}</th><td>${s.cores.toLocaleString("lv-LV")}</td></tr>
           <tr><th>Enerģijas patēriņš</th><td>${s.tdp} W</td></tr>
           <tr><th>Relatīvā veiktspēja*</th><td><div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100</td></tr>
-          </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100, pēc publiskiem neatkarīgiem testiem.</p></div>` : ""}
+          </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100, pēc publiskiem neatkarīgiem testiem.</p></div>` : ""}</div>
+        <h2 class="mt" id="offers">Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
+        ${filterChips(f)}
+        ${shownOffers.length ? `<div class="offers">${shownOffers.map(offerRow).join("")}</div>` : '<p class="empty">Šim modelim nav piedāvājumu ar izvēlētajiem filtriem. <button class="linkbtn" id="fclear2">Notīrīt filtrus</button></p>'}
+
       </section>
       ${SHOW_COUPONS ? `<aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}
         <p class="side-note">Kodi tiek pārbaudīti manuāli. Ja zini derīgu kodu, dod ziņu!</p></div></aside>` : ""}
@@ -1061,6 +1065,14 @@ function viewProduct(cat, key, vram = 0) {
   const fc2 = document.getElementById("fclear2");
   if (fc2) fc2.onclick = () => { setFilters(cat, {}); viewProduct(cat, key); };
   bindOcmpButtons();
+  $app.querySelectorAll("[data-pick]").forEach((el) => (el.onclick = (e) => {
+    if (e.target.closest("a,button")) return;
+    state.pick = { k: `${cat}/${key}`, url: el.dataset.pick }; viewProduct(cat, key); window.scrollTo({ top: 0, behavior: "smooth" });
+  }));
+  const to = document.getElementById("to-offers");
+  if (to) to.onclick = () => document.getElementById("offers").scrollIntoView({ behavior: "smooth" });
+  const up = document.getElementById("unpick");
+  if (up) up.onclick = () => { state.pick = null; viewProduct(cat, key); };
   $app.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = () => { navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓"; }));
   $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {
     $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
