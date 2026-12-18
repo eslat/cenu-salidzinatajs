@@ -6,6 +6,8 @@
   "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   // ziņas no saziņas formas (KV krātuve tiek izveidota automātiski pirmajā publicēšanā)
   "kv_namespaces": [{ "binding": "MSGS" }],
+  // cenu atjaunošana ik pēc 30 min (skat. scheduled() worker/index.js)
+  "triggers": { "crons": ["17,47 * * * *"] },
   // administratora atslēgas SHA-256 (pati atslēga nav repozitorijā)
   "vars": { "ADMIN_HASH": "14c8fa34ba8667b351d24ac3ca06f8f9e105c160c3673070208e3b7fd94ee24a" }
 }

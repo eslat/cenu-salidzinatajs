@@ -47,6 +47,16 @@ async function list(env) {
 }
 
 export default {
+  // Cenu atjaunošana: GitHub grafiks bieži neiedarbojas, tāpēc Cloudflare ik pēc 30 min palaiž scrape.yml.
+  // Vajag noslēpumu GH_TOKEN (fine-grained, tikai šim repozitorijam, Actions: Read and write). Bez tā nedara neko.
+  async scheduled(ev, env, ctx) {
+    if (!env.GH_TOKEN) return;
+    ctx.waitUntil(fetch("https://api.github.com/repos/eslat/cenu-salidzinatajs/actions/workflows/scrape.yml/dispatches", {
+      method: "POST",
+      headers: { authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github+json", "user-agent": "cenuradars-cron", "x-github-api-version": "2022-11-28" },
+      body: JSON.stringify({ ref: "main" }),
+    }).then((r) => { if (!r.ok) console.log("dispatch failed", r.status); }));
+  },
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === "/api/contact" && req.method === "POST") return contact(req, env);
