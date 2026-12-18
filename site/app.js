@@ -843,7 +843,7 @@ function viewCompareGeneric(items) {
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
       <tr><th></th>${items.map((i) => `<td><a class="btn" href="#/p/${i.cat}/${i.key}">Skatīt cenas →</a></td>`).join("")}</tr>
     </table></div>
-    <p class="muted small">Parametri nolasīti no veikalu preču nosaukumiem. Veiktspēja ir aptuvena, pēc publiskiem testiem (spēlēm: Ryzen 7 9800X3D = 100; darbam: Ryzen 9 9950X ≈ 100). Zaļi iezīmēts labākais rādītājs.</p>`;
+    <p class="muted small">Parametri nolasīti no veikalu preču nosaukumiem. Veiktspēja ir aptuvena, pēc publiskiem testiem (spēlēm: ātrākais Ryzen 7 9850X3D = 100; darbam: ātrākais Ryzen 9 9950X3D2 = 100). Zaļi iezīmēts labākais rādītājs.</p>`;
   $app.querySelectorAll("[data-remove]").forEach((b) => (b.onclick = () => { toggleCompare(b.dataset.remove); viewCompare(); }));
 }
 
