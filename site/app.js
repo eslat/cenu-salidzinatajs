@@ -305,6 +305,8 @@ function annotate(cat, p) {
     }
     if (cat === "procesori") {
       const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
+      // procesora ražotājs ir Intel vai AMD (nevis Dell/HP/Lenovo, kas to pārdod savās detaļās)
+      o._brand = a.fam ? (/Core|Pentium|Celeron|Xeon|Intel/.test(a.fam) ? "Intel" : "AMD") : /intel|xeon|core\s?i\d/i.test(o.title) ? "Intel" : /amd|ryzen|epyc/i.test(o.title) ? "AMD" : null;
       o._fam = a.fam; o._seg = a.seg; o._sock = a.sock; o._cores = a.cores || state.cpu[p.key]?.cores || null; o._pack = a.pack;
     }
     o._ann = true;
@@ -315,7 +317,7 @@ const alpha = (a, b) => (a[0] === "Cits") - (b[0] === "Cits") || a[0].localeComp
 const port = (k) => (o) => (o.d && o.d[k] != null ? o.d[k] : null);
 const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
-  { id: "brand", label: "Ražotājs", val: (o) => o.brand || "Cits", fmt: (v) => v, sort: alpha },
+  { id: "brand", label: "Ražotājs", val: (o) => (o._brand !== undefined ? o._brand : o.brand || "Cits"), fmt: (v) => v, sort: alpha },
   { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort(SEG_ORDER) },
   { id: "use", label: "Lietojums", val: (o) => o._use, fmt: (v) => v, sort: bySort(RAM_USES) },
   { id: "gb", label: "Kopējais apjoms", val: (o) => o._gb, fmt: (v) => `${v} GB`, num: true },
@@ -787,7 +789,7 @@ function viewOfferCompare() {
     ["Cena", (it) => eur(it.o.price), num((it) => it.o.price, false)],
     ["Veikals", (it) => esc(shopName(it.o.shop)), () => false],
     ["Pieejamība", (it) => (it.o.in_stock ? '<span class="stock y">● Pieejams</span>' : '<span class="stock n">● Pasūtāms</span>'), () => false],
-    ["Ražotājs", (it) => esc(v(it.o.brand)), () => false],
+    ["Ražotājs", (it) => esc(v(it.o._brand !== undefined ? it.o._brand : it.o.brand)), () => false],
   ];
   const cs = (it) => state.cpu[it.key] || {};
   const cpuRows = [
