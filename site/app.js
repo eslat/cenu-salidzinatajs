@@ -100,6 +100,7 @@ async function load() {
     ssd: /batter|energizer|stiprinājum|voip|vertical|external|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr/i,
     procesori: /radiatora ventilator|ventilatora komplekt|termisk\w* ventilator|heatsink|deqster/i,
     "operativa-atmina": /(?<![-/])\b[45]G\b|smartphone|viedtālrun/i,
+    matesplates: /platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b/i,
   };
   for (const [cat, rx] of Object.entries(JUNK)) {
     const ps = offers.categories[cat];
@@ -210,6 +211,7 @@ function productCard(p) {
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
       ${cs ? `<div class="specline">${cs.cores} kodoli / ${cs.threads} pavedieni · ${cs.tdp} W</div>` : ""}
+      ${p.cat === "matesplates" ? (() => { const o = p.offers.find((x) => x._sock) || p.offers[0]; const t = [o._sock, o._mbchip, o._form, o._mem, o._wifi && o._wifi !== "Bez WiFi" ? o._wifi : ""].filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
       ${p.cat === "ssd" ? (() => { const o = p.offers.find((x) => x._cap) || p.offers[0]; const t = [o._cap ? capFmt(o._cap) : "", o._iface === "NVMe (PCIe)" ? `NVMe${o._gen ? ` Gen${o._gen}` : ""}` : o._iface, o._form, o._read ? `līdz ${o._read} MB/s` : ""].filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
       ${p.cat === "operativa-atmina" ? (() => { const o = p.offers.find((x) => x._gb) || p.offers[0]; const t = [o._gb ? `${o._gb} GB${o._kit > 1 ? ` (${o._kit}×${o._gb / o._kit})` : ""}` : "", o._mem, o._mhz ? `${o._mhz} MHz` : "", o._cl ? `CL${o._cl}` : ""].filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
       ${sp ? `<div class="specline">${vramTxt(p, sp)} ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : (p.vrams || []).length ? `<div class="specline">${vramTxt(p)}</div>` : ""}
@@ -414,6 +416,47 @@ function ramUse(o) {
   const fast = ddr === 5 ? o._mhz >= 5600 && o._lat <= 12.5 : o._mhz >= 3200 && o._lat <= 10.5;
   return fast ? RAM_USES[0] : RAM_USES[1];
 }
+// mātesplates: mikroshēmojums (chipset) -> ligzda un platformas paaudze (lielāks = jaunāks)
+const MB_CHIPS = [
+  [/^(A320|B350|X370|B450|X470|A520|B550|X570)$/, "AM4", 4], [/^(A620|B650E?|X670E?|B840|B850|X870E?)$/, "AM5", 9],
+  [/^(TRX40)$/, "sTRX4", 5], [/^(WRX80)$/, "sWRX8", 5], [/^(TRX50|WRX90)$/, "sTR5", 8],
+  [/^(H310|B360|B365|H370|Z370|Z390|Q370|C24\d)$/, "LGA1151", 1], [/^(H410|B460|H470|Z490|W480|H510|B560|H570|Z590|Q570|C25\d)$/, "LGA1200", 3],
+  [/^(H610|B660|H670|Z690|Q670|W680|R680E|B760|H770|Z790)$/, "LGA1700", 7], [/^(H810|B860|Z890|Q870|W880)$/, "LGA1851", 9],
+  [/^(W790|C741)$/, "LGA4677", 8], [/^(C26\d)$/, "LGA1700", 7], [/^(C62\d)$/, "LGA3647", 2],
+];
+const MB_SEG = ["Stacionāram datoram", "Darbstacijai", "Serverim", "Rezerves daļa (zīmola datoram)"];
+const MB_FORMS = ["E-ATX", "ATX", "Micro-ATX", "Mini-ITX"];
+const SOCK_CPUS = {
+  AM5: "AMD Ryzen 7000, 8000, 9000", AM4: "AMD Ryzen 1000–5000", LGA1851: "Intel Core Ultra 200S", LGA1700: "Intel Core 12., 13., 14. paaudze",
+  LGA1200: "Intel Core 10., 11. paaudze", LGA1151: "Intel Core 8., 9. paaudze", sTR5: "AMD Threadripper 7000/9000", SP5: "AMD EPYC 9004/9005", SP6: "AMD EPYC 8004",
+  LGA4677: "Intel Xeon W-2400/3400, Xeon 4./5. paaudze",
+};
+function mbInfo(t) {
+  const cm = /\b(?:intel\s*|amd\s*)?([ABHQXZ]\d{3}E?|W[4-9]\d0|TRX[45]0|WRX[89]0|C[2-7]\d{2}|R680E)(?:[A-Z]{1,3}\d?)?(?=\b|[-_/ ])/i.exec(t);
+  let chip = cm ? cm[1].toUpperCase() : null;
+  let ent = chip && MB_CHIPS.find(([rx]) => rx.test(chip));
+  if (!ent) chip = null;
+  let sock = (/\b(?:S|socket\s*)?(AM[45]|SP[356]|sTR5|sWRX8)\b/i.exec(t) || [])[1] || null;
+  const lga = /LGA\s?-?(\d{4})|\bS(\d{4})\b|ligzda\s*(\d{4})/i.exec(t);
+  if (!sock && lga) sock = `LGA${lga[1] || lga[2] || lga[3]}`;
+  if (!sock && /\bSAM([45])\b/i.test(t)) sock = `AM${RegExp.$1}`;
+  if (!sock && ent) sock = ent[1];
+  if (sock) sock = sock.replace(/^str/i, "sTR").replace(/^swrx/i, "sWRX").replace(/^(am|sp)/i, (x) => x.toUpperCase());
+  const oem = /galven\w* bd|\bdell\b.*(?:oem|renew)|optiplex|latitude|\bxps\b|elitedesk|prodesk|elitebook|thinkcentre|thinkpad|\bfru\b|\bsps-mb|planar|\bHP \d{4}|\bDC\d{4}|sistēmas plate|\b\d{4}U\b/i.test(t);
+  const server = /supermicro|asrock rack|\bD[45]U\b|\bD[45]U-|server|servera|\bEPYC\b|xeon|\bSP[356]\b|turin|genoa|\bMZ\d{2}|\bME\d{2}-|\bMC\d{2}-|\bZ1[0-9]P|\bP1[0-9]R|\bC[2-7]\d{2}\b|LGA\s?(?:3647|4189|4677|4710|7529)|\bR680E\b|\bX1[0-4]S/i.test(t);
+  const ws = /\bW790|\bW680|\bW880|WRX|TRX|\bPRO WS\b|\bWS\b.*\b(?:W|X|Z)\d{3}|sage/i.test(t);
+  const seg = oem ? MB_SEG[3] : ws ? MB_SEG[1] : server ? MB_SEG[2] : MB_SEG[0];
+  const form = /e-?atx|\bEEB\b|\bCEB\b|\bSSI\b/i.test(t) ? "E-ATX"
+    : /micro[\s-]?atx|\bm-?atx\b|\bµatx\b/i.test(t) || (cm && /^[ABHQXZ]\d{3}E?M/i.test(cm[0].replace(/^(intel|amd)\s*/i, ""))) ? "Micro-ATX"
+    : /mini[\s-]?itx|\bitx\b|-I\b|\bthin\b/i.test(t) || (cm && /^[ABHQXZ]\d{3}E?I/i.test(cm[0].replace(/^(intel|amd)\s*/i, ""))) ? "Mini-ITX"
+    : /\batx\b/i.test(t) || (seg === MB_SEG[0] && chip) ? "ATX" : null;
+  const dm = /\bDDR([345])\b|\bD([45])\b|-D([45])\b/i.exec(t);
+  const mem = dm ? `DDR${dm[1] || dm[2] || dm[3]}` : sock === "AM5" || sock === "LGA1851" || sock === "sTR5" || sock === "LGA4677" ? "DDR5" : sock === "AM4" || sock === "LGA1200" || sock === "LGA1151" ? "DDR4" : null;
+  const wm = /wi-?fi\s*([67])(e?)|wf([67])(e?)|wifi([67])(e?)/i.exec(t);
+  const wifi = wm ? `WiFi ${wm[1] || wm[3] || wm[5]}${(wm[2] || wm[4] || wm[6] || "").toUpperCase()}` : /wi-?fi|\bwf\b|\bAX\b|\bAC\b(?!\s*adapt)/i.test(t) ? "Ar WiFi" : seg === MB_SEG[0] ? "Bez WiFi" : null;
+  const gen = ent ? ent[2] : null;
+  return { chip, sock, seg, form, mem, wifi, gen };
+}
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
@@ -438,6 +481,10 @@ function annotate(cat, p) {
       o._cap = d.cap; o._iface = d.iface; o._gen = d.gen; o._form = d.form; o._read = d.read; o._hs = d.hs ? "Ar radiatoru" : null; o._use = d.use; o._speed = d.speed; o._gbx = d.gb;
       o._write = d.write; o._iopsR = d.iopsR; o._iopsW = d.iopsW; o._tbw = d.tbw; o._nand = d.nand;
     }
+    if (cat === "matesplates") {
+      const m = mbInfo(`${o.title} | ${p.name}`);
+      o._mbchip = m.chip; o._sock = m.sock; o._seg = m.seg; o._form = m.form; o._mem = m.mem || o._mem; o._wifi = m.wifi; o._mbgen = m.gen;
+    }
     if (cat === "procesori") {
       const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
       // procesora ražotājs ir Intel vai AMD (nevis Dell/HP/Lenovo, kas to pārdod savās detaļās)
@@ -450,6 +497,7 @@ function annotate(cat, p) {
   const FILL = {
     ssd: ["_cap", "_gbx", "_iface", "_gen", "_form", "_read", "_use", "_speed", "_write", "_iopsR", "_iopsW", "_tbw", "_nand"],
     "operativa-atmina": ["_gb", "_kit", "_mhz", "_cl", "_mem", "_seg"],
+    matesplates: ["_mbchip", "_sock", "_form", "_mem", "_wifi", "_mbgen"],
   }[cat];
   if (FILL && p.offers.length > 1) {
     for (const k of FILL) {
@@ -475,12 +523,13 @@ const port = (k) => (o) => (o.d && o.d[k] != null ? o.d[k] : null);
 const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => (o._brand !== undefined ? o._brand : o.brand || "Cits"), fmt: (v) => v, sort: alpha },
-  { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort(SEG_ORDER) },
+  { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort([...SEG_ORDER, ...MB_SEG.slice(3)]) },
   { id: "use", label: "Lietojums", val: (o) => o._uses || o._use, fmt: (v) => v, sort: bySort([...SSD_USES, ...RAM_USES]) },
   { id: "cap", label: "Apjoms", val: (o) => o._cap, fmt: capFmt, num: true },
   { id: "iface", label: "Savienojums", val: (o) => o._iface, fmt: (v) => v, sort: bySort(["NVMe (PCIe)", "SATA", "SAS"]) },
   { id: "gen", label: "PCIe paaudze", val: (o) => o._gen, fmt: (v) => `PCIe ${v}.0 (Gen${v})`, num: true },
-  { id: "form", label: "Forma (izmērs)", val: (o) => o._form, fmt: (v) => v, sort: alpha },
+  { id: "form", label: "Forma (izmērs)", val: (o) => o._form, fmt: (v) => v, sort: (a, b) => ((MB_FORMS.indexOf(a[0]) + 1 || 99) - (MB_FORMS.indexOf(b[0]) + 1 || 99)) || alpha(a, b) },
+  { id: "mbchip", label: "Mikroshēmojums (chipset)", val: (o) => o._mbchip, fmt: (v) => v, sort: alpha, search: true },
   { id: "hs", label: "Dzesēšana", val: (o) => o._hs, fmt: () => "Ar radiatoru (heatsink)", always: true },
   { id: "gb", label: "Kopējais apjoms", val: (o) => o._gb, fmt: (v) => `${v} GB`, num: true },
   { id: "kit", label: "Moduļu skaits", val: (o) => o._kit, fmt: (v) => (+v === 1 ? "1 modulis" : `${v} moduļi (komplekts)`), num: true },
@@ -493,6 +542,7 @@ const FACETS = [
   { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: chipSort, search: true },
   { id: "vram", label: "Atmiņas apjoms", val: (o) => o.vram || null, fmt: (v) => `${v} GB`, num: true },
   { id: "mem", label: "Atmiņas veids", val: (o) => o._mem, fmt: (v) => v, sort: alpha },
+  { id: "wifi", label: "WiFi", val: (o) => o._wifi, fmt: (v) => v, sort: bySort(["WiFi 7", "WiFi 6E", "WiFi 6", "Ar WiFi", "Bez WiFi"]) },
   { id: "bus", label: "Biti", val: (o) => o._bus, fmt: (v) => `${v} Bit`, num: true },
   { id: "hdmi", label: "HDMI", val: port("hdmi"), fmt: portFmt, num: true },
   { id: "dp", label: "DisplayPort", val: port("dp"), fmt: portFmt, num: true },
@@ -663,8 +713,13 @@ function viewCategory(cat, sort) {
     "ssd-gb": (a, b) => ssdOf(b).gb - ssdOf(a).gb || a.min_price - b.min_price,
     "ssd-pertb": (a, b) => a.min_price / (ssdOf(a).gb || 1e-6) - b.min_price / (ssdOf(b).gb || 1e-6),
   });
-  const pre = { procesori: "cpu-", "operativa-atmina": "ram-", ssd: "ssd-" }[cat];
-  const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !/^(cpu|ram|ssd)-/.test(sort) : !!pre && sort.startsWith(pre));
+  const mbOf = (p) => Math.max(0, ...p.offers.map((o) => o._mbgen || 0));
+  Object.assign(sorters, {
+    "mb-new": (a, b) => mbOf(b) - mbOf(a) || a.min_price - b.min_price,
+    "mb-wifi": (a, b) => (b.offers.some((o) => /^WiFi/.test(o._wifi || "")) - a.offers.some((o) => /^WiFi/.test(o._wifi || ""))) || a.min_price - b.min_price,
+  });
+  const pre = { procesori: "cpu-", "operativa-atmina": "ram-", ssd: "ssd-", matesplates: "mb-" }[cat];
+  const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !/^(cpu|ram|ssd|mb)-/.test(sort) : !!pre && sort.startsWith(pre));
   if (!sortOk) sort = "price";
   ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
@@ -685,6 +740,7 @@ function viewCategory(cat, sort) {
             ${cat === "procesori" ? '<option value="cpu-game">Jaudīgākie spēlēm</option><option value="cpu-multi">Jaudīgākie darbam (daudz kodolu)</option><option value="cpu-value">Labākā cena/veiktspēja spēlēm</option>' : ""}
             ${cat === "operativa-atmina" ? '<option value="ram-fast">Ātrākās vispirms (spēlēm)</option><option value="ram-gb">Lielākais apjoms vispirms</option><option value="ram-pergb">Lētākā cena par 1 GB</option>' : ""}
             ${cat === "ssd" ? '<option value="ssd-fast">Ātrākie vispirms</option><option value="ssd-gb">Lielākais apjoms vispirms</option><option value="ssd-pertb">Lētākā cena par 1 TB</option>' : ""}
+            ${cat === "matesplates" ? '<option value="mb-new">Jaunākā platforma vispirms</option><option value="mb-wifi">Ar WiFi vispirms</option>' : ""}
             <option value="name">Pēc nosaukuma</option>
           </select></div>
         ${filterChips(f)}
@@ -923,7 +979,7 @@ function viewProduct(cat, key, vram = 0) {
 // ---------- konkrētu piedāvājumu (karšu) salīdzināšana ----------
 const MAX_OCMP = 4;
 const oid = (cat, key, o) => `${cat}|${key}|${o.url}`;
-const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"] };
+const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"] };
 const ocmpWords = (cat) => OCMP_WORDS[cat] || ["Preču", "Preces", "preces"];
 function findOffer(id) {
   const [cat, key, ...rest] = id.split("|");
@@ -995,6 +1051,15 @@ function viewOfferCompare() {
     ["Īstais latentums", (it) => v(it.o._lat ? `${it.o._lat.toFixed(1)} ns` : null), num((it) => it.o._lat, false)],
     ["Paredzēts", (it) => esc(v(it.o._seg)), () => false],
   ];
+  const mbRows = [
+    ["Paredzēts", (it) => esc(v(it.o._seg)), () => false],
+    ["Ligzda (socket)", (it) => esc(v(it.o._sock)), () => false],
+    ["Der procesoriem", (it) => esc(v(SOCK_CPUS[it.o._sock])), () => false],
+    ["Mikroshēmojums", (it) => esc(v(it.o._mbchip)), () => false],
+    ["Forma (izmērs)", (it) => esc(v(it.o._form)), () => false],
+    ["Atmiņas veids", (it) => esc(v(it.o._mem)), () => false],
+    ["WiFi", (it) => esc(v(it.o._wifi)), () => false],
+  ];
   const ssdRows = [
     ["Lietojums", (it) => esc(v(it.o._useTxt || it.o._use)), () => false],
     ["Apjoms", (it) => v(it.o._cap ? capFmt(it.o._cap) : null), num((it) => it.o._gbx, true)],
@@ -1026,7 +1091,7 @@ function viewOfferCompare() {
     ["Enerģijas patēriņš", (it) => v(it.o.d?.tdp || sp(it).tdp ? `${it.o.d?.tdp || sp(it).tdp} W` : null), () => false],
     ["Ieteicamais barošanas bloks", (it) => v(it.o.d?.psu ? `${it.o.d.psu} W` : null), () => false],
   ];
-  const allRows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : [["Modelis", (it) => esc(it.p.name), () => false]])];
+  const allRows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : cat === "matesplates" ? mbRows : [["Modelis", (it) => esc(it.p.name), () => false]])];
   // rindas, kurās nevienam salīdzināmajam nav datu, nerāda
   const rows = allRows.filter(([, fn]) => items.some((it) => !/^\s*(–|-|Nav norādīts)?\s*$/.test(String(fn(it)))));
   const hidden = allRows.length - rows.length;
@@ -1115,6 +1180,15 @@ function viewCompareGeneric(items) {
       ["Enerģijas patēriņš (TDP)", (i) => (state.cpu[i.key] ? `${state.cpu[i.key].tdp} W` : "–"), () => false],
       ["Kodolu skaits", (i) => first(i, "_cores") || "–", (i) => first(i, "_cores") && first(i, "_cores") === Math.max(...items.map((x) => first(x, "_cores") || 0))],
       ["Iepakojums", (i) => esc(["Ar kasti", "Bez kastes"].filter((v) => i.offers.some((o) => o._pack === v)).join(" un ") || "–"), () => false],
+    ] : []),
+    ...(items[0].cat === "matesplates" ? [
+      ["Paredzēts", (i) => esc(first(i, "_seg") || "–"), () => false],
+      ["Ligzda (socket)", (i) => esc(first(i, "_sock") || "–"), () => false],
+      ["Der procesoriem", (i) => esc(SOCK_CPUS[first(i, "_sock")] || "–"), () => false],
+      ["Mikroshēmojums", (i) => esc(first(i, "_mbchip") || "–"), () => false],
+      ["Forma (izmērs)", (i) => esc(first(i, "_form") || "–"), () => false],
+      ["Atmiņas veids", (i) => esc(first(i, "_mem") || "–"), () => false],
+      ["WiFi", (i) => esc(first(i, "_wifi") || "–"), (i) => /^WiFi [67]/.test(first(i, "_wifi") || "") && items.some((x) => !/^WiFi [67]/.test(first(x, "_wifi") || ""))],
     ] : []),
     ...(items[0].cat === "ssd" ? (() => {
       const r = (i) => i.offers.find((o) => o._cap) || i.offers[0];

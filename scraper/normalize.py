@@ -137,6 +137,11 @@ _DENY_RE = {"videokartes": re.compile(
     # ārējie korpusi un cietie diski (HDD) SSD sarakstā
     "ssd": re.compile(r"batter|energizer|stiprinājum|voip|vertical|external|ārēj|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr", re.I),
     "operativa-atmina": re.compile(r"(?<![-/])\b[45]G\b|smartphone|viedtālrun|mobilais tālrun|planšet|\btablet\b", re.I),
+    # servera platformas, barošanas bloki, sīkas plates un moduļi, kas nav mātesplates
+    "matesplates": re.compile(
+        r"platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate"
+        r"|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b",
+        re.I),
 }
 
 
