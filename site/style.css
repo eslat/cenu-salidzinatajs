@@ -295,8 +295,8 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 @media(max-width:700px){.mega{grid-template-columns:1fr;padding:12px}}
 .secbar{padding-bottom:0}.sec{padding-bottom:10px}.mega{top:100%}
 .sec-btn .gpu-ic{width:68px;height:48px}
-.gpu-ic .fan{transform-origin:0 0}
-.sec-btn:hover .gpu-ic .fan,.sec.open .gpu-ic .fan{animation:fanspin 2s cubic-bezier(.25,.6,.35,1) 1}
+.gpu-ic .fan{transform-box:fill-box;transform-origin:center}
+.sec:hover .gpu-ic .fan,.sec.open .gpu-ic .fan{animation:fanspin 2s cubic-bezier(.25,.6,.35,1) 1}
 @keyframes fanspin{from{transform:rotate(0)}to{transform:rotate(1080deg)}}
-@media(prefers-reduced-motion:reduce){.gpu-ic .fan{animation:none!important}}
 .sec-btn .gpu-ic{width:84px;height:60px}
+.sec-btn .gpu-ic{width:62px;height:44px}.sec-btn{gap:4px;padding:6px 16px 8px}
