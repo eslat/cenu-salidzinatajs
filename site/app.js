@@ -759,7 +759,26 @@ function caseInfo(t) {
 const RGB_RX = /\bA?-?RGB\b|argb|apgaismoj|\bled\b/i;
 const colorOf = (t) => (/white|balt|snow|polar/i.test(t) ? "Balts" : /black|melns|melna|\bBK\b|chromax/i.test(t) ? "Melns" : /grey|gray|pelēk|silver|sudrab/i.test(t) ? "Pelēks / sudrabs" : null);
 const COOL_TYPES = ["Procesora dzesētājs (gaisa)", "Ūdens dzesēšana (AIO)", "Korpusa ventilators", "Ūdens dzesēšanas detaļas"];
-function coolerInfo(t) {
+const NOISE_LV = [[20, "Ļoti kluss"], [25, "Kluss"], [32, "Vidēji skaļš"], [99, "Skaļš"]];
+const noiseLbl = (n) => (n ? NOISE_LV.find(([x]) => n <= x)[1] : null);
+const CSCORE = ["", "Vāja", "Pietiekama", "Laba", "Ļoti laba", "Izcila"];
+const maxNum = (rx, t) => { const xs = [...t.matchAll(rx)].map((m) => parseFloat(m[1].replace(/\s/g, "").replace(",", "."))); return xs.length ? Math.max(...xs) : null; };
+function coolerInfo(t, d = {}) {
+  const r = coolerBase(t);
+  const noise = d.noise || maxNum(/(\d{1,2}(?:[.,]\d)?)\s?dB/gi, t);
+  const cfm = d.airflow || maxNum(/(\d{1,3}(?:[.,]\d+)?)\s?CFM\b/gi, t);
+  const press = d.pressure || maxNum(/(\d{1,2}(?:[.,]\d+)?)\s?mm\s?H\s?2?O/gi, t);
+  const rpm = d.rpm || maxNum(/(\d[\d\s]{2,4})\s?(?:RPM|apgr)/gi, t);
+  const tdp = (r._ctype === COOL_TYPES[0] || r._ctype === COOL_TYPES[1]) && d.tdp ? d.tdp : r._tdp;
+  // dzesēšanas spēja 1-5: AIO pēc radiatora, gaisa dzesētājs pēc TDP, ventilators pēc gaisa plūsmas
+  const sc = r._ctype === COOL_TYPES[1] && r._rad ? ({ 120: 2, 140: 2, 240: 3, 280: 4, 360: 5, 420: 5 }[r._rad] || null)
+    : r._ctype === COOL_TYPES[0] && tdp ? (tdp < 130 ? 1 : tdp < 160 ? 2 : tdp < 200 ? 3 : tdp < 250 ? 4 : 5)
+    : r._ctype === COOL_TYPES[2] && cfm ? (cfm < 30 ? 1 : cfm < 45 ? 2 : cfm < 60 ? 3 : cfm < 75 ? 4 : 5) : null;
+  return { ...r, _tdp: tdp, _noise: noise && noise >= 5 && noise <= 60 ? noise : null, _nlbl: noiseLbl(noise && noise >= 5 && noise <= 60 ? noise : null),
+    _cfm: cfm && cfm <= 300 ? cfm : null, _press: press && press <= 15 ? press : null, _rpmx: rpm && rpm >= 300 && rpm <= 6000 ? Math.round(rpm) : null, _pipes: d.pipes || null, _cscore: sc };
+}
+const fmt1 = (x) => String(x).replace(".", ",");
+function coolerBase(t) {
   const aio = /\baio\b|liquid|ūdens dzes|šķidrum|coreliquid|liquicool|kraken|nautilus|galahad|liqurizer|\bLQ\d{3}\b|\bL[ST]\d{3}\b|\bAIO\b|water ?cool(?:er|ing) (?:120|240|280|360|420)/i.test(t);
   const parts = !aio && /waterblock|water block|ūdens bloks|ūdens bloka|\beisblock|eiszapfen|terminālis|\bfittings?\b|pacific|fitting|reservoir|rezervuār|pump\b|sūkn|G ?1\/4|radiator\b/i.test(t);
   const cpu = !aio && !parts && /freezer|alpine|\bcpu\b|procesor|tower|\bA[GK]\d{3}\b|\bNH-|\bNH\b|pure rock|dark rock|shadow rock|assassin|\bhyper \d|frost|vortex|dzesētājs|cooler(?!\s?master)|heatsink|fansink|\bAX\d{3}\b|\bSE-\d{3}|\bI\d{3}\b|\bA\d{3}PWM|\bM\d{3}\b.*xilence|xilence.*\b[AM]\d{3}|contac|\bK-\d{2,3}\b|\bnic\b/i.test(t);
@@ -836,9 +855,17 @@ function accInfo(t) {
 }
 // katras jaunās kategorijas apraksts: info funkcija, lauki, kartiņas rinda, salīdzināšanas rindas
 const EXTRA = {
-  dzesetaji: { info: coolerInfo, fill: ["_ctype", "_rad", "_fsize", "_rgb", "_color"],
-    line: (o) => [o._ctype, o._rad ? `${o._rad} mm radiators` : "", o._fsize ? `${o._fsize} mm` : "", o._fpack, o._tdp ? `līdz ${o._tdp} W` : "", o._rgb ? "RGB" : "", o._color],
-    rows: [["Veids", (o) => o._ctype], ["Radiatora izmērs", (o) => (o._rad ? `${o._rad} mm` : null)], ["Ventilatora izmērs", (o) => (o._fsize ? `${o._fsize} mm` : null)], ["Komplektā", (o) => o._fpack], ["Dzesēšanas jauda (TDP)", (o) => (o._tdp ? `līdz ${o._tdp} W` : null)], ["Apgaismojums (RGB)", (o) => (o._rgb ? "Jā" : null)], ["Krāsa", (o) => o._color]] },
+  dzesetaji: { info: coolerInfo, fill: ["_ctype", "_rad", "_fsize", "_rgb", "_color", "_noise", "_nlbl", "_cfm", "_press", "_rpmx", "_pipes", "_cscore", "_tdp"],
+    line: (o) => [o._ctype, o._rad ? `${o._rad} mm radiators` : "", o._fsize ? `${o._fsize} mm` : "", o._fpack, o._tdp ? `līdz ${o._tdp} W` : "", o._nlbl ? `${o._nlbl} (${fmt1(o._noise)} dB)` : "", o._rgb ? "RGB" : "", o._color],
+    rows: [["Veids", (o) => o._ctype],
+      ["Dzesēšanas spēja", (o) => (o._cscore ? `${CSCORE[o._cscore]} (${o._cscore} no 5)` : null), (o) => o._cscore, true],
+      ["Skaļums (maks.)", (o) => (o._noise ? `${fmt1(o._noise)} dB(A) – ${o._nlbl.toLowerCase()}` : null), (o) => o._noise, false],
+      ["Dzesēšanas jauda (TDP)", (o) => (o._tdp ? `līdz ${o._tdp} W` : null), (o) => o._tdp, true],
+      ["Gaisa plūsma", (o) => (o._cfm ? `${fmt1(o._cfm)} CFM` : null), (o) => o._cfm, true],
+      ["Statiskais spiediens", (o) => (o._press ? `${fmt1(o._press)} mmH₂O` : null), (o) => o._press, true],
+      ["Apgriezieni (maks.)", (o) => (o._rpmx ? `${o._rpmx} apgr./min` : null), null],
+      ["Siltuma caurules", (o) => o._pipes, (o) => o._pipes, true],
+      ["Radiatora izmērs", (o) => (o._rad ? `${o._rad} mm` : null)], ["Ventilatora izmērs", (o) => (o._fsize ? `${o._fsize} mm` : null)], ["Komplektā", (o) => o._fpack], ["Apgaismojums (RGB)", (o) => (o._rgb ? "Jā" : null)], ["Krāsa", (o) => o._color]] },
   hdd: { info: hddInfo, fill: ["_cap", "_gbx", "_hform", "_huse", "_rpm", "_cache"],
     line: (o) => [o._cap ? capFmt(o._cap) : "", o._hform ? o._hform.split(" ")[0] : "", o._rpm ? `${o._rpm} apgr./min` : "", o._huse],
     rows: [["Apjoms", (o) => (o._cap ? capFmt(o._cap) : null)], ["Paredzēts", (o) => o._huse], ["Izmērs", (o) => o._hform], ["Apgriezieni", (o) => (o._rpm ? `${o._rpm} apgr./min` : null)], ["Kešatmiņa", (o) => (o._cache ? `${o._cache} MB` : null)], ["Savienojums", (o) => o._iface], ["Cena par 1 TB", (o) => (o._gbx ? eur((o.price / o._gbx) * 1000) : null)]] },
@@ -900,7 +927,7 @@ function annotate(cat, p) {
       const k = caseInfo(`${o.title} | ${p.name}`);
       o._seg = k.seg; o._size = k.size; o._glass = k.glass; o._rgb = k.rgb; o._color = k.color; o._psuinc = k.psu;
     }
-    if (EXTRA[cat]) Object.assign(o, EXTRA[cat].info(`${o.title} | ${p.name}`));
+    if (EXTRA[cat]) Object.assign(o, EXTRA[cat].info(`${o.title} | ${p.name}`, o.d || {}));
     if (cat === "matesplates") {
       const m = mbInfo(`${o.title} | ${p.name}`);
       o._mbchip = m.chip; o._sock = m.sock; o._seg = m.seg; o._form = m.form; o._mem = m.mem || o._mem; o._wifi = m.wifi; o._mbgen = m.gen;
@@ -953,6 +980,8 @@ const FACETS = [
   { id: "ctype", label: "Veids", val: (o) => o._ctype, fmt: (v) => v, sort: bySort(COOL_TYPES) },
   { id: "rad", label: "Radiatora izmērs", val: (o) => o._rad, fmt: (v) => `${v} mm`, num: true },
   { id: "fsize", label: "Ventilatora izmērs", val: (o) => o._fsize, fmt: (v) => `${v} mm`, num: true },
+  { id: "cscore", label: "Dzesēšanas spēja", val: (o) => o._cscore, fmt: (v) => `${CSCORE[v]} (${v} no 5)`, num: true },
+  { id: "nlbl", label: "Skaļums", val: (o) => o._nlbl, fmt: (v) => ({ "Ļoti kluss": "Ļoti kluss (līdz 20 dB)", Kluss: "Kluss (20–25 dB)", "Vidēji skaļš": "Vidēji skaļš (25–32 dB)", Skaļš: "Skaļš (virs 32 dB)" }[v] || v), sort: bySort(NOISE_LV.map(([, l]) => l)) },
   { id: "huse", label: "Kam paredzēts", val: (o) => o._huse, fmt: (v) => v, sort: bySort(HDD_USES) },
   { id: "hform", label: "Izmērs", val: (o) => o._hform, fmt: (v) => v, sort: alpha },
   { id: "rpm", label: "Apgriezieni", val: (o) => o._rpm, fmt: (v) => `${v} apgr./min`, num: true },
@@ -1716,7 +1745,7 @@ function viewOfferCompare() {
     ["Enerģijas patēriņš", (it) => v(it.o.d?.tdp || sp(it).tdp ? `${it.o.d?.tdp || sp(it).tdp} W` : null), () => false],
     ["Ieteicamais barošanas bloks", (it) => v(it.o.d?.psu ? `${it.o.d.psu} W` : null), () => false],
   ];
-  const allRows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : cat === "matesplates" ? mbRows : cat === "barosanas-bloki" ? psuRows : cat === "korpusi" ? caseRows : EXTRA[cat] ? EXTRA[cat].rows.map(([l, fn]) => [l, (it) => esc(v(fn(it.o))), () => false]) : [["Modelis", (it) => esc(it.p.name), () => false]])];
+  const allRows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : cat === "matesplates" ? mbRows : cat === "barosanas-bloki" ? psuRows : cat === "korpusi" ? caseRows : EXTRA[cat] ? EXTRA[cat].rows.map(([l, fn, g, hi]) => [l, (it) => esc(v(fn(it.o))), g ? num((it) => g(it.o), hi) : () => false]) : [["Modelis", (it) => esc(it.p.name), () => false]])];
   // rindas, kurās nevienam salīdzināmajam nav datu, nerāda
   const rows = allRows.filter(([, fn]) => items.some((it) => !/^\s*(–|-|Nav norādīts)?\s*$/.test(String(fn(it)))));
   const hidden = allRows.length - rows.length;

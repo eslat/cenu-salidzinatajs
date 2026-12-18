@@ -199,6 +199,8 @@ def extract_cooler_specs(html: str) -> dict:
         for field, rx, fn in _COOLER_RX:
             if field in out or not rx.search(k):
                 continue
+            if field == "rpm" and re.search(r"\bmin", k):  # vajag maksimālos apgriezienus
+                break
             v = fn(val)
             if v is not None:
                 out[field] = v
