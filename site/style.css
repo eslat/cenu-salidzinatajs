@@ -301,3 +301,10 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .sec-btn .gpu-ic{width:84px;height:60px}
 .sec-btn .gpu-ic{width:62px;height:44px}.sec-btn{gap:4px;padding:6px 16px 8px}
 .sec-btn .gpu-ic{width:48px;height:34px}
+/* galvenes ikonu animācija, uzvedot peli (~1,5 s) */
+.tl .bar,.tl .sq{transform-box:fill-box}
+.tl .bar{transform-origin:50% 100%}.tl .sq{transform-origin:center}
+.tl:hover .b1{animation:barup 1.4s ease-in-out}.tl:hover .b2{animation:barup 1.4s ease-in-out .15s}.tl:hover .b3{animation:barup 1.4s ease-in-out .3s}
+@keyframes barup{0%,100%{transform:scaleY(1)}35%{transform:scaleY(.3)}70%{transform:scaleY(1.15)}}
+.tl:hover .q1{animation:sqspin .9s ease-in-out}.tl:hover .q2{animation:sqspin .9s ease-in-out .12s}.tl:hover .q3{animation:sqspin .9s ease-in-out .24s}.tl:hover .q4{animation:sqspin .9s ease-in-out .36s}
+@keyframes sqspin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(45deg) scale(.7)}100%{transform:rotate(90deg) scale(1)}}
