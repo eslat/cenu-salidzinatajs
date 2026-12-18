@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T17:09:18+00:00",
+ "updated_at": "2026-12-18T17:38:27+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -369,7 +369,7 @@
      },
      {
       "title": "Asus - GT1030-SL-2G-BRK - NVIDIA - 2 GB - GeForce GT 1030 - GDDR5 - DVI-D ports quantity 1 - HDMI ports quantity 1 - PCI Express 3.0…",
-      "price": 148.03,
+      "price": 147.37,
       "url": "https://multicore.lv/product/90yv0at0-m0na00_asus-gt1030-sl-2g-brk-gddr5-1",
       "shop_sku": "90yv0at0-m0na00_asus-gt1030-sl-2g-brk-gddr5-1",
       "in_stock": true,
@@ -381,7 +381,7 @@
      },
      {
       "title": "Asus - NVIDIA - 2 GB - GeForce GT 1030 - GDDR5 - HDMI ports quantity 1 - PCI Express 3.0 - Memory clock speed 6008 MHz - Processor…",
-      "price": 148.03,
+      "price": 147.37,
       "url": "https://multicore.lv/product/90yv0at2-m0na00_asus-gt1030-2g-brk-2gb-gddr5-1",
       "shop_sku": "90yv0at2-m0na00_asus-gt1030-2g-brk-2gb-gddr5-1",
       "in_stock": true,
@@ -3235,6 +3235,19 @@
       "brand": "Zotac"
      },
      {
+      "title": "GeForce RTX 5060 Ghost 8GB GDDR7 128bit",
+      "price": 577.0,
+      "url": "https://www.m79.lv/p/products/1268094/Videokartes/Gainward/NE75060019P1-GB2063B",
+      "shop_sku": "1268094",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GainwardNE75060019P1-GB2063B_12680940.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GainwardNE75060019P1-GB2063B_12680940.webp",
+      "mpn": "NE75060019P1-GB2063B",
+      "shop": "m79",
+      "vram": 8,
+      "brand": "Gainward"
+     },
+     {
       "title": "ASUS GeForce RTX 5060, 8GB GDDR7, Dual OC White (DLSS 4)",
       "price": 583.79,
       "url": "https://www.dateks.lv/cenas/videokartes/1258153-asus-geforce-rtx-5060-8gb-gddr7-dual-oc-white-dlss-4-",
@@ -3531,19 +3544,6 @@
       "shop": "dateks",
       "vram": 8,
       "brand": "Zotac"
-     },
-     {
-      "title": "GeForce RTX 5060 Ghost 8GB GDDR7 128bit",
-      "price": 631.0,
-      "url": "https://www.m79.lv/p/products/1268094/Videokartes/Gainward/NE75060019P1-GB2063B",
-      "shop_sku": "1268094",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GainwardNE75060019P1-GB2063B_12680940.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GainwardNE75060019P1-GB2063B_12680940.webp",
-      "mpn": "NE75060019P1-GB2063B",
-      "shop": "m79",
-      "vram": 8,
-      "brand": "Gainward"
      },
      {
       "title": "GIGABYTE GeForce RTX 5060 GAMING OC V2 8G NVIDI",
@@ -29354,6 +29354,17 @@
     "name": "Intel Core Ultra 7 265KF",
     "offers": [
      {
+      "title": "Core Ultra 7 265KF BX80768265KF Box",
+      "price": 313.0,
+      "url": "https://www.m79.lv/p/products/153563/Procesori/Intel/BX80768265KF",
+      "shop_sku": "153563",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/IntelBX80768265KF_1535630.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/IntelBX80768265KF_1535630.webp",
+      "mpn": "BX80768265KF",
+      "shop": "m79"
+     },
+     {
       "title": "Intel Core Ultra 7 265KF (8P+12E/20T, 3.90 GHz, 30MB Cache, LGA1851, 125W)",
       "price": 316.21,
       "url": "https://www.dateks.lv/cenas/procesori-intel/1155861-intel-core-ultra-7-265kf-8p-12e-20t-3-90-ghz-30mb-cache-lga1851-125w-",
@@ -29387,17 +29398,6 @@
       "brand": "Intel"
      },
      {
-      "title": "Core Ultra 7 265KF BX80768265KF Box",
-      "price": 356.0,
-      "url": "https://www.m79.lv/p/products/153563/Procesori/Intel/BX80768265KF",
-      "shop_sku": "153563",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/IntelBX80768265KF_1535630.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/IntelBX80768265KF_1535630.webp",
-      "mpn": "BX80768265KF",
-      "shop": "m79"
-     },
-     {
       "title": "Intel Core Ultra 7 265KF, 3.3 GHz, 30 MB, OEM (AT8076806410)",
       "price": 376.73,
       "url": "https://www.eltek.lv/procesor-intel-core-ultra-7-265kf-3-3-ghz-30-mb-oem-at8076806410.4232526.p",
@@ -29409,9 +29409,9 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 316.21,
+    "min_price": 313.0,
     "shop_count": 3,
-    "image": "https://www.dateks.lv/images/pic/400/400/167/1851.jpg"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/IntelBX80768265KF_1535630.webp"
    },
    {
     "key": "core-ultra-7-270k",
@@ -44729,7 +44729,7 @@
       "url": "https://multicore.lv/product/f4-3200c16d-16gis_memory-dimm-16gb-pc25600-ddr4-f4-3200c16d-16gis-2",
       "shop_sku": "f4-3200c16d-16gis_memory-dimm-16gb-pc25600-ddr4-f4-3200c16d-16gis-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496483/original.JPG",
+      "image": "https://multicore.lv/image/254703470/original.JPG",
       "mpn": "F4-3200C16D-16GIS",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -44795,7 +44795,7 @@
       "url": "https://multicore.lv/product/f4-3200c16s-16gis_memory-dimm-16gb-pc25600-ddr4-f4-3200c16s-16gis-2",
       "shop_sku": "f4-3200c16s-16gis_memory-dimm-16gb-pc25600-ddr4-f4-3200c16s-16gis-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496493/original.JPG",
+      "image": "https://multicore.lv/image/254703473/original.JPG",
       "mpn": "F4-3200C16S-16GIS",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -44903,7 +44903,7 @@
       "url": "https://multicore.lv/product/f4-3200c16d-32gis_memory-dimm-32gb-pc25600-ddr4-f4-3200c16d-32gis-2",
       "shop_sku": "f4-3200c16d-32gis_memory-dimm-32gb-pc25600-ddr4-f4-3200c16d-32gis-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496502/original.JPG",
+      "image": "https://multicore.lv/image/254703475/original.JPG",
       "mpn": "F4-3200C16D-32GIS",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -45064,7 +45064,7 @@
       "url": "https://multicore.lv/product/f4-3200c16s-8gis_memory-dimm-8gb-pc25600-ddr4-5",
       "shop_sku": "f4-3200c16s-8gis_memory-dimm-8gb-pc25600-ddr4-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496477/original.JPG",
+      "image": "https://multicore.lv/image/254703467/original.JPG",
       "mpn": "F4-3200C16S-8GIS",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -46662,7 +46662,7 @@
       "url": "https://multicore.lv/product/f4-3200c16s-16gvk_memory-dimm-16gb-pc25600-ddr4-f4-3200c16s-16gvk-2",
       "shop_sku": "f4-3200c16s-16gvk_memory-dimm-16gb-pc25600-ddr4-f4-3200c16s-16gvk-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497416/original.jpg",
+      "image": "https://multicore.lv/image/254704016/original.jpg",
       "mpn": "F4-3200C16S-16GVK",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -47010,7 +47010,7 @@
       "url": "https://multicore.lv/product/f4-3600c16d-32gvkc_memory-dimm-32gb-pc28800-ddr4-5",
       "shop_sku": "f4-3600c16d-32gvkc_memory-dimm-32gb-pc28800-ddr4-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496584/original.JPG",
+      "image": "https://multicore.lv/image/254703536/original.JPG",
       "mpn": "F4-3600C16D-32GVKC",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -47063,7 +47063,7 @@
       "url": "https://multicore.lv/product/f4-3600c18d-32gvk_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gvk-2",
       "shop_sku": "f4-3600c18d-32gvk_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gvk-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497969/original.png",
+      "image": "https://multicore.lv/image/254704353/original.png",
       "mpn": "F4-3600C18D-32GVK",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -47752,7 +47752,7 @@
       "url": "https://multicore.lv/product/f4-3600c16d-32gtznc_memory-dimm-32gb-pc28800-ddr4-f4-3600c16d-32gtznc-2",
       "shop_sku": "f4-3600c16d-32gtznc_memory-dimm-32gb-pc28800-ddr4-f4-3600c16d-32gtznc-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254492196/original.PNG",
+      "image": "https://multicore.lv/image/254700927/original.PNG",
       "mpn": "F4-3600C16D-32GTZNC",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -47919,17 +47919,6 @@
       "brand": "G.Skill"
      },
      {
-      "title": "G.Skill 16GB F4-3200C16D-16GTZR",
-      "price": 170.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-16gb-f4-3200c16d-16gtzr",
-      "shop_sku": "28078",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_28078_1.jpg",
-      "mpn": "F4-3200C16D-16GTZR",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     },
-     {
       "title": "G.SKILL Trident Z RGB, DDR4, 16GB, 3200MHz, CL16, Kit of 2",
       "price": 183.54,
       "url": "https://www.dateks.lv/cenas/atmina-ram/152458-g-skill-trident-z-rgb-ddr4-16gb-3200mhz-cl16-kit-of-2",
@@ -47942,7 +47931,7 @@
      }
     ],
     "min_price": 161.0,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C16D-16GTZR_1063700.webp"
    },
    {
@@ -51708,7 +51697,7 @@
       "price": 74.0,
       "url": "https://www.m79.lv/p/products/124319/Operativa+atmina+(RAM)/G.Skill/F4-3200C22S-8GRS",
       "shop_sku": "124319",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C22S-8GRS_1243190.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C22S-8GRS_1243190.webp",
       "mpn": "F4-3200C22S-8GRS",
@@ -62439,6 +62428,26 @@
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-6400mhz-cl32-kf564c32bwek2-64.spm.5886538-m1a.jpeg"
    },
    {
+    "key": "mpn-kf548s38ibk264",
+    "name": "Kingston Fury Impact 2 x 32GB Black",
+    "offers": [
+     {
+      "title": "Kingston Fury Impact 2 x 32GB Black",
+      "price": 1577.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-impact-2-x-32gb-black-kf548s38ibk2-64",
+      "shop_sku": "89945",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_89945_1.jpg",
+      "mpn": "KF548S38IBK2-64",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 1577.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_89945_1.jpg"
+   },
+   {
     "key": "mpn-kf432s20ibk216",
     "name": "Kingston Fury Impact 2 x 8GB Black",
     "offers": [
@@ -62457,6 +62466,26 @@
     "min_price": 174.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_77716_1.jpg"
+   },
+   {
+    "key": "mpn-kf548s38ibk216",
+    "name": "Kingston Fury Impact 2 x 8GB Black",
+    "offers": [
+     {
+      "title": "Kingston Fury Impact 2 x 8GB Black",
+      "price": 433.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-impact-2--8gb-black-kf548s38ibk2-16",
+      "shop_sku": "89947",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_89947_1.jpg",
+      "mpn": "KF548S38IBK2-16",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 433.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_89947_1.jpg"
    },
    {
     "key": "mpn-kf432s20ib32",
@@ -74893,7 +74922,7 @@
    },
    {
     "key": "mpn-sp008gbsfu266x02",
-    "name": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
+    "name": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
     "offers": [
      {
       "title": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
@@ -74907,21 +74936,10 @@
       "mpn": "SP008GBSFU266X02",
       "shop": "m79",
       "brand": "Silicon Power"
-     },
-     {
-      "title": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
-      "price": 68.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/silicon-power-sp008gbsfu266x02-8gb-2666-mhz",
-      "shop_sku": "83148",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83148_1.png",
-      "mpn": "SP008GBSFU266X02",
-      "shop": "balticdata",
-      "brand": "Silicon Power"
      }
     ],
     "min_price": 65.0,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP008GBSFU266X02_1192000.webp"
    },
    {
@@ -80492,7 +80510,7 @@
       "url": "https://multicore.lv/product/asu630ss-240gq-r_adata-su630-240gb-2-5inch-1",
       "shop_sku": "asu630ss-240gq-r_adata-su630-240gb-2-5inch-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254486839/original.jpg",
+      "image": "https://multicore.lv/image/254697892/original.jpg",
       "mpn": "ASU630SS-240GQ-R",
       "shop": "multicore",
       "brand": "ADATA"
@@ -80557,7 +80575,7 @@
       "url": "https://multicore.lv/product/asu630ss-480gq-r_adata-su630-480gb-2-5inch-1",
       "shop_sku": "asu630ss-480gq-r_adata-su630-480gb-2-5inch-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254486740/original.jpg",
+      "image": "https://multicore.lv/image/254697822/original.jpg",
       "mpn": "ASU630SS-480GQ-R",
       "shop": "multicore",
       "brand": "ADATA"
@@ -80614,17 +80632,6 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_111170_1.jpg",
       "mpn": "ASU650NS38-1TT-C",
       "shop": "balticdata",
-      "brand": "ADATA"
-     },
-     {
-      "title": "ADATA Ultimate SU650 1TB, M.2 Sata",
-      "price": 142.86,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/951141-adata-ultimate-su650-1tb-m-2-sata",
-      "shop_sku": "951141",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/917/1406.jpg",
-      "mpn": "ASU650NS38-1TT-C",
-      "shop": "dateks",
       "brand": "ADATA"
      },
      {
@@ -80859,7 +80866,7 @@
       "url": "https://multicore.lv/product/asu650ss-480gt-r_adata-su650-480gb-2-5inch-1",
       "shop_sku": "asu650ss-480gt-r_adata-su650-480gb-2-5inch-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254484594/original.jpg",
+      "image": "https://multicore.lv/image/254696739/original.jpg",
       "mpn": "ASU650SS-480GT-R",
       "shop": "multicore",
       "brand": "ADATA"
@@ -86736,7 +86743,7 @@
       "url": "https://multicore.lv/product/gp-gstfs31240gntd_gigabyte-240gb-2-5inch-ssd-1",
       "shop_sku": "gp-gstfs31240gntd_gigabyte-240gb-2-5inch-ssd-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254491658/original.png",
+      "image": "https://multicore.lv/image/254700789/original.png",
       "mpn": "GP-GSTFS31240GNTD",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -86766,7 +86773,7 @@
     ],
     "min_price": 39.41,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254491658/original.png"
+    "image": "https://multicore.lv/image/254700789/original.png"
    },
    {
     "key": "mpn-gpgstfs31256gtnd",
@@ -86778,7 +86785,7 @@
       "url": "https://multicore.lv/product/gp-gstfs31256gtnd_gigabyte-256gb-2-5inch-ssd-1",
       "shop_sku": "gp-gstfs31256gtnd_gigabyte-256gb-2-5inch-ssd-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254491642/original.png",
+      "image": "https://multicore.lv/image/254700781/original.png",
       "mpn": "GP-GSTFS31256GTND",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -86808,7 +86815,7 @@
     ],
     "min_price": 29.62,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254491642/original.png"
+    "image": "https://multicore.lv/image/254700781/original.png"
    },
    {
     "key": "mpn-gpgstfs31480gntd",
@@ -86820,7 +86827,7 @@
       "url": "https://multicore.lv/product/gp-gstfs31480gntd_gigabyte-480gb-2-5inch-ssd-1",
       "shop_sku": "gp-gstfs31480gntd_gigabyte-480gb-2-5inch-ssd-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254490886/original.png",
+      "image": "https://multicore.lv/image/254700308/original.png",
       "mpn": "GP-GSTFS31480GNTD",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -86850,7 +86857,7 @@
     ],
     "min_price": 61.82,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254490886/original.png"
+    "image": "https://multicore.lv/image/254700308/original.png"
    },
    {
     "key": "st-gigabyte-v2-256",
@@ -90531,7 +90538,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -90550,6 +90557,17 @@
       "brand": "Kingston"
      },
      {
+      "title": "Kingston - A400 - 240 GB - SSD form factor 2.5\" - Solid-state drive interface SATA - Read speed 500 MB/s - Write speed 350 MB/s",
+      "price": 79.35,
+      "url": "https://multicore.lv/product/sa400s37-240g_ssd-kingston-240gb-sata-3-0",
+      "shop_sku": "sa400s37-240g_ssd-kingston-240gb-sata-3-0",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/254687154/440x440.png",
+      "mpn": "SA400S37-240G",
+      "shop": "multicore",
+      "brand": "Kingston"
+     },
+     {
       "title": "SSD disks Kingston 240GB SA400S37/240G",
       "price": 79.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-kingston-240gb-sa400s37-240g",
@@ -90558,17 +90576,6 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_21091_1.jpg",
       "mpn": "SA400S37/240G",
       "shop": "balticdata",
-      "brand": "Kingston"
-     },
-     {
-      "title": "Kingston - A400 - 240 GB - SSD form factor 2.5\" - Solid-state drive interface SATA - Read speed 500 MB/s - Write speed 350 MB/s",
-      "price": 80.8,
-      "url": "https://multicore.lv/product/sa400s37-240g_ssd-kingston-240gb-sata-3-0",
-      "shop_sku": "sa400s37-240g_ssd-kingston-240gb-sata-3-0",
-      "in_stock": true,
-      "image": "https://multicore.lv/image/254687154/440x440.png",
-      "mpn": "SA400S37-240G",
-      "shop": "multicore",
       "brand": "Kingston"
      },
      {
@@ -90656,6 +90663,17 @@
       "brand": "Kingston"
      },
      {
+      "title": "Kingston - SSD - A400 - 960 GB - SSD form factor 2.5\" - Solid-state drive interface SATA Rev 3.0 - Read speed 500 MB/s - Write speed 450…",
+      "price": 169.5,
+      "url": "https://multicore.lv/product/sa400s37-960g_ssd-kingston-a400-960gb-sata",
+      "shop_sku": "sa400s37-960g_ssd-kingston-a400-960gb-sata",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/254533762/original.jpg",
+      "mpn": "SA400S37-960G",
+      "shop": "multicore",
+      "brand": "Kingston"
+     },
+     {
       "title": "Kingston A400, 960GB",
       "price": 169.74,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/172532-kingston-a400-960gb",
@@ -90664,17 +90682,6 @@
       "image": "https://www.dateks.lv/images/pic/400/400/860/156.jpg",
       "mpn": "SA400S37/960G",
       "shop": "dateks",
-      "brand": "Kingston"
-     },
-     {
-      "title": "Kingston - SSD - A400 - 960 GB - SSD form factor 2.5\" - Solid-state drive interface SATA Rev 3.0 - Read speed 500 MB/s - Write speed 450…",
-      "price": 172.45,
-      "url": "https://multicore.lv/product/sa400s37-960g_ssd-kingston-a400-960gb-sata",
-      "shop_sku": "sa400s37-960g_ssd-kingston-a400-960gb-sata",
-      "in_stock": true,
-      "image": "https://multicore.lv/image/254533762/original.jpg",
-      "mpn": "SA400S37-960G",
-      "shop": "multicore",
       "brand": "Kingston"
      }
     ],
@@ -91481,17 +91488,6 @@
       "brand": "Kingston"
      },
      {
-      "title": "Kingston KC3000, 512GB, M.2 Gen4 x4",
-      "price": 177.94,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/773901-kingston-kc3000-512gb-m-2-gen4-x4",
-      "shop_sku": "773901",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/849/1083.jpg",
-      "mpn": "SKC3000S/512G",
-      "shop": "dateks",
-      "brand": "Kingston"
-     },
-     {
       "title": "KINGSTON KC3000 512GB PCIe 4.0 NVMe M.2 SKC3000S/512G",
       "price": 183.2,
       "url": "https://www.eltek.lv/kingston-kc3000-512gb-pcie-4-0-nvme-m-2-skc3000s-512g.3435858.p",
@@ -91500,6 +91496,17 @@
       "image": "https://www.eltek.lv/i/kingston-kc3000-512gb-pcie-4-0-nvme-m-2-skc3000s-512g.pp.3435858-m1X.jpeg",
       "brand_hint": "KINGSTON",
       "shop": "eltek",
+      "brand": "Kingston"
+     },
+     {
+      "title": "Kingston KC3000, 512GB, M.2 Gen4 x4",
+      "price": 278.97,
+      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/773901-kingston-kc3000-512gb-m-2-gen4-x4",
+      "shop_sku": "773901",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/849/1083.jpg",
+      "mpn": "SKC3000S/512G",
+      "shop": "dateks",
       "brand": "Kingston"
      }
     ],
@@ -94897,7 +94904,7 @@
       "url": "https://multicore.lv/product/lns100-1trb_ssd-lexar-ns100-1tb-sata-3-0",
       "shop_sku": "lns100-1trb_ssd-lexar-ns100-1tb-sata-3-0",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254500773/original.png",
+      "image": "https://multicore.lv/image/254705895/original.png",
       "mpn": "LNS100-1TRB",
       "shop": "multicore",
       "brand": "Lexar"
@@ -98730,6 +98737,17 @@
       "brand": "Patriot"
      },
      {
+      "title": "Patriot P220, 1TB",
+      "price": 175.49,
+      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/924456-patriot-p220-1tb",
+      "shop_sku": "924456",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/661/1414.jpg",
+      "mpn": "P220S1TB25",
+      "shop": "dateks",
+      "brand": "Patriot"
+     },
+     {
       "title": "Patriot P220 1 TB - SSD - SATA III - 2.5, black",
       "price": 176.0,
       "url": "https://www.m79.lv/p/products/100186/SSD+diski/Patriot+Memory/P220S1TB25",
@@ -98743,7 +98761,7 @@
      }
     ],
     "min_price": 163.95,
-    "shop_count": 2,
+    "shop_count": 3,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109870_1.jpg"
    },
    {
@@ -99637,7 +99655,7 @@
      },
      {
       "title": "Patriot P410, 2TB, M.2 Gen4 x4",
-      "price": 371.68,
+      "price": 341.55,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1257050-patriot-p410-2tb-m-2-gen4-x4",
       "shop_sku": "1257050",
       "in_stock": false,
@@ -99992,7 +100010,7 @@
      },
      {
       "title": "Patriot Viper VP4300 Lite, 1TB, M.2 Gen4 x4",
-      "price": 222.41,
+      "price": 207.28,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/976060-patriot-viper-vp4300-lite-1tb-m-2-gen4-x4",
       "shop_sku": "976060",
       "in_stock": false,
@@ -101148,17 +101166,6 @@
       "brand": "Samsung"
      },
      {
-      "title": "Samsung 870 EVO, 1TB, 2.5\"",
-      "price": 334.69,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/662192-samsung-870-evo-1tb-2-5-",
-      "shop_sku": "662192",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/366/839.jpg",
-      "mpn": "MZ-77E1T0B/EU",
-      "shop": "dateks",
-      "brand": "Samsung"
-     },
-     {
       "title": "Samsung - SSD - 870 EVO - 1000 GB - SSD form factor 2.5\" - Solid-state drive interface SATA III - Read speed 560 MB/s - Write speed 530 MB/s",
       "price": 339.45,
       "url": "https://multicore.lv/product/mz-77e1t0b-eu_ssd-samsung-870-evo-1tb-sata",
@@ -101167,6 +101174,17 @@
       "image": "https://multicore.lv/image/254506916/original.PNG",
       "mpn": "MZ-77E1T0B-EU",
       "shop": "multicore",
+      "brand": "Samsung"
+     },
+     {
+      "title": "Samsung 870 EVO, 1TB, 2.5\"",
+      "price": 347.57,
+      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/662192-samsung-870-evo-1tb-2-5-",
+      "shop_sku": "662192",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/366/839.jpg",
+      "mpn": "MZ-77E1T0B/EU",
+      "shop": "dateks",
       "brand": "Samsung"
      }
     ],
@@ -101412,7 +101430,7 @@
       "price": 190.0,
       "url": "https://www.m79.lv/p/products/103302/SSD+diski/Samsung/MZ-77E500B=EU",
       "shop_sku": "103302",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-77E500B_EU_1033020.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SamsungMZ-77E500B_EU_1033020.webp",
       "mpn": "MZ-77E500B/EU",
@@ -102669,7 +102687,7 @@
      },
      {
       "title": "Samsung PM893, 240GB, SATA, BULK",
-      "price": 347.02,
+      "price": 345.77,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/734229-samsung-pm893-240gb-sata-bulk",
       "shop_sku": "734229",
       "in_stock": false,
@@ -105281,7 +105299,7 @@
      },
      {
       "title": "Western Digital Black SN7100, 1TB, M.2 Gen4 x4",
-      "price": 245.58,
+      "price": 249.75,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1177758-western-digital-black-sn7100-1tb-m-2-gen4-x4",
       "shop_sku": "1177758",
       "in_stock": false,
@@ -105801,7 +105819,7 @@
       "url": "https://multicore.lv/product/sp128gbss3a55m28_silicon-power-ssd-a55-128gb-m-1",
       "shop_sku": "sp128gbss3a55m28_silicon-power-ssd-a55-128gb-m-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254487691/original.jpg",
+      "image": "https://multicore.lv/image/254698455/original.jpg",
       "mpn": "SP128GBSS3A55M28",
       "shop": "multicore",
       "brand": "Silicon Power"
@@ -105911,7 +105929,7 @@
       "url": "https://multicore.lv/product/sp256gbss3a55m28_silicon-power-ssd-a55-256gb-m-1",
       "shop_sku": "sp256gbss3a55m28_silicon-power-ssd-a55-256gb-m-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254487702/original.jpg",
+      "image": "https://multicore.lv/image/254698458/original.jpg",
       "mpn": "SP256GBSS3A55M28",
       "shop": "multicore",
       "brand": "Silicon Power"
@@ -106009,7 +106027,7 @@
       "url": "https://multicore.lv/product/sp512gbss3a55s25_silicon-power-ssd-ace-a55-1",
       "shop_sku": "sp512gbss3a55s25_silicon-power-ssd-ace-a55-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254487239/original.jpg",
+      "image": "https://multicore.lv/image/254698141/original.jpg",
       "mpn": "SP512GBSS3A55S25",
       "shop": "multicore",
       "brand": "Silicon Power"
@@ -106148,7 +106166,7 @@
       "url": "https://multicore.lv/product/sp256gbp34a60m28_silicon-power-ssd-p34a60-2",
       "shop_sku": "sp256gbp34a60m28_silicon-power-ssd-p34a60-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495908/original.jpg",
+      "image": "https://multicore.lv/image/254703148/original.jpg",
       "mpn": "SP256GBP34A60M28",
       "shop": "multicore",
       "brand": "Silicon Power"
@@ -106213,7 +106231,7 @@
       "url": "https://multicore.lv/product/sp512gbp34a60m28_silicon-power-ssd-p34a60",
       "shop_sku": "sp512gbp34a60m28_silicon-power-ssd-p34a60",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496451/original.jpg",
+      "image": "https://multicore.lv/image/254703456/original.jpg",
       "mpn": "SP512GBP34A60M28",
       "shop": "multicore",
       "brand": "Silicon Power"
@@ -114925,7 +114943,7 @@
       "brand": "ASRock"
      },
      {
-      "title": "ASRock mātesplate ASRock B850M Rock WiFi AM5 mA",
+      "title": "ASRock B850M Rock WiFi - mātesplate - micro ATX",
       "price": 146.0,
       "url": "https://www.m79.lv/p/products/401453534/Matesplates/ASRock/B850M+ROCK+WIFI",
       "shop_sku": "401453534",
@@ -115055,10 +115073,10 @@
      },
      {
       "title": "ASRock B850M-X R2.0",
-      "price": 137.15,
+      "price": 126.33,
       "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/1223699-asrock-b850m-x-r2-0",
       "shop_sku": "1223699",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/636/1936.jpg",
       "mpn": "B850M-X R2.0",
       "shop": "dateks",
@@ -116965,7 +116983,7 @@
       "price": 242.0,
       "url": "https://www.m79.lv/p/products/401968813/Matesplates/ASRock/90-MXBUK0-A0UAYZ",
       "shop_sku": "401968813",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "mpn": "90-MXBUK0-A0UAYZ",
@@ -126683,7 +126701,7 @@
     "offers": [
      {
       "title": "TUF Gaming B850-BTF WIFI W",
-      "price": 275.0,
+      "price": 274.0,
       "url": "https://www.m79.lv/p/products/1278536/Matesplates/ASUS/90MB1KW0-M0EAY0",
       "shop_sku": "1278536",
       "in_stock": false,
@@ -126716,7 +126734,7 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 275.0,
+    "min_price": 274.0,
     "shop_count": 3,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90MB1KW0-M0EAY0_12785360.webp"
    },
@@ -130415,7 +130433,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -131194,7 +131212,7 @@
       "price": 169.0,
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
@@ -132173,7 +132191,7 @@
       "price": 109.0,
       "url": "https://www.m79.lv/p/products/401990180/Matesplates/Gigabyte/B760M+DS3H+DDR4",
       "shop_sku": "401990180",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B760M_DS3H_DDR4_M4719331850876_0_gigabyte_b760m_ds3h_ddr4_motherboard-supports_intel_core_14t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B760M_DS3H_DDR4_M4719331850876_0_gigabyte_b760m_ds3h_ddr4_motherboard-supports_intel_core_14t.webp",
       "mpn": "B760M DS3H DDR4",
@@ -135318,7 +135336,7 @@
       "price": 135.0,
       "url": "https://www.m79.lv/p/products/401892042/Matesplates/Gigabyte/B860M+EAGLE+V2",
       "shop_sku": "401892042",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "mpn": "B860M EAGLE V2",
@@ -136533,7 +136551,7 @@
       "price": 247.0,
       "url": "https://www.m79.lv/p/products/119636/Matesplates/GIGABYTE/X870+A+ELITE+WF7+ICE",
       "shop_sku": "119636",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "mpn": "X870 A ELITE WF7 ICE",
@@ -140290,7 +140308,7 @@
       "price": 174.0,
       "url": "https://www.m79.lv/p/products/403028393/Matesplates/MSI/MAG+B550+TOMAHAWK+WIFI",
       "shop_sku": "403028393",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "mpn": "MAG B550 TOMAHAWK WIFI",
@@ -142291,6 +142309,26 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_PRO_B850-S_EVO_WIFI_600011489_0_600011489_1_f.webp"
    },
    {
+    "key": "mb-msi-prob850swifi6e",
+    "name": "MSI PRO B850-S WIFI6E",
+    "offers": [
+     {
+      "title": "MSI PRO B850-S WIFI6E",
+      "price": 202.9,
+      "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/1236900-microstar-pro-b850-s-wifi6e",
+      "shop_sku": "1236900",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/954/2030.jpg",
+      "mpn": "PRO B850-S WIFI6E",
+      "shop": "dateks",
+      "brand": "MSI"
+     }
+    ],
+    "min_price": 202.9,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/954/2030.jpg"
+   },
+   {
     "key": "mb-msi-prob850mawifipz",
     "name": "MSI PRO B850M-A WIFI PZ",
     "offers": [
@@ -143055,17 +143093,6 @@
     "name": "MSI PRO Z890-S WIFI",
     "offers": [
      {
-      "title": "MSI PRO Z890-S WIFI",
-      "price": 272.33,
-      "url": "https://www.dateks.lv/cenas/sistemplates-intel-procesoriem/1153771-microstar-pro-z890-s-wifi",
-      "shop_sku": "1153771",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/608/1827.jpg",
-      "mpn": "7E54-001R",
-      "shop": "dateks",
-      "brand": "MSI"
-     },
-     {
       "title": "MSI PRO Z890-S WIFI mātesplate Intel Z890 LGA 1",
       "price": 275.0,
       "url": "https://www.m79.lv/p/products/116852/Matesplates/MSI/7E54-001R",
@@ -143078,9 +143105,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 272.33,
-    "shop_count": 2,
-    "image": "https://www.dateks.lv/images/pic/400/400/608/1827.jpg"
+    "min_price": 275.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIPRO_Z890-S_WIFI_1168520.webp"
    },
    {
     "key": "mb-msi-proz890swifipz",
@@ -151535,7 +151562,7 @@
      },
      {
       "title": "Power Supply|CHIEFTEC|BDF-650C|PS/2|PC|115 - 230 V|650 W|BDF-650C",
-      "price": 88.8,
+      "price": 88.39,
       "url": "https://multicore.lv/product/bdf-650c_chieftec-bdf-650w-cm-80plus",
       "shop_sku": "bdf-650c_chieftec-bdf-650w-cm-80plus",
       "in_stock": true,
@@ -152940,7 +152967,7 @@
     "offers": [
      {
       "title": "CHIEFTEC GPB 350W ATX 230V >85 PFC Bulk",
-      "price": 45.21,
+      "price": 45.0,
       "url": "https://multicore.lv/product/gpb-350s_chieftec-gpb-350w-atx-230v-85",
       "shop_sku": "gpb-350s_chieftec-gpb-350w-atx-230v-85",
       "in_stock": true,
@@ -152950,7 +152977,7 @@
       "brand": "Chieftec"
      }
     ],
-    "min_price": 45.21,
+    "min_price": 45.0,
     "shop_count": 1,
     "image": "https://multicore.lv/images/comingsoon-square.png"
    },
@@ -153011,6 +153038,26 @@
      }
     ],
     "min_price": 43.49,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/583/129.jpg"
+   },
+   {
+    "key": "psu-chieftec-iarena-gpb-400",
+    "name": "Chieftec Iarena Gpb 400W",
+    "offers": [
+     {
+      "title": "Chieftec iArena GPB Series, 400W",
+      "price": 49.54,
+      "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/149855-chieftec-iarena-gpb-series-400w",
+      "shop_sku": "149855",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/583/129.jpg",
+      "mpn": "GPB-400S",
+      "shop": "dateks",
+      "brand": "Chieftec"
+     }
+    ],
+    "min_price": 49.54,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/583/129.jpg"
    },
@@ -154827,21 +154874,10 @@
       "brand_hint": "COOLER MASTER",
       "shop": "eltek",
       "brand": "Cooler Master"
-     },
-     {
-      "title": "Cooler Master MWE 1250 V2 Black, 1250W, 80PLUS Gold",
-      "price": 182.86,
-      "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1242820-coolermaster-mwe-1250-v2-black-1250w-80plus-gold",
-      "shop_sku": "1242820",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/645/1990.jpg",
-      "mpn": "MPE-C501-AFCAG-3EEU",
-      "shop": "dateks",
-      "brand": "Cooler Master"
      }
     ],
     "min_price": 173.74,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.eltek.lv/i/cooler-master-mwe-gold-1250-v2-barosanas-bloks-1250w.spm.7782646-m1N.jpeg"
    },
    {
@@ -160003,7 +160039,7 @@
       "url": "https://multicore.lv/product/hexa-85-pro-450_fsp-hexa-85-pro-450-450-w",
       "shop_sku": "hexa-85-pro-450_fsp-hexa-85-pro-450-450-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254500388/original.jpg",
+      "image": "https://multicore.lv/image/254705676/original.jpg",
       "mpn": "HEXA-85-PRO-450",
       "shop": "multicore",
       "brand": "FSP"
@@ -160100,7 +160136,7 @@
       "url": "https://multicore.lv/product/hexa-85-pro-650_fsp-fsp-hexa-85-pro-650-w-80-1",
       "shop_sku": "hexa-85-pro-650_fsp-fsp-hexa-85-pro-650-w-80-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254499101/original.jpg",
+      "image": "https://multicore.lv/image/254705025/original.jpg",
       "mpn": "HEXA-85-PRO-650",
       "shop": "multicore",
       "brand": "FSP"
@@ -160203,7 +160239,7 @@
       "url": "https://multicore.lv/product/ifp-600_fsp-ifp-600-360-w",
       "shop_sku": "ifp-600_fsp-ifp-600-360-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254494195/original.JPG",
+      "image": "https://multicore.lv/image/254702145/original.JPG",
       "mpn": "IFP-600",
       "shop": "multicore",
       "brand": "FSP"
@@ -160211,7 +160247,7 @@
     ],
     "min_price": 69.82,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254494195/original.JPG"
+    "image": "https://multicore.lv/image/254702145/original.JPG"
    },
    {
     "key": "psu-fsp-mega-ti-1650",
@@ -162592,7 +162628,7 @@
       "url": "https://multicore.lv/product/gp-p550b_gigabyte-gp-p550b-550w-atx12v-1",
       "shop_sku": "gp-p550b_gigabyte-gp-p550b-550w-atx12v-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254498949/original.png",
+      "image": "https://multicore.lv/image/254704945/original.png",
       "mpn": "GP-P550B",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -162600,7 +162636,7 @@
     ],
     "min_price": 59.11,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254498949/original.png"
+    "image": "https://multicore.lv/image/254704945/original.png"
    },
    {
     "key": "psu-gigabyte-gpp650ss",
@@ -169017,17 +169053,6 @@
     "name": "Natec NIHON 750NM",
     "offers": [
      {
-      "title": "Natec Nihon 750NM, 750W, 80PLUS Bronze, ATX 3.1, PCIe 5.1",
-      "price": 80.96,
-      "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1441246-natec-nihon-750nm-750w-80plus-bronze-atx-3-1-pcie-5-1",
-      "shop_sku": "1441246",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/434/2441.jpg",
-      "mpn": "NGP-2368",
-      "shop": "dateks",
-      "brand": "Natec"
-     },
-     {
       "title": "Natec Nihon 750NM White, 750W, 80PLUS Bronze, ATX 3.1, PCIe 5.1",
       "price": 80.96,
       "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1441247-natec-nihon-750nm-white-750w-80plus-bronze-atx-3-1-pcie-5-1",
@@ -169037,11 +169062,22 @@
       "mpn": "NGP-2369",
       "shop": "dateks",
       "brand": "Natec"
+     },
+     {
+      "title": "Natec Nihon 750NM, 750W, 80PLUS Bronze, ATX 3.1, PCIe 5.1",
+      "price": 80.96,
+      "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1441246-natec-nihon-750nm-750w-80plus-bronze-atx-3-1-pcie-5-1",
+      "shop_sku": "1441246",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/434/2441.jpg",
+      "mpn": "NGP-2368",
+      "shop": "dateks",
+      "brand": "Natec"
      }
     ],
     "min_price": 80.96,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/434/2441.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/443/2441.jpg"
    },
    {
     "key": "psu-ocypus-betap500n1hdbk024xeu",
@@ -175115,10 +175151,21 @@
       "mpn": "PS-SPD-0700MNSABE-1",
       "shop": "balticdata",
       "brand": "Thermaltake"
+     },
+     {
+      "title": "Thermaltake Smart BM1, 700W, 80PLUS Bronze",
+      "price": 70.96,
+      "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/343326-thermaltake-smart-bm1-700w-80plus-bronze",
+      "shop_sku": "343326",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/322/517.jpg",
+      "mpn": "PS-SPD-0700MNSABE-1",
+      "shop": "dateks",
+      "brand": "Thermaltake"
      }
     ],
     "min_price": 54.78,
-    "shop_count": 2,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/power-supply-smart-bm1-700w-modular-80-bronze-single-rail.spm.2395736-m1f.jpeg"
    },
    {
@@ -179325,6 +179372,26 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM850-TMX_7548220.webp"
    },
    {
+    "key": "psu-zalman-decamax-600",
+    "name": "Zalman Decamax 600W",
+    "offers": [
+     {
+      "title": "Zalman DecaMax, 600W, 80PLUS",
+      "price": 67.05,
+      "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1162672-zalman-decamax-600w-80plus",
+      "shop_sku": "1162672",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/237/1843.jpg",
+      "mpn": "ZM600-LX3",
+      "shop": "dateks",
+      "brand": "Zalman"
+     }
+    ],
+    "min_price": 67.05,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/237/1843.jpg"
+   },
+   {
     "key": "psu-zalman-decamax-700",
     "name": "Zalman Decamax 700W",
     "offers": [
@@ -179455,6 +179522,38 @@
     "min_price": 45.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM700-TXII_V2_3672630.webp"
+   },
+   {
+    "key": "psu-zalman-megamax-800",
+    "name": "Zalman Megamax 800W",
+    "offers": [
+     {
+      "title": "Zalman ZM800-TXII MegaMax 80PLUS 230V EU STANDA",
+      "price": 67.0,
+      "url": "https://www.m79.lv/p/products/951329/Barosanas+bloki+(PSU)/Zalman/ZM800-TXII",
+      "shop_sku": "951329",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM800-TXII_9513290.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanZM800-TXII_9513290.webp",
+      "mpn": "ZM800-TXII",
+      "shop": "m79",
+      "brand": "Zalman"
+     },
+     {
+      "title": "Zalman MegaMax, 800W, 80PLUS",
+      "price": 82.51,
+      "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/988293-zalman-megamax-800w-80plus",
+      "shop_sku": "988293",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/962/1476.jpg",
+      "mpn": "ZM800-TXII",
+      "shop": "dateks",
+      "brand": "Zalman"
+     }
+    ],
+    "min_price": 67.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM800-TXII_9513290.webp"
    },
    {
     "key": "psu-zalman-teramax2-w-80-1000",
@@ -180178,27 +180277,6 @@
     "min_price": 114.0,
     "shop_count": 1,
     "image": null
-   },
-   {
-    "key": "psu-zalman-zm800txii",
-    "name": "Zalman ZM800-TXII",
-    "offers": [
-     {
-      "title": "Zalman ZM800-TXII MegaMax 80PLUS 230V EU STANDA",
-      "price": 67.0,
-      "url": "https://www.m79.lv/p/products/951329/Barosanas+bloki+(PSU)/Zalman/ZM800-TXII",
-      "shop_sku": "951329",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM800-TXII_9513290.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanZM800-TXII_9513290.webp",
-      "mpn": "ZM800-TXII",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 67.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM800-TXII_9513290.webp"
    },
    {
     "key": "psu-zalman-zm850arx",
@@ -183253,17 +183331,6 @@
       "brand": "ASUS"
      },
      {
-      "title": "ASUS Prime AP201, Tempered Glass, White",
-      "price": 107.36,
-      "url": "https://www.dateks.lv/cenas/korpusi/952120-asus-prime-ap201-tempered-glass-white",
-      "shop_sku": "952120",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/456/1435.jpg",
-      "mpn": "90DC00G3-B39010",
-      "shop": "dateks",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS Prime AP201, Tempered Glass, Black",
       "price": 107.36,
       "url": "https://www.dateks.lv/cenas/korpusi/947159-asus-prime-ap201-tempered-glass-black",
@@ -183271,6 +183338,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/905/1395.jpg",
       "mpn": "90DC00G0-B39010",
+      "shop": "dateks",
+      "brand": "ASUS"
+     },
+     {
+      "title": "ASUS Prime AP201, Tempered Glass, White",
+      "price": 107.36,
+      "url": "https://www.dateks.lv/cenas/korpusi/952120-asus-prime-ap201-tempered-glass-white",
+      "shop_sku": "952120",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/456/1435.jpg",
+      "mpn": "90DC00G3-B39010",
       "shop": "dateks",
       "brand": "ASUS"
      },
@@ -184144,17 +184222,6 @@
     "name": "Aerocool CS-109 V1",
     "offers": [
      {
-      "title": "Aerocool CS-109 V1, Black, Tempered Glass",
-      "price": 50.06,
-      "url": "https://www.dateks.lv/cenas/korpusi/865164-aerocool-cs-109-v1-black-tempered-glass",
-      "shop_sku": "865164",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/062/1435.jpg",
-      "mpn": "AEROPGSCS-109G-BK-V1",
-      "shop": "dateks",
-      "brand": "Aerocool"
-     },
-     {
       "title": "Aerocool CS-109 V1, White, Tempered Glass",
       "price": 50.06,
       "url": "https://www.dateks.lv/cenas/korpusi/927539-aerocool-cs-109-v1-white-tempered-glass",
@@ -184164,11 +184231,22 @@
       "mpn": "AEROPGSCS-109G-WT-V1",
       "shop": "dateks",
       "brand": "Aerocool"
+     },
+     {
+      "title": "Aerocool CS-109 V1, Black, Tempered Glass",
+      "price": 50.06,
+      "url": "https://www.dateks.lv/cenas/korpusi/865164-aerocool-cs-109-v1-black-tempered-glass",
+      "shop_sku": "865164",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/062/1435.jpg",
+      "mpn": "AEROPGSCS-109G-BK-V1",
+      "shop": "dateks",
+      "brand": "Aerocool"
      }
     ],
     "min_price": 50.06,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/062/1435.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/099/1354.jpg"
    },
    {
     "key": "m-aerocool-cs107v2miniaeropgscs107av2",
@@ -184705,26 +184783,6 @@
     "min_price": 26.42,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/computer-case-aerocool-mecha-midi-tower-black.spm.5388836-m1O.jpeg"
-   },
-   {
-    "key": "m-aerocool-mechav1",
-    "name": "Aerocool Mecha v1",
-    "offers": [
-     {
-      "title": "Aerocool Mecha v1, Black, Tempered Glass",
-      "price": 43.55,
-      "url": "https://www.dateks.lv/cenas/korpusi/864456-aerocool-mecha-v1-black-tempered-glass",
-      "shop_sku": "864456",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/251/1200.jpg",
-      "mpn": "ACCM-PV28013.11",
-      "shop": "dateks",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 43.55,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/251/1200.jpg"
    },
    {
     "key": "m-aerocool-menacesaturn",
@@ -185448,26 +185506,6 @@
     "min_price": 78.01,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/068/709.jpg"
-   },
-   {
-    "key": "m-akasa-newtonmc",
-    "name": "Akasa Newton MC",
-    "offers": [
-     {
-      "title": "Akasa Newton MC, Intel NUC, Fanless",
-      "price": 84.91,
-      "url": "https://www.dateks.lv/cenas/korpusi/224386-akasa-newton-mc-intel-nuc-fanless",
-      "shop_sku": "224386",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/073/709.jpg",
-      "mpn": "A-NUC13-M1B",
-      "shop": "dateks",
-      "brand": "Akasa"
-     }
-    ],
-    "min_price": 84.91,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/073/709.jpg"
    },
    {
     "key": "m-akasa-turingabx",
@@ -189546,7 +189584,7 @@
     "offers": [
      {
       "title": "Chieftec BX-10B-OP, Black",
-      "price": 72.6,
+      "price": 71.36,
       "url": "https://www.dateks.lv/cenas/korpusi/1016345-chieftec-bx-10b-op-black",
       "shop_sku": "1016345",
       "in_stock": false,
@@ -189556,7 +189594,7 @@
       "brand": "Chieftec"
      }
     ],
-    "min_price": 72.6,
+    "min_price": 71.36,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/701/1645.jpg"
    },
@@ -189738,6 +189776,26 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecCQ-01B-U3-OP_1079420.webp"
    },
    {
+    "key": "m-chieftec-cs12b300",
+    "name": "Chieftec CS-12B-300",
+    "offers": [
+     {
+      "title": "Chieftec CS-12B-300, 300W PSU, Black",
+      "price": 98.54,
+      "url": "https://www.dateks.lv/cenas/korpusi/570163-chieftec-cs-12b-300-300w-psu-black",
+      "shop_sku": "570163",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/737/861.jpg",
+      "mpn": "CS-12B-300",
+      "shop": "dateks",
+      "brand": "Chieftec"
+     }
+    ],
+    "min_price": 98.54,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/737/861.jpg"
+   },
+   {
     "key": "m-chieftec-ct01b",
     "name": "Chieftec CT-01B",
     "offers": [
@@ -189896,7 +189954,7 @@
     "offers": [
      {
       "title": "Chieftec The Cube, Black",
-      "price": 102.84,
+      "price": 75.45,
       "url": "https://www.dateks.lv/cenas/korpusi/1290129-chieftec-the-cube-black",
       "shop_sku": "1290129",
       "in_stock": false,
@@ -189906,9 +189964,29 @@
       "brand": "Chieftec"
      }
     ],
-    "min_price": 102.84,
+    "min_price": 75.45,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/049/2169.jpg"
+   },
+   {
+    "key": "m-chieftec-dt10b300",
+    "name": "Chieftec DT-10B-300",
+    "offers": [
+     {
+      "title": "Chieftec DT-10B-300, Black",
+      "price": 96.01,
+      "url": "https://www.dateks.lv/cenas/korpusi/1410145-chieftec-dt-10b-300-black",
+      "shop_sku": "1410145",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/977/2330.jpg",
+      "mpn": "DT-10B-300",
+      "shop": "dateks",
+      "brand": "Chieftec"
+     }
+    ],
+    "min_price": 96.01,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/977/2330.jpg"
    },
    {
     "key": "m-chieftec-elox",
@@ -190808,7 +190886,7 @@
      },
      {
       "title": "Chieftec Pro Mini, Solid, Black",
-      "price": 89.96,
+      "price": 55.84,
       "url": "https://www.dateks.lv/cenas/korpusi/1135872-chieftec-pro-mini-solid-black",
       "shop_sku": "1135872",
       "in_stock": false,
@@ -191973,7 +192051,7 @@
     "offers": [
      {
       "title": "Cooler Master QUBE 540, Tempered Glass, Stardust Iron",
-      "price": 88.19,
+      "price": 84.01,
       "url": "https://www.dateks.lv/cenas/korpusi/1386386-coolermaster-qube-540-tempered-glass-stardust-iron",
       "shop_sku": "1386386",
       "in_stock": false,
@@ -191994,7 +192072,7 @@
       "brand": "Cooler Master"
      }
     ],
-    "min_price": 88.19,
+    "min_price": 84.01,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/196/2253.jpg"
    },
@@ -192107,6 +192185,17 @@
     "name": "Corsair 2800X RS-R",
     "offers": [
      {
+      "title": "Corsair 2800X RS-R ARGB, Tempered Glass, Black",
+      "price": 103.42,
+      "url": "https://www.dateks.lv/cenas/korpusi/1440818-corsair-2800x-rs-r-argb-tempered-glass-black",
+      "shop_sku": "1440818",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/556/2436.jpg",
+      "mpn": "CC-9011347-WW",
+      "shop": "dateks",
+      "brand": "Corsair"
+     },
+     {
       "title": "Corsair 2800X RS-R ARGB, Tempered Glass, White",
       "price": 108.87,
       "url": "https://www.dateks.lv/cenas/korpusi/1460487-corsair-2800x-rs-r-argb-tempered-glass-white",
@@ -192116,22 +192205,11 @@
       "mpn": "CC-9011348-WW",
       "shop": "dateks",
       "brand": "Corsair"
-     },
-     {
-      "title": "Corsair 2800X RS-R ARGB, Tempered Glass, Black",
-      "price": 108.87,
-      "url": "https://www.dateks.lv/cenas/korpusi/1440818-corsair-2800x-rs-r-argb-tempered-glass-black",
-      "shop_sku": "1440818",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/556/2436.jpg",
-      "mpn": "CC-9011347-WW",
-      "shop": "dateks",
-      "brand": "Corsair"
      }
     ],
-    "min_price": 108.87,
+    "min_price": 103.42,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/156/2500.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/556/2436.jpg"
    },
    {
     "key": "m-corsair-3000dairflow",
@@ -193081,7 +193159,7 @@
    },
    {
     "key": "m-cougar-purity",
-    "name": "Cougar PURITY",
+    "name": "Cougar Purity",
     "offers": [
      {
       "title": "Cougar Purity RGB (CGR-5PC4B-RGB)",
@@ -193126,10 +193204,21 @@
       "mpn": "CGR-5PC4B-RGB",
       "shop": "balticdata",
       "brand": "Cougar"
+     },
+     {
+      "title": "Cougar Purity RGB, Tempered Glass, Black",
+      "price": 58.69,
+      "url": "https://www.dateks.lv/cenas/korpusi/1179309-cougar-purity-rgb-tempered-glass-black",
+      "shop_sku": "1179309",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/467/1555.jpg",
+      "mpn": "CGR-5PC4B-RGB",
+      "shop": "dateks",
+      "brand": "Cougar"
      }
     ],
     "min_price": 42.17,
-    "shop_count": 3,
+    "shop_count": 4,
     "image": "https://www.eltek.lv/i/cougar-purity-rgb-pc-case-mini-tower-black.spm.7466269-m1a.jpeg"
    },
    {
@@ -194995,26 +195084,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134172_1.webp?v=a8cf3f6f45c77cfdf54ee8be"
    },
    {
-    "key": "m-deepcool-ch170pluswh",
-    "name": "DeepCool CH170 PLUS WH",
-    "offers": [
-     {
-      "title": "DeepCool CH170 PLUS WH, Tempered Glass, White",
-      "price": 113.63,
-      "url": "https://www.dateks.lv/cenas/korpusi/1280021-deepcool-ch170-plus-wh-tempered-glass-white",
-      "shop_sku": "1280021",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/291/2136.jpg",
-      "mpn": "R-CH170-WHNGM0-G",
-      "shop": "dateks",
-      "brand": "DeepCool"
-     }
-    ],
-    "min_price": 113.63,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/291/2136.jpg"
-   },
-   {
     "key": "m-deepcool-ch260",
     "name": "DeepCool CH260",
     "offers": [
@@ -195964,7 +196033,7 @@
       "url": "https://multicore.lv/product/r-macube110-bkngm1n-g-1_deepcool-macube-110-black",
       "shop_sku": "r-macube110-bkngm1n-g-1_deepcool-macube-110-black",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254501967/original.jpg",
+      "image": "https://multicore.lv/image/254706685/original.jpg",
       "mpn": "R-MACUBE110-BKNGM1N-G-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -196018,7 +196087,7 @@
       "url": "https://multicore.lv/product/r-macube110-whngm1n-g-1_deepcool-macube-110-wh-white",
       "shop_sku": "r-macube110-whngm1n-g-1_deepcool-macube-110-wh-white",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254501951/original.jpg",
+      "image": "https://multicore.lv/image/254706672/original.jpg",
       "mpn": "R-MACUBE110-WHNGM1N-G-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -196127,7 +196196,7 @@
       "url": "https://multicore.lv/product/dp-matx-matrexx30-si_deepcool-matrexx-30-si-black",
       "shop_sku": "dp-matx-matrexx30-si_deepcool-matrexx-30-si-black",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495003/original.jpg",
+      "image": "https://multicore.lv/image/254702651/original.jpg",
       "mpn": "DP-MATX-MATREXX30-SI",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -196181,7 +196250,7 @@
       "url": "https://multicore.lv/product/matrexx55-mesh-zj_deepcool-matrexx-55-mesh-side",
       "shop_sku": "matrexx55-mesh-zj_deepcool-matrexx-55-mesh-side",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254491110/original.jpg",
+      "image": "https://multicore.lv/image/254700454/original.jpg",
       "mpn": "MATREXX55-MESH-ZJ",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -196212,7 +196281,7 @@
       "url": "https://multicore.lv/product/dp-atx-matrexx55v3-ar-wh-3f_deepcool-matrexx-55-v3-add-1",
       "shop_sku": "dp-atx-matrexx55v3-ar-wh-3f_deepcool-matrexx-55-v3-add-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254493285/original.jpg",
+      "image": "https://multicore.lv/image/254701567/original.jpg",
       "mpn": "DP-ATX-MATREXX55V3-AR-WH-3F",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -196243,7 +196312,7 @@
     ],
     "min_price": 51.1,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254493285/original.jpg"
+    "image": "https://multicore.lv/image/254701567/original.jpg"
    },
    {
     "key": "m-deepcool-matrexx55v4c",
@@ -196534,7 +196603,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/667547/Datoru+korpusi/GENESIS/NPC-2172",
       "shop_sku": "667547",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2172_6675470.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2172_6675470.webp",
       "mpn": "NPC-2172",
@@ -198728,7 +198797,7 @@
       "url": "https://multicore.lv/product/fd-c-mes2c-02_fractal-design-meshify-2-case",
       "shop_sku": "fd-c-mes2c-02_fractal-design-meshify-2-case",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254507808/original.jpg",
+      "image": "https://multicore.lv/image/254710403/original.jpg",
       "mpn": "FD-C-MES2C-02",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -199642,17 +199711,6 @@
       "in_stock": true,
       "image": "https://www.dateks.lv/images/pic/400/400/177/2332.jpg",
       "mpn": "FD-C-POV2A-01",
-      "shop": "dateks",
-      "brand": "Fractal Design"
-     },
-     {
-      "title": "Fractal Design Pop 2 Vision RGB, Panoramic Tempered Glass, Black",
-      "price": 113.43,
-      "url": "https://www.dateks.lv/cenas/korpusi/1410269-fractaldesign-pop-2-vision-rgb-panoramic-tempered-glass-black",
-      "shop_sku": "1410269",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/174/2332.jpg",
-      "mpn": "FD-C-POV2A-02",
       "shop": "dateks",
       "brand": "Fractal Design"
      },
@@ -201296,7 +201354,7 @@
       "url": "https://multicore.lv/product/npc-1559_genesis-irid-503-argb-pc-case-1",
       "shop_sku": "npc-1559_genesis-irid-503-argb-pc-case-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254493550/original.png",
+      "image": "https://multicore.lv/image/254701719/original.png",
       "mpn": "NPC-1559",
       "shop": "multicore",
       "brand": "Genesis"
@@ -201304,7 +201362,7 @@
     ],
     "min_price": 77.02,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254493550/original.png"
+    "image": "https://multicore.lv/image/254701719/original.png"
    },
    {
     "key": "m-genesis-irid503lite",
@@ -201391,7 +201449,7 @@
       "url": "https://multicore.lv/product/npc-1518_natec-genesis-pc-case-irid-505-1",
       "shop_sku": "npc-1518_natec-genesis-pc-case-irid-505-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254493577/original.png",
+      "image": "https://multicore.lv/image/254701731/original.png",
       "mpn": "NPC-1518",
       "shop": "multicore",
       "brand": "Genesis"
@@ -204145,17 +204203,6 @@
     "name": "Jonsbo C6-ITX",
     "offers": [
      {
-      "title": "Jonsbo C6-ITX, White",
-      "price": 74.15,
-      "url": "https://www.dateks.lv/cenas/korpusi/1143846-jonsbo-c6-itx-white",
-      "shop_sku": "1143846",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/583/1945.jpg",
-      "mpn": "C6-ITX-WHITE",
-      "shop": "dateks",
-      "brand": "Jonsbo"
-     },
-     {
       "title": "Jonsbo C6-ITX, Black",
       "price": 74.15,
       "url": "https://www.dateks.lv/cenas/korpusi/1143843-jonsbo-c6-itx-black",
@@ -204165,11 +204212,22 @@
       "mpn": "C6-ITX-BLACK",
       "shop": "dateks",
       "brand": "Jonsbo"
+     },
+     {
+      "title": "Jonsbo C6-ITX, White",
+      "price": 74.15,
+      "url": "https://www.dateks.lv/cenas/korpusi/1143846-jonsbo-c6-itx-white",
+      "shop_sku": "1143846",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/583/1945.jpg",
+      "mpn": "C6-ITX-WHITE",
+      "shop": "dateks",
+      "brand": "Jonsbo"
      }
     ],
     "min_price": 74.15,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/583/1945.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/575/1945.jpg"
    },
    {
     "key": "m-jonsbo-d200",
@@ -204411,17 +204469,6 @@
     "name": "Jonsbo D32 PRO",
     "offers": [
      {
-      "title": "Jonsbo D32 PRO, Tempered Glass, Black",
-      "price": 84.91,
-      "url": "https://www.dateks.lv/cenas/korpusi/1229023-jonsbo-d32-pro-tempered-glass-black",
-      "shop_sku": "1229023",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/751/2125.jpg",
-      "mpn": "D32 PRO BLACK",
-      "shop": "dateks",
-      "brand": "Jonsbo"
-     },
-     {
       "title": "Jonsbo D32 PRO, Tempered Glass, White",
       "price": 84.91,
       "url": "https://www.dateks.lv/cenas/korpusi/1229022-jonsbo-d32-pro-tempered-glass-white",
@@ -204431,11 +204478,22 @@
       "mpn": "D32 PRO WHITE",
       "shop": "dateks",
       "brand": "Jonsbo"
+     },
+     {
+      "title": "Jonsbo D32 PRO, Tempered Glass, Black",
+      "price": 84.91,
+      "url": "https://www.dateks.lv/cenas/korpusi/1229023-jonsbo-d32-pro-tempered-glass-black",
+      "shop_sku": "1229023",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/751/2125.jpg",
+      "mpn": "D32 PRO BLACK",
+      "shop": "dateks",
+      "brand": "Jonsbo"
      }
     ],
     "min_price": 84.91,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/751/2125.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/088/1973.jpg"
    },
    {
     "key": "m-jonsbo-d32promesh",
@@ -204610,17 +204668,6 @@
     "name": "Jonsbo D400",
     "offers": [
      {
-      "title": "Jonsbo D400, Tempered Glass, White",
-      "price": 97.32,
-      "url": "https://www.dateks.lv/cenas/korpusi/1252866-jonsbo-d400-tempered-glass-white",
-      "shop_sku": "1252866",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/453/2058.jpg",
-      "mpn": "D400 WHITE",
-      "shop": "dateks",
-      "brand": "Jonsbo"
-     },
-     {
       "title": "Jonsbo D400, Tempered Glass, Black",
       "price": 97.32,
       "url": "https://www.dateks.lv/cenas/korpusi/1252867-jonsbo-d400-tempered-glass-black",
@@ -204630,11 +204677,22 @@
       "mpn": "D400 BLACK",
       "shop": "dateks",
       "brand": "Jonsbo"
+     },
+     {
+      "title": "Jonsbo D400, Tempered Glass, White",
+      "price": 97.32,
+      "url": "https://www.dateks.lv/cenas/korpusi/1252866-jonsbo-d400-tempered-glass-white",
+      "shop_sku": "1252866",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/453/2058.jpg",
+      "mpn": "D400 WHITE",
+      "shop": "dateks",
+      "brand": "Jonsbo"
      }
     ],
     "min_price": 97.32,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/453/2058.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/445/2058.jpg"
    },
    {
     "key": "m-jonsbo-d401",
@@ -204796,6 +204854,17 @@
     "name": "Jonsbo NV10",
     "offers": [
      {
+      "title": "Jonsbo NV10, Black",
+      "price": 109.74,
+      "url": "https://www.dateks.lv/cenas/korpusi/1223177-jonsbo-nv10-black",
+      "shop_sku": "1223177",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/603/1945.jpg",
+      "mpn": "NV10 BLACK",
+      "shop": "dateks",
+      "brand": "Jonsbo"
+     },
+     {
       "title": "Jonsbo NV10, Silver",
       "price": 109.74,
       "url": "https://www.dateks.lv/cenas/korpusi/1227223-jonsbo-nv10-silver",
@@ -204809,7 +204878,7 @@
     ],
     "min_price": 109.74,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/565/1945.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/603/1945.jpg"
    },
    {
     "key": "m-jonsbo-rm2",
@@ -205128,17 +205197,6 @@
     "name": "Jonsplus Z20 Mesh",
     "offers": [
      {
-      "title": "Jonsplus Z20 Mesh, White",
-      "price": 104.08,
-      "url": "https://www.dateks.lv/cenas/korpusi/1253015-jonsplus-z20-mesh-white",
-      "shop_sku": "1253015",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/489/2058.jpg",
-      "mpn": "Z20 MESH WHITE",
-      "shop": "dateks",
-      "brand": "Jonsplus"
-     },
-     {
       "title": "Jonsplus Z20 Mesh, Black",
       "price": 104.08,
       "url": "https://www.dateks.lv/cenas/korpusi/1253017-jonsplus-z20-mesh-black",
@@ -205148,11 +205206,22 @@
       "mpn": "Z20 MESH BLACK",
       "shop": "dateks",
       "brand": "Jonsplus"
+     },
+     {
+      "title": "Jonsplus Z20 Mesh, White",
+      "price": 104.08,
+      "url": "https://www.dateks.lv/cenas/korpusi/1253015-jonsplus-z20-mesh-white",
+      "shop_sku": "1253015",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/489/2058.jpg",
+      "mpn": "Z20 MESH WHITE",
+      "shop": "dateks",
+      "brand": "Jonsplus"
      }
     ],
     "min_price": 104.08,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/489/2058.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/853/2062.jpg"
    },
    {
     "key": "m-kingston-fury",
@@ -206901,6 +206970,26 @@
     "min_price": 127.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Lian_Li_G99_LAN217INFX_00_M4718466020642_0_lian_li_lancool_217_inf_midi_tower_black.webp"
+   },
+   {
+    "key": "m-lian-li-lancooliimeshc",
+    "name": "Lian Li LANCOOL II Mesh C",
+    "offers": [
+     {
+      "title": "Lian Li LANCOOL II Mesh C RGB, Tempered Glass, White",
+      "price": 98.8,
+      "url": "https://www.dateks.lv/cenas/korpusi/806465-lian-li-lancool-ii-mesh-c-rgb-tempered-glass-white",
+      "shop_sku": "806465",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/580/1438.jpg",
+      "mpn": "Lancool II mesh C RGB snow",
+      "shop": "dateks",
+      "brand": "Lian Li"
+     }
+    ],
+    "min_price": 98.8,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/580/1438.jpg"
    },
    {
     "key": "m-lian-li-lancooliii",
@@ -209477,6 +209566,17 @@
       "mpn": "MC400",
       "shop": "dateks",
       "brand": "Mars Gaming"
+     },
+     {
+      "title": "Mars Gaming MC-400, Tempered Glass, White",
+      "price": 74.15,
+      "url": "https://www.dateks.lv/cenas/korpusi/1237189-mars-gaming-mc-400-tempered-glass-white",
+      "shop_sku": "1237189",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/759/2160.jpg",
+      "mpn": "MC400W",
+      "shop": "dateks",
+      "brand": "Mars Gaming"
      }
     ],
     "min_price": 71.32,
@@ -209730,17 +209830,6 @@
       "image": "https://www.eltek.lv/i/pc-case-breeze-argb-flow-midi-white.spm.5789129-m1C.jpeg",
       "brand_hint": "MODECOM",
       "shop": "eltek",
-      "brand": "Modecom"
-     },
-     {
-      "title": "Modecom Breeze ARGB Flow, Tempered Glass, Black",
-      "price": 83.45,
-      "url": "https://www.dateks.lv/cenas/korpusi/1083533-modecom-breeze-argb-flow-tempered-glass-black",
-      "shop_sku": "1083533",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/485/1652.jpg",
-      "mpn": "AT-BREEZE-MG-ARGB-10-000000-0002",
-      "shop": "dateks",
       "brand": "Modecom"
      },
      {
@@ -210372,17 +210461,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "Modecom Volcano Apex 5F, Panoramic Tempered Glass, White",
-      "price": 110.65,
-      "url": "https://www.dateks.lv/cenas/korpusi/1096165-modecom-volcano-apex-5f-panoramic-tempered-glass-white",
-      "shop_sku": "1096165",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/674/1705.jpg",
-      "mpn": "AT-PANORAMA-5F-ARGB-20-000000-0002",
-      "shop": "dateks",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Volcano Apex 5F, Panoramic Tempered Glass, Black",
       "price": 110.65,
       "url": "https://www.dateks.lv/cenas/korpusi/1096164-modecom-volcano-apex-5f-panoramic-tempered-glass-black",
@@ -210390,6 +210468,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/655/1705.jpg",
       "mpn": "AT-PANORAMA-5F-ARGB-10-000000-0002",
+      "shop": "dateks",
+      "brand": "Modecom"
+     },
+     {
+      "title": "Modecom Volcano Apex 5F, Panoramic Tempered Glass, White",
+      "price": 110.65,
+      "url": "https://www.dateks.lv/cenas/korpusi/1096165-modecom-volcano-apex-5f-panoramic-tempered-glass-white",
+      "shop_sku": "1096165",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/674/1705.jpg",
+      "mpn": "AT-PANORAMA-5F-ARGB-20-000000-0002",
       "shop": "dateks",
       "brand": "Modecom"
      }
@@ -210578,17 +210667,6 @@
     "name": "Modecom Volcano Stellar Plus",
     "offers": [
      {
-      "title": "Modecom Volcano Stellar Plus, Tempered Glass, Black",
-      "price": 98.78,
-      "url": "https://www.dateks.lv/cenas/korpusi/1293503-modecom-volcano-stellar-plus-tempered-glass-black",
-      "shop_sku": "1293503",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/723/2180.jpg",
-      "mpn": "AT-STELLAR-PLUS-NF-0000-10",
-      "shop": "dateks",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Volcano Stellar Plus, Tempered Glass, White",
       "price": 98.78,
       "url": "https://www.dateks.lv/cenas/korpusi/1293504-modecom-volcano-stellar-plus-tempered-glass-white",
@@ -210598,11 +210676,22 @@
       "mpn": "AT-STELLAR-PLUS-NF-0000-20",
       "shop": "dateks",
       "brand": "Modecom"
+     },
+     {
+      "title": "Modecom Volcano Stellar Plus, Tempered Glass, Black",
+      "price": 98.78,
+      "url": "https://www.dateks.lv/cenas/korpusi/1293503-modecom-volcano-stellar-plus-tempered-glass-black",
+      "shop_sku": "1293503",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/723/2180.jpg",
+      "mpn": "AT-STELLAR-PLUS-NF-0000-10",
+      "shop": "dateks",
+      "brand": "Modecom"
      }
     ],
     "min_price": 98.78,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/723/2180.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/735/2180.jpg"
    },
    {
     "key": "m-modecom-casesexpanses",
@@ -210801,17 +210890,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "Modecom Computer cases SPACE Midi Black",
-      "price": 108.05,
-      "url": "https://www.dateks.lv/cenas/korpusi/1130079-modecom-computer-cases-space-midi-black",
-      "shop_sku": "1130079",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/951/1788.jpg",
-      "mpn": "AT-SPACE-PG-NF-10-000000-0002",
-      "shop": "dateks",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Computer cases SPACE Midi White",
       "price": 108.05,
       "url": "https://www.dateks.lv/cenas/korpusi/1130078-modecom-computer-cases-space-midi-white",
@@ -210819,6 +210897,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/956/1788.jpg",
       "mpn": "AT-SPACE-PG-NF-20-000000-0002",
+      "shop": "dateks",
+      "brand": "Modecom"
+     },
+     {
+      "title": "Modecom Computer cases SPACE Midi Black",
+      "price": 108.05,
+      "url": "https://www.dateks.lv/cenas/korpusi/1130079-modecom-computer-cases-space-midi-black",
+      "shop_sku": "1130079",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/951/1788.jpg",
+      "mpn": "AT-SPACE-PG-NF-10-000000-0002",
       "shop": "dateks",
       "brand": "Modecom"
      }
@@ -211105,17 +211194,6 @@
       "brand": "Montech"
      },
      {
-      "title": "Montech Sky 3, Tempered Glass, White",
-      "price": 113.06,
-      "url": "https://www.dateks.lv/cenas/korpusi/1405996-montech-sky-3-tempered-glass-white",
-      "shop_sku": "1405996",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/407/2318.jpg",
-      "mpn": "SKY 3 (W)",
-      "shop": "dateks",
-      "brand": "Montech"
-     },
-     {
       "title": "Montech Sky 3, Tempered Glass, Black",
       "price": 113.06,
       "url": "https://www.dateks.lv/cenas/korpusi/1405995-montech-sky-3-tempered-glass-black",
@@ -211123,6 +211201,17 @@
       "in_stock": true,
       "image": "https://www.dateks.lv/images/pic/400/400/400/2318.jpg",
       "mpn": "SKY 3 (B)",
+      "shop": "dateks",
+      "brand": "Montech"
+     },
+     {
+      "title": "Montech Sky 3, Tempered Glass, White",
+      "price": 113.06,
+      "url": "https://www.dateks.lv/cenas/korpusi/1405996-montech-sky-3-tempered-glass-white",
+      "shop_sku": "1405996",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/407/2318.jpg",
+      "mpn": "SKY 3 (W)",
       "shop": "dateks",
       "brand": "Montech"
      }
@@ -211743,6 +211832,17 @@
       "image_fb": "https://pictures.m79.lv/img/products/original/NZXTCC-H52FW-R1_1269810.webp",
       "mpn": "CC-H52FW-R1",
       "shop": "m79",
+      "brand": "NZXT"
+     },
+     {
+      "title": "NZXT H5 Flow (2024), Tempered Glass, White",
+      "price": 101.9,
+      "url": "https://www.dateks.lv/cenas/korpusi/1157895-nzxt-h5-flow-2024-tempered-glass-white",
+      "shop_sku": "1157895",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/587/1841.jpg",
+      "mpn": "CC-H52FW-01",
+      "shop": "dateks",
       "brand": "NZXT"
      },
      {
@@ -212390,17 +212490,6 @@
     "name": "Natec Diaxid 605",
     "offers": [
      {
-      "title": "Natec Diaxid 605 ARGB, Tempered Glass, White",
-      "price": 79.45,
-      "url": "https://www.dateks.lv/cenas/korpusi/1094391-natec-diaxid-605-argb-tempered-glass-white",
-      "shop_sku": "1094391",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/393/1704.jpg",
-      "mpn": "NPC-2173",
-      "shop": "dateks",
-      "brand": "Natec"
-     },
-     {
       "title": "Natec Diaxid 605 ARGB, Tempered Glass, Black",
       "price": 79.45,
       "url": "https://www.dateks.lv/cenas/korpusi/1094389-natec-diaxid-605-argb-tempered-glass-black",
@@ -212414,7 +212503,7 @@
     ],
     "min_price": 79.45,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/393/1704.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/344/1704.jpg"
    },
    {
     "key": "m-natec-diaxid605f",
@@ -213550,17 +213639,6 @@
       "brand": "Phanteks"
      },
      {
-      "title": "Phanteks XT Pro Ultra, Tempered Glass, Black",
-      "price": 98.8,
-      "url": "https://www.dateks.lv/cenas/korpusi/1080067-phanteks-xt-pro-ultra-tempered-glass-black",
-      "shop_sku": "1080067",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/961/1788.jpg",
-      "mpn": "PH-XT523P1_DBK01",
-      "shop": "dateks",
-      "brand": "Phanteks"
-     },
-     {
       "title": "Phanteks XT Pro Ultra, Tempered Glass, White",
       "price": 98.8,
       "url": "https://www.dateks.lv/cenas/korpusi/1081129-phanteks-xt-pro-ultra-tempered-glass-white",
@@ -213568,6 +213646,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/596/1744.jpg",
       "mpn": "PH-XT523P1_DWT01",
+      "shop": "dateks",
+      "brand": "Phanteks"
+     },
+     {
+      "title": "Phanteks XT Pro Ultra, Tempered Glass, Black",
+      "price": 98.8,
+      "url": "https://www.dateks.lv/cenas/korpusi/1080067-phanteks-xt-pro-ultra-tempered-glass-black",
+      "shop_sku": "1080067",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/961/1788.jpg",
+      "mpn": "PH-XT523P1_DBK01",
       "shop": "dateks",
       "brand": "Phanteks"
      }
@@ -213601,17 +213690,6 @@
     "name": "Phanteks XT V3",
     "offers": [
      {
-      "title": "Phanteks XT V3, Tempered Glass, White",
-      "price": 88.95,
-      "url": "https://www.dateks.lv/cenas/korpusi/1286783-phanteks-xt-v3-tempered-glass-white",
-      "shop_sku": "1286783",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/921/2159.jpg",
-      "mpn": "PH-XT325V_DWT01",
-      "shop": "dateks",
-      "brand": "Phanteks"
-     },
-     {
       "title": "Phanteks XT V3, Tempered Glass, Black",
       "price": 88.95,
       "url": "https://www.dateks.lv/cenas/korpusi/1286784-phanteks-xt-v3-tempered-glass-black",
@@ -213621,11 +213699,22 @@
       "mpn": "PH-XT325V_DBK01",
       "shop": "dateks",
       "brand": "Phanteks"
+     },
+     {
+      "title": "Phanteks XT V3, Tempered Glass, White",
+      "price": 88.95,
+      "url": "https://www.dateks.lv/cenas/korpusi/1286783-phanteks-xt-v3-tempered-glass-white",
+      "shop_sku": "1286783",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/921/2159.jpg",
+      "mpn": "PH-XT325V_DWT01",
+      "shop": "dateks",
+      "brand": "Phanteks"
      }
     ],
     "min_price": 88.95,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/921/2159.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/915/2159.jpg"
    },
    {
     "key": "m-phanteks-xtv5",
@@ -215866,6 +215955,26 @@
     "image": "https://www.dateks.lv/images/pic/400/400/231/2353.jpg"
    },
    {
+    "key": "m-sharkoon-s25w2",
+    "name": "Sharkoon S25 W2",
+    "offers": [
+     {
+      "title": "Sharkoon S25 W2 ARGB, Tempered Glass, Black",
+      "price": 112.22,
+      "url": "https://www.dateks.lv/cenas/korpusi/1418321-sharkoon-s25-w2-argb-tempered-glass-black",
+      "shop_sku": "1418321",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/237/2353.jpg",
+      "mpn": "4044951045709",
+      "shop": "dateks",
+      "brand": "Sharkoon"
+     }
+    ],
+    "min_price": 112.22,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/237/2353.jpg"
+   },
+   {
     "key": "m-sharkoon-sk3",
     "name": "Sharkoon SK3",
     "offers": [
@@ -216196,6 +216305,18 @@
     "name": "Sharkoon VS8",
     "offers": [
      {
+      "title": "VS8 RGB White",
+      "price": 65.0,
+      "url": "https://www.m79.lv/p/products/369676/Datoru+korpusi/Sharkoon/4044951039098",
+      "shop_sku": "369676",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951039098_3696760.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Sharkoon4044951039098_3696760.webp",
+      "mpn": "4044951039098",
+      "shop": "m79",
+      "brand": "Sharkoon"
+     },
+     {
       "title": "Sharkoon VS8 RGB",
       "price": 71.09,
       "url": "https://www.eltek.lv/o-sharkoon-vs8-rgb.3905020.p",
@@ -216216,11 +216337,22 @@
       "mpn": "4044951039074",
       "shop": "dateks",
       "brand": "Sharkoon"
+     },
+     {
+      "title": "Sharkoon VS8 RGB, Tempered Glass, White",
+      "price": 112.22,
+      "url": "https://www.dateks.lv/cenas/korpusi/1000933-sharkoon-vs8-rgb-tempered-glass-white",
+      "shop_sku": "1000933",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/295/1579.jpg",
+      "mpn": "4044951039098",
+      "shop": "dateks",
+      "brand": "Sharkoon"
      }
     ],
-    "min_price": 71.09,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/obudowa-sharkoon-vs8-rgb-biala.spm.5622694-m1a.jpeg"
+    "min_price": 65.0,
+    "shop_count": 3,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951039098_3696760.webp"
    },
    {
     "key": "m-sharkoon-vs9",
@@ -216636,6 +216768,37 @@
     "image": "https://www.dateks.lv/images/pic/400/400/393/1997.jpg"
    },
    {
+    "key": "m-silverstone-farah1mpro",
+    "name": "SilverStone FARA H1M PRO",
+    "offers": [
+     {
+      "title": "Silverstone FARA H1M PRO, Tempered Glass, White",
+      "price": 91.8,
+      "url": "https://www.dateks.lv/cenas/korpusi/836797-silverstone-fara-h1m-pro-tempered-glass-white",
+      "shop_sku": "836797",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/206/1254.jpg",
+      "mpn": "SST-FAH1MW-PRO",
+      "shop": "dateks",
+      "brand": "SilverStone"
+     },
+     {
+      "title": "Silverstone Fara H1M Pro, Tempered Glass, Black",
+      "price": 91.8,
+      "url": "https://www.dateks.lv/cenas/korpusi/750332-silverstone-fara-h1m-pro-tempered-glass-black",
+      "shop_sku": "750332",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/097/1089.jpg",
+      "mpn": "SST-FAH1MB-PRO",
+      "shop": "dateks",
+      "brand": "SilverStone"
+     }
+    ],
+    "min_price": 91.8,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/206/1254.jpg"
+   },
+   {
     "key": "m-silverstone-farav1mpro",
     "name": "SilverStone FARA V1M PRO",
     "offers": [
@@ -216694,37 +216857,6 @@
     "min_price": 83.8,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/225/1560.jpg"
-   },
-   {
-    "key": "m-silverstone-farah1mpro",
-    "name": "SilverStone Fara H1M Pro",
-    "offers": [
-     {
-      "title": "Silverstone Fara H1M Pro, Tempered Glass, Black",
-      "price": 91.8,
-      "url": "https://www.dateks.lv/cenas/korpusi/750332-silverstone-fara-h1m-pro-tempered-glass-black",
-      "shop_sku": "750332",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/097/1089.jpg",
-      "mpn": "SST-FAH1MB-PRO",
-      "shop": "dateks",
-      "brand": "SilverStone"
-     },
-     {
-      "title": "Silverstone FARA H1M PRO, Tempered Glass, White",
-      "price": 91.8,
-      "url": "https://www.dateks.lv/cenas/korpusi/836797-silverstone-fara-h1m-pro-tempered-glass-white",
-      "shop_sku": "836797",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/206/1254.jpg",
-      "mpn": "SST-FAH1MW-PRO",
-      "shop": "dateks",
-      "brand": "SilverStone"
-     }
-    ],
-    "min_price": 91.8,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/097/1089.jpg"
    },
    {
     "key": "m-silverstone-farar1v2",
@@ -218647,26 +218779,6 @@
     "min_price": 101.52,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/o-thermaltake-ceres-330-tg-argb-ca-1y2-00m6wn-01.pp.3934687-m1X.jpeg"
-   },
-   {
-    "key": "m-thermaltake-ceres350mxsnow",
-    "name": "Thermaltake Ceres 350 MX Snow",
-    "offers": [
-     {
-      "title": "Thermaltake Ceres 350 MX Snow White, Tempered Glass",
-      "price": 113.52,
-      "url": "https://www.dateks.lv/cenas/korpusi/1127884-thermaltake-ceres-350-mx-snow-white-tempered-glass",
-      "shop_sku": "1127884",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/561/1806.jpg",
-      "mpn": "CA-1Z3-00M6WN-00",
-      "shop": "dateks",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 113.52,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/561/1806.jpg"
    },
    {
     "key": "m-thermaltake-ceres500tg",
@@ -221096,27 +221208,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951039081_4612380.webp"
    },
    {
-    "key": "mpn-4044951039098",
-    "name": "VS8 RGB White",
-    "offers": [
-     {
-      "title": "VS8 RGB White",
-      "price": 65.0,
-      "url": "https://www.m79.lv/p/products/369676/Datoru+korpusi/Sharkoon/4044951039098",
-      "shop_sku": "369676",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951039098_3696760.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Sharkoon4044951039098_3696760.webp",
-      "mpn": "4044951039098",
-      "shop": "m79",
-      "brand": "Sharkoon"
-     }
-    ],
-    "min_price": 65.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951039098_3696760.webp"
-   },
-   {
     "key": "mpn-444014",
     "name": "VS9 Black",
     "offers": [
@@ -221512,26 +221603,6 @@
     "min_price": 64.18,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/obudowa-xilence-xilent-blade-ii-argb-czarna-xg161.spm.6069198-m1C.jpeg"
-   },
-   {
-    "key": "m-xilence-xilentblast",
-    "name": "Xilence XILENT BLAST",
-    "offers": [
-     {
-      "title": "Xilence XILENT BLAST Black, Tempered glass",
-      "price": 80.73,
-      "url": "https://www.dateks.lv/cenas/korpusi/939861-xilence-xilent-blast-black-tempered-glass",
-      "shop_sku": "939861",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/066/1379.jpg",
-      "mpn": "XG141",
-      "shop": "dateks",
-      "brand": "Xilence"
-     }
-    ],
-    "min_price": 80.73,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/066/1379.jpg"
    },
    {
     "key": "m-xilence-xilentbreeze",
@@ -221961,17 +222032,6 @@
     "name": "Zalman D50",
     "offers": [
      {
-      "title": "Zalman D50, Tempered Glass, White",
-      "price": 106.27,
-      "url": "https://www.dateks.lv/cenas/korpusi/1539217-zalman-d50-tempered-glass-white",
-      "shop_sku": "1539217",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/553/2697.jpg",
-      "mpn": "D50 White",
-      "shop": "dateks",
-      "brand": "Zalman"
-     },
-     {
       "title": "Zalman D50, Tempered Glass, Black",
       "price": 106.27,
       "url": "https://www.dateks.lv/cenas/korpusi/1538573-zalman-d50-tempered-glass-black",
@@ -221985,7 +222045,7 @@
     ],
     "min_price": 106.27,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/553/2697.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/534/2695.jpg"
    },
    {
     "key": "zalman-i3-atx-black-led-fan-x4",
@@ -225496,25 +225556,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/404/2347.jpg"
    },
    {
-    "key": "mpn-apf3pf1131712",
-    "name": "APNX FP2-120 PWM ARGB, White",
-    "offers": [
-     {
-      "title": "APNX FP2-120 PWM ARGB, White",
-      "price": 31.64,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1417853-apnx-fp2-120-pwm-argb-white",
-      "shop_sku": "1417853",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/159/2354.jpg",
-      "mpn": "APF3-PF11317.12",
-      "shop": "dateks"
-     }
-    ],
-    "min_price": 31.64,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/159/2354.jpg"
-   },
-   {
     "key": "mpn-apf3pf1131721",
     "name": "APNX FP2-120 PWM ARGB, White",
     "offers": [
@@ -225543,6 +225584,25 @@
     "min_price": 18.8,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/APNXAPF3-PF1131721_1710500.webp"
+   },
+   {
+    "key": "mpn-apf3pf1131712",
+    "name": "APNX FP2-120 PWM ARGB, White",
+    "offers": [
+     {
+      "title": "APNX FP2-120 PWM ARGB, White",
+      "price": 31.64,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1417853-apnx-fp2-120-pwm-argb-white",
+      "shop_sku": "1417853",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/159/2354.jpg",
+      "mpn": "APF3-PF11317.12",
+      "shop": "dateks"
+     }
+    ],
+    "min_price": 31.64,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/159/2354.jpg"
    },
    {
     "key": "m-asrock-challenger240digital",
@@ -227214,26 +227274,6 @@
     "image": "https://www.eltek.lv/i/acer-fan-cpu.spm.6005263-m1d.jpeg"
    },
    {
-    "key": "m-aerocool-airfrost2",
-    "name": "Aerocool Air Frost 2",
-    "offers": [
-     {
-      "title": "Aerocool Air Frost 2",
-      "price": 25.92,
-      "url": "https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji/1022965-aerocool-air-frost-2",
-      "shop_sku": "1022965",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/693/1563.jpg",
-      "mpn": "AEROPGSAIR-FROST2-FR",
-      "shop": "dateks",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 25.92,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/693/1563.jpg"
-   },
-   {
     "key": "m-aerocool-airfrost2processor9",
     "name": "Aerocool Air Frost 2 Processor 9",
     "offers": [
@@ -228018,17 +228058,6 @@
     "name": "Akasa SOHO",
     "offers": [
      {
-      "title": "Akasa SOHO AR, 120mm, Black",
-      "price": 33.0,
-      "url": "https://www.dateks.lv/cenas/ventilatori/731796-akasa-soho-ar-120mm-black",
-      "shop_sku": "731796",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/919/1050.jpg",
-      "mpn": "AK-FN108",
-      "shop": "dateks",
-      "brand": "Akasa"
-     },
-     {
       "title": "Akasa SOHO AR, 120mm, White",
       "price": 33.0,
       "url": "https://www.dateks.lv/cenas/ventilatori/824570-akasa-soho-ar-120mm-white",
@@ -228038,11 +228067,22 @@
       "mpn": "AK-FN108-WH",
       "shop": "dateks",
       "brand": "Akasa"
+     },
+     {
+      "title": "Akasa SOHO AR, 120mm, Black",
+      "price": 33.0,
+      "url": "https://www.dateks.lv/cenas/ventilatori/731796-akasa-soho-ar-120mm-black",
+      "shop_sku": "731796",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/919/1050.jpg",
+      "mpn": "AK-FN108",
+      "shop": "dateks",
+      "brand": "Akasa"
      }
     ],
     "min_price": 33.0,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/919/1050.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/039/1614.jpg"
    },
    {
     "key": "m-akasa-sohoar12reverse",
@@ -228174,26 +228214,6 @@
     "min_price": 36.38,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/636/661.jpg"
-   },
-   {
-    "key": "m-akasa-vegastly",
-    "name": "Akasa Vegas TLY",
-    "offers": [
-     {
-      "title": "Akasa Vegas TLY",
-      "price": 33.0,
-      "url": "https://www.dateks.lv/cenas/ventilatori/177989-akasa-vegas-tly",
-      "shop_sku": "177989",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/807/884.jpg",
-      "mpn": "AK-FN103",
-      "shop": "dateks",
-      "brand": "Akasa"
-     }
-    ],
-    "min_price": 33.0,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/807/884.jpg"
    },
    {
     "key": "m-akasa-vegasx7",
@@ -231055,22 +231075,22 @@
     "offers": [
      {
       "title": "CASE FAN 120MM BIONIX P12 ARGB/ACFAN00335A ARCTIC",
-      "price": 20.85,
+      "price": 20.82,
       "url": "https://multicore.lv/product/acfan00335a_case-fan-120mm-bionix-p12-3",
       "shop_sku": "acfan00335a_case-fan-120mm-bionix-p12-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495494/f051c46a-e492-4f88-916a-e89d9dbfa295.Jpeg",
+      "image": "https://multicore.lv/image/254706086/f051c46a-e492-4f88-916a-e89d9dbfa295.Jpeg",
       "mpn": "ACFAN00335A",
       "shop": "multicore",
       "brand": "Arctic"
      },
      {
       "title": "CASE FAN 120MM BIONIX P12 ARGB/WHT ACFAN00336A ARCTIC",
-      "price": 21.68,
+      "price": 21.66,
       "url": "https://multicore.lv/product/acfan00336a_case-fan-120mm-bionix-p12-2",
       "shop_sku": "acfan00336a_case-fan-120mm-bionix-p12-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496628/b82a3692-a031-4d1e-8e79-f07511e176b2.Jpeg",
+      "image": "https://multicore.lv/image/254707019/b82a3692-a031-4d1e-8e79-f07511e176b2.Jpeg",
       "mpn": "ACFAN00336A",
       "shop": "multicore",
       "brand": "Arctic"
@@ -231098,9 +231118,9 @@
       "brand": "Arctic"
      }
     ],
-    "min_price": 20.85,
+    "min_price": 20.82,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254495494/f051c46a-e492-4f88-916a-e89d9dbfa295.Jpeg"
+    "image": "https://multicore.lv/image/254706086/f051c46a-e492-4f88-916a-e89d9dbfa295.Jpeg"
    },
    {
     "key": "m-arctic-bionixp123gab",
@@ -231266,11 +231286,11 @@
     "offers": [
      {
       "title": "CASE FAN 140MM BIONIX P14 ARGB/ACFAN00339A ARCTIC",
-      "price": 22.78,
+      "price": 22.76,
       "url": "https://multicore.lv/product/acfan00339a_case-fan-140mm-bionix-p14-3",
       "shop_sku": "acfan00339a_case-fan-140mm-bionix-p14-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254498881/c9696589-77a9-4e8e-826c-69eaa73c8bfe.Jpeg",
+      "image": "https://multicore.lv/image/254708372/c9696589-77a9-4e8e-826c-69eaa73c8bfe.Jpeg",
       "mpn": "ACFAN00339A",
       "shop": "multicore",
       "brand": "Arctic"
@@ -231288,11 +231308,11 @@
      },
      {
       "title": "CASE FAN 140MM BIONIX P14 ARGB/WHITE ACFAN00340A ARCTIC",
-      "price": 23.6,
+      "price": 23.57,
       "url": "https://multicore.lv/product/acfan00340a_case-fan-140mm-bionix-p14-2",
       "shop_sku": "acfan00340a_case-fan-140mm-bionix-p14-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254500609/685364a5-1cca-4b8f-9cf1-0bbc21d0b176.Jpeg",
+      "image": "https://multicore.lv/image/254709710/685364a5-1cca-4b8f-9cf1-0bbc21d0b176.Jpeg",
       "mpn": "ACFAN00340A",
       "shop": "multicore",
       "brand": "Arctic"
@@ -231309,9 +231329,9 @@
       "brand": "Arctic"
      }
     ],
-    "min_price": 22.78,
+    "min_price": 22.76,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254498881/c9696589-77a9-4e8e-826c-69eaa73c8bfe.Jpeg"
+    "image": "https://multicore.lv/image/254708372/c9696589-77a9-4e8e-826c-69eaa73c8bfe.Jpeg"
    },
    {
     "key": "m-arctic-bionixp140",
@@ -233727,22 +233747,22 @@
      },
      {
       "title": "CASE FAN 140MM P14 PRO A-RGB/ACFAN00315A ARCTIC",
-      "price": 18.62,
+      "price": 18.6,
       "url": "https://multicore.lv/product/acfan00315a_case-fan-140mm-p14-pro-rgb-3",
       "shop_sku": "acfan00315a_case-fan-140mm-p14-pro-rgb-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254491473/064b5710-d69a-43e8-bd8b-2571d04d0efa.Jpeg",
+      "image": "https://multicore.lv/image/254703354/064b5710-d69a-43e8-bd8b-2571d04d0efa.Jpeg",
       "mpn": "ACFAN00315A",
       "shop": "multicore",
       "brand": "Arctic"
      },
      {
       "title": "CASE FAN 140MM P14 PRO A-RGB/WHT ACFAN00318A ARCTIC",
-      "price": 20.01,
+      "price": 19.98,
       "url": "https://multicore.lv/product/acfan00318a_case-fan-140mm-p14-pro-rgb-1",
       "shop_sku": "acfan00318a_case-fan-140mm-p14-pro-rgb-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254494003/024bb653-7b15-43b9-baf9-cad710fcea48.Jpeg",
+      "image": "https://multicore.lv/image/254705396/024bb653-7b15-43b9-baf9-cad710fcea48.Jpeg",
       "mpn": "ACFAN00318A",
       "shop": "multicore",
       "brand": "Arctic"
@@ -234102,22 +234122,22 @@
      },
      {
       "title": "CASE FAN 140MM P14 PRO REVERSE/A-RGB ACFAN00323A ARCTIC",
-      "price": 18.91,
+      "price": 18.89,
       "url": "https://multicore.lv/product/acfan00323a_case-fan-140mm-p14-pro",
       "shop_sku": "acfan00323a_case-fan-140mm-p14-pro",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254492050/31bbc51b-c0b0-4f55-8370-0dc98646338d.Jpeg",
+      "image": "https://multicore.lv/image/254703949/31bbc51b-c0b0-4f55-8370-0dc98646338d.Jpeg",
       "mpn": "ACFAN00323A",
       "shop": "multicore",
       "brand": "Arctic"
      },
      {
       "title": "CASE FAN 140MM P14 PRO REVERSE/A-RGB WHT ACFAN00324A ARCTIC",
-      "price": 20.3,
+      "price": 20.28,
       "url": "https://multicore.lv/product/acfan00324a_case-fan-140mm-p14-pro-1",
       "shop_sku": "acfan00324a_case-fan-140mm-p14-pro-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254494402/468ae62c-9bb8-44d3-bf50-8f23803d57dc.Jpeg",
+      "image": "https://multicore.lv/image/254705496/468ae62c-9bb8-44d3-bf50-8f23803d57dc.Jpeg",
       "mpn": "ACFAN00324A",
       "shop": "multicore",
       "brand": "Arctic"
@@ -237466,11 +237486,11 @@
     "offers": [
      {
       "title": "CASE FAN 120MM/CO-9051075-WW CORSAIR",
-      "price": 20.76,
+      "price": 20.75,
       "url": "https://multicore.lv/product/co-9051075-ww_case-fan-120mm-co-9051075-ww",
       "shop_sku": "co-9051075-ww_case-fan-120mm-co-9051075-ww",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254495360/30f307eb-31cc-4eb8-8c85-a1cbdef80722.Jpeg",
+      "image": "https://multicore.lv/image/254705983/30f307eb-31cc-4eb8-8c85-a1cbdef80722.Jpeg",
       "mpn": "CO-9051075-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -237531,9 +237551,9 @@
       "brand": "Corsair"
      }
     ],
-    "min_price": 20.76,
+    "min_price": 20.75,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254495360/30f307eb-31cc-4eb8-8c85-a1cbdef80722.Jpeg"
+    "image": "https://multicore.lv/image/254705983/30f307eb-31cc-4eb8-8c85-a1cbdef80722.Jpeg"
    },
    {
     "key": "m-corsair-rs140",
@@ -238851,26 +238871,6 @@
     "min_price": 19.4,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Deepcool_R-AG400-BKAMMG2-G_600893663_0_600893663_0_i1064.webp"
-   },
-   {
-    "key": "m-deepcool-ag400whv2",
-    "name": "DeepCool AG400 WH V2",
-    "offers": [
-     {
-      "title": "DeepCool AG400 WH ARGB V2, White",
-      "price": 39.87,
-      "url": "https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji/1246714-deepcool-ag400-wh-argb-v2-white",
-      "shop_sku": "1246714",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/015/2017.jpg",
-      "mpn": "R-AG400-WHAMMN-GJD",
-      "shop": "dateks",
-      "brand": "DeepCool"
-     }
-    ],
-    "min_price": 39.87,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/015/2017.jpg"
    },
    {
     "key": "m-deepcool-ag600",
@@ -240788,8 +240788,8 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134155_1.webp?v=a407dd57ff61c145b15869dc"
    },
    {
-    "key": "m-deepcool-fl12wh3in13gab",
-    "name": "DeepCool FL12 WH 3IN1 (3 gab.)",
+    "key": "m-deepcool-fl12wh3in1",
+    "name": "DeepCool FL12 WH 3 IN 1",
     "offers": [
      {
       "title": "Deepcool Fan - FL12 WH 3 IN 1 - White",
@@ -240812,21 +240812,10 @@
       "mpn": "R-FL12-WHAPN3-G",
       "shop": "balticdata",
       "brand": "DeepCool"
-     },
-     {
-      "title": "DeepCool FL12 WH 3IN1, 3 Pack, White",
-      "price": 35.73,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1280010-deepcool-fl12-wh-3in1-3-pack-white",
-      "shop_sku": "1280010",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/779/2135.jpg",
-      "mpn": "R-FL12-WHAPN3-G",
-      "shop": "dateks",
-      "brand": "DeepCool"
      }
     ],
     "min_price": 30.87,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://multicore.lv/image/254613880/original.jpg"
    },
    {
@@ -244745,17 +244734,6 @@
       "brand": "Fractal Design"
      },
      {
-      "title": "Fractal Design Dynamic 3 - 12 RGB Black, 3 Pack",
-      "price": 45.72,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1457209-fractaldesign-dynamic-3-12-rgb-black-3-pack",
-      "shop_sku": "1457209",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/414/2576.jpg",
-      "mpn": "FD-F-DR3-1203",
-      "shop": "dateks",
-      "brand": "Fractal Design"
-     },
-     {
       "title": "Fractal Design Fan, 3-Pack - Dynamic 3 14 RGB - Black",
       "price": 47.53,
       "url": "https://multicore.lv/product/fd-f-dr3-1403_fractal-design-fan-3-pack-1",
@@ -244801,7 +244779,7 @@
      }
     ],
     "min_price": 42.41,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://multicore.lv/image/254654709/original.jpg"
    },
    {
@@ -245077,6 +245055,17 @@
       "brand": "Fractal Design"
      },
      {
+      "title": "Fractal Design Dynamic 3 - 12 RGB White",
+      "price": 23.42,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1495138-fractaldesign-dynamic-3-12-rgb-white",
+      "shop_sku": "1495138",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/696/2523.jpg",
+      "mpn": "FD-F-DR3-1202",
+      "shop": "dateks",
+      "brand": "Fractal Design"
+     },
+     {
       "title": "Fractal Design Dynamic 3 - 14 RGB Black",
       "price": 25.19,
       "url": "https://www.dateks.lv/cenas/ventilatori/1474913-fractaldesign-dynamic-3-14-rgb-black",
@@ -245099,17 +245088,6 @@
       "brand": "Fractal Design"
      },
      {
-      "title": "Fractal Design Dynamic 3 - 120 Reverse, White",
-      "price": 28.0,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1522602-fractaldesign-dynamic-3-120-reverse-white",
-      "shop_sku": "1522602",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/238/2666.jpg",
-      "mpn": "FD-F-DY3-1203",
-      "shop": "dateks",
-      "brand": "Fractal Design"
-     },
-     {
       "title": "Fractal Design Dynamic 3 - 12 Reverse, Black",
       "price": 28.0,
       "url": "https://www.dateks.lv/cenas/ventilatori/1509724-fractaldesign-dynamic-3-12-reverse-black",
@@ -245117,6 +245095,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/729/2646.jpg",
       "mpn": "FD-F-DY3-1202",
+      "shop": "dateks",
+      "brand": "Fractal Design"
+     },
+     {
+      "title": "Fractal Design Dynamic 3 - 120 Reverse, White",
+      "price": 28.0,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1522602-fractaldesign-dynamic-3-120-reverse-white",
+      "shop_sku": "1522602",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/238/2666.jpg",
+      "mpn": "FD-F-DY3-1203",
       "shop": "dateks",
       "brand": "Fractal Design"
      },
@@ -245608,17 +245597,6 @@
       "brand": "Gamemax"
      },
      {
-      "title": "Gamemax Sigma 520 Digital WH, White",
-      "price": 31.62,
-      "url": "https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji/1398634-gamemax-sigma-520-digital-wh-white",
-      "shop_sku": "1398634",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/356/2300.jpg",
-      "mpn": "SIGMA520 DIGITAL WH",
-      "shop": "dateks",
-      "brand": "Gamemax"
-     },
-     {
       "title": "Gamemax Ice Force WH, White",
       "price": 31.62,
       "url": "https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji/1398638-gamemax-ice-force-wh-white",
@@ -245637,6 +245615,17 @@
       "in_stock": true,
       "image": "https://www.dateks.lv/images/pic/400/400/135/2381.jpg",
       "mpn": "GAMMA 90 DIGITAL BK",
+      "shop": "dateks",
+      "brand": "Gamemax"
+     },
+     {
+      "title": "Gamemax Sigma 520 Digital WH, White",
+      "price": 31.62,
+      "url": "https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji/1398634-gamemax-sigma-520-digital-wh-white",
+      "shop_sku": "1398634",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/356/2300.jpg",
+      "mpn": "SIGMA520 DIGITAL WH",
       "shop": "dateks",
       "brand": "Gamemax"
      },
@@ -254984,7 +254973,7 @@
     "offers": [
      {
       "title": "Light Wings LX 3-Pack 140 mm Case Fan BL127",
-      "price": 42.0,
+      "price": 51.0,
       "url": "https://www.m79.lv/p/products/149785/Datoru+dzesetaji/be+quiet!/BL127",
       "shop_sku": "149785",
       "in_stock": false,
@@ -254995,7 +254984,7 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 42.0,
+    "min_price": 51.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BL127_1497850.webp"
    },
@@ -256100,7 +256089,7 @@
     "offers": [
      {
       "title": "Modecom VOLCANO 0C T200 AIR COOLER 120 WHITE",
-      "price": 29.18,
+      "price": 32.18,
       "url": "https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji/1399267-modecom-volcano-0c-t200-air-cooler-120-white",
       "shop_sku": "1399267",
       "in_stock": false,
@@ -256110,7 +256099,7 @@
       "brand": "Modecom"
      }
     ],
-    "min_price": 29.18,
+    "min_price": 32.18,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/548/2302.jpg"
    },
@@ -256360,17 +256349,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "Modecom Volcano Apex 140 ARGB, Reverse Blade, Black",
-      "price": 26.64,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1207028-modecom-volcano-apex-140-argb-reverse-blade-black",
-      "shop_sku": "1207028",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/202/1912.jpg",
-      "mpn": "FAN-APEX-140R-ARGB-100",
-      "shop": "dateks",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Volcano Apex 140 ARGB, Black",
       "price": 26.64,
       "url": "https://www.dateks.lv/cenas/ventilatori/1207030-modecom-volcano-apex-140-argb-black",
@@ -256378,6 +256356,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/212/1912.jpg",
       "mpn": "FAN-APEX-140S-ARGB-100",
+      "shop": "dateks",
+      "brand": "Modecom"
+     },
+     {
+      "title": "Modecom Volcano Apex 140 ARGB, Reverse Blade, Black",
+      "price": 26.64,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1207028-modecom-volcano-apex-140-argb-reverse-blade-black",
+      "shop_sku": "1207028",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/202/1912.jpg",
+      "mpn": "FAN-APEX-140R-ARGB-100",
       "shop": "dateks",
       "brand": "Modecom"
      },
@@ -256435,17 +256424,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "Modecom Volcano Loop 120 ARGB, Reverse Blade, White",
-      "price": 23.33,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1301408-modecom-volcano-loop-120-argb-reverse-blade-white",
-      "shop_sku": "1301408",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/015/2207.jpg",
-      "mpn": "FAN-LOOP-120R-ARGB-200",
-      "shop": "dateks",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Volcano Loop 120 ARGB, White",
       "price": 23.33,
       "url": "https://www.dateks.lv/cenas/ventilatori/1301410-modecom-volcano-loop-120-argb-white",
@@ -256453,6 +256431,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/028/2207.jpg",
       "mpn": "FAN-LOOP-120S-ARGB-200",
+      "shop": "dateks",
+      "brand": "Modecom"
+     },
+     {
+      "title": "Modecom Volcano Loop 120 ARGB, Reverse Blade, White",
+      "price": 23.33,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1301408-modecom-volcano-loop-120-argb-reverse-blade-white",
+      "shop_sku": "1301408",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/015/2207.jpg",
+      "mpn": "FAN-LOOP-120R-ARGB-200",
       "shop": "dateks",
       "brand": "Modecom"
      }
@@ -256498,35 +256487,24 @@
     "offers": [
      {
       "title": "CASE FAN 120MM/AX120 PRO WHITE MONTECH",
-      "price": 22.14,
+      "price": 22.12,
       "url": "https://multicore.lv/product/ax120-pro-white_case-fan-120mm-ax120-pro-1",
       "shop_sku": "ax120-pro-white_case-fan-120mm-ax120-pro-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497490/186a42d4-6e2e-419e-a97d-96b7e393e80b.Jpeg",
+      "image": "https://multicore.lv/image/254707587/186a42d4-6e2e-419e-a97d-96b7e393e80b.Jpeg",
       "mpn": "AX120-PRO-WHITE",
       "shop": "multicore",
       "brand": "Montech"
      },
      {
       "title": "CASE FAN 120MM/AX120 PRO BLACK MONTECH",
-      "price": 22.14,
+      "price": 22.12,
       "url": "https://multicore.lv/product/ax120-pro-black_case-fan-120mm-ax120-pro-2",
       "shop_sku": "ax120-pro-black_case-fan-120mm-ax120-pro-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497574/6789ee14-cdbe-45a6-b5f5-277d863eae93.Jpeg",
+      "image": "https://multicore.lv/image/254707680/6789ee14-cdbe-45a6-b5f5-277d863eae93.Jpeg",
       "mpn": "AX120-PRO-BLACK",
       "shop": "multicore",
-      "brand": "Montech"
-     },
-     {
-      "title": "Montech AX120 PRO PWM ARGB, Black",
-      "price": 23.95,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1292101-montech-ax120-pro-pwm-argb-black",
-      "shop_sku": "1292101",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/974/2214.jpg",
-      "mpn": "AX120 PRO BLACK",
-      "shop": "dateks",
       "brand": "Montech"
      },
      {
@@ -256539,11 +256517,22 @@
       "mpn": "AX120 PRO WHITE",
       "shop": "dateks",
       "brand": "Montech"
+     },
+     {
+      "title": "Montech AX120 PRO PWM ARGB, Black",
+      "price": 23.95,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1292101-montech-ax120-pro-pwm-argb-black",
+      "shop_sku": "1292101",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/974/2214.jpg",
+      "mpn": "AX120 PRO BLACK",
+      "shop": "dateks",
+      "brand": "Montech"
      }
     ],
-    "min_price": 22.14,
+    "min_price": 22.12,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254497490/186a42d4-6e2e-419e-a97d-96b7e393e80b.Jpeg"
+    "image": "https://multicore.lv/image/254707587/186a42d4-6e2e-419e-a97d-96b7e393e80b.Jpeg"
    },
    {
     "key": "m-montech-ax120pwm",
@@ -256714,18 +256703,18 @@
       "url": "https://multicore.lv/product/ax140pwmblack_case-fan-140mm-ax140-pwm",
       "shop_sku": "ax140pwmblack_case-fan-140mm-ax140-pwm",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496202/347eee4f-1100-43b1-af26-ad7caedec0e0.Jpeg",
+      "image": "https://multicore.lv/image/254706585/347eee4f-1100-43b1-af26-ad7caedec0e0.Jpeg",
       "mpn": "AX140PWMBLACK",
       "shop": "multicore",
       "brand": "Montech"
      },
      {
       "title": "CASE FAN 140MM/AX140 PWM WHITE MONTECH",
-      "price": 22.14,
+      "price": 22.12,
       "url": "https://multicore.lv/product/ax140pwmwhite_case-fan-140mm-ax140-pwm-2",
       "shop_sku": "ax140pwmwhite_case-fan-140mm-ax140-pwm-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497611/a4daffc1-d3e7-4fe2-83a0-6d916b2eacd0.Jpeg",
+      "image": "https://multicore.lv/image/254707721/a4daffc1-d3e7-4fe2-83a0-6d916b2eacd0.Jpeg",
       "mpn": "AX140PWMWHITE",
       "shop": "multicore",
       "brand": "Montech"
@@ -257003,17 +256992,6 @@
     "name": "Montech HP140 PWM",
     "offers": [
      {
-      "title": "Montech HP140 PWM ARGB, Black",
-      "price": 26.62,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1203212-montech-hp140-pwm-argb-black",
-      "shop_sku": "1203212",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/161/1975.jpg",
-      "mpn": "HP140 ARGB PWM (B)",
-      "shop": "dateks",
-      "brand": "Montech"
-     },
-     {
       "title": "Montech HP140 PWM ARGB, White",
       "price": 26.62,
       "url": "https://www.dateks.lv/cenas/ventilatori/1210566-montech-hp140-pwm-argb-white",
@@ -257023,11 +257001,22 @@
       "mpn": "HP140 ARGB PWM (W)",
       "shop": "dateks",
       "brand": "Montech"
+     },
+     {
+      "title": "Montech HP140 PWM ARGB, Black",
+      "price": 26.62,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1203212-montech-hp140-pwm-argb-black",
+      "shop_sku": "1203212",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/161/1975.jpg",
+      "mpn": "HP140 ARGB PWM (B)",
+      "shop": "dateks",
+      "brand": "Montech"
      }
     ],
     "min_price": 26.62,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/161/1975.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/170/1975.jpg"
    },
    {
     "key": "m-montech-hp140pwm3packhub3gab",
@@ -257717,22 +257706,22 @@
     "offers": [
      {
       "title": "CASE FAN 120MM/RX120 PRO BLACK MONTECH",
-      "price": 22.14,
+      "price": 22.12,
       "url": "https://multicore.lv/product/rx120-pro-black_case-fan-120mm-rx120-pro-1",
       "shop_sku": "rx120-pro-black_case-fan-120mm-rx120-pro-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497495/f5e389c5-b7e9-4eda-a660-30034ef825d9.Jpeg",
+      "image": "https://multicore.lv/image/254707607/f5e389c5-b7e9-4eda-a660-30034ef825d9.Jpeg",
       "mpn": "RX120-PRO-BLACK",
       "shop": "multicore",
       "brand": "Montech"
      },
      {
       "title": "CASE FAN 120MM/RX120 PRO WHITE MONTECH",
-      "price": 22.14,
+      "price": 22.12,
       "url": "https://multicore.lv/product/rx120-pro-white_case-fan-120mm-rx120-pro-2",
       "shop_sku": "rx120-pro-white_case-fan-120mm-rx120-pro-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497513/ba888287-4df6-4de6-9fcd-2ec579f173e6.Jpeg",
+      "image": "https://multicore.lv/image/254707641/ba888287-4df6-4de6-9fcd-2ec579f173e6.Jpeg",
       "mpn": "RX120-PRO-WHITE",
       "shop": "multicore",
       "brand": "Montech"
@@ -257760,9 +257749,9 @@
       "brand": "Montech"
      }
     ],
-    "min_price": 22.14,
+    "min_price": 22.12,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254497495/f5e389c5-b7e9-4eda-a660-30034ef825d9.Jpeg"
+    "image": "https://multicore.lv/image/254707607/f5e389c5-b7e9-4eda-a660-30034ef825d9.Jpeg"
    },
    {
     "key": "m-montech-rx120pro3in1",
@@ -257942,18 +257931,18 @@
       "url": "https://multicore.lv/product/rx140pwmblack_case-fan-140mm-rx140-pwm",
       "shop_sku": "rx140pwmblack_case-fan-140mm-rx140-pwm",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254496174/eea1ead0-cea2-4cdb-8973-69e025ef1eaa.Jpeg",
+      "image": "https://multicore.lv/image/254706577/eea1ead0-cea2-4cdb-8973-69e025ef1eaa.Jpeg",
       "mpn": "RX140PWMBLACK",
       "shop": "multicore",
       "brand": "Montech"
      },
      {
       "title": "CASE FAN 140MM/RX140 PWM WHITE MONTECH",
-      "price": 22.14,
+      "price": 22.12,
       "url": "https://multicore.lv/product/rx140pwmwhite_case-fan-140mm-rx140-pwm-2",
       "shop_sku": "rx140pwmwhite_case-fan-140mm-rx140-pwm-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497624/dda5fcb5-ec97-430a-9a5f-73842e0b055c.Jpeg",
+      "image": "https://multicore.lv/image/254707734/dda5fcb5-ec97-430a-9a5f-73842e0b055c.Jpeg",
       "mpn": "RX140PWMWHITE",
       "shop": "multicore",
       "brand": "Montech"
@@ -257983,7 +257972,7 @@
     ],
     "min_price": 21.2,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254496174/eea1ead0-cea2-4cdb-8973-69e025ef1eaa.Jpeg"
+    "image": "https://multicore.lv/image/254706577/eea1ead0-cea2-4cdb-8973-69e025ef1eaa.Jpeg"
    },
    {
     "key": "mpn-nfa4x1024vpwm",
@@ -261979,21 +261968,10 @@
       "brand_hint": "NOCTUA",
       "shop": "eltek",
       "brand": "Noctua"
-     },
-     {
-      "title": "Noctua NF-A8 5V PWM",
-      "price": 34.8,
-      "url": "https://www.dateks.lv/cenas/ventilatori/172749-noctua-nf-a8-5v-pwm",
-      "shop_sku": "172749",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/208/888.jpg",
-      "mpn": "NF-A8 5V PWM",
-      "shop": "dateks",
-      "brand": "Noctua"
      }
     ],
     "min_price": 26.03,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.eltek.lv/i/wentylator-noctua-nf-a8-5v-pwm.spm.2397904-m1a.jpeg"
    },
    {
@@ -265623,19 +265601,19 @@
     "offers": [
      {
       "title": "CASE FAN 120MM/DELTA F12 BK 3 IN 1 OCYPUS",
-      "price": 21.3,
+      "price": 21.27,
       "url": "https://multicore.lv/product/delta-f12-bk3nm00x-gl_case-fan-120mm-delta-f12-bk-3",
       "shop_sku": "delta-f12-bk3nm00x-gl_case-fan-120mm-delta-f12-bk-3",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254496330/8ecbef58-d629-40cb-a07d-5b2c5d06b6d2.Jpeg",
+      "image": "https://multicore.lv/image/254706657/8ecbef58-d629-40cb-a07d-5b2c5d06b6d2.Jpeg",
       "mpn": "DELTA-F12-BK3NM00X-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 21.3,
+    "min_price": 21.27,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254496330/8ecbef58-d629-40cb-a07d-5b2c5d06b6d2.Jpeg"
+    "image": "https://multicore.lv/image/254706657/8ecbef58-d629-40cb-a07d-5b2c5d06b6d2.Jpeg"
    },
    {
     "key": "m-ocypus-deltaa40elitedual",
@@ -265857,17 +265835,6 @@
     "name": "Ocypus Gamma F12 Elite 3 IN (3 gab.)",
     "offers": [
      {
-      "title": "Ocypus Gamma F12 Elite ARGB 3 IN 1, 3 Pack, Black",
-      "price": 30.12,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1491119-ocypus-gamma-f12-elite-argb-3-in-1-3-pack-black",
-      "shop_sku": "1491119",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/885/2528.jpg",
-      "mpn": "Gamma-F12-BK3AM00E-GL",
-      "shop": "dateks",
-      "brand": "Ocypus"
-     },
-     {
       "title": "Ocypus Gamma F12 Elite ARGB 3 IN 1, 3 Pack, White",
       "price": 30.12,
       "url": "https://www.dateks.lv/cenas/ventilatori/1491120-ocypus-gamma-f12-elite-argb-3-in-1-3-pack-white",
@@ -265877,27 +265844,27 @@
       "mpn": "Gamma-F12-WH3AM00E-GL",
       "shop": "dateks",
       "brand": "Ocypus"
+     },
+     {
+      "title": "Ocypus Gamma F12 Elite ARGB 3 IN 1, 3 Pack, Black",
+      "price": 30.12,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1491119-ocypus-gamma-f12-elite-argb-3-in-1-3-pack-black",
+      "shop_sku": "1491119",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/885/2528.jpg",
+      "mpn": "Gamma-F12-BK3AM00E-GL",
+      "shop": "dateks",
+      "brand": "Ocypus"
      }
     ],
     "min_price": 30.12,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/885/2528.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/890/2528.jpg"
    },
    {
     "key": "m-ocypus-gammaf12elitereverseblade3gab",
     "name": "Ocypus Gamma F12 Elite REVERSE BLADE (3 gab.)",
     "offers": [
-     {
-      "title": "Ocypus Gamma F12 Elite ARGB REVERSE BLADE 3 IN 1, 3 Pack, Black",
-      "price": 30.12,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1491121-ocypus-gamma-f12-elite-argb-reverse-blade-3-in-1-3-pack-black",
-      "shop_sku": "1491121",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/887/2528.jpg",
-      "mpn": "Gamma-F12-BK3AM01E-GL",
-      "shop": "dateks",
-      "brand": "Ocypus"
-     },
      {
       "title": "Ocypus Gamma F12 Elite ARGB REVERSE BLADE 3 IN 1, 3 Pack, White",
       "price": 30.12,
@@ -265908,27 +265875,27 @@
       "mpn": "Gamma-F12-WH3AM01E-GL",
       "shop": "dateks",
       "brand": "Ocypus"
+     },
+     {
+      "title": "Ocypus Gamma F12 Elite ARGB REVERSE BLADE 3 IN 1, 3 Pack, Black",
+      "price": 30.12,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1491121-ocypus-gamma-f12-elite-argb-reverse-blade-3-in-1-3-pack-black",
+      "shop_sku": "1491121",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/887/2528.jpg",
+      "mpn": "Gamma-F12-BK3AM01E-GL",
+      "shop": "dateks",
+      "brand": "Ocypus"
      }
     ],
     "min_price": 30.12,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/887/2528.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/890/2528.jpg"
    },
    {
     "key": "m-ocypus-gammaf36",
     "name": "Ocypus Gamma F36",
     "offers": [
-     {
-      "title": "Ocypus Gamma F36 ARGB, Black",
-      "price": 35.71,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1491115-ocypus-gamma-f36-argb-black",
-      "shop_sku": "1491115",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/937/2528.jpg",
-      "mpn": "Gamma-F36-BK3AM00X-GL",
-      "shop": "dateks",
-      "brand": "Ocypus"
-     },
      {
       "title": "Ocypus Gamma F36 ARGB, White",
       "price": 35.71,
@@ -265939,11 +265906,22 @@
       "mpn": "Gamma-F36-WH3AM00X-GL",
       "shop": "dateks",
       "brand": "Ocypus"
+     },
+     {
+      "title": "Ocypus Gamma F36 ARGB, Black",
+      "price": 35.71,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1491115-ocypus-gamma-f36-argb-black",
+      "shop_sku": "1491115",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/937/2528.jpg",
+      "mpn": "Gamma-F36-BK3AM00X-GL",
+      "shop": "dateks",
+      "brand": "Ocypus"
      }
     ],
     "min_price": 35.71,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/937/2528.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/943/2528.jpg"
    },
    {
     "key": "m-ocypus-gammaf36reverseblade",
@@ -266124,19 +266102,19 @@
     "offers": [
      {
       "title": "CPU COOLER S_MULTI/GAMMA A20 BK ARGB OCYPUS",
-      "price": 19.08,
+      "price": 19.07,
       "url": "https://multicore.lv/product/gamma-a20-bk1aawn00f-gl_cpu-cooler-s-multi-gamma-a20",
       "shop_sku": "gamma-a20-bk1aawn00f-gl_cpu-cooler-s-multi-gamma-a20",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254492389/097c5bc3-7a05-4bca-a031-fa8b22d0b6c9.Jpeg",
+      "image": "https://multicore.lv/image/254704179/097c5bc3-7a05-4bca-a031-fa8b22d0b6c9.Jpeg",
       "mpn": "GAMMA-A20-BK1AAWN00F-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 19.08,
+    "min_price": 19.07,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254492389/097c5bc3-7a05-4bca-a031-fa8b22d0b6c9.Jpeg"
+    "image": "https://multicore.lv/image/254704179/097c5bc3-7a05-4bca-a031-fa8b22d0b6c9.Jpeg"
    },
    {
     "key": "m-ocypus-smultigammaa40wh",
@@ -266264,35 +266242,24 @@
     "offers": [
      {
       "title": "CASE FAN 120MM/SIGMA F12 WH ARGB OCYPUS",
-      "price": 16.75,
+      "price": 16.72,
       "url": "https://multicore.lv/product/sigma-f12-wh1am00x-gl_case-fan-120mm-sigma-f12-wh",
       "shop_sku": "sigma-f12-wh1am00x-gl_case-fan-120mm-sigma-f12-wh",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254488523/5184b651-f960-47f0-a45a-587e089d6bd6.Jpeg",
+      "image": "https://multicore.lv/image/254700939/5184b651-f960-47f0-a45a-587e089d6bd6.Jpeg",
       "mpn": "SIGMA-F12-WH1AM00X-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      },
      {
       "title": "CASE FAN 120MM/SIGMA F12 BK ARGB OCYPUS",
-      "price": 16.75,
+      "price": 16.72,
       "url": "https://multicore.lv/product/sigma-f12-bk1am00x-gl_case-fan-120mm-sigma-f12-bk",
       "shop_sku": "sigma-f12-bk1am00x-gl_case-fan-120mm-sigma-f12-bk",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254488553/97e1415b-932b-45f0-8608-b5537a0ed32a.Jpeg",
+      "image": "https://multicore.lv/image/254700985/97e1415b-932b-45f0-8608-b5537a0ed32a.Jpeg",
       "mpn": "SIGMA-F12-BK1AM00X-GL",
       "shop": "multicore",
-      "brand": "Ocypus"
-     },
-     {
-      "title": "Ocypus Sigma F12 ARGB, White",
-      "price": 27.95,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1495160-ocypus-sigma-f12-argb-white",
-      "shop_sku": "1495160",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/804/2523.jpg",
-      "mpn": "Sigma-F12-WH1AM00X-GL",
-      "shop": "dateks",
       "brand": "Ocypus"
      },
      {
@@ -266305,11 +266272,22 @@
       "mpn": "Sigma-F12-BK1AM00X-GL",
       "shop": "dateks",
       "brand": "Ocypus"
+     },
+     {
+      "title": "Ocypus Sigma F12 ARGB, White",
+      "price": 27.95,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1495160-ocypus-sigma-f12-argb-white",
+      "shop_sku": "1495160",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/804/2523.jpg",
+      "mpn": "Sigma-F12-WH1AM00X-GL",
+      "shop": "dateks",
+      "brand": "Ocypus"
      }
     ],
-    "min_price": 16.75,
+    "min_price": 16.72,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254488523/5184b651-f960-47f0-a45a-587e089d6bd6.Jpeg"
+    "image": "https://multicore.lv/image/254700939/5184b651-f960-47f0-a45a-587e089d6bd6.Jpeg"
    },
    {
     "key": "m-ocypus-sigmaf12reverseblade",
@@ -269374,6 +269352,17 @@
       "mpn": "4044951041954",
       "shop": "dateks",
       "brand": "Sharkoon"
+     },
+     {
+      "title": "Sharkoon SHARK Lights RGB PWM, 120mm, White",
+      "price": 25.7,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1241142-sharkoon-shark-lights-rgb-pwm-120mm-white",
+      "shop_sku": "1241142",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/647/1994.jpg",
+      "mpn": "4044951041961",
+      "shop": "dateks",
+      "brand": "Sharkoon"
      }
     ],
     "min_price": 25.7,
@@ -269385,17 +269374,6 @@
     "name": "Sharkoon SHARK Mirror PWM",
     "offers": [
      {
-      "title": "Sharkoon SHARK Mirror PWM RGB, 120mm, White",
-      "price": 25.7,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1241647-sharkoon-shark-mirror-pwm-rgb-120mm-white",
-      "shop_sku": "1241647",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/651/1994.jpg",
-      "mpn": "4044951042456",
-      "shop": "dateks",
-      "brand": "Sharkoon"
-     },
-     {
       "title": "Sharkoon SHARK Mirror PWM RGB, Reverse Blade, 120mm, White",
       "price": 25.7,
       "url": "https://www.dateks.lv/cenas/ventilatori/1241550-sharkoon-shark-mirror-pwm-rgb-reverse-blade-120mm-white",
@@ -269403,6 +269381,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/668/1994.jpg",
       "mpn": "4044951042470",
+      "shop": "dateks",
+      "brand": "Sharkoon"
+     },
+     {
+      "title": "Sharkoon SHARK Mirror PWM RGB, 120mm, White",
+      "price": 25.7,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1241647-sharkoon-shark-mirror-pwm-rgb-120mm-white",
+      "shop_sku": "1241647",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/651/1994.jpg",
+      "mpn": "4044951042456",
       "shop": "dateks",
       "brand": "Sharkoon"
      },
@@ -269420,7 +269409,7 @@
     ],
     "min_price": 25.7,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/651/1994.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/668/1994.jpg"
    },
    {
     "key": "m-sharkoon-silentstorm120pwm",
@@ -273428,13 +273417,13 @@
       "brand": "Thermaltake"
      },
      {
-      "title": "Thermaltake CT120 ARGB Sync, Hydrangea Blue, 2 Pack",
-      "price": 45.8,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1148624-thermaltake-ct120-argb-sync-hydrangea-blue-2-pack",
-      "shop_sku": "1148624",
+      "title": "Thermaltake CT120 ARGB Sync, Black, 2 Pack",
+      "price": 44.82,
+      "url": "https://www.dateks.lv/cenas/ventilatori/940782-thermaltake-ct120-argb-sync-black-2-pack",
+      "shop_sku": "940782",
       "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/451/1959.jpg",
-      "mpn": "CL-F202-PL12BU-A",
+      "image": "https://www.dateks.lv/images/pic/400/400/517/1390.jpg",
+      "mpn": "CL-F149-PL12SW-A",
       "shop": "dateks",
       "brand": "Thermaltake"
      }
@@ -273462,6 +273451,26 @@
     "min_price": 28.65,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/wentylator-thermaltake-ct120-argb-sync-snow-2-pack-cl-f153-pl12sw-a.spm.5342793-m1X.jpeg"
+   },
+   {
+    "key": "m-thermaltake-ct1402gab",
+    "name": "Thermaltake CT140 (2 gab.)",
+    "offers": [
+     {
+      "title": "Thermaltake CT140, Black, 2 Pack",
+      "price": 37.46,
+      "url": "https://www.dateks.lv/cenas/ventilatori/940781-thermaltake-ct140-black-2-pack",
+      "shop_sku": "940781",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/490/1390.jpg",
+      "mpn": "CL-F148-PL14BL-A",
+      "shop": "dateks",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 37.46,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/490/1390.jpg"
    },
    {
     "key": "m-thermaltake-ct140exsync3pack3gab",
@@ -273493,6 +273502,26 @@
     "min_price": 68.85,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/wentylator-thermaltake-ct140-ex-argb-sync-3-pack-czarny-cl-f182-pl14sw-a.spm.5974045-m1Z.jpeg"
+   },
+   {
+    "key": "m-thermaltake-ct200",
+    "name": "Thermaltake CT200",
+    "offers": [
+     {
+      "title": "Thermaltake CT200, Black",
+      "price": 36.46,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1192355-thermaltake-ct200-black",
+      "shop_sku": "1192355",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/142/1885.jpg",
+      "mpn": "CL-F177-PL20BL-A",
+      "shop": "dateks",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 36.46,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/142/1885.jpg"
    },
    {
     "key": "m-thermaltake-ct200sync",
@@ -278304,19 +278333,19 @@
     "offers": [
      {
       "title": "CPU COOLER MULTI SOCKET/XC332 XILENCE",
-      "price": 16.36,
+      "price": 16.34,
       "url": "https://multicore.lv/product/xc332_cpu-cooler-multi-socket-xc332-1",
       "shop_sku": "xc332_cpu-cooler-multi-socket-xc332-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254487777/9f30e9c5-3103-4281-a479-8aefd675bde5.Jpeg",
+      "image": "https://multicore.lv/image/254700250/9f30e9c5-3103-4281-a479-8aefd675bde5.Jpeg",
       "mpn": "XC332",
       "shop": "multicore",
       "brand": "Xilence"
      }
     ],
-    "min_price": 16.36,
+    "min_price": 16.34,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254487777/9f30e9c5-3103-4281-a479-8aefd675bde5.Jpeg"
+    "image": "https://multicore.lv/image/254700250/9f30e9c5-3103-4281-a479-8aefd675bde5.Jpeg"
    },
    {
     "key": "m-xilence-multisocketxc335",
@@ -279465,7 +279494,7 @@
       "url": "https://multicore.lv/product/xc026_cpu-cooler-s1150-s1155-s1156-1",
       "shop_sku": "xc026_cpu-cooler-s1150-s1155-s1156-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254497208/6ced8f8c-0a13-4942-81a4-3305c35cfac9.Jpeg",
+      "image": "https://multicore.lv/image/254707364/6ced8f8c-0a13-4942-81a4-3305c35cfac9.Jpeg",
       "mpn": "XC026",
       "shop": "multicore",
       "brand": "Xilence"
@@ -279473,7 +279502,7 @@
     ],
     "min_price": 21.97,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254497208/6ced8f8c-0a13-4942-81a4-3305c35cfac9.Jpeg"
+    "image": "https://multicore.lv/image/254707364/6ced8f8c-0a13-4942-81a4-3305c35cfac9.Jpeg"
    },
    {
     "key": "m-xilence-s1155s1156xc030",
@@ -279532,19 +279561,19 @@
     "offers": [
      {
       "title": "CPU COOLER S1700/XC232 XILENCE",
-      "price": 16.36,
+      "price": 16.34,
       "url": "https://multicore.lv/product/xc232_cpu-cooler-s1700-xc232-xilence-1",
       "shop_sku": "xc232_cpu-cooler-s1700-xc232-xilence-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254487767/87adf535-8e8e-4ed2-b85c-c7b868552701.Jpeg",
+      "image": "https://multicore.lv/image/254700239/87adf535-8e8e-4ed2-b85c-c7b868552701.Jpeg",
       "mpn": "XC232",
       "shop": "multicore",
       "brand": "Xilence"
      }
     ],
-    "min_price": 16.36,
+    "min_price": 16.34,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254487767/87adf535-8e8e-4ed2-b85c-c7b868552701.Jpeg"
+    "image": "https://multicore.lv/image/254700239/87adf535-8e8e-4ed2-b85c-c7b868552701.Jpeg"
    },
    {
     "key": "m-xilence-sam4sam5xc025",
@@ -279556,7 +279585,7 @@
       "url": "https://multicore.lv/product/xc025_cpu-cooler-sam4-sam5-xc025-1",
       "shop_sku": "xc025_cpu-cooler-sam4-sam5-xc025-1",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254497213/3be4e879-02b2-4831-a053-7e7c39d63f8a.Jpeg",
+      "image": "https://multicore.lv/image/254707383/3be4e879-02b2-4831-a053-7e7c39d63f8a.Jpeg",
       "mpn": "XC025",
       "shop": "multicore",
       "brand": "Xilence"
@@ -279564,7 +279593,7 @@
     ],
     "min_price": 21.97,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254497213/3be4e879-02b2-4831-a053-7e7c39d63f8a.Jpeg"
+    "image": "https://multicore.lv/image/254707383/3be4e879-02b2-4831-a053-7e7c39d63f8a.Jpeg"
    },
    {
     "key": "m-xilence-seriesxpf120gargbpwm",
@@ -281642,17 +281671,6 @@
       "brand": "be quiet!"
      },
      {
-      "title": "Be Quiet Light Wings, 140mm, PWM, Reverse Blade, White",
-      "price": 34.87,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1216314-bequiet-light-wings-140mm-pwm-reverse-blade-white",
-      "shop_sku": "1216314",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/975/1924.jpg",
-      "mpn": "BL135",
-      "shop": "dateks",
-      "brand": "be quiet!"
-     },
-     {
       "title": "Be Quiet Light Wings, 140mm, PWM, High-speed",
       "price": 34.87,
       "url": "https://www.dateks.lv/cenas/ventilatori/782875-bequiet-light-wings-140mm-pwm-high-speed",
@@ -281660,6 +281678,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/653/1213.jpg",
       "mpn": "BL075",
+      "shop": "dateks",
+      "brand": "be quiet!"
+     },
+     {
+      "title": "Be Quiet Light Wings, 140mm, PWM, Reverse Blade, White",
+      "price": 34.87,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1216314-bequiet-light-wings-140mm-pwm-reverse-blade-white",
+      "shop_sku": "1216314",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/975/1924.jpg",
+      "mpn": "BL135",
       "shop": "dateks",
       "brand": "be quiet!"
      },
@@ -281706,13 +281735,13 @@
     "name": "be quiet! Light Wings LX",
     "offers": [
      {
-      "title": "Be Quiet Light Wings LX, 140mm, PWM, Black",
+      "title": "Be Quiet Light Wings LX, 140mm, PWM, High-Speed, Black",
       "price": 28.06,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1149913-bequiet-light-wings-lx-140mm-pwm-black",
-      "shop_sku": "1149913",
+      "url": "https://www.dateks.lv/cenas/ventilatori/1149916-bequiet-light-wings-lx-140mm-pwm-high-speed-black",
+      "shop_sku": "1149916",
       "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/381/1828.jpg",
-      "mpn": "BL126",
+      "image": "https://www.dateks.lv/images/pic/400/400/796/1818.jpg",
+      "mpn": "BL129",
       "shop": "dateks",
       "brand": "be quiet!"
      },
@@ -281724,6 +281753,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/789/1818.jpg",
       "mpn": "BL123",
+      "shop": "dateks",
+      "brand": "be quiet!"
+     },
+     {
+      "title": "Be Quiet Light Wings LX, 140mm, PWM, Black",
+      "price": 28.06,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1149913-bequiet-light-wings-lx-140mm-pwm-black",
+      "shop_sku": "1149913",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/381/1828.jpg",
+      "mpn": "BL126",
       "shop": "dateks",
       "brand": "be quiet!"
      },
@@ -281763,7 +281803,7 @@
     ],
     "min_price": 28.06,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/381/1828.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/796/1818.jpg"
    },
    {
     "key": "m-be-quiet-lightwingslxpwm",
@@ -282149,19 +282189,19 @@
     "offers": [
      {
       "title": "CASE FAN 140MM PURE WINGS 3/BL107 BE QUIET",
-      "price": 20.79,
+      "price": 20.76,
       "url": "https://multicore.lv/product/bl107_case-fan-140mm-pure-wings-3-2",
       "shop_sku": "bl107_case-fan-140mm-pure-wings-3-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495445/580d974f-c96b-4704-b7cf-f0b1b655adf5.Jpeg",
+      "image": "https://multicore.lv/image/254706066/580d974f-c96b-4704-b7cf-f0b1b655adf5.Jpeg",
       "mpn": "BL107",
       "shop": "multicore",
       "brand": "be quiet!"
      }
     ],
-    "min_price": 20.79,
+    "min_price": 20.76,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254495445/580d974f-c96b-4704-b7cf-f0b1b655adf5.Jpeg"
+    "image": "https://multicore.lv/image/254706066/580d974f-c96b-4704-b7cf-f0b1b655adf5.Jpeg"
    },
    {
     "key": "m-be-quiet-purewings3pwm3pack3gab",
@@ -282189,19 +282229,19 @@
     "offers": [
      {
       "title": "CASE FAN 120MM PURE WINGS 3/PWM BL105 BE QUIET",
-      "price": 18.92,
+      "price": 18.91,
       "url": "https://multicore.lv/product/bl105_case-fan-120mm-pure-wings-3-1",
       "shop_sku": "bl105_case-fan-120mm-pure-wings-3-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254492113/f2e0d891-bc94-4b9b-bfb1-7031c9409aba.Jpeg",
+      "image": "https://multicore.lv/image/254704029/f2e0d891-bc94-4b9b-bfb1-7031c9409aba.Jpeg",
       "mpn": "BL105",
       "shop": "multicore",
       "brand": "be quiet!"
      }
     ],
-    "min_price": 18.92,
+    "min_price": 18.91,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254492113/f2e0d891-bc94-4b9b-bfb1-7031c9409aba.Jpeg"
+    "image": "https://multicore.lv/image/254704029/f2e0d891-bc94-4b9b-bfb1-7031c9409aba.Jpeg"
    },
    {
     "key": "m-be-quiet-purewings3pwmbl108",
@@ -282209,19 +282249,19 @@
     "offers": [
      {
       "title": "CASE FAN 140MM PURE WINGS 3/PWM BL108 BE QUIET",
-      "price": 20.79,
+      "price": 20.76,
       "url": "https://multicore.lv/product/bl108_case-fan-140mm-pure-wings-3-4",
       "shop_sku": "bl108_case-fan-140mm-pure-wings-3-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495422/52271d38-ec0b-4f7c-a436-1c3d53598bf7.Jpeg",
+      "image": "https://multicore.lv/image/254706049/52271d38-ec0b-4f7c-a436-1c3d53598bf7.Jpeg",
       "mpn": "BL108",
       "shop": "multicore",
       "brand": "be quiet!"
      }
     ],
-    "min_price": 20.79,
+    "min_price": 20.76,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254495422/52271d38-ec0b-4f7c-a436-1c3d53598bf7.Jpeg"
+    "image": "https://multicore.lv/image/254706049/52271d38-ec0b-4f7c-a436-1c3d53598bf7.Jpeg"
    },
    {
     "key": "m-be-quiet-purewings3pwmbl110",
@@ -282229,19 +282269,19 @@
     "offers": [
      {
       "title": "CASE FAN 120MM PURE WINGS 3/WHITE PWM BL110 BE QUIET",
-      "price": 18.92,
+      "price": 18.91,
       "url": "https://multicore.lv/product/bl110_case-fan-120mm-pure-wings-3-bl110",
       "shop_sku": "bl110_case-fan-120mm-pure-wings-3-bl110",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254492079/67f99dad-e494-4c19-b426-3c28268920e1.Jpeg",
+      "image": "https://multicore.lv/image/254703987/67f99dad-e494-4c19-b426-3c28268920e1.Jpeg",
       "mpn": "BL110",
       "shop": "multicore",
       "brand": "be quiet!"
      }
     ],
-    "min_price": 18.92,
+    "min_price": 18.91,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254492079/67f99dad-e494-4c19-b426-3c28268920e1.Jpeg"
+    "image": "https://multicore.lv/image/254703987/67f99dad-e494-4c19-b426-3c28268920e1.Jpeg"
    },
    {
     "key": "m-be-quiet-purewings3pwmbl112",
@@ -282249,19 +282289,19 @@
     "offers": [
      {
       "title": "CASE FAN 140MM PURE WINGS 3/WHITE PWM BL112 BE QUIET",
-      "price": 20.79,
+      "price": 20.76,
       "url": "https://multicore.lv/product/bl112_case-fan-140mm-pure-wings-3-bl112-2",
       "shop_sku": "bl112_case-fan-140mm-pure-wings-3-bl112-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495452/f26fb047-6332-4972-934c-f44c85f61ce7.Jpeg",
+      "image": "https://multicore.lv/image/254706084/f26fb047-6332-4972-934c-f44c85f61ce7.Jpeg",
       "mpn": "BL112",
       "shop": "multicore",
       "brand": "be quiet!"
      }
     ],
-    "min_price": 20.79,
+    "min_price": 20.76,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254495452/f26fb047-6332-4972-934c-f44c85f61ce7.Jpeg"
+    "image": "https://multicore.lv/image/254706084/f26fb047-6332-4972-934c-f44c85f61ce7.Jpeg"
    },
    {
     "key": "m-be-quiet-purewings3pwmhighspeed",
@@ -282313,11 +282353,11 @@
      },
      {
       "title": "CASE FAN 140MM PURE WINGS 3/PWM HIGH-SPEED BL109 BE QUIET",
-      "price": 20.79,
+      "price": 20.76,
       "url": "https://multicore.lv/product/bl109_case-fan-140mm-pure-wings-3-1",
       "shop_sku": "bl109_case-fan-140mm-pure-wings-3-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495414/d0abed00-f8bd-49cf-be4a-da64ad9eaa11.Jpeg",
+      "image": "https://multicore.lv/image/254706035/d0abed00-f8bd-49cf-be4a-da64ad9eaa11.Jpeg",
       "mpn": "BL109",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -282384,30 +282424,30 @@
     "offers": [
      {
       "title": "CASE FAN 120MM PURE WINGS 3/WH PWM HIGH-SP BL111 BE QUIET",
-      "price": 18.92,
+      "price": 18.91,
       "url": "https://multicore.lv/product/bl111_case-fan-120mm-pure-wings-3-3",
       "shop_sku": "bl111_case-fan-120mm-pure-wings-3-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254492135/64d5aaa4-9e4c-4328-8ea3-cf14e679d602.Jpeg",
+      "image": "https://multicore.lv/image/254704062/64d5aaa4-9e4c-4328-8ea3-cf14e679d602.Jpeg",
       "mpn": "BL111",
       "shop": "multicore",
       "brand": "be quiet!"
      },
      {
       "title": "CASE FAN 140MM PURE WINGS 3/WH PWM HIGH-SP BL113 BE QUIET",
-      "price": 20.79,
+      "price": 20.76,
       "url": "https://multicore.lv/product/bl113_case-fan-140mm-pure-wings-3-5",
       "shop_sku": "bl113_case-fan-140mm-pure-wings-3-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254495437/8253f751-e6c9-4155-99a0-254ec0a50b89.Jpeg",
+      "image": "https://multicore.lv/image/254706056/8253f751-e6c9-4155-99a0-254ec0a50b89.Jpeg",
       "mpn": "BL113",
       "shop": "multicore",
       "brand": "be quiet!"
      }
     ],
-    "min_price": 18.92,
+    "min_price": 18.91,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254492135/64d5aaa4-9e4c-4328-8ea3-cf14e679d602.Jpeg"
+    "image": "https://multicore.lv/image/254704062/64d5aaa4-9e4c-4328-8ea3-cf14e679d602.Jpeg"
    },
    {
     "key": "m-be-quiet-pureloop2",
@@ -282912,35 +282952,13 @@
       "brand": "be quiet!"
      },
      {
-      "title": "Be Quiet Pure Wings 3, 140mm, PWM, High-speed, White",
+      "title": "Be Quiet Pure Wings 3, 140mm",
       "price": 23.0,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1071124-bequiet-pure-wings-3-140mm-pwm-high-speed-white",
-      "shop_sku": "1071124",
+      "url": "https://www.dateks.lv/cenas/ventilatori/1018798-bequiet-pure-wings-3-140mm",
+      "shop_sku": "1018798",
       "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/222/1608.jpg",
-      "mpn": "BL113",
-      "shop": "dateks",
-      "brand": "be quiet!"
-     },
-     {
-      "title": "Be Quiet Pure Wings 3, 140mm, PWM, White",
-      "price": 23.0,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1071123-bequiet-pure-wings-3-140mm-pwm-white",
-      "shop_sku": "1071123",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/218/1608.jpg",
-      "mpn": "BL112",
-      "shop": "dateks",
-      "brand": "be quiet!"
-     },
-     {
-      "title": "Be Quiet Pure Wings 3, 140mm, PWM",
-      "price": 23.0,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1018829-bequiet-pure-wings-3-140mm-pwm",
-      "shop_sku": "1018829",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/085/1532.jpg",
-      "mpn": "BL108",
+      "image": "https://www.dateks.lv/images/pic/400/400/046/1532.jpg",
+      "mpn": "BL107",
       "shop": "dateks",
       "brand": "be quiet!"
      },
@@ -282956,13 +282974,35 @@
       "brand": "be quiet!"
      },
      {
-      "title": "Be Quiet Pure Wings 3, 140mm",
+      "title": "Be Quiet Pure Wings 3, 140mm, PWM",
       "price": 23.0,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1018798-bequiet-pure-wings-3-140mm",
-      "shop_sku": "1018798",
+      "url": "https://www.dateks.lv/cenas/ventilatori/1018829-bequiet-pure-wings-3-140mm-pwm",
+      "shop_sku": "1018829",
       "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/046/1532.jpg",
-      "mpn": "BL107",
+      "image": "https://www.dateks.lv/images/pic/400/400/085/1532.jpg",
+      "mpn": "BL108",
+      "shop": "dateks",
+      "brand": "be quiet!"
+     },
+     {
+      "title": "Be Quiet Pure Wings 3, 140mm, PWM, White",
+      "price": 23.0,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1071123-bequiet-pure-wings-3-140mm-pwm-white",
+      "shop_sku": "1071123",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/218/1608.jpg",
+      "mpn": "BL112",
+      "shop": "dateks",
+      "brand": "be quiet!"
+     },
+     {
+      "title": "Be Quiet Pure Wings 3, 140mm, PWM, High-speed, White",
+      "price": 23.0,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1071124-bequiet-pure-wings-3-140mm-pwm-high-speed-white",
+      "shop_sku": "1071124",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/222/1608.jpg",
+      "mpn": "BL113",
       "shop": "dateks",
       "brand": "be quiet!"
      }
@@ -283752,17 +283792,6 @@
     "name": "be quiet! Silent Wings 4",
     "offers": [
      {
-      "title": "Be Quiet Silent Wings 4, 140mm, PWM, White",
-      "price": 33.73,
-      "url": "https://www.dateks.lv/cenas/ventilatori/1088059-bequiet-silent-wings-4-140mm-pwm-white",
-      "shop_sku": "1088059",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/757/1688.jpg",
-      "mpn": "BL116",
-      "shop": "dateks",
-      "brand": "be quiet!"
-     },
-     {
       "title": "Be Quiet Silent Wings 4, 120mm, PWM, High-speed, White",
       "price": 33.73,
       "url": "https://www.dateks.lv/cenas/ventilatori/1088048-bequiet-silent-wings-4-120mm-pwm-high-speed-white",
@@ -283770,6 +283799,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/753/1688.jpg",
       "mpn": "BL115",
+      "shop": "dateks",
+      "brand": "be quiet!"
+     },
+     {
+      "title": "Be Quiet Silent Wings 4, 140mm, PWM, White",
+      "price": 33.73,
+      "url": "https://www.dateks.lv/cenas/ventilatori/1088059-bequiet-silent-wings-4-140mm-pwm-white",
+      "shop_sku": "1088059",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/757/1688.jpg",
+      "mpn": "BL116",
       "shop": "dateks",
       "brand": "be quiet!"
      },
@@ -283842,7 +283882,7 @@
     ],
     "min_price": 33.73,
     "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/757/1688.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/753/1688.jpg"
    },
    {
     "key": "m-be-quiet-silentwings4pwm",
@@ -290305,7 +290345,7 @@
      },
      {
       "title": "SEAGATE HDD Desktop Barracuda Guardian (3.5\"/8TB/SATA/rmp 5400)",
-      "price": 393.59,
+      "price": 391.79,
       "url": "https://multicore.lv/product/st8000dm004_hdd-seagate-barracuda-8tb",
       "shop_sku": "st8000dm004_hdd-seagate-barracuda-8tb",
       "in_stock": true,
@@ -301305,6 +301345,17 @@
     "name": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
     "offers": [
      {
+      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
+      "price": 120.47,
+      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
+      "shop_sku": "733172",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
       "price": 140.34,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/88092-asus-sbc-06d2x-u-blu-ray-drive-black",
@@ -301316,9 +301367,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 140.34,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg"
+    "min_price": 120.47,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
     "key": "mpn-sbw06d2xublkgas",
@@ -301806,17 +301857,6 @@
     "name": "Asus - DVD±RW (±R DL)/DVD-RAM/BD-ROM drive - Interface USB 2.0 - Disk drive - CD read speed 24x (CD) / 8x (DVD) / 6x (BD) x - CD write…",
     "offers": [
      {
-      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
-      "price": 120.47,
-      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
-      "shop_sku": "733172",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "model_hint": "Iekšējs: Nē Mērķis, rezultāts: Desktops Optiskās diskierīces tips: Blu-Ray DVD Combo Interfeiss: USB 2.0 DVD+R rakstīšanas ātrums: 8 x | ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "price": 121.0,
@@ -301841,9 +301881,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 120.47,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
+    "min_price": 121.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
    },
    {
     "key": "mpn-90dd027xb10000",
@@ -302465,7 +302505,7 @@
       "price": 27.0,
       "url": "https://www.m79.lv/p/products/401470536/Diskdzini+(Blu-Ray,+CD,+DVD)/Gembird/DVD-SATA-01",
       "shop_sku": "401470536",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "mpn": "DVD-SATA-01",
@@ -303013,11 +303053,11 @@
      },
      {
       "title": "DVD RW USB3/USB-C 8X EXT RTL/DVD-USB-031-BW GEMBIRD",
-      "price": 23.14,
+      "price": 23.12,
       "url": "https://multicore.lv/product/dvd-usb-031-bw_dvd-rw-usb3-usb-c-8x-ext-rtl-1",
       "shop_sku": "dvd-usb-031-bw_dvd-rw-usb3-usb-c-8x-ext-rtl-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254507238/c4726606-fe2d-4406-811b-cc7e6bd8168e.Jpeg",
+      "image": "https://multicore.lv/image/254714968/c4726606-fe2d-4406-811b-cc7e6bd8168e.Jpeg",
       "mpn": "DVD-USB-031-BW",
       "shop": "multicore",
       "brand": "Gembird"
@@ -303187,11 +303227,11 @@
      },
      {
       "title": "H.L Data Storage - Ultra Slim Portable DVD-Writer - GP60NW60 - Interface USB 2.0 - DVD±R/RW - CD read speed 24 x - CD write speed 24 x…",
-      "price": 30.84,
+      "price": 31.97,
       "url": "https://multicore.lv/product/gp60nw60-auae12w_h-l-data-storage-ultra-slim-2",
       "shop_sku": "gp60nw60-auae12w_h-l-data-storage-ultra-slim-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254498924/original.jpg",
+      "image": "https://multicore.lv/image/254704935/original.jpg",
       "mpn": "GP60NW60-AUAE12W",
       "shop": "multicore",
       "brand": "LG"
@@ -303965,6 +304005,17 @@
       "brand": "LG"
      },
      {
+      "title": "H.L Data Storage - Ultra Slim Portable DVD-Writer - GP60NB60 - Interface USB 2.0 - DVD±R/RW - CD read speed 24 x - CD write speed 24 x…",
+      "price": 31.97,
+      "url": "https://multicore.lv/product/gp60nb60-auae12b_h-l-data-storage-ultra-slim",
+      "shop_sku": "gp60nb60-auae12b_h-l-data-storage-ultra-slim",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/254704925/original.jpg",
+      "mpn": "GP60NB60-AUAE12B",
+      "shop": "multicore",
+      "brand": "LG"
+     },
+     {
       "title": "LG GP60NB60, Black",
       "price": 39.94,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/850866-lg-gp60nb60-black",
@@ -303977,7 +304028,7 @@
      }
     ],
     "min_price": 27.91,
-    "shop_count": 3,
+    "shop_count": 4,
     "image": "https://www.eltek.lv/i/.spm.7045024-m1f.jpeg"
    },
    {
@@ -304010,11 +304061,11 @@
      },
      {
       "title": "H.L Data Storage - Ultra Slim Portable DVD-Writer - GP60NS60 - Interface USB 2.0 - DVD±R/RW - CD read speed 24 x - CD write speed 24 x…",
-      "price": 30.84,
+      "price": 31.97,
       "url": "https://multicore.lv/product/gp60ns60-auae12s_h-l-data-storage-ultra-slim-1",
       "shop_sku": "gp60ns60-auae12s_h-l-data-storage-ultra-slim-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254498900/original.jpg",
+      "image": "https://multicore.lv/image/254704930/original.jpg",
       "mpn": "GP60NS60-AUAE12S",
       "shop": "multicore",
       "brand": "LG"
@@ -307120,7 +307171,7 @@
       "price": 25.0,
       "url": "https://www.m79.lv/p/products/713349/Termopasta+datoram/Thermal+Grizzly/TG-CE-001-R",
       "shop_sku": "713349",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "mpn": "TG-CE-001-R",
@@ -311291,7 +311342,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
@@ -311891,7 +311942,7 @@
       "price": 7.7,
       "url": "https://www.m79.lv/p/products/401190322/Termopasta+datoram/Thermal+Grizzly/TG-MP8-120-20-10-2R",
       "shop_sku": "401190322",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Thermal_Grizzly_TG-MP8-120-20-10-2R_ZUWA-142_0_ZUWA-142_4e18cc42adec4e319a936f6d79781a78d45c4ac8.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Thermal_Grizzly_TG-MP8-120-20-10-2R_ZUWA-142_0_ZUWA-142_4e18cc42adec4e319a936f6d79781a78d45c4ac8.webp",
       "mpn": "TG-MP8-120-20-10-2R",
@@ -313444,7 +313495,7 @@
       "price": 22.0,
       "url": "https://www.m79.lv/p/products/459571/Termopasta+datoram/Thermal+Grizzly/TG-KS-25-25",
       "shop_sku": "459571",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-KS-25-25_4595710.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-KS-25-25_4595710.webp",
       "mpn": "TG-KS-25-25",
@@ -317147,6 +317198,26 @@
     "image": "https://www.eltek.lv/i/sony-playstation-5-slim-bluray-console-1-tb-white.spm.7818355-m1X.jpeg"
    },
    {
+    "key": "mpn-711719022602",
+    "name": "Sony PlayStation 5 Slim, 1TB",
+    "offers": [
+     {
+      "title": "Sony PlayStation 5 Slim, 1TB",
+      "price": 1404.41,
+      "url": "https://www.dateks.lv/cenas/spelu-konsoles/1455110-sony-playstation-5-slim-1tb",
+      "shop_sku": "1455110",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/623/2481.jpg",
+      "mpn": "711719022602",
+      "shop": "dateks",
+      "brand": "Sony"
+     }
+    ],
+    "min_price": 1404.41,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/623/2481.jpg"
+   },
+   {
     "key": "mpn-711719020844",
     "name": "Sony PlayStation 5 Slim, Digital Edition, 825GB",
     "offers": [
@@ -318596,6 +318667,26 @@
     "image": "https://www.eltek.lv/i/microsoft-xbox-wireless-controller-robot-white-spelu-kontrolieris-qas-00009.pp.4167214-m1M.jpeg"
    },
    {
+    "key": "mpn-196388515059",
+    "name": "Kontrolieris Microsoft Xbox Stormbreaker PC/Xbox",
+    "offers": [
+     {
+      "title": "Kontrolieris Microsoft Xbox Stormbreaker PC/Xbox",
+      "price": 84.95,
+      "url": "https://www.balticdata.lv/lv/spelu-zona/spelu-kontrolieri-sures/kontrolieris-microsoft-xbox-stormbreaker-pc-xbox",
+      "shop_sku": "130409",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130409_1.jpg",
+      "mpn": "196388515059",
+      "shop": "balticdata",
+      "brand": "Microsoft"
+     }
+    ],
+    "min_price": 84.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130409_1.jpg"
+   },
+   {
     "key": "mpn-rz0605580200r3g1",
     "name": "Kontrolieris Razer Raiju V3 Pro White PS5/PC",
     "offers": [
@@ -319965,37 +320056,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/375/2356.jpg"
    },
    {
-    "key": "mpn-196388515059",
-    "name": "Microsoft Xbox Wireless Controller – Storm Breaker Special Edition, Black, White",
-    "offers": [
-     {
-      "title": "Kontrolieris Microsoft Xbox Stormbreaker PC/Xbox",
-      "price": 84.95,
-      "url": "https://www.balticdata.lv/lv/spelu-zona/spelu-kontrolieri-sures/kontrolieris-microsoft-xbox-stormbreaker-pc-xbox",
-      "shop_sku": "130409",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130409_1.jpg",
-      "mpn": "196388515059",
-      "shop": "balticdata",
-      "brand": "Microsoft"
-     },
-     {
-      "title": "Microsoft Xbox Wireless Controller – Storm Breaker Special Edition, Black, White",
-      "price": 89.42,
-      "url": "https://www.dateks.lv/cenas/spelu-kontrolieri/1420007-microsoft-xbox-wireless-controller-storm-breaker-special-edition-black-white",
-      "shop_sku": "1420007",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/291/2364.jpg",
-      "mpn": "196388515059",
-      "shop": "dateks",
-      "brand": "Microsoft"
-     }
-    ],
-    "min_price": 84.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130409_1.jpg"
-   },
-   {
     "key": "mpn-ep229916",
     "name": "Microsoft Xbox Wireless Controller, Mineral Camo Special Edition",
     "offers": [
@@ -320339,6 +320399,26 @@
     "min_price": 237.17,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/696/2049.jpg"
+   },
+   {
+    "key": "mpn-10018691",
+    "name": "Nintendo Joy-Con 2 controller, blue/light yellow",
+    "offers": [
+     {
+      "title": "Nintendo Joy-Con 2 controller, blue/light yellow",
+      "price": 107.66,
+      "url": "https://www.dateks.lv/cenas/spelu-kontrolieri/1443964-nintendo-joy-con-2-controller-blue-light-yellow",
+      "shop_sku": "1443964",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/704/2440.jpg",
+      "mpn": "10018691",
+      "shop": "dateks",
+      "brand": "Nintendo"
+     }
+    ],
+    "min_price": 107.66,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/704/2440.jpg"
    },
    {
     "key": "mpn-10019744",
@@ -321276,57 +321356,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124030_1.png"
    },
    {
-    "key": "mpn-rops4dscamogr",
-    "name": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
-    "offers": [
-     {
-      "title": "Spēļu kontrolieris RoGer PS DualShock 4 v2 Gray Camo",
-      "price": 24.95,
-      "url": "https://www.balticdata.lv/lv/spelu-zona/spelu-kontrolieri-sures/spelu-kontrolieris-roger-ps-dualshock-4-v2-gray-camo",
-      "shop_sku": "124610",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124610_1.png",
-      "mpn": "RO-PS4DS-CAMOGR",
-      "shop": "balticdata",
-      "brand": "RoGer"
-     },
-     {
-      "title": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
-      "price": 34.16,
-      "url": "https://www.dateks.lv/cenas/spelu-kontrolieri/1202146-roger-playstation-dualshock-4-v2-wireless-ps4-ps-tv-ps-now",
-      "shop_sku": "1202146",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/338/1903.jpg",
-      "mpn": "RO-PS4DS-CAMOGR",
-      "shop": "dateks",
-      "brand": "RoGer"
-     }
-    ],
-    "min_price": 24.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124610_1.png"
-   },
-   {
-    "key": "mpn-rops4dscamogn",
-    "name": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
-    "offers": [
-     {
-      "title": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
-      "price": 34.16,
-      "url": "https://www.dateks.lv/cenas/spelu-kontrolieri/1202145-roger-playstation-dualshock-4-v2-wireless-ps4-ps-tv-ps-now",
-      "shop_sku": "1202145",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/333/1903.jpg",
-      "mpn": "RO-PS4DS-CAMOGN",
-      "shop": "dateks",
-      "brand": "RoGer"
-     }
-    ],
-    "min_price": 34.16,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/333/1903.jpg"
-   },
-   {
     "key": "mpn-rops4dsbl",
     "name": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
     "offers": [
@@ -321356,6 +321385,57 @@
     "min_price": 24.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124028_1.png"
+   },
+   {
+    "key": "mpn-rops4dscamogn",
+    "name": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
+    "offers": [
+     {
+      "title": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
+      "price": 34.16,
+      "url": "https://www.dateks.lv/cenas/spelu-kontrolieri/1202145-roger-playstation-dualshock-4-v2-wireless-ps4-ps-tv-ps-now",
+      "shop_sku": "1202145",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/333/1903.jpg",
+      "mpn": "RO-PS4DS-CAMOGN",
+      "shop": "dateks",
+      "brand": "RoGer"
+     }
+    ],
+    "min_price": 34.16,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/333/1903.jpg"
+   },
+   {
+    "key": "mpn-rops4dscamogr",
+    "name": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
+    "offers": [
+     {
+      "title": "Spēļu kontrolieris RoGer PS DualShock 4 v2 Gray Camo",
+      "price": 24.95,
+      "url": "https://www.balticdata.lv/lv/spelu-zona/spelu-kontrolieri-sures/spelu-kontrolieris-roger-ps-dualshock-4-v2-gray-camo",
+      "shop_sku": "124610",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124610_1.png",
+      "mpn": "RO-PS4DS-CAMOGR",
+      "shop": "balticdata",
+      "brand": "RoGer"
+     },
+     {
+      "title": "RoGer PlayStation DualShock 4 v2 Wireless, PS4 / PS TV / PS Now",
+      "price": 34.16,
+      "url": "https://www.dateks.lv/cenas/spelu-kontrolieri/1202146-roger-playstation-dualshock-4-v2-wireless-ps4-ps-tv-ps-now",
+      "shop_sku": "1202146",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/338/1903.jpg",
+      "mpn": "RO-PS4DS-CAMOGR",
+      "shop": "dateks",
+      "brand": "RoGer"
+     }
+    ],
+    "min_price": 24.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124610_1.png"
    },
    {
     "key": "mpn-rogpps5wh",
