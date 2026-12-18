@@ -7,12 +7,16 @@ jobs:
       - run: |
           UA="LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
           curl -s -A "$UA" -c /tmp/c.txt -o /dev/null "https://www.eltek.lv/"; sleep 3
-          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/b.html "https://www.eltek.lv/"
-          grep -oE 'href="[^"]*"[^>]*>[^<]{2,40}' /tmp/b.html | grep -iE 'video|procesor|atmi|ssd|cietie|mātes|mates|baroš|baros|korpus|komponent' | sort -u | head -40
-          U=$(grep -oE 'href="[^"]*"[^>]*>[^<]*Videokartes' /tmp/b.html | head -1 | sed -E 's/href="([^"]*)".*/\1/'); echo "URL=$U"; sleep 3
-          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/v.html -w "cat %{http_code} %{size_download}\n" "https://www.eltek.lv$U"
-          grep -oE 'class="[^"]*(price|product|item)[^"]*"' /tmp/v.html | sort | uniq -c | sort -rn | head -20
+          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/k.html "https://www.eltek.lv/komponentes.220.g"; sleep 3
+          grep -oE 'href="/[^"]*\.[0-9]+\.g"[^>]*>[^<]{2,50}' /tmp/k.html | sort -u | head -60
+          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/p.html -w "proc %{http_code} %{size_download}\n" "https://www.eltek.lv/procesori.476.g"
           python3 - <<'P'
-          import re;h=open('/tmp/v.html',encoding='utf-8',errors='ignore').read()
-          i=h.find('€');print(h[max(0,i-2500):i+400])
+          import re;h=open('/tmp/p.html',encoding='utf-8',errors='ignore').read()
+          print('items',h.count('class="-product"'), 'grid', h.count('product_listing'))
+          i=h.find('product_listing_grid');print(h[i:i+200])
+          j=[m.start() for m in re.finditer('class="-price"',h)]
+          print(len(j))
+          if j: print(h[j[0]-2500:j[0]+300])
+          for m in re.finditer(r'href="([^"]*(?:page|lpp|\?p=|&p=|pg=)[^"]*)"',h): print('PAGE',m.group(1))
+          print([x for x in re.findall(r'href="([^"]*procesori\.476\.g[^"]*)"',h)][:20])
           P
