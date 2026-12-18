@@ -23,7 +23,7 @@ const shopName = (id) => state.data.shops[id]?.name || id;
 const couponsFor = (shopId) => state.coupons.filter((c) => c.shop === shopId);
 const getJSON = (u, fb) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : fb)).catch(() => fb);
 const allProducts = () => Object.entries(state.data.categories).flatMap(([cat, ps]) => ps.map((p) => ({ cat, ...p })));
-const findProduct = (cat, key) => (state.data.categories[cat] || []).find((p) => p.key === key);
+const findProduct = (cat, key) => { const k = state.alias?.[`${cat}/${key}`] || key; return (state.data.categories[cat] || []).find((p) => p.key === k); };
 
 // videokartēm viens produkts = viens GPU modelis; atmiņas apjoms (vram) ir filtrs pār piedāvājumiem
 const withVram = (p, v) => {
@@ -84,11 +84,33 @@ async function load() {
     [/\bW7800\b/i, "radeon-pro-w7800"], [/\bW7600\b/i, "radeon-pro-w7600"], [/\bW7500\b/i, "radeon-pro-w7500"], [/\bW6400\b/i, "radeon-pro-w6400"], [/WX\s*3200/i, "radeon-pro-wx-3200"],
     [/\bR?9700\b.*(?:AI|PRO)|AI\s*PRO\s*R?9700/i, "radeon-ai-pro-r9700"], [/arc\s*pro\s*b60/i, "arc-pro-b60"], [/arc\s*pro\s*b50/i, "arc-pro-b50"],
   ];
+  // viena modeļa darba kartes no dažādiem ražotājiem/veikaliem (PNY, NVIDIA, BULK, Retail) apvieno vienā produktā;
+  // atsevišķi paliek tikai būtiski atšķirīgi varianti: Max-Q (300 W) un Server Edition (pasīvā dzesēšana)
+  const PRO_NAME = (k) => k.replace(/^radeon-ai-pro-r/, "AMD Radeon AI PRO R").replace(/^radeon-pro-wx-/, "AMD Radeon PRO WX ").replace(/^radeon-pro-/, "AMD Radeon PRO ")
+    .replace(/^arc-pro-/, "Intel Arc PRO ").replace(/^rtx-pro-(\d+)-blackwell/, "NVIDIA RTX PRO $1 Blackwell").replace(/^rtx-(\d+)-ada/, "NVIDIA RTX $1 Ada")
+    .replace(/^rtx-a/, "NVIDIA RTX A").replace(/^t(\d)/, "NVIDIA T$1").replace(/-max-q$/, " Max-Q").replace(/-server$/, " Server Edition").toUpperCase()
+    .replace(/BLACKWELL/, "Blackwell").replace(/ADA/, "Ada").replace(/RADEON/, "Radeon").replace(/INTEL ARC/, "Intel Arc").replace(/SERVER EDITION/, "Server Edition").replace(/MAX-Q/, "Max-Q");
+  const merged = new Map(), keep = [];
   for (const p of offers.categories.videokartes || []) {
-    if (!p.key.startsWith("mpn-") || state.specs[p.key]) continue;
-    const hit = PRO_MAP.find(([rx]) => rx.test(p.name));
-    if (hit && state.specs[`pro-${hit[1]}`]) state.specs[p.key] = state.specs[`pro-${hit[1]}`];
+    const hit = p.key.startsWith("mpn-") && !state.specs[p.key] && PRO_MAP.find(([rx]) => rx.test(p.name));
+    if (!hit || !state.specs[`pro-${hit[1]}`]) { keep.push(p); continue; }
+    const variant = /max-?q/i.test(p.name) ? "-max-q" : /server/i.test(p.name) ? "-server" : "";
+    const key = `pro-${hit[1]}${variant}`;
+    if (!state.specs[key]) state.specs[key] = { ...state.specs[`pro-${hit[1]}`], ...(variant === "-max-q" ? { tdp: 300 } : {}) };
+    let m = merged.get(key);
+    if (!m) { m = { key, name: PRO_NAME(hit[1] + variant), offers: [], members: [] }; merged.set(key, m); keep.push(m); }
+    m.offers.push(...p.offers); m.members.push(p.key); if (!m.image && p.image) m.image = p.image;
+    (state.alias ||= {})[`videokartes/${p.key}`] = key;
   }
+  for (const m of merged.values()) {
+    m.offers.sort((a, b) => a.price - b.price);
+    m.min_price = m.offers[0].price; m.shop_count = new Set(m.offers.map((o) => o.shop)).size;
+    const h = {};
+    for (const k of m.members) for (const [d, v] of Object.entries(history[`videokartes/${k}`] || {})) h[d] = Math.min(h[d] ?? Infinity, v);
+    history[`videokartes/${m.key}`] = h;
+    delete m.members;
+  }
+  if (offers.categories.videokartes) offers.categories.videokartes = keep;
   // procesori bez modeļa atslēgas (tikai MPN): specifikāciju atrod pēc modeļa nosaukumā
   for (const p of offers.categories.procesori || []) {
     if (!p.key.startsWith("mpn-") || state.cpu[p.key]) continue;
@@ -508,7 +530,7 @@ function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
   const s = state.specs[p.key];
   const vend = /^GeForce|^Quadro/.test(p.name) ? "NVIDIA " : /^Radeon/.test(p.name) ? "AMD " : "";
-  const chip = p.key.startsWith("mpn-") ? (cat === "videokartes" ? chipGroup(p.name) : null) : vend + p.name;
+  const chip = /^(mpn|pro)-/.test(p.key) ? (cat === "videokartes" ? chipGroup(p.name) : null) : vend + p.name;
   for (const o of p.offers) {
     o._chip = cat === "videokartes" ? chip : null;
     o._mem = memOf(o.title) || (s && s.mem && !s.mem.includes("/") ? s.mem : null);
@@ -1198,7 +1220,7 @@ function viewOfferCompare() {
 // ---------- salīdzināšanas lapa ----------
 function viewCompare() {
   nav(null);
-  const items = state.compare.map((id) => { const [c, k] = id.split("/"); const p = findProduct(c, k); return p && { cat: c, ...p, s: state.specs[k], ex: explain({ cat: c, ...p }) }; }).filter(Boolean);
+  const items = state.compare.map((id) => { const [c, k] = id.split("/"); const p = findProduct(c, k); return p && { cat: c, ...p, s: state.specs[p.key], ex: explain({ cat: c, ...p }) }; }).filter(Boolean);
   if (items.length < 2) {
     $app.innerHTML = `<h1>Salīdzināšana</h1><p class="empty">Izvēlies vismaz 2 preces no vienas kategorijas, spiežot “+ Salīdzināt” pie produkta. <a href="#/k/videokartes">Uz videokartēm →</a></p>`;
     return;
