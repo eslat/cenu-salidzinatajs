@@ -1,11 +1,11 @@
 // CenuRadars – statisks frontends: data/offers.json, coupons.json, history.json, gpu-specs.json
 const CATEGORIES = [
-  { id: "videokartes", name: "Videokartes" },
-  { id: "procesori", name: "Procesori" },
-  { id: "operativa-atmina", name: "Operatīvā atmiņa" },
+  { id: "videokartes", name: "Videokartes", abbr: "GPU" },
+  { id: "procesori", name: "Procesori", abbr: "CPU" },
+  { id: "operativa-atmina", name: "Operatīvā atmiņa", abbr: "RAM" },
   { id: "ssd", name: "SSD diski" },
   { id: "matesplates", name: "Mātesplates" },
-  { id: "barosanas-bloki", name: "Barošanas bloki" },
+  { id: "barosanas-bloki", name: "Barošanas bloki", abbr: "PSU" },
   { id: "korpusi", name: "Korpusi" },
 ];
 const MAX_COMPARE = 3;
@@ -172,14 +172,24 @@ function route() {
 }
 
 function nav(active) {
-  document.getElementById("cat-nav").innerHTML = CATEGORIES.map((c) => {
-    const has = (state.data.categories[c.id] || []).length > 0;
-    return `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""} ${has ? "" : "soon"}" title="${has ? "" : "Drīzumā"}">${c.name}</a>`;
-  }).join("");
+  // sadaļu josla (kā lielajos veikalos): pagaidām viena sadaļa "Datoru komponentes" ar izkrītošu sarakstu
+  const n = (id) => (state.data.categories[id] || []).length;
+  const links = CATEGORIES.map((c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""} ${n(c.id) ? "" : "soon"}">${c.name}${c.abbr ? ` (${c.abbr})` : ""} <span class="muted">(${n(c.id)})</span></a>`).join("");
+  const inCat = CATEGORIES.some((c) => c.id === active);
+  document.getElementById("cat-nav").innerHTML = `<div class="sec"><button type="button" class="sec-btn ${inCat ? "on" : ""}" aria-haspopup="true" aria-expanded="false">
+    <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="12" width="36" height="22" rx="2"/><circle cx="17" cy="23" r="6"/><circle cx="31" cy="23" r="6"/><path d="M17 20v6M14 23h6M31 20v6M28 23h6M9 34v5h10v-5M41 16h3v14h-3"/></svg>
+    <span>Datoru komponentes</span></button><div class="mega">${links}</div></div>`;
   document.getElementById("drawer-nav").innerHTML = CATEGORIES.map((c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""}">${c.name}<span class="muted">${pl((state.data.categories[c.id] || []).length, "modelis", "modeļi")}</span></a>`).join("");
   updCmpCount();
 }
 function updCmpCount() { const n = state.compare.length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
+// sadaļas izvēlne: atveras uzvedot peli (CSS) vai uzspiežot (telefonā)
+document.getElementById("cat-nav").addEventListener("click", (e) => {
+  const sec = e.target.closest(".sec"); if (!sec) return;
+  if (e.target.closest(".sec-btn")) { const o = !sec.classList.contains("open"); sec.classList.toggle("open", o); e.target.closest(".sec-btn").setAttribute("aria-expanded", o); }
+  else if (e.target.closest("a")) { sec.classList.remove("open"); sec.classList.add("shut"); setTimeout(() => sec.classList.remove("shut"), 400); }
+});
+document.addEventListener("click", (e) => { if (!e.target.closest("#cat-nav")) document.querySelectorAll("#cat-nav .sec.open").forEach((x) => x.classList.remove("open")); });
 // ☰ izvēlne: kategoriju saraksts no kreisās puses
 (() => {
   const d = document.getElementById("drawer"), b = document.getElementById("menu-btn");
