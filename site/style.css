@@ -235,3 +235,26 @@ body{padding-bottom:70px}
 .chart.big .area{fill:rgba(255,122,26,.16);stroke:none}.chart.big .grid{stroke-dasharray:2 4}
 .last-tag rect{fill:var(--accent)}.last-tag text{fill:#fff;font-size:12px;font-weight:700}
 .modal-box .pm-stats th{font-size:16px}.modal-box .pm-stats th .small{font-size:13px}.modal-box .pm-stats td{font-size:22px}.modal-box .pm-stats td:last-child{font-size:16px}
+/* lielāki teksti visā lapā (vecākiem cilvēkiem vieglāk lasīt) */
+body{font-size:16px}
+h1{font-size:32px}h2{font-size:21px}.crumbs{font-size:15px}
+.small,.stat .muted,.side-note{font-size:13.5px}.chip,.trend,.specline,.stock{font-size:13.5px}
+.card .name{font-size:17px}.card .price{font-size:26px}.card .from,.card .shops{font-size:14px}
+.cats a{font-size:15px}.search input{font-size:16px}
+.best .lbl{font-size:13.5px}.best .p{font-size:38px}
+.best-shop{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:700;margin-top:4px}.best-shop .shop-ic{width:28px;height:28px}
+.o-title{font-size:16px}.o-meta{font-size:14.5px}.offer .pr{font-size:24px}.o-facts{font-size:14px}
+.linkbtn{font-size:14.5px}.cmp-btn{font-size:14px}.cmp-btn.big{font-size:15px}
+.fgroup>summary{font-size:17px}.fopt{font-size:15.5px}
+.pc li{font-size:15.5px;line-height:1.5}.spec th,.spec td{font-size:15.5px}
+.cmp th,.cmp td{font-size:15.5px}
+.btn{font-size:16px}.bt-n{font-size:14.5px}.bt-p{font-size:15.5px}
+.p-spark h3{font-size:18px}.pills button{font-size:14px;padding:6px 11px}
+/* tumšas veikalu ikonas (piem. Dateks pelēkais "D") uz tumša fona padara gaišākas */
+img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
+/* lielais cenu logs – vēl lielāks */
+.modal-box{width:min(860px,100%);padding:30px 32px 24px}.modal-box h2{font-size:26px}.modal-box>.muted{font-size:18px}
+.modal-box .pills button{font-size:16px;padding:8px 14px}
+.chart.big svg{aspect-ratio:560/360;max-height:58vh}.chart.big .ax{font-size:13px}.last-tag text{font-size:13px}
+.modal-box .pm-stats th{font-size:18px}.modal-box .pm-stats th .small{font-size:14px}.modal-box .pm-stats td{font-size:26px}.modal-box .pm-stats td:last-child{font-size:18px}
+.chart .tip{font-size:15px}
