@@ -1532,6 +1532,7 @@ function viewProduct(cat, key, vram = 0) {
         <div class="best"><div><div class="lbl">${pick ? "Izvēlētās kartes cena" : filtersActive(f) ? "Lētākā cena ar izvēlētajiem filtriem" : "Lētākā cena šobrīd"}</div><div class="p">${eur(best.price)}</div>
           <div class="best-shop">${shopBadge(best.shop)}<span>${esc(shopName(best.shop))}</span>${pick ? "" : ` · ${pl(shownOffers.length || p.offers.length, "piedāvājums", "piedāvājumi")}`}</div>
           <div class="muted small">${agoTxt}</div>
+          ${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
