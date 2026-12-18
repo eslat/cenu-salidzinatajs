@@ -180,29 +180,25 @@ function gpuIcon() {
 }
 // specifikācijas labajā pusē: modeļa dati + konkrētās (izvēlētās vai lētākās) kartes dati
 function specPanel(p, s, o, picked) {
-  const d = (o && o.d) || {}, NA = '<span class="na">Nav atrasta informācija</span>';
-  const v = (x, fmt) => (x != null && x !== "" && x !== 0 ? fmt(x) : NA);
-  const ports = ["hdmi", "dp", "dvi", "vga"].some((k) => d[k] != null)
-    ? [["hdmi", "HDMI"], ["dp", "DisplayPort"], ["dvi", "DVI"], ["vga", "VGA"]].filter(([k]) => d[k]).map(([k, l]) => `${d[k]}× ${l}`).join(", ") || NA : NA;
-  const row = (th, td) => `<tr><th>${th}</th><td>${td}</td></tr>`;
+  // tikai svarīgākais; rindas bez datiem nerāda vispār
+  const d = (o && o.d) || {};
+  const ports = [["hdmi", "HDMI"], ["dp", "DisplayPort"], ["dvi", "DVI"], ["vga", "VGA"]].filter(([k]) => d[k]).map(([k, l]) => `${d[k]}× ${l}`).join(", ");
+  const mhz = d.boost || d.clock;
+  const power = d.power ? String(d.power).replace(/\s*kods\b/i, "").trim() : "";
+  const psu = d.psu || (s.tdp ? Math.ceil((s.tdp * 1.5 + 150) / 50) * 50 : 0);
+  const rows = [
+    ["Video atmiņa", `${vramTxt(p, s)} ${esc(s.mem)}, ${s.bus}-bit`],
+    ["Frekvence", mhz ? `līdz ${mhz} MHz` : ""],
+    ["Izejas", ports],
+    ["Garums", d.length ? `${d.length} mm` : ""],
+    ["Papildu barošana", esc(power)],
+    ["Ieteicamais barošanas bloks", psu ? `vismaz ${psu} W` : ""],
+    ["Veiktspēja*", `<div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100`],
+  ].filter(([, v]) => v);
   return `<div class="p-specs"><h3>Specifikācijas</h3>
-    <div class="muted small">${picked ? "izvēlētajai kartei" : "lētākajai kartei – uzspied uz citas kartes sarakstā, lai redzētu tās datus"}</div>
-    <table class="spec">
-    ${row("Ražotājs / arhitektūra", `${esc(s.vendor)} ${esc(s.arch)}`)}
-    ${row("Video atmiņa", `${vramTxt(p, s)} ${esc(s.mem)}`)}
-    ${row("Atmiņas kopne", `${s.bus}-bit`)}
-    ${row(esc(s.cores_label || "Kodoli (CUDA / stream)"), s.cores.toLocaleString("lv-LV"))}
-    ${row("Bāzes frekvence", v(d.clock, (x) => `${x} MHz`))}
-    ${row("Boost frekvence", v(d.boost, (x) => `${x} MHz`))}
-    ${row("Izejas", ports)}
-    ${row("Garums", v(d.length, (x) => `${x} mm`))}
-    ${row("Ventilatori", v(d.fans, (x) => String(x)))}
-    ${row("Aizņem slotus", v(d.slots, (x) => String(x).replace(".", ",")))}
-    ${row("Papildu barošana", v(d.power, (x) => esc(String(x).replace(/\s*kods\b/i, ""))))}
-    ${row("Enerģijas patēriņš", `${d.tdp || s.tdp} W`)}
-    ${row("Ieteicamais barošanas bloks", d.psu ? `${d.psu} W` : s.tdp ? `vismaz ${Math.ceil((s.tdp * 1.5 + 150) / 50) * 50} W` : NA)}
-    ${row("Relatīvā veiktspēja*", `<div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100`)}
-    </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100.</p></div>`;
+    <div class="muted small">${picked ? "izvēlētajai kartei" : "lētākajai kartei"}</div>
+    <table class="spec">${rows.map(([th, td]) => `<tr><th>${th}</th><td>${td}</td></tr>`).join("")}</table>
+    <p class="muted small">* Spēlēs 1440p, RTX 5090 = 100.</p></div>`;
 }
 function nav(active) {
   // sadaļu josla (kā lielajos veikalos): pagaidām viena sadaļa "Datoru komponentes" ar izkrītošu sarakstu
