@@ -166,12 +166,18 @@ function viewHome() {
 // ---------- filtri (kategorijas un modeļa lapā kreisajā pusē; skaits = piedāvājumi, ņemot vērā pārējos filtrus) ----------
 const memOf = (t) => { const m = /\b(G?DDR\d+X?)\b/i.exec(t || ""); return m ? m[1].toUpperCase() : null; };
 const busOf = (t) => { const m = /\b(32|64|96|128|160|192|256|320|384|512)\s*-?\s*bit/i.exec(t || ""); return m ? +m[1] : null; };
+// kartes bez zināma modeļa (profesionālās, serveru, vecas) filtrā grupējam, lai tās var atrast
+const CHIP_GROUPS = ["Serveri / AI", "PRO darbstacijas", "Citas"];
+const chipGroup = (n) =>
+  /server edition|\bH\d{3}\b|\bL40|Instinct|\bAI PRO\b|AI TOP/i.test(n) ? CHIP_GROUPS[0]
+  : /\bPRO\b|Quadro|\bAda\b|\bRTX\s?A\d|\b[AT]\d{3,4}E?\b|\bWX\b/i.test(n) ? CHIP_GROUPS[1] : CHIP_GROUPS[2];
+const chipSort = (a, b) => CHIP_GROUPS.indexOf(a[0]) - CHIP_GROUPS.indexOf(b[0]) || a[0].localeCompare(b[0], "lv", { sensitivity: "base" });
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
   const s = state.specs[p.key];
   const vend = /^GeForce|^Quadro/.test(p.name) ? "NVIDIA " : /^Radeon/.test(p.name) ? "AMD " : "";
-  const chip = p.key.startsWith("mpn-") ? null : vend + p.name;
+  const chip = p.key.startsWith("mpn-") ? (cat === "videokartes" ? chipGroup(p.name) : null) : vend + p.name;
   for (const o of p.offers) {
     o._chip = cat === "videokartes" ? chip : null;
     o._mem = memOf(o.title) || (s && s.mem && !s.mem.includes("/") ? s.mem : null);
@@ -186,7 +192,7 @@ const port = (k) => (o) => (o.d && o.d[k] != null ? o.d[k] : null);
 const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => o.brand || "Cits", fmt: (v) => v, sort: alpha },
-  { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: alpha, search: true },
+  { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: chipSort, search: true },
   { id: "vram", label: "Atmiņas apjoms", val: (o) => o.vram || null, fmt: (v) => `${v} GB`, num: true },
   { id: "mem", label: "Atmiņas veids", val: (o) => o._mem, fmt: (v) => v, sort: alpha },
   { id: "bus", label: "Biti", val: (o) => o._bus, fmt: (v) => `${v} Bit`, num: true },
@@ -306,41 +312,11 @@ function bindSidebar(cat, f, rerender0, { pMin, pMax }) {
   if (fc) fc.onclick = () => { for (const k of Object.keys(f)) delete f[k]; setFilters(cat, f); rerender(); };
 }
 
-// ---------- kam domāta videokarte (vienkāršs izvēles rinda kategorijas augšā) ----------
-const PRO_RX = /\bPRO\b|\bAda\b|\b[AT]\d{3,4}E?\b|Quadro|Instinct|\bL40|\bH\d00\b|\bNVS\b|Matrox|FirePro/i;
-const gpuInfo = (p) => {
+const gpuVram = (p) => {
   const s = state.specs[p.key] || {};
   const tgb = +((/(\d{1,3})\s*GB?\b/i.exec(p.name) || [])[1] || 0);
-  const vram = Math.max(0, ...(p.vrams || []), s.vram || 0, tgb <= 192 ? tgb : 0);
-  const nv = s.vendor ? s.vendor === "NVIDIA" : /nvidia|geforc|rtx|gtx|quadro|\bgt\s?\d/i.test(p.name);
-  const pro = !state.specs[p.key] && PRO_RX.test(p.name);
-  return { s, vram, nv, pro, perf: s.perf || 0, office: !!s.office };
+  return Math.max(0, ...(p.vrams || []), s.vram || 0, tgb <= 192 ? tgb : 0);
 };
-const ICONS = {
-  game: '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 20h28c8 0 12 7 13 16l1 8c1 7-6 10-10 5l-6-7H20l-6 7c-4 5-11 2-10-5l1-8c1-9 5-16 13-16z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 28v10M15 33h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="43" cy="30" r="2.5" fill="currentColor"/><circle cx="49" cy="36" r="2.5" fill="currentColor"/></svg>',
-  office: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="20" width="48" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 20v-6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6M8 33h48" fill="none" stroke="currentColor" stroke-width="3"/><rect x="28" y="30" width="8" height="7" rx="1.5" fill="currentColor"/></svg>',
-  mine: '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="3"/><path d="M27 20v24M33 20v4M33 40v4M25 24h11a5 5 0 0 1 0 10H25h12a5 5 0 0 1 0 10H25" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>',
-  visas: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="12" width="48" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="23" cy="25" r="7" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="41" cy="25" r="7" fill="none" stroke="currentColor" stroke-width="3"/><path d="M12 38v6h22v-6M12 50h40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>',
-};
-const USES = [
-  { id: "game", label: "Gaming", sub: "Kartes spēlēm – no budžeta līdz 4K", hint: "Spēļu kartes no aktuālajām paaudzēm, sakārtotas pēc cenas un veiktspējas attiecības.",
-    ok: (g, p) => !g.pro && !g.office && (g.perf >= 15 || (!g.perf && !p.key.startsWith("mpn-") && /rtx|gtx\s?1[6-9]|rx\s?[5-9]\d{3}|arc\s?[ab]\d/i.test(p.name))), sort: "value" },
-  { id: "office", label: "Darbam", sub: "Birojam, video skatīšanai, vairākiem monitoriem, profesionālās kartes", hint: "Lētas un klusas kartes birojam un vairākiem monitoriem, kā arī profesionālās darba kartes (NVIDIA RTX PRO / A sērija, Radeon PRO).",
-    ok: (g, p) => g.pro || (!g.pro && (g.office || g.perf < 20) && p.min_price <= 350), sort: "price" },
-  { id: "mine", label: "Kriptovalūtai", sub: "Energoefektīvas kartes ar vismaz 8 GB", hint: "Bitcoin ar videokartēm vairs neiegūst, tam vajag ASIC iekārtas. Citām monētām izvēlies energoefektīvu karti ar vismaz 8 GB atmiņas.",
-    ok: (g) => !g.pro && !g.office && g.vram >= 8 && g.s.tdp && g.perf, sort: "eff" },
-  { id: "visas", label: "Viss komplektā", sub: "Visas videokartes bez atlases", hint: "" },
-];
-const gpuUseHref = () => `#/k/videokartes/${sessionStorage.getItem("use-gpu") || ""}`;
-
-function viewGpuChooser() {
-  nav("videokartes");
-  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Videokartes</div>
-    <h1>Kam tev vajag videokarti?</h1>
-    <p class="muted">Izvēlies, un parādīsim piemērotākās kartes. Izvēli vēlāk var mainīt.</p>
-    <div class="use-tiles">${USES.map((u) => `<a class="use-tile" href="#/k/videokartes/${u.id}">
-      <span class="use-ic">${ICONS[u.id]}</span><span class="use-name">${u.label}</span><span class="use-sub">${esc(u.sub)}</span></a>`).join("")}</div>`;
-}
 
 function viewCategory(cat, sort) {
   nav(cat);
@@ -358,19 +334,10 @@ function viewCategory(cat, sort) {
     value: (a, b) => (perfOf(b) / b.min_price || 0) - (perfOf(a) / a.min_price || 0),
     name: (a, b) => a.name.localeCompare(b.name),
   };
-  const useId = cat === "videokartes" ? location.hash.split("/")[3] || "" : "visas";
-  if (cat === "videokartes" && !USES.some((u) => u.id === useId)) { viewGpuChooser(); return; }
-  if (cat === "videokartes" && sessionStorage.getItem("use-gpu") !== useId) { sessionStorage.setItem("use-gpu", useId); sessionStorage.removeItem("sort-touched"); }
-  const use = USES.find((u) => u.id === useId);
-  sorters.vram = (a, b) => gpuInfo(b).vram - gpuInfo(a).vram || a.min_price - b.min_price;
-  sorters.eff = (a, b) => { const e = (p) => { const g = gpuInfo(p); return g.perf / g.s.tdp / p.min_price; }; return e(b) - e(a); };
-  if (use.sort && !sessionStorage.getItem("sort-touched")) sort = use.sort;
+  sorters.vram = (a, b) => gpuVram(b) - gpuVram(a) || a.min_price - b.min_price;
   let ps = all.map((p) => applyFilters(p, f)).filter(Boolean);
-  if (use.ok) ps = ps.filter((p) => use.ok(gpuInfo(p), p));
   ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
-  const useHtml = cat === "videokartes" ? `<div class="use-bar"><span class="use-cur">${ICONS[use.id]}<b>${use.label}</b></span>
-    <a class="linkbtn" href="#/k/videokartes">Mainīt izvēli</a>${use.hint ? `<span class="use-hint">${esc(use.hint)}</span>` : ""}</div>` : "";
   const sb = filterSidebar(all.flatMap((p) => p.offers), f);
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / ${esc(meta.name)}</div>
@@ -387,15 +354,13 @@ function viewCategory(cat, sort) {
             ${cat === "videokartes" ? '<option value="vram">Vairāk atmiņas vispirms</option>' : ""}
             <option value="name">Pēc nosaukuma</option>
           </select></div>
-        ${useHtml}
         ${filterChips(f)}
         ${ps.length ? `<div class="grid">${ps.map(productCard).join("")}</div>` : '<p class="empty">Nav preču ar šādiem filtriem.</p>'}
       </div>
     </div>`;
   const sel = document.getElementById("sort");
-  if (sorters[sort] && !sel.querySelector(`option[value="${sort}"]`)) sel.insertAdjacentHTML("beforeend", `<option value="${sort}">${sort === "vram" ? "Vairāk atmiņas vispirms" : "Energoefektīvākās vispirms"}</option>`);
   sel.value = sorters[sort] ? sort : "price";
-  sel.onchange = () => { sessionStorage.setItem("sort", sel.value); sessionStorage.setItem("sort-touched", "1"); viewCategory(cat, sel.value); };
+  sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
   bindSidebar(cat, f, () => viewCategory(cat, sel.value), sb);
   const qf = document.getElementById("qf");
   qf.oninput = () => {
@@ -546,7 +511,7 @@ function viewProduct(cat, key, vram = 0) {
   const trendTxt = (t, label) => t ? `<div class="stat"><div class="muted">${label}</div><div class="${t.pct < 0 ? "down" : t.pct > 0 ? "up" : ""}">${t.pct > 0 ? "▲ +" : t.pct < 0 ? "▼ " : ""}${t.pct.toFixed(1)}%</div></div>` : `<div class="stat"><div class="muted">${label}</div><div>–</div></div>`;
   const hs = series(cat, hkey).map((x) => x.v);
   $app.innerHTML = `
-    <div class="crumbs"><a href="#/">Sākums</a> / <a href="${cat === "videokartes" ? gpuUseHref() : `#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
+    <div class="crumbs"><a href="#/">Sākums</a> / <a href="${`#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
     <div class="p-head">
       ${imgWell(prodImgs(p), p.name, "lg")}
       <div class="p-head-info">
