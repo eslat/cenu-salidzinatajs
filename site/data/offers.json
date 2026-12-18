@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:38:40+00:00",
+ "updated_at": "2026-12-18T23:09:01+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -6228,7 +6228,7 @@
       "price": 1016.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -7593,7 +7593,7 @@
       "url": "https://multicore.lv/product/ne75070019k9-gb2050s_graphics-card-palit-nvidia-ne75070019k9-gb2050s",
       "shop_sku": "ne75070019k9-gb2050s_graphics-card-palit-nvidia-ne75070019k9-gb2050s",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254656388/d3bfc09c-29dc-4750-a937-cccaff28ece3.Jpeg",
+      "image": "https://multicore.lv/image/254806185/d3bfc09c-29dc-4750-a937-cccaff28ece3.Jpeg",
       "mpn": "NE75070019K9-GB2050S",
       "shop": "multicore",
       "vram": 12,
@@ -7689,7 +7689,7 @@
       "url": "https://multicore.lv/product/ne75070s19k9-gb2050s_graphics-card-palit-nvidia-ne75070s19k9-gb2050s-2",
       "shop_sku": "ne75070s19k9-gb2050s_graphics-card-palit-nvidia-ne75070s19k9-gb2050s-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254656810/2f7fbad6-2512-4e0a-9015-d487578020eb.Jpeg",
+      "image": "https://multicore.lv/image/254806233/2f7fbad6-2512-4e0a-9015-d487578020eb.Jpeg",
       "mpn": "NE75070S19K9-GB2050S",
       "shop": "multicore",
       "vram": 12,
@@ -8024,11 +8024,11 @@
      },
      {
       "title": "Graphics Card|ASUS|NVIDIA GeForce RTX 5070|12 GB|GDDR7|192 bit|PCIE 5.0 16x|Triple slot Fansink|1xHDMI|3xDisplayPort|PRIME-RTX5070-O12G",
-      "price": 1454.89,
+      "price": 1453.95,
       "url": "https://multicore.lv/product/prime-rtx5070-o12g_graphics-card-asus-nvidia-prime-rtx5070-o12g-2",
       "shop_sku": "prime-rtx5070-o12g_graphics-card-asus-nvidia-prime-rtx5070-o12g-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254656818/ef0ad4e0-177a-4cc8-a52b-465878b13085.Jpeg",
+      "image": "https://multicore.lv/image/254806234/ef0ad4e0-177a-4cc8-a52b-465878b13085.Jpeg",
       "mpn": "PRIME-RTX5070-O12G",
       "shop": "multicore",
       "vram": 12,
@@ -8036,11 +8036,11 @@
      },
      {
       "title": "Graphics Card|ASUS|NVIDIA GeForce RTX 5070|12 GB|GDDR7|192 bit|Triple slot Fansink|1xHDMI|3xDisplayPort|PRIME-RTX5070-O12G-WHITE",
-      "price": 1481.17,
+      "price": 1480.19,
       "url": "https://multicore.lv/product/prime-rtx5070-o12g-white_graphics-card-asus-nvidia-prime-rtx5070-o12g-white",
       "shop_sku": "prime-rtx5070-o12g-white_graphics-card-asus-nvidia-prime-rtx5070-o12g-white",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254657059/33c0c02a-98e3-4e71-b67e-0e4426517799.Jpeg",
+      "image": "https://multicore.lv/image/254806265/33c0c02a-98e3-4e71-b67e-0e4426517799.Jpeg",
       "mpn": "PRIME-RTX5070-O12G-WHITE",
       "shop": "multicore",
       "vram": 12,
@@ -8712,11 +8712,11 @@
      },
      {
       "title": "Graphics Card|PALIT|NVIDIA GeForce RTX 5070 Ti|16 GB|GDDR7|256 bit|PCIE 5.0 16x|GPU 2295 MHz|Triple slot Fansink|NE7507T019T2-GB2031U",
-      "price": 2114.78,
+      "price": 2113.39,
       "url": "https://multicore.lv/product/ne7507t019t2-gb2031u_graphics-card-palit-nvidia-1",
       "shop_sku": "ne7507t019t2-gb2031u_graphics-card-palit-nvidia-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254662605/8137f710-2033-486c-8a65-e608fbf4774e.Jpeg",
+      "image": "https://multicore.lv/image/254806696/8137f710-2033-486c-8a65-e608fbf4774e.Jpeg",
       "mpn": "NE7507T019T2-GB2031U",
       "shop": "multicore",
       "vram": 16,
@@ -8724,11 +8724,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA GeForce RTX 5070 Ti|16 GB|GDDR7|256 bit|PCIE 5.0 16x|Triple slot Fansink|GV-N507TWF3OC-16GD1.0",
-      "price": 2144.24,
+      "price": 2142.85,
       "url": "https://multicore.lv/product/gv-n507twf3oc-16gd-1-0_graphics-card-gigabyte-nvidia-1",
       "shop_sku": "gv-n507twf3oc-16gd-1-0_graphics-card-gigabyte-nvidia-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254662801/ed55ec9e-47b1-4ac1-ba2f-02cc2a6100fe.Jpeg",
+      "image": "https://multicore.lv/image/254806703/ed55ec9e-47b1-4ac1-ba2f-02cc2a6100fe.Jpeg",
       "mpn": "GV-N507TWF3OC-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -8760,11 +8760,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA|GeForce RTX 5070 Ti|2542 MHz|16 GB|GDDR7|256 bit|PCI Express x16 5.0|Active|N507TEAGLEOCICE-16GD1.0",
-      "price": 2193.08,
+      "price": 2191.64,
       "url": "https://multicore.lv/product/gv-n507teagleoc-ice-16gd-1-0_graphics-card-gigabyte-nvidia-3",
       "shop_sku": "gv-n507teagleoc-ice-16gd-1-0_graphics-card-gigabyte-nvidia-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254663317/dd01e3f8-0671-4540-99a1-c165b8b91825.Jpeg",
+      "image": "https://multicore.lv/image/254806723/dd01e3f8-0671-4540-99a1-c165b8b91825.Jpeg",
       "mpn": "GV-N507TEAGLEOC-ICE-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -8772,11 +8772,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA GeForce RTX 5070 Ti|16 GB|GDDR7|256 bit|PCIE 5.0 16x|1xHDMI|3xDisplayPort|N507TGAMINGOC-16GD1.0",
-      "price": 2232.15,
+      "price": 2230.7,
       "url": "https://multicore.lv/product/gv-n507tgaming-oc-16gd-1-0_graphics-card-gigabyte-nvidia-5",
       "shop_sku": "gv-n507tgaming-oc-16gd-1-0_graphics-card-gigabyte-nvidia-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254663469/2d551e2f-a241-48aa-acc5-cca77593ab39.Jpeg",
+      "image": "https://multicore.lv/image/254806734/2d551e2f-a241-48aa-acc5-cca77593ab39.Jpeg",
       "mpn": "GV-N507TGAMING-OC-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -8784,11 +8784,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA GeForce RTX 5070 Ti|16 GB|GDDR7|256 bit|PCIE 5.0 16x|GPU 2588 MHz|Dual Slot…",
-      "price": 2251.63,
+      "price": 2250.15,
       "url": "https://multicore.lv/product/gv-n507taero-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n507taero-oc-16gd-1-0-2",
       "shop_sku": "gv-n507taero-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n507taero-oc-16gd-1-0-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254663582/a633aa0d-27d3-42e6-aea9-7921dfe742f3.Jpeg",
+      "image": "https://multicore.lv/image/254806744/a633aa0d-27d3-42e6-aea9-7921dfe742f3.Jpeg",
       "mpn": "GV-N507TAERO-OC-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -9836,11 +9836,11 @@
      },
      {
       "title": "Graphics Card|PALIT|NVIDIA|GeForce RTX 5080|2295 MHz|16 GB|GDDR7|256 bit|PCI Express 5.0|Active|NE75080019T2-GB2035S",
-      "price": 2782.92,
+      "price": 2781.1,
       "url": "https://multicore.lv/product/ne75080019t2-gb2035s_graphics-card-palit-nvidia-2",
       "shop_sku": "ne75080019t2-gb2035s_graphics-card-palit-nvidia-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254665126/9c92cdec-5f0e-4301-ad72-6d961a21134a.Jpeg",
+      "image": "https://multicore.lv/image/254806862/9c92cdec-5f0e-4301-ad72-6d961a21134a.Jpeg",
       "mpn": "NE75080019T2-GB2035S",
       "shop": "multicore",
       "vram": 16,
@@ -9860,11 +9860,11 @@
      },
      {
       "title": "Graphics Card|PALIT|NVIDIA|GeForce RTX 5080|2295 MHz|16 GB|GDDR7|256 bit|PCI Express 5.0|Active|NE75080U19T2-GB2035S",
-      "price": 2833.2,
+      "price": 2831.36,
       "url": "https://multicore.lv/product/ne75080u19t2-gb2035s_vga-pcie16-rtx5080-16gb-gddr7",
       "shop_sku": "ne75080u19t2-gb2035s_vga-pcie16-rtx5080-16gb-gddr7",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254665274/40ae24c4-8461-4b00-8dfc-81ba6ac80c0b.Jpeg",
+      "image": "https://multicore.lv/image/254806873/40ae24c4-8461-4b00-8dfc-81ba6ac80c0b.Jpeg",
       "mpn": "NE75080U19T2-GB2035S",
       "shop": "multicore",
       "vram": 16,
@@ -9931,12 +9931,24 @@
       "brand": "Gigabyte"
      },
      {
+      "title": "Graphics Card|GIGABYTE|NVIDIA GeForce RTX 5080|16 GB|GDDR7|256 bit|PCIE 5.0 16x|GPU 2617 MHz|Triple slot…",
+      "price": 2943.72,
+      "url": "https://multicore.lv/product/gv-n5080gaming-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n5080gaming-oc-16gd-1-0-2",
+      "shop_sku": "gv-n5080gaming-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n5080gaming-oc-16gd-1-0-2",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/254806898/967ef248-5b66-4fde-9f99-ff7029403f8b.Jpeg",
+      "mpn": "GV-N5080GAMING-OC-16GD-1-0",
+      "shop": "multicore",
+      "vram": 16,
+      "brand": "Gigabyte"
+     },
+     {
       "title": "Graphics Card|GIGABYTE|NVIDIA GeForce RTX 5080|16 GB|GDDR7|256 bit|PCIE 5.0 16x|GPU 2617 MHz|Dual Slot Fansink|GV-N5080AEROOC-16GD1.0",
-      "price": 2965.79,
+      "price": 2963.85,
       "url": "https://multicore.lv/product/gv-n5080aero-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n5080aero-oc-16gd-1-0",
       "shop_sku": "gv-n5080aero-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n5080aero-oc-16gd-1-0",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254665584/eb526aef-01a6-471f-8cf6-0822333f85dd.Jpeg",
+      "image": "https://multicore.lv/image/254806906/eb526aef-01a6-471f-8cf6-0822333f85dd.Jpeg",
       "mpn": "GV-N5080AERO-OC-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -13709,7 +13721,7 @@
       "url": "https://multicore.lv/product/vcnrtxpro4000-sb_graphics-card-pny-nvidia-rtx-vcnrtxpro4000-sb",
       "shop_sku": "vcnrtxpro4000-sb_graphics-card-pny-nvidia-rtx-vcnrtxpro4000-sb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254667281/a3fb201b-2015-4d3f-8023-12deb3d2f24f.Jpeg",
+      "image": "https://multicore.lv/image/254807111/a3fb201b-2015-4d3f-8023-12deb3d2f24f.Jpeg",
       "mpn": "VCNRTXPRO4000-SB",
       "shop": "multicore",
       "vram": 24,
@@ -13717,7 +13729,7 @@
      },
      {
       "title": "PNY GPU NVIDIA RTX 4000 PRO Blackwell PCI-Express x16 Gen 5.0, 11.2 x 24.1 cm, L FMHL Single Slot, 24 GB GDDR7 ECC 192-bit, 672 GB/s…",
-      "price": 4017.67,
+      "price": 4015.05,
       "url": "https://multicore.lv/product/vcnrtxpro4000lp-sb_graphics-card-pny-nvidia-rtx-vcnrtxpro4000lp-sb",
       "shop_sku": "vcnrtxpro4000lp-sb_graphics-card-pny-nvidia-rtx-vcnrtxpro4000lp-sb",
       "in_stock": true,
@@ -14707,11 +14719,11 @@
      },
      {
       "title": "Graphics Card|ASUS|AMD|Radeon AI PRO R9700|32 GB|GDDR6|256 bit|PCI Express 5.0|Active|TURBO-AI-PRO-R9700-32G",
-      "price": 3274.99,
+      "price": 3272.84,
       "url": "https://multicore.lv/product/turbo-ai-pro-r9700-32g_graphics-card-asus-amd-radeon-turbo-ai-pro-r9700-32g",
       "shop_sku": "turbo-ai-pro-r9700-32g_graphics-card-asus-amd-radeon-turbo-ai-pro-r9700-32g",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254666145/09a9f06a-ed0b-4014-9b27-9e3d43b9cd4e.Jpeg",
+      "image": "https://multicore.lv/image/254806953/09a9f06a-ed0b-4014-9b27-9e3d43b9cd4e.Jpeg",
       "mpn": "TURBO-AI-PRO-R9700-32G",
       "shop": "multicore",
       "vram": 32,
@@ -18672,6 +18684,18 @@
       "brand": "Gigabyte"
      },
      {
+      "title": "Graphics Card|ASROCK|AMD|Radeon RX 9070 XT|16 GB|GDDR6|256 bit|PCI Express x16 5.0|Active|RX9070XTCL16G",
+      "price": 1537.93,
+      "url": "https://multicore.lv/product/rx9070xt-cl-16g_graphics-card-asrock-amd-3",
+      "shop_sku": "rx9070xt-cl-16g_graphics-card-asrock-amd-3",
+      "in_stock": false,
+      "image": "https://multicore.lv/image/254806312/7b8f3ab4-3c12-486f-a2ab-ab2f950da7ba.Jpeg",
+      "mpn": "RX9070XT-CL-16G",
+      "shop": "multicore",
+      "vram": 16,
+      "brand": "ASRock"
+     },
+     {
       "title": "SAPPHIRE Video Card AMD Radeon NITRO+ RX 9070 XT GAMING OC 16GB PHANTOMLINK",
       "price": 1539.44,
       "url": "https://www.eltek.lv/sapphire-video-card-amd-radeon-nitro-rx-9070-xt-gaming-oc-16gb-phantomlink.4899406.p",
@@ -18758,11 +18782,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|AMD|Radeon RX 9070 XT|16 GB|GDDR6|256 bit|PCI Express 5.0|Active|R9070XTGAMINGOC-16GD1.0",
-      "price": 1611.76,
+      "price": 1610.7,
       "url": "https://multicore.lv/product/gv-r9070xtgaming-oc-16gd-1-0_graphics-card-gigabyte-amd-4",
       "shop_sku": "gv-r9070xtgaming-oc-16gd-1-0_graphics-card-gigabyte-amd-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254658186/5367a728-5054-43bc-b53a-0f7ac51bec0c.Jpeg",
+      "image": "https://multicore.lv/image/254806376/5367a728-5054-43bc-b53a-0f7ac51bec0c.Jpeg",
       "mpn": "GV-R9070XTGAMING-OC-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -18782,11 +18806,11 @@
      },
      {
       "title": "Graphics Card|ASUS|AMD Radeon RX 9070 XT|16 GB|GDDR6|256 bit|PCIE 5.0 16x|Triple slot Fansink|1xHDMI|3xDisplayPort|PRIME-RX9070XT-O16G",
-      "price": 1626.03,
+      "price": 1624.97,
       "url": "https://multicore.lv/product/prime-rx9070xt-o16g_graphics-card-asus-amd-radeon-2",
       "shop_sku": "prime-rx9070xt-o16g_graphics-card-asus-amd-radeon-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254658485/bd9a1f38-4c8e-4857-9b9d-59475dc420d3.Jpeg",
+      "image": "https://multicore.lv/image/254806394/bd9a1f38-4c8e-4857-9b9d-59475dc420d3.Jpeg",
       "mpn": "PRIME-RX9070XT-O16G",
       "shop": "multicore",
       "vram": 16,
@@ -18806,11 +18830,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|AMD|Radeon RX 9070 XT|16 GB|GDDR6|256 bit|PCI Express 5.0|Active|R9070XTAORUSE-16GD1.0",
-      "price": 1636.31,
+      "price": 1635.23,
       "url": "https://multicore.lv/product/gv-r9070xtaorus-e-16gd-1-0_graphics-card-gigabyte-amd-gv-r9070xtaorus-e-16gd-1-0-2",
       "shop_sku": "gv-r9070xtaorus-e-16gd-1-0_graphics-card-gigabyte-amd-gv-r9070xtaorus-e-16gd-1-0-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254658491/0f6a454d-3b36-4169-ad77-d8568a5d808e.Jpeg",
+      "image": "https://multicore.lv/image/254806398/0f6a454d-3b36-4169-ad77-d8568a5d808e.Jpeg",
       "mpn": "GV-R9070XTAORUS-E-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -18866,11 +18890,11 @@
      },
      {
       "title": "Graphics Card|SAPPHIRE|AMD Radeon RX 9070 XT|16 GB|GDDR6|256 bit|PCIE 5.0 16x|GPU 2520 MHz|Triple slot…",
-      "price": 1731.01,
+      "price": 1729.88,
       "url": "https://multicore.lv/product/11348-01-20g_graphics-card-sapphire-amd-11348-01-20g--2",
       "shop_sku": "11348-01-20g_graphics-card-sapphire-amd-11348-01-20g--2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254660065/530d50cd-6bb8-45c0-a5e8-0a256958e2a1.Jpeg",
+      "image": "https://multicore.lv/image/254806516/530d50cd-6bb8-45c0-a5e8-0a256958e2a1.Jpeg",
       "mpn": "11348-01-20G",
       "shop": "multicore",
       "vram": 16,
@@ -18890,11 +18914,11 @@
      },
      {
       "title": "Graphics Card|ASUS|AMD Radeon RX 9070 XT|16 GB|GDDR6|256 bit|PCIE 5.0 16x|Triple slot Fansink|1xHDMI|3xDisplayPort|TUF-RX9070XT-O16G-GAMING",
-      "price": 1749.42,
+      "price": 1748.26,
       "url": "https://multicore.lv/product/tuf-rx9070xt-o16g-gaming_graphics-card-asus-amd-radeon-3",
       "shop_sku": "tuf-rx9070xt-o16g-gaming_graphics-card-asus-amd-radeon-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254660184/761469b3-29f9-4363-bf13-351172abc345.Jpeg",
+      "image": "https://multicore.lv/image/254806531/761469b3-29f9-4363-bf13-351172abc345.Jpeg",
       "mpn": "TUF-RX9070XT-O16G-GAMING",
       "shop": "multicore",
       "vram": 16,
@@ -18902,11 +18926,11 @@
      },
      {
       "title": "Graphics Card|SAPPHIRE|AMD|Radeon RX 9070 XT|16 GB|GDDR6|256 bit|PCI Express x16 5.0|Active|11348-12-20G",
-      "price": 1753.69,
+      "price": 1752.53,
       "url": "https://multicore.lv/product/11348-12-20g_vga-pcie16-rx9070xt-16gb",
       "shop_sku": "11348-12-20g_vga-pcie16-rx9070xt-16gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254660194/048e70c2-a889-4db4-945b-6c6e564cf834.Jpeg",
+      "image": "https://multicore.lv/image/254806532/048e70c2-a889-4db4-945b-6c6e564cf834.Jpeg",
       "mpn": "11348-12-20G",
       "shop": "multicore",
       "vram": 16,
@@ -21349,7 +21373,7 @@
       "price": 145.0,
       "url": "https://www.m79.lv/p/products/149280/Procesori/AMD/100-100000927BOX",
       "shop_sku": "149280",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD100-100000927BOX_1492800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/AMD100-100000927BOX_1492800.webp",
       "mpn": "100-100000927BOX",
@@ -25583,7 +25607,7 @@
     "offers": [
      {
       "title": "Ryzen Threadripper 7960X 100-000001352 Tray",
-      "price": 1735.0,
+      "price": 1719.0,
       "url": "https://www.m79.lv/p/products/402270417/Procesori/AMD/100-000001352",
       "shop_sku": "402270417",
       "in_stock": false,
@@ -25605,7 +25629,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 1735.0,
+    "min_price": 1719.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD_100-000001352_13145947_0_13145947_0_f.webp"
    },
@@ -35417,7 +35441,7 @@
     "offers": [
      {
       "title": "Intel Xeon w9-3475X procesors 2,2 GHz 82,5 MB V",
-      "price": 5354.0,
+      "price": 5254.0,
       "url": "https://www.m79.lv/p/products/403174514/Procesori/Intel/BX807133475X",
       "shop_sku": "403174514",
       "in_stock": false,
@@ -35428,7 +35452,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 5354.0,
+    "min_price": 5254.0,
     "shop_count": 1,
     "image": null
    },
@@ -44926,7 +44950,7 @@
       "price": 271.0,
       "url": "https://www.m79.lv/p/products/104107/Operativa+atmina+(RAM)/G.Skill/F4-3200C16D-32GIS",
       "shop_sku": "104107",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C16D-32GIS_1041070.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C16D-32GIS_1041070.webp",
       "mpn": "F4-3200C16D-32GIS",
@@ -51737,7 +51761,7 @@
       "price": 74.0,
       "url": "https://www.m79.lv/p/products/124319/Operativa+atmina+(RAM)/G.Skill/F4-3200C22S-8GRS",
       "shop_sku": "124319",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C22S-8GRS_1243190.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C22S-8GRS_1243190.webp",
       "mpn": "F4-3200C22S-8GRS",
@@ -65538,11 +65562,11 @@
      },
      {
       "title": "MEMORY DIMM 64GB DDR5-6000 K2/F5-6000J3040G32GX2-TZ5 G.SKILL",
-      "price": 1962.63,
+      "price": 1961.34,
       "url": "https://multicore.lv/product/f5-6000j3040g32gx2-tz5k_memory-dimm-64gb-ddr5-6000-k2-f5-6000j3040g32gx2-tz5k",
       "shop_sku": "f5-6000j3040g32gx2-tz5k_memory-dimm-64gb-ddr5-6000-k2-f5-6000j3040g32gx2-tz5k",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254661321/102b1c88-bb04-44b9-874f-1ba8d34a51e7.Jpeg",
+      "image": "https://multicore.lv/image/254806625/102b1c88-bb04-44b9-874f-1ba8d34a51e7.Jpeg",
       "mpn": "F5-6000J3040G32GX2-TZ5K",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -80959,7 +80983,7 @@
       "price": 75.0,
       "url": "https://www.m79.lv/p/products/402926043/SSD+diski/ADATA/ASU650SS-512GT-R",
       "shop_sku": "402926043",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "mpn": "ASU650SS-512GT-R",
@@ -90590,7 +90614,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -101777,8 +101801,8 @@
       "url": "https://www.m79.lv/p/products/402383031/SSD+diski/Samsung/MZ-V9V2T0BW",
       "shop_sku": "402383031",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/822b33ad_Samsung_MZ-V9V2T0BW_611754_0_440x440.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/822b33ad_Samsung_MZ-V9V2T0BW_611754_0_440x440.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Samsung_MZ-V9V2T0BW_M8806099020705_0_samsung_990_pcie_4.0_nvme_m.2_ssd_2tb.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Samsung_MZ-V9V2T0BW_M8806099020705_0_samsung_990_pcie_4.0_nvme_m.2_ssd_2tb.webp",
       "mpn": "MZ-V9V2T0BW",
       "shop": "m79",
       "brand": "Samsung"
@@ -117036,7 +117060,7 @@
       "price": 242.0,
       "url": "https://www.m79.lv/p/products/401968813/Matesplates/ASRock/90-MXBUK0-A0UAYZ",
       "shop_sku": "401968813",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "mpn": "90-MXBUK0-A0UAYZ",
@@ -130577,7 +130601,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -136695,7 +136719,7 @@
       "price": 247.0,
       "url": "https://www.m79.lv/p/products/119636/Matesplates/GIGABYTE/X870+A+ELITE+WF7+ICE",
       "shop_sku": "119636",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "mpn": "X870 A ELITE WF7 ICE",
@@ -141086,10 +141110,21 @@
       "mpn": "7E48-001R",
       "shop": "balticdata",
       "brand": "MSI"
+     },
+     {
+      "title": "MSI MEG X870E GODLIKE - Processor family AMD - Processor socket AM5 - Supported hard disk drive interfaces SATA, M.2 - Number of SATA…",
+      "price": 1512.89,
+      "url": "https://multicore.lv/product/meg-x870e-godlike_mainboard-msi-amd-x870e-sam5-2",
+      "shop_sku": "meg-x870e-godlike_mainboard-msi-amd-x870e-sam5-2",
+      "in_stock": false,
+      "image": "https://multicore.lv/image/192207886/original.jpg",
+      "mpn": "MEG-X870E-GODLIKE",
+      "shop": "multicore",
+      "brand": "MSI"
      }
     ],
     "min_price": 1326.0,
-    "shop_count": 4,
+    "shop_count": 5,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_MSI_7E48-001R_M4711377276221_0_msi_meg_x870e_godlike_motherboard_amd_x870e_socket_am5_exten.webp"
    },
    {
@@ -142875,7 +142910,7 @@
      },
      {
       "title": "MSI PRO H610M-G mātesplate Intel H610 LGA 1700",
-      "price": 54.0,
+      "price": 55.0,
       "url": "https://www.m79.lv/p/products/402728928/Matesplates/MSI/PRO+H610M-G",
       "shop_sku": "402728928",
       "in_stock": false,
@@ -182206,7 +182241,7 @@
    },
    {
     "key": "m-1stcool-jazz4",
-    "name": "1stCool JAZZ 4",
+    "name": "1stCool Jazz 4",
     "offers": [
      {
       "title": "1stCOOL Jazz 4 (MD-JAZZ4-AU-USB3)",
@@ -182218,22 +182253,10 @@
       "brand_hint": "1stCOOL",
       "shop": "eltek",
       "brand": "1stCool"
-     },
-     {
-      "title": "1stCOOL 1stCOOL JAZZ 4 korpuss, vidēja izmēra t",
-      "price": 53.0,
-      "url": "https://www.m79.lv/p/products/1031521/Datoru+korpusi/1stCOOL/MD-JAZZ4-AU-USB3",
-      "shop_sku": "1031521",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/1stCOOL_MD-JAZZ4-AU-USB3_13178015_0_13178015_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/1stCOOL_MD-JAZZ4-AU-USB3_13178015_0_13178015_0_f.webp",
-      "mpn": "MD-JAZZ4-AU-USB3",
-      "shop": "m79",
-      "brand": "1stCool"
      }
     ],
     "min_price": 38.34,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-1stcool-jazz-4-czarna-md-jazz4-au-usb3.spm.5756337-m1f.jpeg"
    },
    {
@@ -182368,26 +182391,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887104_1045710.webp"
    },
    {
-    "key": "mpn-88887118",
-    "name": "2U 2412",
-    "offers": [
-     {
-      "title": "2U 2412",
-      "price": 364.0,
-      "url": "https://www.m79.lv/p/products/729800/Datoru+korpusi/Inter-Tech/88887118",
-      "shop_sku": "729800",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887118_7298000.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887118_7298000.webp",
-      "mpn": "88887118",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 364.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887118_7298000.webp"
-   },
-   {
     "key": "mpn-88887103",
     "name": "2U-20240 Rack Black",
     "offers": [
@@ -182448,46 +182451,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887106_1048150.webp"
    },
    {
-    "key": "mpn-88887332",
-    "name": "3U-K-340L Black",
-    "offers": [
-     {
-      "title": "3U-K-340L Black",
-      "price": 107.0,
-      "url": "https://www.m79.lv/p/products/727991/Datoru+korpusi/Inter-Tech/88887332",
-      "shop_sku": "727991",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887332_7279910.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887332_7279910.webp",
-      "mpn": "88887332",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 107.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887332_7279910.webp"
-   },
-   {
-    "key": "mpn-88887122",
-    "name": "4U 4424 Silver",
-    "offers": [
-     {
-      "title": "4U 4424 Silver",
-      "price": 609.0,
-      "url": "https://www.m79.lv/p/products/724523/Datoru+korpusi/Inter-Tech/88887122",
-      "shop_sku": "724523",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887122_7245230.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887122_7245230.webp",
-      "mpn": "88887122",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 609.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887122_7245230.webp"
-   },
-   {
     "key": "mpn-88887304",
     "name": "4U-40255 Black",
     "offers": [
@@ -182526,26 +182489,6 @@
     "min_price": 91.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887178_3594340.webp"
-   },
-   {
-    "key": "mpn-88887191",
-    "name": "4U-4408 Rack Black/Silver",
-    "offers": [
-     {
-      "title": "4U-4408 Rack Black/Silver",
-      "price": 204.0,
-      "url": "https://www.m79.lv/p/products/735405/Datoru+korpusi/Inter-Tech/88887191",
-      "shop_sku": "735405",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887191_7354050.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887191_7354050.webp",
-      "mpn": "88887191",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 204.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887191_7354050.webp"
    },
    {
     "key": "mpn-88887203",
@@ -182588,26 +182531,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887120_1043090.webp"
    },
    {
-    "key": "mpn-88887333",
-    "name": "4U-K-439L Black",
-    "offers": [
-     {
-      "title": "4U-K-439L Black",
-      "price": 119.0,
-      "url": "https://www.m79.lv/p/products/948650/Datoru+korpusi/Inter-Tech/88887333",
-      "shop_sku": "948650",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887333_9486500.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887333_9486500.webp",
-      "mpn": "88887333",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 119.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887333_9486500.webp"
-   },
-   {
     "key": "mpn-lc7036bon",
     "name": "7036B Black",
     "offers": [
@@ -182646,26 +182569,6 @@
     "min_price": 36.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-PowerLC-7039B-ON_4689830.webp"
-   },
-   {
-    "key": "mpn-lc7040bon",
-    "name": "7040B Black",
-    "offers": [
-     {
-      "title": "7040B Black",
-      "price": 37.0,
-      "url": "https://www.m79.lv/p/products/724486/Datoru+korpusi/LC-Power/LC-7040B-ON",
-      "shop_sku": "724486",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-PowerLC-7040B-ON_7244860.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/LC-PowerLC-7040B-ON_7244860.webp",
-      "mpn": "LC-7040B-ON",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 37.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-PowerLC-7040B-ON_7244860.webp"
    },
    {
     "key": "mpn-90dc00r3b19000",
@@ -183054,90 +182957,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK-502-02BK_3952090.webp"
    },
    {
-    "key": "mpn-ak17bk",
-    "name": "AK17BK Black",
-    "offers": [
-     {
-      "title": "AK17BK Black",
-      "price": 35.0,
-      "url": "https://www.m79.lv/p/products/816894/Datoru+korpusi/Akyga/AK17BK",
-      "shop_sku": "816894",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK17BK_8168940.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AkygaAK17BK_8168940.webp",
-      "mpn": "AK17BK",
-      "shop": "m79",
-      "brand": "Akyga"
-     }
-    ],
-    "min_price": 35.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK17BK_8168940.webp"
-   },
-   {
-    "key": "mpn-ak35bk",
-    "name": "AK35BK Black",
-    "offers": [
-     {
-      "title": "AK35BK Black",
-      "price": 34.0,
-      "url": "https://www.m79.lv/p/products/707461/Datoru+korpusi/Akyga/AK35BK",
-      "shop_sku": "707461",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK35BK_7074610.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AkygaAK35BK_7074610.webp",
-      "mpn": "AK35BK",
-      "shop": "m79",
-      "brand": "Akyga"
-     }
-    ],
-    "min_price": 34.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK35BK_7074610.webp"
-   },
-   {
-    "key": "mpn-ak36bk",
-    "name": "AK36BK Black",
-    "offers": [
-     {
-      "title": "AK36BK Black",
-      "price": 32.0,
-      "url": "https://www.m79.lv/p/products/666517/Datoru+korpusi/Akyga/AK36BK",
-      "shop_sku": "666517",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK36BK_6665170.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AkygaAK36BK_6665170.webp",
-      "mpn": "AK36BK",
-      "shop": "m79",
-      "brand": "Akyga"
-     }
-    ],
-    "min_price": 32.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK36BK_6665170.webp"
-   },
-   {
-    "key": "mpn-ak939bl",
-    "name": "AK939BL Black",
-    "offers": [
-     {
-      "title": "AK939BL Black",
-      "price": 34.0,
-      "url": "https://www.m79.lv/p/products/761665/Datoru+korpusi/Akyga/AK939BL",
-      "shop_sku": "761665",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK939BL_7616650.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AkygaAK939BL_7616650.webp",
-      "mpn": "AK939BL",
-      "shop": "m79",
-      "brand": "Akyga"
-     }
-    ],
-    "min_price": 34.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK939BL_7616650.webp"
-   },
-   {
     "key": "apnx-c1-bk-v1-argb",
     "name": "APNX C1-BK-V1 ARGB",
     "offers": [
@@ -183188,18 +183007,6 @@
       "image": "https://www.eltek.lv/i/obudowa-asus-a21-plus-argb-biala-90dc00h3-b19000.spm.5812629-m1f.jpeg",
       "brand_hint": "ASUS",
       "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
-      "title": "ASUS A21 PLUS balts",
-      "price": 76.0,
-      "url": "https://www.m79.lv/p/products/718534/Datoru+korpusi/ASUS/90DC00H3-B19010",
-      "shop_sku": "718534",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00H3-B19010_7185340.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90DC00H3-B19010_7185340.webp",
-      "mpn": "90DC00H3-B19010",
-      "shop": "m79",
       "brand": "ASUS"
      },
      {
@@ -183439,8 +183246,8 @@
     "image": "https://www.eltek.lv/i/pc-case-obudowa-asus-gr701-rog-hyperion.spm.5260194-m1M.jpeg"
    },
    {
-    "key": "m-asus-primeap201",
-    "name": "ASUS Prime AP201",
+    "key": "m-asus-primeap201microatxmini",
+    "name": "ASUS PRIME AP201 MicroATX Mini",
     "offers": [
      {
       "title": "ASUS PRIME AP201 MicroATX Mini Tower Black",
@@ -183452,7 +183259,16 @@
       "brand_hint": "ASUS",
       "shop": "eltek",
       "brand": "ASUS"
-     },
+     }
+    ],
+    "min_price": 58.18,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/obudowa-asus-prime-ap201-90dc00g0-b39000.spm.4867950-m1d.jpeg"
+   },
+   {
+    "key": "m-asus-primeap201",
+    "name": "ASUS Prime AP201",
+    "offers": [
      {
       "title": "Korpuss Asus AP201 Prime Melns",
       "price": 72.95,
@@ -183462,18 +183278,6 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_104045_1.jpg",
       "mpn": "90DC00G0-B39000",
       "shop": "balticdata",
-      "brand": "ASUS"
-     },
-     {
-      "title": "ASUS PRIME AP201 MicroATX Mini Tower Melns",
-      "price": 75.0,
-      "url": "https://www.m79.lv/p/products/681654/Datoru+korpusi/ASUS/90DC00G0-B39000",
-      "shop_sku": "681654",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00G0-B39000_6816541.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90DC00G0-B39000_6816541.webp",
-      "mpn": "90DC00G0-B39000",
-      "shop": "m79",
       "brand": "ASUS"
      },
      {
@@ -183578,9 +183382,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 58.18,
+    "min_price": 72.95,
     "shop_count": 4,
-    "image": "https://www.eltek.lv/i/obudowa-asus-prime-ap201-90dc00g0-b39000.spm.4867950-m1d.jpeg"
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_104045_1.jpg"
    },
    {
     "key": "m-asus-primeap201temperedglass",
@@ -183948,18 +183752,6 @@
       "brand": "ASUS"
      },
      {
-      "title": "TUF Gaming GT302 TG ARGB Black",
-      "price": 159.0,
-      "url": "https://www.m79.lv/p/products/675883/Datoru+korpusi/ASUS/90DC00I0-B19000",
-      "shop_sku": "675883",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00I0-B19000_6758830.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90DC00I0-B19000_6758830.webp",
-      "mpn": "90DC00I0-B19000",
-      "shop": "m79",
-      "brand": "ASUS"
-     },
-     {
       "title": "Datora korpuss Asus TUF Gaming GT302 TG ARGB White",
       "price": 167.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-asus-tuf-gaming-gt302-tg-argb-white",
@@ -183972,7 +183764,7 @@
      }
     ],
     "min_price": 134.26,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/housing-asus-tuf-gaming-gt302-tg-argb-black.spm.5807616-m1B.jpeg"
    },
    {
@@ -184829,18 +184621,6 @@
     "name": "Aerocool Graphite V2",
     "offers": [
      {
-      "title": "Korpuss Aerocool PGS Graphite-G-BK-v2 FRGB",
-      "price": 62.0,
-      "url": "https://www.m79.lv/p/products/1010498/Datoru+korpusi/Aerocool/AEROPGSGRAPHITE-G-BK",
-      "shop_sku": "1010498",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Aerocool_AEROPGSGRAPHITE-G-BK_10572364_0_10572364_5_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Aerocool_AEROPGSGRAPHITE-G-BK_10572364_0_10572364_5_f.webp",
-      "mpn": "AEROPGSGRAPHITE-G-BK",
-      "shop": "m79",
-      "brand": "Aerocool"
-     },
-     {
       "title": "Aerocool Graphite V2, Black, Tempered Glass",
       "price": 63.71,
       "url": "https://www.dateks.lv/cenas/korpusi/865163-aerocool-graphite-v2-black-tempered-glass",
@@ -184852,9 +184632,9 @@
       "brand": "Aerocool"
      }
     ],
-    "min_price": 62.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Aerocool_AEROPGSGRAPHITE-G-BK_10572364_0_10572364_5_f.webp"
+    "min_price": 63.71,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/108/1435.jpg"
    },
    {
     "key": "m-aerocool-hivefrgbv3",
@@ -185288,27 +185068,6 @@
     "image": "https://www.eltek.lv/i/obudowa-aerocool-prism-accm-pb29013-11.spm.4210068-m1V.jpeg"
    },
    {
-    "key": "m-aerocool-prismgbkv1",
-    "name": "Aerocool Prism-G-BK-v1",
-    "offers": [
-     {
-      "title": "Aerocool Prism-G-BK-v1 Midi Tower, melns",
-      "price": 50.0,
-      "url": "https://www.m79.lv/p/products/779965/Datoru+korpusi/Aerocool/ACCM-PB29013.11",
-      "shop_sku": "779965",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolACCM-PB2901311_7799650.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolACCM-PB2901311_7799650.webp",
-      "mpn": "ACCM-PB29013.11",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 50.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolACCM-PB2901311_7799650.webp"
-   },
-   {
     "key": "m-aerocool-quantummeshv3",
     "name": "Aerocool Quantum Mesh V3",
     "offers": [
@@ -185549,18 +185308,6 @@
       "brand": "Aerocool"
      },
      {
-      "title": "Aerocool Streak Midi Tower, melns",
-      "price": 32.0,
-      "url": "https://www.m79.lv/p/products/707215/Datoru+korpusi/Aerocool/STREAK",
-      "shop_sku": "707215",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolSTREAK_7072150.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolSTREAK_7072150.webp",
-      "mpn": "STREAK",
-      "shop": "m79",
-      "brand": "Aerocool"
-     },
-     {
       "title": "AeroCool Streak RGB Black",
       "price": 36.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/aerocool-streak-rgb-black",
@@ -185584,7 +185331,7 @@
      }
     ],
     "min_price": 29.36,
-    "shop_count": 4,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/aerocool-streak-midi-tower-black.spm.2890032-m1O.jpeg"
    },
    {
@@ -185663,18 +185410,6 @@
       "brand": "Aerocool"
      },
      {
-      "title": "Zauron Black",
-      "price": 43.0,
-      "url": "https://www.m79.lv/p/products/1029759/Datoru+korpusi/Aerocool/AEROPGSZAURON-FRGB-G",
-      "shop_sku": "1029759",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolZAURONBK_10297590.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolZAURONBK_10297590.webp",
-      "mpn": "AEROPGSZAURON-FRGB-G",
-      "shop": "m79",
-      "brand": "Aerocool"
-     },
-     {
       "title": "Aerocool Zauron, ARGB, Tempered Glass, Black",
       "price": 43.55,
       "url": "https://www.dateks.lv/cenas/korpusi/600536-aerocool-zauron-argb-tempered-glass-black",
@@ -185687,7 +185422,7 @@
      }
     ],
     "min_price": 33.95,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_66505_1.png"
    },
    {
@@ -186382,69 +186117,6 @@
     "image": "https://www.eltek.lv/i/obudowa-apnx-v1-wood-biala-apcm-vi01103-21.spm.6363476-m1e.jpeg"
    },
    {
-    "key": "mpn-ey2a011",
-    "name": "Arx 500 ARGB Black",
-    "offers": [
-     {
-      "title": "Arx 500 ARGB Black",
-      "price": 102.0,
-      "url": "https://www.m79.lv/p/products/663882/Datoru+korpusi/ENDORFY/EY2A011",
-      "shop_sku": "663882",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A011_6638820.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ENDORFYEY2A011_6638820.webp",
-      "mpn": "EY2A011",
-      "shop": "m79",
-      "brand": "Endorfy"
-     }
-    ],
-    "min_price": 102.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A011_6638820.webp"
-   },
-   {
-    "key": "mpn-ey2a013",
-    "name": "Arx 700 ARGB Black",
-    "offers": [
-     {
-      "title": "Arx 700 ARGB Black",
-      "price": 96.0,
-      "url": "https://www.m79.lv/p/products/661395/Datoru+korpusi/ENDORFY/EY2A013",
-      "shop_sku": "661395",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A013_6613950.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ENDORFYEY2A013_6613950.webp",
-      "mpn": "EY2A013",
-      "shop": "m79",
-      "brand": "Endorfy"
-     }
-    ],
-    "min_price": 96.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A013_6613950.webp"
-   },
-   {
-    "key": "mpn-atomiclitebkv1",
-    "name": "Atomic Lite V1 Black",
-    "offers": [
-     {
-      "title": "Atomic Lite V1 Black",
-      "price": 38.0,
-      "url": "https://www.m79.lv/p/products/725762/Datoru+korpusi/Aerocool/ATOMICLITEBKV1",
-      "shop_sku": "725762",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolATOMICLITEBKV1_7257620.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolATOMICLITEBKV1_7257620.webp",
-      "mpn": "ATOMICLITEBKV1",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 38.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolATOMICLITEBKV1_7257620.webp"
-   },
-   {
     "key": "m-azza-storm6000b",
     "name": "Azza Storm 6000B",
     "offers": [
@@ -186602,48 +186274,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolACCM-PV3701311_1817730.webp"
    },
    {
-    "key": "mpn-bionicv2wh",
-    "name": "Bionic White",
-    "offers": [
-     {
-      "title": "Bionic White",
-      "price": 56.0,
-      "url": "https://www.m79.lv/p/products/927270/Datoru+korpusi/Aerocool/BIONICV2WH",
-      "shop_sku": "927270",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolBIONICV2WH_9272700.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolBIONICV2WH_9272700.webp",
-      "mpn": "BIONICV2WH",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 56.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolBIONICV2WH_9272700.webp"
-   },
-   {
-    "key": "mpn-bionicv2bk",
-    "name": "Bionic-G-BK-V2 RGB Black",
-    "offers": [
-     {
-      "title": "Bionic-G-BK-V2 RGB Black",
-      "price": 56.0,
-      "url": "https://www.m79.lv/p/products/985916/Datoru+korpusi/Aerocool/BIONICV2BK",
-      "shop_sku": "985916",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolBIONICV2BK_9859160.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolBIONICV2BK_9859160.webp",
-      "mpn": "BIONICV2BK",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 56.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolBIONICV2BK_9859160.webp"
-   },
-   {
     "key": "bitfenix-enso-mesh-bfc-esm-150-kkwgk-rp",
     "name": "BitFenix Enso Mesh (BFC-ESM-150-KKWGK-RP)",
     "offers": [
@@ -186722,26 +186352,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881328_2904460.webp"
    },
    {
-    "key": "mpn-88881361",
-    "name": "C-501 Aspect black",
-    "offers": [
-     {
-      "title": "C-501 Aspect black",
-      "price": 61.0,
-      "url": "https://www.m79.lv/p/products/710857/Datoru+korpusi/Inter-Tech/88881361",
-      "shop_sku": "710857",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881361_7108570.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88881361_7108570.webp",
-      "mpn": "88881361",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 61.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881361_7108570.webp"
-   },
-   {
     "key": "mpn-rcc560whama4g2",
     "name": "CC560 MESH WH V2 MID Tower Case White",
     "offers": [
@@ -186763,27 +186373,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CC560-WHAMA4-G-2_1547620.webp"
    },
    {
-    "key": "mpn-rch360bkape3g1",
-    "name": "CH360 Black",
-    "offers": [
-     {
-      "title": "CH360 Black",
-      "price": 83.0,
-      "url": "https://www.m79.lv/p/products/816288/Datoru+korpusi/DeepCool/R-CH360-BKAPE3-G-1",
-      "shop_sku": "816288",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH360-BKAPE3-G-1_8162880.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-CH360-BKAPE3-G-1_8162880.webp",
-      "mpn": "R-CH360-BKAPE3-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     }
-    ],
-    "min_price": 83.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH360-BKAPE3-G-1_8162880.webp"
-   },
-   {
     "key": "mpn-rch360whape3g1",
     "name": "CH360 White",
     "offers": [
@@ -186803,27 +186392,6 @@
     "min_price": 89.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH360-WHAPE3-G-1_4650830.webp"
-   },
-   {
-    "key": "mpn-rch510whnne1g1",
-    "name": "CH510 White",
-    "offers": [
-     {
-      "title": "CH510 White",
-      "price": 84.0,
-      "url": "https://www.m79.lv/p/products/760177/Datoru+korpusi/DeepCool/R-CH510-WHNNE1-G-1",
-      "shop_sku": "760177",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH510-WHNNE1-G-1_7601770.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-CH510-WHNNE1-G-1_7601770.webp",
-      "mpn": "R-CH510-WHNNE1-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     }
-    ],
-    "min_price": 84.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH510-WHNNE1-G-1_7601770.webp"
    },
    {
     "key": "mpn-cs107v2",
@@ -187635,18 +187203,6 @@
     "name": "Case|BE QUIET|PURE BASE 501|MidiTower|Not included|ATX|MicroATX|MiniITX|Colour White|BG075",
     "offers": [
      {
-      "title": "PURE BASE 501 Airflow White Midi Tower",
-      "price": 89.0,
-      "url": "https://www.m79.lv/p/products/705718/Datoru+korpusi/be+quiet!/BG075",
-      "shop_sku": "705718",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BG075_7057180.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/be_quiet!BG075_7057180.webp",
-      "mpn": "BG075",
-      "shop": "m79",
-      "brand": "be quiet!"
-     },
-     {
       "title": "Case|BE QUIET|PURE BASE 501|MidiTower|Not included|ATX|MicroATX|MiniITX|Colour White|BG075",
       "price": 125.72,
       "url": "https://multicore.lv/product/bg075_case-be-quiet-pure-base-501-1",
@@ -187658,9 +187214,9 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 89.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BG075_7057180.webp"
+    "min_price": 125.72,
+    "shop_count": 1,
+    "image": "https://multicore.lv/image/254779300/92a8772b-f24e-494e-b625-0b737da1596e.Jpeg"
    },
    {
     "key": "mpn-bgw39",
@@ -191991,22 +191547,10 @@
       "mpn": "MB520-KGNN-S00",
       "shop": "balticdata",
       "brand": "Cooler Master"
-     },
-     {
-      "title": "MasterBox 520 Mesh Black",
-      "price": 143.0,
-      "url": "https://www.m79.lv/p/products/720199/Datoru+korpusi/Cooler+Master/MB520-KGNN-S00",
-      "shop_sku": "720199",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Cooler_MasterMB520-KGNN-S00_7201990.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Cooler_MasterMB520-KGNN-S00_7201990.webp",
-      "mpn": "MB520-KGNN-S00",
-      "shop": "m79",
-      "brand": "Cooler Master"
      }
     ],
     "min_price": 142.95,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_111202_1.jpg"
    },
    {
@@ -192638,27 +192182,6 @@
     "image": "https://multicore.lv/image/254631340/original.png"
    },
    {
-    "key": "m-corsair-3500xtornis",
-    "name": "Corsair 3500X tornis",
-    "offers": [
-     {
-      "title": "Corsair 3500X ARGB Midi tornis, balts",
-      "price": 182.0,
-      "url": "https://www.m79.lv/p/products/1071083/Datoru+korpusi/Corsair/CC-9011279-WW",
-      "shop_sku": "1071083",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Corsair_CC-9011279-WW_840006686064_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Corsair_CC-9011279-WW_840006686064_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp",
-      "mpn": "CC-9011279-WW",
-      "shop": "m79",
-      "brand": "Corsair"
-     }
-    ],
-    "min_price": 182.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Corsair_CC-9011279-WW_840006686064_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp"
-   },
-   {
     "key": "m-corsair-7000dairflow",
     "name": "Corsair 7000D AIRFLOW",
     "offers": [
@@ -192672,22 +192195,10 @@
       "mpn": "CC-9011219-WW",
       "shop": "balticdata",
       "brand": "Corsair"
-     },
-     {
-      "title": "Corsair 7000D AIRFLOW pilna izmēra tornis, balts",
-      "price": 331.0,
-      "url": "https://www.m79.lv/p/products/1057411/Datoru+korpusi/Corsair/CC-9011219-WW",
-      "shop_sku": "1057411",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_CORSAIR_CC-9011219-WW_M840006636441_0_corsair_7000d_airflow_full_tower_white.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_CORSAIR_CC-9011219-WW_M840006636441_0_corsair_7000d_airflow_full_tower_white.webp",
-      "mpn": "CC-9011219-WW",
-      "shop": "m79",
-      "brand": "Corsair"
      }
     ],
     "min_price": 327.95,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_82532_1.jpeg"
    },
    {
@@ -192709,27 +192220,6 @@
     "min_price": 513.28,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/case-9000d-rgb-airflow-super-tower.spm.8107615-m1d.jpeg"
-   },
-   {
-    "key": "m-corsair-9000dairflowpilnaizmratornis",
-    "name": "Corsair 9000D AIRFLOW pilna izmēra tornis",
-    "offers": [
-     {
-      "title": "Corsair 9000D RGB AIRFLOW pilna izmēra tornis,",
-      "price": 577.0,
-      "url": "https://www.m79.lv/p/products/1070927/Datoru+korpusi/Corsair/CC-9011274-WW",
-      "shop_sku": "1070927",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_CORSAIR_CC-9011274-WW_M840006682189_0_corsair_9000d_rgb_airflow_full_tower_white.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_CORSAIR_CC-9011274-WW_M840006682189_0_corsair_9000d_rgb_airflow_full_tower_white.webp",
-      "mpn": "CC-9011274-WW",
-      "shop": "m79",
-      "brand": "Corsair"
-     }
-    ],
-    "min_price": 577.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_CORSAIR_CC-9011274-WW_M840006682189_0_corsair_9000d_rgb_airflow_full_tower_white.webp"
    },
    {
     "key": "m-corsair-cc9011255ww",
@@ -192918,27 +192408,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_73654_1.jpg"
    },
    {
-    "key": "m-corsair-icue5000dairflowtornis",
-    "name": "Corsair iCUE 5000D Airflow tornis",
-    "offers": [
-     {
-      "title": "Corsair iCUE 5000D RGB Airflow MIDI tornis, balts",
-      "price": 238.0,
-      "url": "https://www.m79.lv/p/products/1071240/Datoru+korpusi/Corsair/CC-9011243-WW",
-      "shop_sku": "1071240",
-      "in_stock": false,
-      "image": null,
-      "image_fb": null,
-      "mpn": "CC-9011243-WW",
-      "shop": "m79",
-      "brand": "Corsair"
-     }
-    ],
-    "min_price": 238.0,
-    "shop_count": 1,
-    "image": null
-   },
-   {
     "key": "m-corsair-icue5000t",
     "name": "Corsair iCUE 5000T",
     "offers": [
@@ -193015,18 +192484,6 @@
     "name": "Corsair iCUE LINK 5000T LX",
     "offers": [
      {
-      "title": "Corsair iCUE LINK 5000T LX RGB MIDI tornis, balts",
-      "price": 164.0,
-      "url": "https://www.m79.lv/p/products/723049/Datoru+korpusi/Corsair/CC-9011299-WW",
-      "shop_sku": "723049",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Corsair_CC-9011299-WW_840440487746_0_464f94e00a17cea13e6fdf6852fbf374ed04df7f732b619aacdb49a55ec6.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Corsair_CC-9011299-WW_840440487746_0_464f94e00a17cea13e6fdf6852fbf374ed04df7f732b619aacdb49a55ec6.webp",
-      "mpn": "CC-9011299-WW",
-      "shop": "m79",
-      "brand": "Corsair"
-     },
-     {
       "title": "Corsair PC Case - iCUE LINK 5000T LX RGB - Mid-Tower - Black",
       "price": 360.46,
       "url": "https://multicore.lv/product/cc-9011298-ww_corsair-5000t-lx-rgb-temprd-1",
@@ -193049,9 +192506,9 @@
       "brand": "Corsair"
      }
     ],
-    "min_price": 164.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Corsair_CC-9011299-WW_840440487746_0_464f94e00a17cea13e6fdf6852fbf374ed04df7f732b619aacdb49a55ec6.webp"
+    "min_price": 360.46,
+    "shop_count": 1,
+    "image": "https://multicore.lv/image/241346512/original.jpg"
    },
    {
     "key": "m-cougar-airface",
@@ -193139,27 +192596,6 @@
     "image": "https://www.eltek.lv/i/obudowa-cougar-airface-eco-rgb-biala-cgr-5ya2w-rgb.spm.6587666-m1O.jpeg"
    },
    {
-    "key": "m-cougar-cgr5c78btornis",
-    "name": "Cougar CGR-5C78B tornis",
-    "offers": [
-     {
-      "title": "COUGAR Gaming CGR-5C78B Midi tornis, melns",
-      "price": 70.0,
-      "url": "https://www.m79.lv/p/products/721057/Datoru+korpusi/COUGAR+Gaming/385C780.0005",
-      "shop_sku": "721057",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming385C7800005_7210570.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/COUGAR_Gaming385C7800005_7210570.webp",
-      "mpn": "385C780.0005",
-      "shop": "m79",
-      "brand": "Cougar"
-     }
-    ],
-    "min_price": 70.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming385C7800005_7210570.webp"
-   },
-   {
     "key": "m-cougar-doufacepro",
     "name": "Cougar Douface Pro",
     "offers": [
@@ -193226,18 +192662,6 @@
     "name": "Cougar Duoface Pro",
     "offers": [
      {
-      "title": "COUGAR Gaming CGR-5AD1B-RGB Midi Tower, melns",
-      "price": 86.0,
-      "url": "https://www.m79.lv/p/products/663884/Datoru+korpusi/COUGAR+Gaming/CGR-DUOFACE+PRO+RGB",
-      "shop_sku": "663884",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming385AD100001_6638840.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/COUGAR_Gaming385AD100001_6638840.webp",
-      "mpn": "CGR-DUOFACE PRO RGB",
-      "shop": "m79",
-      "brand": "Cougar"
-     },
-     {
       "title": "Cougar Duoface Pro RGB (CGR-5AD1B-RGB)",
       "price": 92.44,
       "url": "https://www.eltek.lv/o-cougar-duoface-pro-rgb-cgr-5ad1b-rgb.3842709.p",
@@ -193282,9 +192706,9 @@
       "brand": "Cougar"
      }
     ],
-    "min_price": 86.0,
-    "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming385AD100001_6638840.webp"
+    "min_price": 92.44,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/obudowa-cougar-duoface-pro-rgb-czarna-cgr-5ad1b-rgb.spm.5472798-m1N.jpeg"
    },
    {
     "key": "m-cougar-fv150",
@@ -193331,22 +192755,10 @@
       "brand_hint": "COUGAR",
       "shop": "eltek",
       "brand": "Cougar"
-     },
-     {
-      "title": "COUGAR Gaming MX330-G Pro Midi Tower, balts",
-      "price": 80.0,
-      "url": "https://www.m79.lv/p/products/718185/Datoru+korpusi/COUGAR+Gaming/385NC30.0003",
-      "shop_sku": "718185",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming385NC300003_7181850.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/COUGAR_Gaming385NC300003_7181850.webp",
-      "mpn": "385NC30.0003",
-      "shop": "m79",
-      "brand": "Cougar"
      }
     ],
     "min_price": 62.24,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-cougar-mx330-g-pro-cgr-mx330-g-pro-w.spm.5739590-m1U.jpeg"
    },
    {
@@ -193618,48 +193030,6 @@
     "min_price": 48.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolACCM-PV1001211_1059810.webp"
-   },
-   {
-    "key": "mpn-cylonmini",
-    "name": "Cylon Mini Black",
-    "offers": [
-     {
-      "title": "Cylon Mini Black",
-      "price": 34.0,
-      "url": "https://www.m79.lv/p/products/723516/Datoru+korpusi/Aerocool/CYLONMINI",
-      "shop_sku": "723516",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolCYLONMINI_7235160.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolCYLONMINI_7235160.webp",
-      "mpn": "CYLONMINI",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 34.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolCYLONMINI_7235160.webp"
-   },
-   {
-    "key": "mpn-accspv1201221",
-    "name": "Cylon Mini White",
-    "offers": [
-     {
-      "title": "Cylon Mini White",
-      "price": 39.0,
-      "url": "https://www.m79.lv/p/products/768828/Datoru+korpusi/Aerocool/ACCS-PV12012.21",
-      "shop_sku": "768828",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolACCS-PV1201221_7688280.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolACCS-PV1201221_7688280.webp",
-      "mpn": "ACCS-PV12012.21",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 39.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolACCS-PV1201221_7688280.webp"
    },
    {
     "key": "mpn-dk151black",
@@ -193941,27 +193311,6 @@
     "min_price": 68.48,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-darkflash-ft418-pro-argb.spm.6380438-m1B.jpeg"
-   },
-   {
-    "key": "m-darkflash-leo",
-    "name": "Darkflash LEO",
-    "offers": [
-     {
-      "title": "Darkflash LEO datora korpuss (melns)",
-      "price": 46.0,
-      "url": "https://www.m79.lv/p/products/1051672/Datoru+korpusi/Darkflash/LEO",
-      "shop_sku": "1051672",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/1571faf1_darkFlash_LEO_22785_0_22785_1.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/1571faf1_darkFlash_LEO_22785_0_22785_1.webp",
-      "mpn": "LEO",
-      "shop": "m79",
-      "brand": "Darkflash"
-     }
-    ],
-    "min_price": 46.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/1571faf1_darkFlash_LEO_22785_0_22785_1.webp"
    },
    {
     "key": "mpn-c1bkv1",
@@ -195530,18 +194879,6 @@
       "brand": "DeepCool"
      },
      {
-      "title": "DeepCool R-CH360-WHAPE3D-G-1 datora korpuss Mic",
-      "price": 53.0,
-      "url": "https://www.m79.lv/p/products/933261/Datoru+korpusi/DeepCool/R-CH360-WHAPE3D-G-1",
-      "shop_sku": "933261",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH360-WHAPE3D-G-1_9332610.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-CH360-WHAPE3D-G-1_9332610.webp",
-      "mpn": "R-CH360-WHAPE3D-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     },
-     {
       "title": "Datora korpuss DeepCool CH360 Digital White",
       "price": 53.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-deepcool-ch360-digital-white",
@@ -195608,18 +194945,6 @@
       "brand": "DeepCool"
      },
      {
-      "title": "CH360 ARGB",
-      "price": 91.0,
-      "url": "https://www.m79.lv/p/products/676709/Datoru+korpusi/DeepCool/R-CH360-BKAPE3D-G-1",
-      "shop_sku": "676709",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH360-BKAPE3D-G-1_6767090.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-CH360-BKAPE3D-G-1_6767090.webp",
-      "mpn": "R-CH360-BKAPE3D-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     },
-     {
       "title": "Deepcool CH360 ARGB (R-CH360-WHAPE3-G-1)",
       "price": 94.97,
       "url": "https://www.eltek.lv/o-deepcool-ch360-argb-r-ch360-whape3-g-1.4006452.p",
@@ -195632,7 +194957,7 @@
      }
     ],
     "min_price": 51.79,
-    "shop_count": 5,
+    "shop_count": 4,
     "image": "https://www.eltek.lv/i/.spm.7053658-m1e.jpeg"
    },
    {
@@ -195745,18 +195070,6 @@
       "brand": "DeepCool"
      },
      {
-      "title": "CH560 White",
-      "price": 114.0,
-      "url": "https://www.m79.lv/p/products/660217/Datoru+korpusi/DeepCool/R-CH560-WHAPE4-G-1",
-      "shop_sku": "660217",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH560-WHAPE4-G-1_6602170.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-CH560-WHAPE4-G-1_6602170.webp",
-      "mpn": "R-CH560-WHAPE4-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     },
-     {
       "title": "Datora korpuss DeepCool CH560 White",
       "price": 182.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-deepcool-ch560-white",
@@ -195769,7 +195082,7 @@
      }
     ],
     "min_price": 104.13,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/obudowa-deepcool-ch560-argb-r-ch560-whape4-g-1.spm.5590545-m1U.jpeg"
    },
    {
@@ -196050,18 +195363,6 @@
     "name": "DeepCool CH780 WH",
     "offers": [
      {
-      "title": "CH780 White",
-      "price": 103.0,
-      "url": "https://www.m79.lv/p/products/751334/Datoru+korpusi/DeepCool/R-CH780-WHADE41-G-1",
-      "shop_sku": "751334",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH780-WHADE41-G-1_7513340.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-CH780-WHADE41-G-1_7513340.webp",
-      "mpn": "R-CH780-WHADE41-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     },
-     {
       "title": "Datora korpuss DeepCool CH780 WH",
       "price": 105.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-deepcool-ch780-wh",
@@ -196095,9 +195396,9 @@
       "brand": "DeepCool"
      }
     ],
-    "min_price": 103.0,
-    "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-CH780-WHADE41-G-1_7513340.webp"
+    "min_price": 105.95,
+    "shop_count": 3,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_115583_1.png"
    },
    {
     "key": "m-deepcool-cl600",
@@ -196347,18 +195648,6 @@
     "name": "DeepCool MATREXX 30",
     "offers": [
      {
-      "title": "DeepCool Matrexx 30 Mini Tower, melns",
-      "price": 31.0,
-      "url": "https://www.m79.lv/p/products/736114/Datoru+korpusi/DeepCool/DP-MATX-MATREXX30",
-      "shop_sku": "736114",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolDP-MATX-MATREXX30_7361140.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolDP-MATX-MATREXX30_7361140.webp",
-      "mpn": "DP-MATX-MATREXX30",
-      "shop": "m79",
-      "brand": "DeepCool"
-     },
-     {
       "title": "Datora korpuss Deepcool MATREXX 30 Black",
       "price": 33.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-deepcool-matrexx-30-black",
@@ -196392,9 +195681,9 @@
       "brand": "DeepCool"
      }
     ],
-    "min_price": 31.0,
-    "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolDP-MATX-MATREXX30_7361140.webp"
+    "min_price": 33.95,
+    "shop_count": 3,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_115622_1.jpg"
    },
    {
     "key": "m-deepcool-matrexx30si",
@@ -196796,48 +196085,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-DEF7X-01_1583440.webp"
    },
    {
-    "key": "mpn-deltabkv1",
-    "name": "Delta A-BK-V1 Black",
-    "offers": [
-     {
-      "title": "Delta A-BK-V1 Black",
-      "price": 48.0,
-      "url": "https://www.m79.lv/p/products/802298/Datoru+korpusi/Aerocool/DELTABKV1",
-      "shop_sku": "802298",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolDELTABKV1_8022980.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolDELTABKV1_8022980.webp",
-      "mpn": "DELTABKV1",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 48.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolDELTABKV1_8022980.webp"
-   },
-   {
-    "key": "mpn-npc2172",
-    "name": "Diaxid 605 ARGB Black",
-    "offers": [
-     {
-      "title": "Diaxid 605 ARGB Black",
-      "price": 78.0,
-      "url": "https://www.m79.lv/p/products/667547/Datoru+korpusi/GENESIS/NPC-2172",
-      "shop_sku": "667547",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2172_6675470.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2172_6675470.webp",
-      "mpn": "NPC-2172",
-      "shop": "m79",
-      "brand": "Genesis"
-     }
-    ],
-    "min_price": 78.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2172_6675470.webp"
-   },
-   {
     "key": "mpn-npc2173",
     "name": "Diaxid 605 ARGB White",
     "offers": [
@@ -196846,7 +196093,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/283915/Datoru+korpusi/GENESIS/NPC-2173",
       "shop_sku": "283915",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2173_2839150.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2173_2839150.webp",
       "mpn": "NPC-2173",
@@ -196958,27 +196205,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1S2-00M6WN-01_1030310.webp"
    },
    {
-    "key": "mpn-accmes0116311",
-    "name": "Dryft V2 Black",
-    "offers": [
-     {
-      "title": "Dryft V2 Black",
-      "price": 89.0,
-      "url": "https://www.m79.lv/p/products/1074322/Datoru+korpusi/Aerocool/ACCM-ES01163.11",
-      "shop_sku": "1074322",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolDRYFT-BK-V2_10743220.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolDRYFT-BK-V2_10743220.webp",
-      "mpn": "ACCM-ES01163.11",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 89.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolDRYFT-BK-V2_10743220.webp"
-   },
-   {
     "key": "mpn-385ad100002",
     "name": "Duoface Pro RGB White",
     "offers": [
@@ -196998,27 +196224,6 @@
     "min_price": 91.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming385AD100002_3948600.webp"
-   },
-   {
-    "key": "mpn-4044951030422",
-    "name": "ELITE SHARK CA300H White",
-    "offers": [
-     {
-      "title": "ELITE SHARK CA300H White",
-      "price": 184.0,
-      "url": "https://www.m79.lv/p/products/729201/Datoru+korpusi/Sharkoon/4044951030422",
-      "shop_sku": "729201",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951030422_7292010.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Sharkoon4044951030422_7292010.webp",
-      "mpn": "4044951030422",
-      "shop": "m79",
-      "brand": "Sharkoon"
-     }
-    ],
-    "min_price": 184.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951030422_7292010.webp"
    },
    {
     "key": "mpn-4044951032112",
@@ -197171,27 +196376,6 @@
     "min_price": 32.8,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/case-armis-100-solid-ey2a015.spm.6212532-m1B.jpeg"
-   },
-   {
-    "key": "m-endorfy-armis100cietaistornis",
-    "name": "Endorfy Armis 100 cietais tornis",
-    "offers": [
-     {
-      "title": "ENDORFY Armis 100 cietais tornis, melns",
-      "price": 47.0,
-      "url": "https://www.m79.lv/p/products/663013/Datoru+korpusi/ENDORFY/EY2A015",
-      "shop_sku": "663013",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ENDORFY_EY2A015_M5903018667669_0_endorfy_armis_100_solid_tower_black.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_ENDORFY_EY2A015_M5903018667669_0_endorfy_armis_100_solid_tower_black.webp",
-      "mpn": "EY2A015",
-      "shop": "m79",
-      "brand": "Endorfy"
-     }
-    ],
-    "min_price": 47.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ENDORFY_EY2A015_M5903018667669_0_endorfy_armis_100_solid_tower_black.webp"
    },
    {
     "key": "m-endorfy-arx500",
@@ -198252,27 +197436,6 @@
     "min_price": 100.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming385KA100001_15726300.webp"
-   },
-   {
-    "key": "mpn-3858m600002",
-    "name": "FV270 White",
-    "offers": [
-     {
-      "title": "FV270 White",
-      "price": 121.0,
-      "url": "https://www.m79.lv/p/products/723183/Datoru+korpusi/COUGAR+Gaming/3858M60.0002",
-      "shop_sku": "723183",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming3858M600002_7231830.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/COUGAR_Gaming3858M600002_7231830.webp",
-      "mpn": "3858M60.0002",
-      "shop": "m79",
-      "brand": "Cougar"
-     }
-    ],
-    "min_price": 121.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming3858M600002_7231830.webp"
    },
    {
     "key": "mpn-falcongbkv2",
@@ -200008,18 +199171,6 @@
     "name": "Fractal Design Pop Air Core",
     "offers": [
      {
-      "title": "ThinkPad X1 Carbon G9 14FHD+ IPS i7-1165G7 16GB",
-      "price": 108.0,
-      "url": "https://www.m79.lv/p/products/661392/Datoru+korpusi/Fractal+Design/FD-C-POR1A-06",
-      "shop_sku": "661392",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-POR1A-06_6613920.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Fractal_DesignFD-C-POR1A-06_6613920.webp",
-      "mpn": "FD-C-POR1A-06",
-      "shop": "m79",
-      "brand": "Fractal Design"
-     },
-     {
       "title": "Fractal Design Pop Air Black Core",
       "price": 119.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/fractal-design-pop-air-black-core",
@@ -200031,9 +199182,9 @@
       "brand": "Fractal Design"
      }
     ],
-    "min_price": 108.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-POR1A-06_6613920.webp"
+    "min_price": 119.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_95092_1.jpg"
    },
    {
     "key": "m-fractal-design-popairsolid",
@@ -201003,18 +200154,6 @@
     "name": "Gembird Fornax 4000",
     "offers": [
      {
-      "title": "Gembird Fornax 4000 Midi Tower, melns",
-      "price": 58.0,
-      "url": "https://www.m79.lv/p/products/929477/Datoru+korpusi/Gembird/CCC-FC-4000W",
-      "shop_sku": "929477",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GembirdCCC-FC-4000W_9294770.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GembirdCCC-FC-4000W_9294770.webp",
-      "mpn": "CCC-FC-4000W",
-      "shop": "m79",
-      "brand": "Gembird"
-     },
-     {
       "title": "Gembird Fornax 4000, Tempered Glass, White",
       "price": 66.44,
       "url": "https://www.dateks.lv/cenas/korpusi/957237-gembird-fornax-4000-tempered-glass-white",
@@ -201026,9 +200165,9 @@
       "brand": "Gembird"
      }
     ],
-    "min_price": 58.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/GembirdCCC-FC-4000W_9294770.webp"
+    "min_price": 66.44,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/162/1433.jpg"
    },
    {
     "key": "m-gembird-fornax4000iruzvietas",
@@ -201495,22 +200634,10 @@
       "mpn": "NPC-2046",
       "shop": "balticdata",
       "brand": "Genesis"
-     },
-     {
-      "title": "GENESIS Diaxid 605F Midi Tower Black korpuss",
-      "price": 72.0,
-      "url": "https://www.m79.lv/p/products/821646/Datoru+korpusi/GENESIS/NPC-2046",
-      "shop_sku": "821646",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2046_8216460.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2046_8216460.webp",
-      "mpn": "NPC-2046",
-      "shop": "m79",
-      "brand": "Genesis"
      }
     ],
     "min_price": 57.42,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/pc-case-genesis-diaxid-605f-midi-tower-usb-c.spm.5827968-m1O.jpeg"
    },
    {
@@ -202307,48 +201434,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1M3-00M6WN-00_6601810.webp"
    },
    {
-    "key": "m-hp-minilockboxv2",
-    "name": "HP Mini LockBox V2",
-    "offers": [
-     {
-      "title": "HP Mini LockBox V2 korpuss (3EJ57AA)",
-      "price": 139.0,
-      "url": "https://www.m79.lv/p/products/962213/Datoru+korpusi/HP/3EJ57AA",
-      "shop_sku": "962213",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/HP3EJ57AA_9622130.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/HP3EJ57AA_9622130.webp",
-      "mpn": "3EJ57AA",
-      "shop": "m79",
-      "brand": "HP"
-     }
-    ],
-    "min_price": 139.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/HP3EJ57AA_9622130.webp"
-   },
-   {
-    "key": "m-hyte-csy60wwdatorustatnis",
-    "name": "HYTE CS- -Y60-WW datoru statnis",
-    "offers": [
-     {
-      "title": "HYTE CS- -Y60-WW datoru korpuss & statnis Midi",
-      "price": 180.0,
-      "url": "https://www.m79.lv/p/products/706002/Datoru+korpusi/HYTE/CS-HYTE-Y60-WW",
-      "shop_sku": "706002",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/HYTECS-HYTE-Y60-WW_7060020.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/HYTECS-HYTE-Y60-WW_7060020.webp",
-      "mpn": "CS-HYTE-Y60-WW",
-      "shop": "m79",
-      "brand": "HYTE"
-     }
-    ],
-    "min_price": 180.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/HYTECS-HYTE-Y60-WW_7060020.webp"
-   },
-   {
     "key": "m-hyte-x50",
     "name": "HYTE X50",
     "offers": [
@@ -202543,27 +201628,6 @@
     "image": "https://www.eltek.lv/i/obudowa-hyte-y70-taro-milk-cs-hyte-y70-tm.spm.6466158-m1P.jpeg"
    },
    {
-    "key": "mpn-npc2171",
-    "name": "Helix USB C Black",
-    "offers": [
-     {
-      "title": "Helix USB C Black",
-      "price": 41.0,
-      "url": "https://www.m79.lv/p/products/663843/Datoru+korpusi/NATEC/NPC-2171",
-      "shop_sku": "663843",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2171_6638430.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/NATECNPC-2171_6638430.webp",
-      "mpn": "NPC-2171",
-      "shop": "m79",
-      "brand": "Natec"
-     }
-    ],
-    "min_price": 41.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2171_6638430.webp"
-   },
-   {
     "key": "mpn-accmpv2701311",
     "name": "Hive FRGB Black",
     "offers": [
@@ -202583,48 +201647,6 @@
     "min_price": 40.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolAEROPGS-HIVE-G-BK-V3_1038010.webp"
-   },
-   {
-    "key": "i3-black",
-    "name": "I3 Black",
-    "offers": [
-     {
-      "title": "I3 Black",
-      "price": 55.0,
-      "url": "https://www.m79.lv/p/products/755482/Datoru+korpusi/Zalman/I3",
-      "shop_sku": "755482",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanI3_7554820.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanI3_7554820.webp",
-      "mpn": "I3",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 55.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanI3_7554820.webp"
-   },
-   {
-    "key": "mpn-i3edge",
-    "name": "I3 Edge Black",
-    "offers": [
-     {
-      "title": "I3 Edge Black",
-      "price": 55.0,
-      "url": "https://www.m79.lv/p/products/755377/Datoru+korpusi/Zalman/I3+EDGE",
-      "shop_sku": "755377",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanI3_EDGE_7553770.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanI3_EDGE_7553770.webp",
-      "mpn": "I3 EDGE",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 55.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanI3_EDGE_7553770.webp"
    },
    {
     "key": "mpn-i3neotgblack",
@@ -202687,26 +201709,6 @@
     "min_price": 90.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887372_2691910.webp"
-   },
-   {
-    "key": "mpn-88887115",
-    "name": "IPC 1U-1404 Black",
-    "offers": [
-     {
-      "title": "IPC 1U-1404 Black",
-      "price": 254.0,
-      "url": "https://www.m79.lv/p/products/993508/Datoru+korpusi/Inter-Tech/88887115",
-      "shop_sku": "993508",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887115_9935080.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887115_9935080.webp",
-      "mpn": "88887115",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 254.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887115_9935080.webp"
    },
    {
     "key": "mpn-88887127",
@@ -202869,26 +201871,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881223_4051360.webp"
    },
    {
-    "key": "mpn-88881337",
-    "name": "IT-6505 Reto",
-    "offers": [
-     {
-      "title": "IT-6505 Reto",
-      "price": 33.0,
-      "url": "https://www.m79.lv/p/products/729265/Datoru+korpusi/Inter-Tech/88881337",
-      "shop_sku": "729265",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881337_7292650.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88881337_7292650.webp",
-      "mpn": "88881337",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 33.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881337_7292650.webp"
-   },
-   {
     "key": "mpn-88881217",
     "name": "ITX-601 Black",
     "offers": [
@@ -203010,27 +201992,6 @@
     "min_price": 106.32,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/687/334.jpg"
-   },
-   {
-    "key": "m-inter-tech-4u4452tftplaukts",
-    "name": "Inter-Tech 4U 4452-TFT plaukts",
-    "offers": [
-     {
-      "title": "Inter-Tech 4U 4452-TFT plaukts, melns",
-      "price": 401.0,
-      "url": "https://www.m79.lv/p/products/734397/Datoru+korpusi/Inter-Tech/88887287",
-      "shop_sku": "734397",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887287_7343970.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887287_7343970.webp",
-      "mpn": "88887287",
-      "shop": "m79",
-      "brand": "Inter-Tech"
-     }
-    ],
-    "min_price": 401.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887287_7343970.webp"
    },
    {
     "key": "m-inter-tech-4u4098splaukts",
@@ -203403,48 +202364,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887100_3764180.webp"
    },
    {
-    "key": "m-inter-tech-ipc2u2406plaukts",
-    "name": "Inter-Tech IPC 2U-2406 plaukts",
-    "offers": [
-     {
-      "title": "Inter-Tech IPC 2U-2406 plaukts, melns, sudrabs",
-      "price": 263.0,
-      "url": "https://www.m79.lv/p/products/724386/Datoru+korpusi/Inter-Tech/88887196",
-      "shop_sku": "724386",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887196_7243860.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887196_7243860.webp",
-      "mpn": "88887196",
-      "shop": "m79",
-      "brand": "Inter-Tech"
-     }
-    ],
-    "min_price": 263.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887196_7243860.webp"
-   },
-   {
-    "key": "m-inter-tech-ipc2u2408rack",
-    "name": "Inter-Tech IPC 2U-2408 Rack",
-    "offers": [
-     {
-      "title": "Inter-Tech IPC 2U-2408 Rack Black, Stainless steel",
-      "price": 326.0,
-      "url": "https://www.m79.lv/p/products/728555/Datoru+korpusi/Inter-Tech/88887117",
-      "shop_sku": "728555",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887117_7285550.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887117_7285550.webp",
-      "mpn": "88887117",
-      "shop": "m79",
-      "brand": "Inter-Tech"
-     }
-    ],
-    "min_price": 326.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887117_7285550.webp"
-   },
-   {
     "key": "m-inter-tech-ipc4u40240rack",
     "name": "Inter-Tech IPC 4U 40240 Rack",
     "offers": [
@@ -203485,27 +202404,6 @@
     "min_price": 151.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887007_1006530.webp"
-   },
-   {
-    "key": "m-inter-tech-ipc4u4420plaukts",
-    "name": "Inter-Tech IPC 4U-4420 plaukts",
-    "offers": [
-     {
-      "title": "Inter-Tech IPC 4U-4420 plaukts, zils, nerūsējoš",
-      "price": 560.0,
-      "url": "https://www.m79.lv/p/products/735587/Datoru+korpusi/Inter-Tech/88887121",
-      "shop_sku": "735587",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887121_7355870.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88887121_7355870.webp",
-      "mpn": "88887121",
-      "shop": "m79",
-      "brand": "Inter-Tech"
-     }
-    ],
-    "min_price": 560.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88887121_7355870.webp"
    },
    {
     "key": "m-inter-tech-ipc4u4708storage",
@@ -203864,27 +202762,6 @@
     "image": "https://www.eltek.lv/i/obudowa-inter-tech-it-6502-romea-88881336.spm.3700084-m1Z.jpeg"
    },
    {
-    "key": "m-inter-tech-it6502romeamicro",
-    "name": "Inter-Tech IT-6502 Romea Micro",
-    "offers": [
-     {
-      "title": "Inter-Tech IT-6502 Romea Micro Tower, melns",
-      "price": 48.0,
-      "url": "https://www.m79.lv/p/products/725545/Datoru+korpusi/Inter-Tech/88881336",
-      "shop_sku": "725545",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881336_7255450.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88881336_7255450.webp",
-      "mpn": "88881336",
-      "shop": "m79",
-      "brand": "Inter-Tech"
-     }
-    ],
-    "min_price": 48.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881336_7255450.webp"
-   },
-   {
     "key": "m-inter-tech-it6505reto",
     "name": "Inter-Tech IT-6505 Reto",
     "offers": [
@@ -204149,27 +203026,6 @@
     "image": "https://www.eltek.lv/i/obudowa-inter-tech-x-908-infini2-88881240.spm.2363109-m1c.jpeg"
    },
    {
-    "key": "mpn-interstellargbkv1",
-    "name": "Interstellar Black",
-    "offers": [
-     {
-      "title": "Interstellar Black",
-      "price": 88.0,
-      "url": "https://www.m79.lv/p/products/720161/Datoru+korpusi/Aerocool/INTERSTELLAR-G-BK-V1",
-      "shop_sku": "720161",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolINTERSTELLAR-G-BK-V1_7201610.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolINTERSTELLAR-G-BK-V1_7201610.webp",
-      "mpn": "INTERSTELLAR-G-BK-V1",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 88.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolINTERSTELLAR-G-BK-V1_7201610.webp"
-   },
-   {
     "key": "mpn-npc1559",
     "name": "Irid 503 ARGB Black",
     "offers": [
@@ -204273,27 +203129,6 @@
     "min_price": 65.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-1517_6602130.webp"
-   },
-   {
-    "key": "mpn-npc1997",
-    "name": "Irid 505F Black",
-    "offers": [
-     {
-      "title": "Irid 505F Black",
-      "price": 71.0,
-      "url": "https://www.m79.lv/p/products/789591/Datoru+korpusi/GENESIS/NPC-1997",
-      "shop_sku": "789591",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-1997_7895910.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-1997_7895910.webp",
-      "mpn": "NPC-1997",
-      "shop": "m79",
-      "brand": "Genesis"
-     }
-    ],
-    "min_price": 71.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-1997_7895910.webp"
    },
    {
     "key": "mpn-88881283",
@@ -204558,22 +203393,10 @@
       "mpn": "D31 STD WHITE",
       "shop": "dateks",
       "brand": "Jonsbo"
-     },
-     {
-      "title": "D31 STD White",
-      "price": 73.0,
-      "url": "https://www.m79.lv/p/products/989648/Datoru+korpusi/Jonsbo/D31+STD+WHITE",
-      "shop_sku": "989648",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboD31_STD_WHITE_9896480.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/JonsboD31_STD_WHITE_9896480.webp",
-      "mpn": "D31 STD WHITE",
-      "shop": "m79",
-      "brand": "Jonsbo"
      }
     ],
     "min_price": 58.57,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/obudowa-jonsbo-d31-biala.spm.5642739-m1P.jpeg"
    },
    {
@@ -204592,18 +203415,6 @@
       "brand": "Jonsbo"
      },
      {
-      "title": "Jonsbo D31 MESH Midi Tower Melns",
-      "price": 73.0,
-      "url": "https://www.m79.lv/p/products/890808/Datoru+korpusi/Jonsbo/D31+MESH+BLACK",
-      "shop_sku": "890808",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboD31_MESH_BLACK_8908080.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/JonsboD31_MESH_BLACK_8908080.webp",
-      "mpn": "D31 MESH BLACK",
-      "shop": "m79",
-      "brand": "Jonsbo"
-     },
-     {
       "title": "Jonsbo D31 Mesh",
       "price": 94.01,
       "url": "https://www.eltek.lv/o-jonsbo-d31-mesh.3901728.p",
@@ -204612,18 +203423,6 @@
       "image": "https://www.eltek.lv/i/obudowa-jonsbo-d31-mesh-biala.spm.5582545-m1Z.jpeg",
       "brand_hint": "JONSBO",
       "shop": "eltek",
-      "brand": "Jonsbo"
-     },
-     {
-      "title": "Jonsbo D31 MESH Midi Tower, balts",
-      "price": 116.0,
-      "url": "https://www.m79.lv/p/products/714346/Datoru+korpusi/Jonsbo/D31+MESH+WHITE",
-      "shop_sku": "714346",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboD31_MESH_WHITE_7143460.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/JonsboD31_MESH_WHITE_7143460.webp",
-      "mpn": "D31 MESH WHITE",
-      "shop": "m79",
       "brand": "Jonsbo"
      },
      {
@@ -205026,48 +203825,6 @@
     "min_price": 155.51,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-jonsbo-n2-czarna.spm.5630773-m1f.jpeg"
-   },
-   {
-    "key": "m-jonsbo-n2kubs",
-    "name": "Jonsbo N2 kubs",
-    "offers": [
-     {
-      "title": "Jonsbo N2 kubs, melns",
-      "price": 157.0,
-      "url": "https://www.m79.lv/p/products/1010046/Datoru+korpusi/Jonsbo/N2+BLACK",
-      "shop_sku": "1010046",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboN2_BLACK_10100460.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/JonsboN2_BLACK_10100460.webp",
-      "mpn": "N2 BLACK",
-      "shop": "m79",
-      "brand": "Jonsbo"
-     }
-    ],
-    "min_price": 157.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboN2_BLACK_10100460.webp"
-   },
-   {
-    "key": "m-jonsbo-n3mini",
-    "name": "Jonsbo N3 Mini",
-    "offers": [
-     {
-      "title": "Jonsbo N3 datora korpuss Mini Tower, melns",
-      "price": 175.0,
-      "url": "https://www.m79.lv/p/products/921798/Datoru+korpusi/Jonsbo/N3",
-      "shop_sku": "921798",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboN3_9217980.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/JonsboN3_9217980.webp",
-      "mpn": "N3",
-      "shop": "m79",
-      "brand": "Jonsbo"
-     }
-    ],
-    "min_price": 175.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboN3_9217980.webp"
    },
    {
     "key": "m-jonsbo-nv10",
@@ -205501,18 +204258,6 @@
       "brand": "Kingston"
      },
      {
-      "title": "FURY Shobo SH4 RGB Midi Tower, melns",
-      "price": 36.0,
-      "url": "https://www.m79.lv/p/products/763174/Datoru+korpusi/FURY/NFO-2153",
-      "shop_sku": "763174",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/FURYNFO-2153_7631740.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/FURYNFO-2153_7631740.webp",
-      "mpn": "NFO-2153",
-      "shop": "m79",
-      "brand": "Kingston"
-     },
-     {
       "title": "Datora korpuss Fury Shobo SH4 RGB",
       "price": 38.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-fury-shobo-sh4-rgb",
@@ -205525,7 +204270,7 @@
      }
     ],
     "min_price": 27.39,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/pc-case-fury-shobo-sh4-rgb-midi-tower.spm.5749073-m1B.jpeg"
    },
    {
@@ -205613,6 +204358,37 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_129870_1.png"
    },
    {
+    "key": "m-kolink-observatoryhfmesh",
+    "name": "Kolink Observatory HF Mesh",
+    "offers": [
+     {
+      "title": "Kolink Observatory HF Mesh, Black",
+      "price": 73.87,
+      "url": "https://www.dateks.lv/cenas/korpusi/1124571-kolink-observatory-hf-mesh-black",
+      "shop_sku": "1124571",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/059/2223.jpg",
+      "mpn": "OBSERVATORY HF PWM MB",
+      "shop": "dateks",
+      "brand": "Kolink"
+     },
+     {
+      "title": "Kolink Observatory HF Mesh ARGB, Tempered Glass, White",
+      "price": 76.13,
+      "url": "https://www.dateks.lv/cenas/korpusi/993642-kolink-observatory-hf-mesh-argb-tempered-glass-white",
+      "shop_sku": "993642",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/751/1713.jpg",
+      "mpn": "OBSERVATORY HF MW",
+      "shop": "dateks",
+      "brand": "Kolink"
+     }
+    ],
+    "min_price": 73.87,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/059/2223.jpg"
+   },
+   {
     "key": "m-kolink-observatoryhfplusglass",
     "name": "Kolink Observatory HF Plus Glass",
     "offers": [
@@ -205687,44 +204463,10 @@
       "mpn": "OBSERVATORY LITE MESH",
       "shop": "dateks",
       "brand": "Kolink"
-     },
-     {
-      "title": "Kolink Observatory HF Mesh, Black",
-      "price": 73.87,
-      "url": "https://www.dateks.lv/cenas/korpusi/1124571-kolink-observatory-hf-mesh-black",
-      "shop_sku": "1124571",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/059/2223.jpg",
-      "mpn": "OBSERVATORY HF PWM MB",
-      "shop": "dateks",
-      "brand": "Kolink"
-     },
-     {
-      "title": "Kolink Observatory HF Mesh ARGB, Tempered Glass, White",
-      "price": 76.13,
-      "url": "https://www.dateks.lv/cenas/korpusi/993642-kolink-observatory-hf-mesh-argb-tempered-glass-white",
-      "shop_sku": "993642",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/751/1713.jpg",
-      "mpn": "OBSERVATORY HF MW",
-      "shop": "dateks",
-      "brand": "Kolink"
-     },
-     {
-      "title": "Kolink Observatory Lite Mesh Midi Tower, balts",
-      "price": 79.0,
-      "url": "https://www.m79.lv/p/products/779710/Datoru+korpusi/Kolink/OBSERVATORY-HF-MW",
-      "shop_sku": "779710",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/KolinkOBSERVATORY-HF-MW_7797100.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/KolinkOBSERVATORY-HF-MW_7797100.webp",
-      "mpn": "OBSERVATORY-HF-MW",
-      "shop": "m79",
-      "brand": "Kolink"
      }
     ],
     "min_price": 66.98,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/134/714.jpg"
    },
    {
@@ -205766,27 +204508,6 @@
     "min_price": 75.25,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/519/1618.jpg"
-   },
-   {
-    "key": "m-kolink-voidrift",
-    "name": "Kolink Void Rift",
-    "offers": [
-     {
-      "title": "Kolink Void Rift Midi Tower Melns",
-      "price": 45.0,
-      "url": "https://www.m79.lv/p/products/713265/Datoru+korpusi/Kolink/PGW-CH-KOL-084",
-      "shop_sku": "713265",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/KolinkPGW-CH-KOL-084_7132650.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/KolinkPGW-CH-KOL-084_7132650.webp",
-      "mpn": "PGW-CH-KOL-084",
-      "shop": "m79",
-      "brand": "Kolink"
-     }
-    ],
-    "min_price": 45.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/KolinkPGW-CH-KOL-084_7132650.webp"
    },
    {
     "key": "mpn-cmh72fb01",
@@ -206300,18 +205021,6 @@
     "name": "LC-Power 7038B",
     "offers": [
      {
-      "title": "LC-Power 7038B Midi Tower Melns",
-      "price": 41.0,
-      "url": "https://www.m79.lv/p/products/728917/Datoru+korpusi/LC-Power/LC-7038B-ON",
-      "shop_sku": "728917",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-PowerLC-7038B-ON_7289170.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/LC-PowerLC-7038B-ON_7289170.webp",
-      "mpn": "LC-7038B-ON",
-      "shop": "m79",
-      "brand": "LC-Power"
-     },
-     {
       "title": "LC-Power 7038B (LC-7038B-ON)",
       "price": 45.65,
       "url": "https://www.eltek.lv/o-lc-power-7038b-lc-7038b-on.2116746.p",
@@ -206323,9 +205032,9 @@
       "brand": "LC-Power"
      }
     ],
-    "min_price": 41.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-PowerLC-7038B-ON_7289170.webp"
+    "min_price": 45.65,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/obudowa-lc-power-7038b-lc-7038b-on.spm.2116746-m1P.jpeg"
    },
    {
     "key": "m-lc-power-7040b",
@@ -206560,27 +205269,6 @@
     "min_price": 79.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-PowerLC-8000B-ON_5677040.webp"
-   },
-   {
-    "key": "m-lc-power-lc8001bonprostormdark",
-    "name": "LC-Power LC-8001B-ON Pro-Storm Dark",
-    "offers": [
-     {
-      "title": "LC-Power LC-8001B-ON Pro-Storm Dark",
-      "price": 81.0,
-      "url": "https://www.m79.lv/p/products/1046382/Datoru+korpusi/LC-Power/LC-8001B-ON",
-      "shop_sku": "1046382",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-Power_LC-8001B-ON_14846941_0_14846941_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/LC-Power_LC-8001B-ON_14846941_0_14846941_0_f.webp",
-      "mpn": "LC-8001B-ON",
-      "shop": "m79",
-      "brand": "LC-Power"
-     }
-    ],
-    "min_price": 81.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/LC-Power_LC-8001B-ON_14846941_0_14846941_0_f.webp"
    },
    {
     "key": "m-lc-power-lc8001wonprostormlight",
@@ -207320,18 +206008,6 @@
       "mpn": "O11DEXL-X",
       "shop": "m79",
       "brand": "Lian Li"
-     },
-     {
-      "title": "Lian Li O11 Dynamic EVO XL Tower White",
-      "price": 261.0,
-      "url": "https://www.m79.lv/p/products/714854/Datoru+korpusi/Lian+Li/O11DEXL-W",
-      "shop_sku": "714854",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiO11DEXL-W_7148540.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiO11DEXL-W_7148540.webp",
-      "mpn": "O11DEXL-W",
-      "shop": "m79",
-      "brand": "Lian Li"
      }
     ],
     "min_price": 239.0,
@@ -207644,27 +206320,6 @@
     "min_price": 47.36,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-linkworld-7271-23-c2222.spm.1646995-m1Z.jpeg"
-   },
-   {
-    "key": "mpn-pgwchkol047",
-    "name": "Lite Mesh ARGB Black",
-    "offers": [
-     {
-      "title": "Lite Mesh ARGB Black",
-      "price": 69.0,
-      "url": "https://www.m79.lv/p/products/714890/Datoru+korpusi/Kolink/PGW-CH-KOL-047",
-      "shop_sku": "714890",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/KolinkPGW-CH-KOL-047_7148900.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/KolinkPGW-CH-KOL-047_7148900.webp",
-      "mpn": "PGW-CH-KOL-047",
-      "shop": "m79",
-      "brand": "Kolink"
-     }
-    ],
-    "min_price": 69.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/KolinkPGW-CH-KOL-047_7148900.webp"
    },
    {
     "key": "m-logic-araargbmini30enclosure",
@@ -208209,48 +206864,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanM4_BLACK_1633260.webp"
    },
    {
-    "key": "mpn-m4white",
-    "name": "M4 ARGB White",
-    "offers": [
-     {
-      "title": "M4 ARGB White",
-      "price": 45.0,
-      "url": "https://www.m79.lv/p/products/754695/Datoru+korpusi/Zalman/M4+White",
-      "shop_sku": "754695",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanM4_WHITE_7546950.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanM4_WHITE_7546950.webp",
-      "mpn": "M4 White",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 45.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanM4_WHITE_7546950.webp"
-   },
-   {
-    "key": "mpn-5m11h28756",
-    "name": "MECH_ASM 338 Matal",
-    "offers": [
-     {
-      "title": "MECH_ASM 338 Matal",
-      "price": 28.0,
-      "url": "https://www.m79.lv/p/products/1060647/Datoru+korpusi/Lenovo/5M11H28756",
-      "shop_sku": "1060647",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M11H28756_W128438934_0_Img_32644683.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_5M11H28756_W128438934_0_Img_32644683.webp",
-      "mpn": "5M11H28756",
-      "shop": "m79",
-      "brand": "Lenovo"
-     }
-    ],
-    "min_price": 28.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M11H28756_W128438934_0_Img_32644683.webp"
-   },
-   {
     "key": "mpn-ct01bop",
     "name": "MESH MATX TOWER W-O PSU",
     "offers": [
@@ -208270,47 +206883,6 @@
     "min_price": 57.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecCT-01B-OP_1516290.webp"
-   },
-   {
-    "key": "mpn-88881332",
-    "name": "MI-008 ITX Black",
-    "offers": [
-     {
-      "title": "MI-008 ITX Black",
-      "price": 49.0,
-      "url": "https://www.m79.lv/p/products/1076695/Datoru+korpusi/Inter-Tech/88881332",
-      "shop_sku": "1076695",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881332_10766950.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88881332_10766950.webp",
-      "mpn": "88881332",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 49.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881332_10766950.webp"
-   },
-   {
-    "key": "mpn-mod5black",
-    "name": "MOD5 Big-Tower Showcase TG Black",
-    "offers": [
-     {
-      "title": "MOD5 Big-Tower Showcase TG Black",
-      "price": 388.0,
-      "url": "https://www.m79.lv/p/products/985988/Datoru+korpusi/Jonsbo/MOD5+BLACK",
-      "shop_sku": "985988",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboMOD5_BLACK_9859880.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/JonsboMOD5_BLACK_9859880.webp",
-      "mpn": "MOD5 BLACK",
-      "shop": "m79",
-      "brand": "Jonsbo"
-     }
-    ],
-    "min_price": 388.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/JonsboMOD5_BLACK_9859880.webp"
    },
    {
     "key": "mpn-mpggungnir300rairflow",
@@ -208860,18 +207432,6 @@
       "brand": "MSI"
      },
      {
-      "title": "MSI MAG Pano 100R PZ Midi Tower Balts",
-      "price": 137.0,
-      "url": "https://www.m79.lv/p/products/750448/Datoru+korpusi/MSI/MAG+PANO+100R+PZ+WHITE",
-      "shop_sku": "750448",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_PANO_100R_PZ_WHITE_7504480.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSIMAG_PANO_100R_PZ_WHITE_7504480.webp",
-      "mpn": "MAG PANO 100R PZ WHITE",
-      "shop": "m79",
-      "brand": "MSI"
-     },
-     {
       "title": "Case|MSI|MAG PANO 100R PZ|MidiTower|Case product features Transparent panel|ATX|MicroATX|MiniITX|Colour Black|MAGPANO100RPZ",
       "price": 146.94,
       "url": "https://multicore.lv/product/magpano100rpz_case-msi-mag-pano-100r-pz-2",
@@ -209198,27 +207758,6 @@
     "image": "https://www.eltek.lv/i/mag-pano-m100r-pz-white-tempered-glass-us.spm.7759360-m1X.jpeg"
    },
    {
-    "key": "m-msi-magvampiric300rvidjaizmra",
-    "name": "MSI MAG VAMPIRIC 300R vidēja izmēra",
-    "offers": [
-     {
-      "title": "MSI MAG VAMPIRIC 300R vidēja izmēra tornis spēļ",
-      "price": 187.0,
-      "url": "https://www.m79.lv/p/products/838916/Datoru+korpusi/MSI/MAG+VAMPIRIC+300R",
-      "shop_sku": "838916",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_VAMPIRIC_300R_8389160.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSIMAG_VAMPIRIC_300R_8389160.webp",
-      "mpn": "MAG VAMPIRIC 300R",
-      "shop": "m79",
-      "brand": "MSI"
-     }
-    ],
-    "min_price": 187.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_VAMPIRIC_300R_8389160.webp"
-   },
-   {
     "key": "m-msi-magvampiric300r",
     "name": "MSI MAG Vampiric 300R",
     "offers": [
@@ -209358,18 +207897,6 @@
     "name": "MSI MPG Sekira",
     "offers": [
      {
-      "title": "MSI MPG SEKIRA 500G Full Tower spēļu datora kor",
-      "price": 230.0,
-      "url": "https://www.m79.lv/p/products/1012341/Datoru+korpusi/MSI/306-7G05G21-W57",
-      "shop_sku": "1012341",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMPG_SEKIRA_500G_10123410.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSIMPG_SEKIRA_500G_10123410.webp",
-      "mpn": "306-7G05G21-W57",
-      "shop": "m79",
-      "brand": "MSI"
-     },
-     {
       "title": "MSI MPG Sekira 500G Black",
       "price": 233.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/msi-mpg-sekira-500g-black",
@@ -209381,9 +207908,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 230.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMPG_SEKIRA_500G_10123410.webp"
+    "min_price": 233.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_76434_1.png"
    },
    {
     "key": "m-msi-mpgvelox100pairflowvidja",
@@ -209710,27 +208237,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881246_5652070.webp"
    },
    {
-    "key": "mpn-3857c900001",
-    "name": "MX600 RGB Black",
-    "offers": [
-     {
-      "title": "MX600 RGB Black",
-      "price": 102.0,
-      "url": "https://www.m79.lv/p/products/989598/Datoru+korpusi/COUGAR+Gaming/3857C90.0001",
-      "shop_sku": "989598",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming3857C900001_9895980.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/COUGAR_Gaming3857C900001_9895980.webp",
-      "mpn": "3857C90.0001",
-      "shop": "m79",
-      "brand": "Cougar"
-     }
-    ],
-    "min_price": 102.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_Gaming3857C900001_9895980.webp"
-   },
-   {
     "key": "mpn-3857c900002",
     "name": "MX600 RGB White",
     "offers": [
@@ -209952,48 +208458,6 @@
     "min_price": 61.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83377_1.png"
-   },
-   {
-    "key": "mpn-mb520kgnnsno",
-    "name": "MasterBox 520 Mesh Blackout Edition",
-    "offers": [
-     {
-      "title": "MasterBox 520 Mesh Blackout Edition",
-      "price": 134.0,
-      "url": "https://www.m79.lv/p/products/1012036/Datoru+korpusi/Cooler+Master/MB520-KGNN-SNO",
-      "shop_sku": "1012036",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Cooler_MasterMB520-KGNN-SNO_10120360.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Cooler_MasterMB520-KGNN-SNO_10120360.webp",
-      "mpn": "MB520-KGNN-SNO",
-      "shop": "m79",
-      "brand": "Cooler Master"
-     }
-    ],
-    "min_price": 134.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Cooler_MasterMB520-KGNN-SNO_10120360.webp"
-   },
-   {
-    "key": "mpn-mechabk",
-    "name": "Mecha Black",
-    "offers": [
-     {
-      "title": "Mecha Black",
-      "price": 43.0,
-      "url": "https://www.m79.lv/p/products/842365/Datoru+korpusi/Aerocool/MECHABK",
-      "shop_sku": "842365",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolMECHABK_8423650.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolMECHABK_8423650.webp",
-      "mpn": "MECHABK",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 43.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolMECHABK_8423650.webp"
    },
    {
     "key": "mpn-miragebk",
@@ -210476,18 +208940,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "Amirani ARGB White",
-      "price": 97.0,
-      "url": "https://www.m79.lv/p/products/663856/Datoru+korpusi/Modecom/AT-AMIRANI-PG-20-000000-0002",
-      "shop_sku": "663856",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ModecomAT-AMIRANI-PG-20-000000-0002_6638560.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ModecomAT-AMIRANI-PG-20-000000-0002_6638560.webp",
-      "mpn": "AT-AMIRANI-PG-20-000000-0002",
-      "shop": "m79",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Volcano Amirani ARGB (AT-AMIRANI-PG-10-000000-0002)",
       "price": 100.51,
       "url": "https://www.eltek.lv/o-modecom-volcano-amirani-argb-at-amirani-pg-10-000000-0002.3048515.p",
@@ -210615,18 +209067,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "MODECOM Volcano Panorama APEX ARGB 3F MIDI past",
-      "price": 93.0,
-      "url": "https://www.m79.lv/p/products/1031450/Datoru+korpusi/Modecom/AT-PANORAMA-3F-ARGB-20-000000-0002",
-      "shop_sku": "1031450",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_MODECOM_AT-PANORAMA-3F-ARGB-20-000000-0002_5903560981657_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_MODECOM_AT-PANORAMA-3F-ARGB-20-000000-0002_5903560981657_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp",
-      "mpn": "AT-PANORAMA-3F-ARGB-20-000000-0002",
-      "shop": "m79",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Volcano Apex 3F, Panoramic Tempered Glass, White",
       "price": 103.42,
       "url": "https://www.dateks.lv/cenas/korpusi/1096163-modecom-volcano-apex-3f-panoramic-tempered-glass-white",
@@ -210650,7 +209090,7 @@
      }
     ],
     "min_price": 74.99,
-    "shop_count": 4,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/computer-case-volcano-panorama-apex-argb-3f-midi-white.spm.8088493-m1a.jpeg"
    },
    {
@@ -210981,18 +209421,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "MODECOM korpuss VOLCANO EXPANSE T MIDI melns",
-      "price": 84.0,
-      "url": "https://www.m79.lv/p/products/1008044/Datoru+korpusi/Modecom/AT-EXPANSE-TG-NF-10-000000-0002",
-      "shop_sku": "1008044",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Modecom_AT-EXPANSE-TG-NF-10-000000-0002_13760732_0_13760732_1_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Modecom_AT-EXPANSE-TG-NF-10-000000-0002_13760732_0_13760732_1_f.webp",
-      "mpn": "AT-EXPANSE-TG-NF-10-000000-0002",
-      "shop": "m79",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Computer cases EXPANSE T Black",
       "price": 96.47,
       "url": "https://www.dateks.lv/cenas/korpusi/1130082-modecom-computer-cases-expanse-t-black",
@@ -211016,7 +209444,7 @@
      }
     ],
     "min_price": 68.54,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/computer-cases-expanse-t-black.spm.7113863-m1N.jpeg"
    },
    {
@@ -211108,18 +209536,6 @@
       "brand": "Modecom"
      },
      {
-      "title": "Volcano Space MIDI Black",
-      "price": 97.0,
-      "url": "https://www.m79.lv/p/products/781159/Datoru+korpusi/Modecom/AT-SPACE-PG-NF-10-000000-0002",
-      "shop_sku": "781159",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ModecomAT-SPACE-PG-NF-10-000000-0002_7811590.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ModecomAT-SPACE-PG-NF-10-000000-0002_7811590.webp",
-      "mpn": "AT-SPACE-PG-NF-10-000000-0002",
-      "shop": "m79",
-      "brand": "Modecom"
-     },
-     {
       "title": "Modecom Computer cases SPACE Midi White",
       "price": 108.05,
       "url": "https://www.dateks.lv/cenas/korpusi/1130078-modecom-computer-cases-space-midi-white",
@@ -211143,7 +209559,7 @@
      }
     ],
     "min_price": 79.28,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/obudowa-modecom-volcano-space-midi-bialy-at-space-pg-nf-20-000000-0002.spm.6047081-m1N.jpeg"
    },
    {
@@ -211826,27 +210242,6 @@
     "min_price": 111.72,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/710/1952.jpg"
-   },
-   {
-    "key": "mpn-tmlx46349",
-    "name": "N5 MF Black",
-    "offers": [
-     {
-      "title": "N5 MF Black",
-      "price": 45.0,
-      "url": "https://www.m79.lv/p/products/753012/Datoru+korpusi/Zalman/T-MLX46349",
-      "shop_sku": "753012",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_ZALMAN_T-MLX46349_6866716_0_18488284.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_ZALMAN_T-MLX46349_6866716_0_18488284.webp",
-      "mpn": "T-MLX46349",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 45.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_ZALMAN_T-MLX46349_6866716_0_18488284.webp"
    },
    {
     "key": "mpn-tmlx46350",
@@ -213042,27 +211437,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/148/1348.jpg"
    },
    {
-    "key": "m-natec-npc2038galdadators",
-    "name": "Natec NPC-2038 Galda dators",
-    "offers": [
-     {
-      "title": "NATEC NPC-2038 datora korpuss Galda dators, melns",
-      "price": 37.0,
-      "url": "https://www.m79.lv/p/products/661358/Datoru+korpusi/NATEC/NPC-2038",
-      "shop_sku": "661358",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2038_6613580.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/NATECNPC-2038_6613580.webp",
-      "mpn": "NPC-2038",
-      "shop": "m79",
-      "brand": "Natec"
-     }
-    ],
-    "min_price": 37.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2038_6613580.webp"
-   },
-   {
     "key": "mpn-45665",
     "name": "Nest Seaview korpuss",
     "offers": [
@@ -213081,26 +211455,6 @@
     "min_price": 69.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/PREYON_5902659849120_15762585_0_15762585_0_f.webp"
-   },
-   {
-    "key": "mpn-ngc1167",
-    "name": "Nordic Gaming NGC-1167 computer case T",
-    "offers": [
-     {
-      "title": "Nordic Gaming NGC-1167 computer case T",
-      "price": 90.0,
-      "url": "https://www.m79.lv/p/products/1069811/Datoru+korpusi/Nordic/NGC-1167",
-      "shop_sku": "1069811",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/NordicNGC-1167_10698110.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/NordicNGC-1167_10698110.webp",
-      "mpn": "NGC-1167",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 90.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/NordicNGC-1167_10698110.webp"
    },
    {
     "key": "mpn-fdcnor1c01",
@@ -213195,7 +211549,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/151567/Datoru+korpusi/Lian+Li/O11DERGBW",
       "shop_sku": "151567",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiPC-O11DERGBW_1515670.webp",
       "mpn": "O11DERGBW",
@@ -213206,48 +211560,6 @@
     "min_price": 182.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp"
-   },
-   {
-    "key": "mpn-o11dminix",
-    "name": "O11D MINI-X Black",
-    "offers": [
-     {
-      "title": "O11D MINI-X Black",
-      "price": 118.0,
-      "url": "https://www.m79.lv/p/products/719907/Datoru+korpusi/Lian+Li/O11D+MINI-X",
-      "shop_sku": "719907",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiO11D_MINI-X_7199070.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiO11D_MINI-X_7199070.webp",
-      "mpn": "O11D MINI-X",
-      "shop": "m79",
-      "brand": "Lian Li"
-     }
-    ],
-    "min_price": 118.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiO11D_MINI-X_7199070.webp"
-   },
-   {
-    "key": "mpn-atoberonpr100000000002le",
-    "name": "Oberon Pro LE Black",
-    "offers": [
-     {
-      "title": "Oberon Pro LE Black",
-      "price": 58.0,
-      "url": "https://www.m79.lv/p/products/811470/Datoru+korpusi/Modecom/AT-OBERON-PR-10-000000-0002-LE",
-      "shop_sku": "811470",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ModecomAT-OBERON-PR-10-000000-0002-LE_8114700.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ModecomAT-OBERON-PR-10-000000-0002-LE_8114700.webp",
-      "mpn": "AT-OBERON-PR-10-000000-0002-LE",
-      "shop": "m79",
-      "brand": "Modecom"
-     }
-    ],
-    "min_price": 58.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ModecomAT-OBERON-PR-10-000000-0002-LE_8114700.webp"
    },
    {
     "key": "m-ocypus-deltac40digital",
@@ -214111,27 +212423,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00M0-B39010_1523200.webp"
    },
    {
-    "key": "mpn-90dc00m0b39000",
-    "name": "ProArt PA401 Wood TG PWM Black",
-    "offers": [
-     {
-      "title": "ProArt PA401 Wood TG PWM Black",
-      "price": 112.0,
-      "url": "https://www.m79.lv/p/products/716735/Datoru+korpusi/ASUS/90DC00M0-B39000",
-      "shop_sku": "716735",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00M0-B39000_7167350.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90DC00M0-B39000_7167350.webp",
-      "mpn": "90DC00M0-B39000",
-      "shop": "m79",
-      "brand": "ASUS"
-     }
-    ],
-    "min_price": 112.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00M0-B39000_7167350.webp"
-   },
-   {
     "key": "mpn-90dc00j0b09000",
     "name": "ProArt PA602 Black",
     "offers": [
@@ -214151,48 +212442,6 @@
     "min_price": 243.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00J0-B09000_1141490.webp"
-   },
-   {
-    "key": "mpn-90dc00j0b09020",
-    "name": "ProArt PA602 Wood Edition Black",
-    "offers": [
-     {
-      "title": "ProArt PA602 Wood Edition Black",
-      "price": 224.0,
-      "url": "https://www.m79.lv/p/products/715662/Datoru+korpusi/ASUS/90DC00J0-B09020",
-      "shop_sku": "715662",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00J0-B09020_7156620.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90DC00J0-B09020_7156620.webp",
-      "mpn": "90DC00J0-B09020",
-      "shop": "m79",
-      "brand": "ASUS"
-     }
-    ],
-    "min_price": 224.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00J0-B09020_7156620.webp"
-   },
-   {
-    "key": "mpn-bgw35",
-    "name": "Pure Base 500 Window White",
-    "offers": [
-     {
-      "title": "Pure Base 500 Window White",
-      "price": 123.0,
-      "url": "https://www.m79.lv/p/products/687220/Datoru+korpusi/be+quiet!/BGW35",
-      "shop_sku": "687220",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW35_6872200.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/be_quiet!BGW35_6872200.webp",
-      "mpn": "BGW35",
-      "shop": "m79",
-      "brand": "be quiet!"
-     }
-    ],
-    "min_price": 123.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW35_6872200.webp"
    },
    {
     "key": "mpn-bgw77",
@@ -214256,27 +212505,6 @@
     "min_price": 87.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BG022_1064150.webp"
-   },
-   {
-    "key": "mpn-bgw21",
-    "name": "Pure Base 600 Window Black",
-    "offers": [
-     {
-      "title": "Pure Base 600 Window Black",
-      "price": 89.0,
-      "url": "https://www.m79.lv/p/products/678809/Datoru+korpusi/be+quiet!/BGW21",
-      "shop_sku": "678809",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW21_6788090.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/be_quiet!BGW21_6788090.webp",
-      "mpn": "BGW21",
-      "shop": "m79",
-      "brand": "be quiet!"
-     }
-    ],
-    "min_price": 89.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW21_6788090.webp"
    },
    {
     "key": "mpn-bgw20",
@@ -214487,90 +212715,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/644/452.jpg"
    },
    {
-    "key": "m-raijintek-paeanmini",
-    "name": "Raijintek PAEAN MINI",
-    "offers": [
-     {
-      "title": "RAIJINTEK PAEAN MINI, torņa korpuss (melns, rūd",
-      "price": 160.0,
-      "url": "https://www.m79.lv/p/products/670678/Datoru+korpusi/-/0R20B00213",
-      "shop_sku": "670678",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Raijintek_0R20B00213_GERT-106_0_ProductImage_GERT-106_01_81197c0cbb6a26d4ad3f50805479c73b.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Raijintek_0R20B00213_GERT-106_0_ProductImage_GERT-106_01_81197c0cbb6a26d4ad3f50805479c73b.webp",
-      "mpn": "0R20B00213",
-      "shop": "m79",
-      "brand": "Raijintek"
-     }
-    ],
-    "min_price": 160.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Raijintek_0R20B00213_GERT-106_0_ProductImage_GERT-106_01_81197c0cbb6a26d4ad3f50805479c73b.webp"
-   },
-   {
-    "key": "m-raijintek-ponostg4",
-    "name": "Raijintek PONOS TG4",
-    "offers": [
-     {
-      "title": "RAIJINTEK PONOS TG4, torņa korpuss (melns, rūdī",
-      "price": 112.0,
-      "url": "https://www.m79.lv/p/products/666741/Datoru+korpusi/-/0R20B00198",
-      "shop_sku": "666741",
-      "in_stock": false,
-      "image": null,
-      "image_fb": null,
-      "mpn": "0R20B00198",
-      "shop": "m79",
-      "brand": "Raijintek"
-     }
-    ],
-    "min_price": 112.0,
-    "shop_count": 1,
-    "image": null
-   },
-   {
-    "key": "m-raijintek-ponosultratornis",
-    "name": "Raijintek PONOS Ultra tornis",
-    "offers": [
-     {
-      "title": "RAIJINTEK PONOS Ultra Midi tornis melns",
-      "price": 101.0,
-      "url": "https://www.m79.lv/p/products/663506/Datoru+korpusi/RAIJINTEK/0R20B00225",
-      "shop_sku": "663506",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/RAIJINTEK0R20B00225_6635060.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/RAIJINTEK0R20B00225_6635060.webp",
-      "mpn": "0R20B00225",
-      "shop": "m79",
-      "brand": "Raijintek"
-     }
-    ],
-    "min_price": 101.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/RAIJINTEK0R20B00225_6635060.webp"
-   },
-   {
-    "key": "m-raijintek-silenosms",
-    "name": "Raijintek SILENOS MS",
-    "offers": [
-     {
-      "title": "RAIJINTEK SILENOS MS Midi Tower Balts",
-      "price": 87.0,
-      "url": "https://www.m79.lv/p/products/667748/Datoru+korpusi/-/0R20B00206",
-      "shop_sku": "667748",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/default/0R20B00206_6677480.webp",
-      "image_fb": null,
-      "mpn": "0R20B00206",
-      "shop": "m79",
-      "brand": "Raijintek"
-     }
-    ],
-    "min_price": 87.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/default/0R20B00206_6677480.webp"
-   },
-   {
     "key": "rampage-hydra-v2-argb-hydrav2-black",
     "name": "Rampage Hydra V2 ARGB (HYDRAV2-BLACK)",
     "offers": [
@@ -214687,27 +212831,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioSAVGC-RAPTORX1_2160790.webp"
    },
    {
-    "key": "mpn-raptorwhitex1",
-    "name": "Raptor X1 White",
-    "offers": [
-     {
-      "title": "Raptor X1 White",
-      "price": 70.0,
-      "url": "https://www.m79.lv/p/products/784671/Datoru+korpusi/Savio/RAPTOR+WHITE+X1",
-      "shop_sku": "784671",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioRAPTOR_WHITE_X1_7846710.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SavioRAPTOR_WHITE_X1_7846710.webp",
-      "mpn": "RAPTOR WHITE X1",
-      "shop": "m79",
-      "brand": "Savio"
-     }
-    ],
-    "min_price": 70.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioRAPTOR_WHITE_X1_7846710.webp"
-   },
-   {
     "key": "mpn-106155",
     "name": "RealPower RPS19-G3380 plaukts, melns",
     "offers": [
@@ -214770,27 +212893,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951038237_3782160.webp"
    },
    {
-    "key": "mpn-4044951040179",
-    "name": "Rebel C70M RGB Black",
-    "offers": [
-     {
-      "title": "Rebel C70M RGB Black",
-      "price": 126.0,
-      "url": "https://www.m79.lv/p/products/822783/Datoru+korpusi/Sharkoon/4044951040179",
-      "shop_sku": "822783",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951040179_8227830.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Sharkoon4044951040179_8227830.webp",
-      "mpn": "4044951040179",
-      "shop": "m79",
-      "brand": "Sharkoon"
-     }
-    ],
-    "min_price": 126.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951040179_8227830.webp"
-   },
-   {
     "key": "mpn-4044951041152",
     "name": "Rebel C80G RGB Black",
     "offers": [
@@ -214833,26 +212935,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951041145_3783670.webp"
    },
    {
-    "key": "mpn-gc588axe",
-    "name": "Redragon (GC-588)",
-    "offers": [
-     {
-      "title": "Redragon (GC-588)",
-      "price": 108.0,
-      "url": "https://www.m79.lv/p/products/1057748/Datoru+korpusi/Redragon/GC-588+AXE",
-      "shop_sku": "1057748",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Redragon_GC-588_13135707_0_13135707_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Redragon_GC-588_13135707_0_13135707_0_f.webp",
-      "mpn": "GC-588 AXE",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 108.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Redragon_GC-588_13135707_0_13135707_0_f.webp"
-   },
-   {
     "key": "mpn-gc623pro",
     "name": "Redragon EVO ARGB, Black",
     "offers": [
@@ -214872,26 +212954,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/206/2257.jpg"
    },
    {
-    "key": "mpn-gc570",
-    "name": "Redragon Pagos 1 melns",
-    "offers": [
-     {
-      "title": "Redragon Pagos 1 melns",
-      "price": 118.0,
-      "url": "https://www.m79.lv/p/products/1048918/Datoru+korpusi/Redragon/GC-570",
-      "shop_sku": "1048918",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Redragon_GC-570_13135705_0_13135705_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Redragon_GC-570_13135705_0_13135705_0_f.webp",
-      "mpn": "GC-570",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 118.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Redragon_GC-570_13135705_0_13135705_0_f.webp"
-   },
-   {
     "key": "mpn-gc627",
     "name": "Redragon Ventra Air, Tempered Glass, Black",
     "offers": [
@@ -214909,27 +212971,6 @@
     "min_price": 62.41,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/158/2053.jpg"
-   },
-   {
-    "key": "mpn-ey2a009",
-    "name": "Regnum 400 ARGB Black",
-    "offers": [
-     {
-      "title": "Regnum 400 ARGB Black",
-      "price": 70.0,
-      "url": "https://www.m79.lv/p/products/727773/Datoru+korpusi/ENDORFY/EY2A009",
-      "shop_sku": "727773",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A009_7277730.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ENDORFYEY2A009_7277730.webp",
-      "mpn": "EY2A009",
-      "shop": "m79",
-      "brand": "Endorfy"
-     }
-    ],
-    "min_price": 70.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A009_7277730.webp"
    },
    {
     "key": "mpn-ey2a008",
@@ -214995,27 +213036,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-RID1N-12_1219530.webp"
    },
    {
-    "key": "mpn-accmpv1301221",
-    "name": "Rift White",
-    "offers": [
-     {
-      "title": "Rift White",
-      "price": 50.0,
-      "url": "https://www.m79.lv/p/products/1008928/Datoru+korpusi/Aerocool/ACCM-PV13012.21",
-      "shop_sku": "1008928",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolRIFTW_10089280.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolRIFTW_10089280.webp",
-      "mpn": "ACCM-PV13012.21",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 50.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolRIFTW_10089280.webp"
-   },
-   {
     "key": "mpn-88881350",
     "name": "S-331 Black",
     "offers": [
@@ -215034,26 +213054,6 @@
     "min_price": 55.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881350_1023260.webp"
-   },
-   {
-    "key": "mpn-88881273",
-    "name": "S-3906 Renegade Black",
-    "offers": [
-     {
-      "title": "S-3906 Renegade Black",
-      "price": 94.0,
-      "url": "https://www.m79.lv/p/products/661371/Datoru+korpusi/Inter-Tech/88881273",
-      "shop_sku": "661371",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881273_6613710.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88881273_6613710.webp",
-      "mpn": "88881273",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 94.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881273_6613710.webp"
    },
    {
     "key": "mpn-s3tg",
@@ -215443,26 +213443,6 @@
     "image": "https://www.eltek.lv/i/sbox-pcc-500-white-atx.spm.7233550-m1d.jpeg"
    },
    {
-    "key": "mpn-pcc500w",
-    "name": "Sbox PCC-500 balts ATX",
-    "offers": [
-     {
-      "title": "Sbox PCC-500 balts ATX",
-      "price": 28.0,
-      "url": "https://www.m79.lv/p/products/771077/Datoru+korpusi/Sbox/PCC-500W",
-      "shop_sku": "771077",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/b622ee5b_Sbox_PCC-500W_2407700_0_xw4ixh93_full.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/b622ee5b_Sbox_PCC-500W_2407700_0_xw4ixh93_full.webp",
-      "mpn": "PCC-500W",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 28.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/b622ee5b_Sbox_PCC-500W_2407700_0_xw4ixh93_full.webp"
-   },
-   {
     "key": "mpn-bgw60",
     "name": "Shadow Base 800 Black",
     "offers": [
@@ -215503,48 +213483,6 @@
     "min_price": 133.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW61_1509130.webp"
-   },
-   {
-    "key": "mpn-bgw62",
-    "name": "Shadow Base 800 DX White",
-    "offers": [
-     {
-      "title": "Shadow Base 800 DX White",
-      "price": 153.0,
-      "url": "https://www.m79.lv/p/products/664950/Datoru+korpusi/be+quiet!/BGW62",
-      "shop_sku": "664950",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW62_6649500.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/be_quiet!BGW62_6649500.webp",
-      "mpn": "BGW62",
-      "shop": "m79",
-      "brand": "be quiet!"
-     }
-    ],
-    "min_price": 153.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW62_6649500.webp"
-   },
-   {
-    "key": "mpn-bgw63",
-    "name": "Shadow Base 800 FX Black",
-    "offers": [
-     {
-      "title": "Shadow Base 800 FX Black",
-      "price": 181.0,
-      "url": "https://www.m79.lv/p/products/706298/Datoru+korpusi/be+quiet!/BGW63",
-      "shop_sku": "706298",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW63_7062980.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/be_quiet!BGW63_7062980.webp",
-      "mpn": "BGW63",
-      "shop": "m79",
-      "brand": "be quiet!"
-     }
-    ],
-    "min_price": 181.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW63_7062980.webp"
    },
    {
     "key": "mpn-shadowx2",
@@ -216314,18 +214252,6 @@
     "name": "Sharkoon V1000",
     "offers": [
      {
-      "title": "V1000 Black",
-      "price": 64.0,
-      "url": "https://www.m79.lv/p/products/727196/Datoru+korpusi/Sharkoon/''4044951013951''",
-      "shop_sku": "727196",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951013951_7271960.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Sharkoon4044951013951_7271960.webp",
-      "mpn": "''4044951013951''",
-      "shop": "m79",
-      "brand": "Sharkoon"
-     },
-     {
       "title": "Sharkoon V1000",
       "price": 67.13,
       "url": "https://www.eltek.lv/o-sharkoon-v1000.1262617.p",
@@ -216348,9 +214274,9 @@
       "brand": "Sharkoon"
      }
     ],
-    "min_price": 64.0,
-    "shop_count": 3,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951013951_7271960.webp"
+    "min_price": 67.13,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/obudowa-sharkoon-v1000.spm.1262617-m1f.jpeg"
    },
    {
     "key": "m-sharkoon-vk2",
@@ -216589,18 +214515,6 @@
       "brand": "Sharkoon"
      },
      {
-      "title": "Sharkoon VS9 RGB Midi Tower, balts",
-      "price": 79.0,
-      "url": "https://www.m79.lv/p/products/660807/Datoru+korpusi/Sharkoon/4044951039128",
-      "shop_sku": "660807",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Sharkoon4044951039128_6608070.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Sharkoon4044951039128_6608070.webp",
-      "mpn": "4044951039128",
-      "shop": "m79",
-      "brand": "Sharkoon"
-     },
-     {
       "title": "Sharkoon VS9, Black",
       "price": 96.36,
       "url": "https://www.dateks.lv/cenas/korpusi/999621-sharkoon-vs9-black",
@@ -216624,29 +214538,8 @@
      }
     ],
     "min_price": 70.99,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/obudowa-sharkoon-vs9-argb-biala.spm.5622792-m1V.jpeg"
-   },
-   {
-    "key": "mpn-nfo2152",
-    "name": "Shobo SH4F Black",
-    "offers": [
-     {
-      "title": "Shobo SH4F Black",
-      "price": 44.0,
-      "url": "https://www.m79.lv/p/products/931632/Datoru+korpusi/FURY/NFO-2152",
-      "shop_sku": "931632",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/FURYNFO-2152_9316320.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/FURYNFO-2152_9316320.webp",
-      "mpn": "NFO-2152",
-      "shop": "m79",
-      "brand": "Kingston"
-     }
-    ],
-    "min_price": 44.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/FURYNFO-2152_9316320.webp"
    },
    {
     "key": "mpn-nfo2154",
@@ -216670,27 +214563,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/FURYNFO-2154_4652420.webp"
    },
    {
-    "key": "mpn-sigmax1",
-    "name": "Sigma X1 ARGB Black",
-    "offers": [
-     {
-      "title": "Sigma X1 ARGB Black",
-      "price": 90.0,
-      "url": "https://www.m79.lv/p/products/913913/Datoru+korpusi/Savio/SIGMA+X1",
-      "shop_sku": "913913",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioSIGMA_X1_9139130.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SavioSIGMA_X1_9139130.webp",
-      "mpn": "SIGMA X1",
-      "shop": "m79",
-      "brand": "Savio"
-     }
-    ],
-    "min_price": 90.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioSIGMA_X1_9139130.webp"
-   },
-   {
     "key": "mpn-sigmax1white",
     "name": "Sigma X1 ARGB White",
     "offers": [
@@ -216710,69 +214582,6 @@
     "min_price": 74.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioSIGMA_X1_WHITE_2939660.webp"
-   },
-   {
-    "key": "mpn-ey2a006",
-    "name": "Signum 300 ARGB",
-    "offers": [
-     {
-      "title": "Signum 300 ARGB",
-      "price": 65.0,
-      "url": "https://www.m79.lv/p/products/667712/Datoru+korpusi/ENDORFY/EY2A006",
-      "shop_sku": "667712",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A006_6677120.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ENDORFYEY2A006_6677120.webp",
-      "mpn": "EY2A006",
-      "shop": "m79",
-      "brand": "Endorfy"
-     }
-    ],
-    "min_price": 65.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A006_6677120.webp"
-   },
-   {
-    "key": "mpn-ey2a005",
-    "name": "Signum 300 Air Black",
-    "offers": [
-     {
-      "title": "Signum 300 Air Black",
-      "price": 52.0,
-      "url": "https://www.m79.lv/p/products/727775/Datoru+korpusi/ENDORFY/EY2A005",
-      "shop_sku": "727775",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A005_7277750.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ENDORFYEY2A005_7277750.webp",
-      "mpn": "EY2A005",
-      "shop": "m79",
-      "brand": "Endorfy"
-     }
-    ],
-    "min_price": 52.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A005_7277750.webp"
-   },
-   {
-    "key": "mpn-ey2a004",
-    "name": "Signum 300 Core Black",
-    "offers": [
-     {
-      "title": "Signum 300 Core Black",
-      "price": 53.0,
-      "url": "https://www.m79.lv/p/products/725404/Datoru+korpusi/ENDORFY/EY2A004",
-      "shop_sku": "725404",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A004_7254040.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ENDORFYEY2A004_7254040.webp",
-      "mpn": "EY2A004",
-      "shop": "m79",
-      "brand": "Endorfy"
-     }
-    ],
-    "min_price": 53.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A004_7254040.webp"
    },
    {
     "key": "mpn-ey2a003",
@@ -217071,18 +214880,6 @@
     "name": "SilverStone Fara R1 V2",
     "offers": [
      {
-      "title": "Silverstone FARA R1 Midi Tower Melns",
-      "price": 75.0,
-      "url": "https://www.m79.lv/p/products/879097/Datoru+korpusi/Silverstone/SST-FAR1B-G-V2",
-      "shop_sku": "879097",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-FAR1B-G-V2_8790970.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SilverstoneSST-FAR1B-G-V2_8790970.webp",
-      "mpn": "SST-FAR1B-G-V2",
-      "shop": "m79",
-      "brand": "SilverStone"
-     },
-     {
       "title": "Silverstone Fara R1 V2, Tempered Glass, Black",
       "price": 91.8,
       "url": "https://www.dateks.lv/cenas/korpusi/914946-silverstone-fara-r1-v2-tempered-glass-black",
@@ -217094,9 +214891,9 @@
       "brand": "SilverStone"
      }
     ],
-    "min_price": 75.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-FAR1B-G-V2_8790970.webp"
+    "min_price": 91.8,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/777/1378.jpg"
    },
    {
     "key": "m-silverstone-gd06bdesktops",
@@ -217274,42 +215071,9 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-PS13B_1068770.webp"
    },
    {
-    "key": "m-silverstone-setad1",
-    "name": "SilverStone SETA D1",
-    "offers": [
-     {
-      "title": "Silverstone SETA D1 Midi Tower Melns",
-      "price": 177.0,
-      "url": "https://www.m79.lv/p/products/1064415/Datoru+korpusi/Silverstone/SST-SED1-B",
-      "shop_sku": "1064415",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SED1-B_10644150.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SilverstoneSST-SED1-B_10644150.webp",
-      "mpn": "SST-SED1-B",
-      "shop": "m79",
-      "brand": "SilverStone"
-     }
-    ],
-    "min_price": 177.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SED1-B_10644150.webp"
-   },
-   {
     "key": "m-silverstone-sg13",
     "name": "SilverStone SG13",
     "offers": [
-     {
-      "title": "Silverstone SG13 Mini Tower Melns",
-      "price": 68.0,
-      "url": "https://www.m79.lv/p/products/731165/Datoru+korpusi/Silverstone/SST-SG13B",
-      "shop_sku": "731165",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SG13B_7311650.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SilverstoneSST-SG13B_7311650.webp",
-      "mpn": "SST-SG13B",
-      "shop": "m79",
-      "brand": "SilverStone"
-     },
      {
       "title": "Silverstone SG13, Black",
       "price": 86.29,
@@ -217333,9 +215097,9 @@
       "brand": "SilverStone"
      }
     ],
-    "min_price": 68.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SG13B_7311650.webp"
+    "min_price": 86.29,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/973/1563.jpg"
    },
    {
     "key": "m-silverstone-sstrm44",
@@ -217463,27 +215227,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SG16B_2086280.webp"
    },
    {
-    "key": "m-silverstone-technologysstcs381v11",
-    "name": "SilverStone Technology SST-CS381 v1.1",
-    "offers": [
-     {
-      "title": "Silverstone Technology SST-CS381 v1.1 - SST-CS3",
-      "price": 418.0,
-      "url": "https://www.m79.lv/p/products/728772/Datoru+korpusi/Silverstone+Technology/SST-CS381+v1.1",
-      "shop_sku": "728772",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Silverstone_SST-CS381_v1_1_GESV-472_0_GESV-472_34038f6f6bdfb79c33892bfc9847ff8aa820d368.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Silverstone_SST-CS381_v1_1_GESV-472_0_GESV-472_34038f6f6bdfb79c33892bfc9847ff8aa820d368.webp",
-      "mpn": "SST-CS381 v1.1",
-      "shop": "m79",
-      "brand": "SilverStone"
-     }
-    ],
-    "min_price": 418.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Silverstone_SST-CS381_v1_1_GESV-472_0_GESV-472_34038f6f6bdfb79c33892bfc9847ff8aa820d368.webp"
-   },
-   {
     "key": "mpn-skytwogxw",
     "name": "Sky Two GX White",
     "offers": [
@@ -217526,26 +215269,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolSPLITABK_2862290.webp"
    },
    {
-    "key": "mpn-bpa1",
-    "name": "Spēļu korpuss Bandit BPA1 USB 3.0 ARGB b. Strāv",
-    "offers": [
-     {
-      "title": "Spēļu korpuss Bandit BPA1 USB 3.0 ARGB b. Strāv",
-      "price": 75.0,
-      "url": "https://www.m79.lv/p/products/980847/Datoru+korpusi/Bandit/BPA1",
-      "shop_sku": "980847",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Bandit_BPA1_12615215_0_12615215_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Bandit_BPA1_12615215_0_12615215_0_f.webp",
-      "mpn": "BPA1",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 75.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Bandit_BPA1_12615215_0_12615215_0_f.webp"
-   },
-   {
     "key": "m-startech-thunderbolt3pcieexpansion",
     "name": "StarTech Thunderbolt 3 PCIe Expansion",
     "offers": [
@@ -217586,48 +215309,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Streacom_ST-BC1T-V2_GESC-093_0_GESC-093_33903cb84cac2a84ec92bcb018ec529f58a2d9ad.webp"
    },
    {
-    "key": "mpn-sstsg15b",
-    "name": "Sugo 15 Black",
-    "offers": [
-     {
-      "title": "Sugo 15 Black",
-      "price": 195.0,
-      "url": "https://www.m79.lv/p/products/677899/Datoru+korpusi/Silverstone/SST-SG15B",
-      "shop_sku": "677899",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SG15B_6778990.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SilverstoneSST-SG15B_6778990.webp",
-      "mpn": "SST-SG15B",
-      "shop": "m79",
-      "brand": "SilverStone"
-     }
-    ],
-    "min_price": 195.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SG15B_6778990.webp"
-   },
-   {
-    "key": "mpn-sstsg17b",
-    "name": "Sugo 17 Black",
-    "offers": [
-     {
-      "title": "Sugo 17 Black",
-      "price": 289.0,
-      "url": "https://www.m79.lv/p/products/1056444/Datoru+korpusi/Silverstone/SST-SG17B",
-      "shop_sku": "1056444",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SG17B_10564440.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SilverstoneSST-SG17B_10564440.webp",
-      "mpn": "SST-SG17B",
-      "shop": "m79",
-      "brand": "SilverStone"
-     }
-    ],
-    "min_price": 289.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SilverstoneSST-SG17B_10564440.webp"
-   },
-   {
     "key": "super-micro-computer-super-micro-geh-use-cse-815btqc-r860w-serverim",
     "name": "Super Micro Computer Super Micro Gehäuse CSE-815BTQC-R860W (serverim)",
     "offers": [
@@ -217645,27 +215326,6 @@
     "min_price": 1009.46,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-serwerowa-super-micro-computer-super-micro-gehause-cse-815btqc-r860w.spm.5747649-m1b.jpeg"
-   },
-   {
-    "key": "m-supermicro-csela26e1c4r609lpdatoru",
-    "name": "Supermicro CSE-LA26E1C4-R609LP datoru",
-    "offers": [
-     {
-      "title": "Supermicro CSE-LA26E1C4-R609LP datoru korpuss &",
-      "price": 884.0,
-      "url": "https://www.m79.lv/p/products/1019544/Datoru+korpusi/Supermicro/CSE-LA26E1C4-R609LP",
-      "shop_sku": "1019544",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/SupermicroCSE-LA26E1C4-R609LP_10195440.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/SupermicroCSE-LA26E1C4-R609LP_10195440.webp",
-      "mpn": "CSE-LA26E1C4-R609LP",
-      "shop": "m79",
-      "brand": "Supermicro"
-     }
-    ],
-    "min_price": 884.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SupermicroCSE-LA26E1C4-R609LP_10195440.webp"
    },
    {
     "key": "szafa-digitus-19-5u-dn-19-04u-pb-b",
@@ -217769,27 +215429,6 @@
     "min_price": 28.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanT6_1652350.webp"
-   },
-   {
-    "key": "mpn-td500v2mgnn85sl0",
-    "name": "TD500 Max ARGB Black",
-    "offers": [
-     {
-      "title": "TD500 Max ARGB Black",
-      "price": 211.0,
-      "url": "https://www.m79.lv/p/products/1072654/Datoru+korpusi/Cooler+Master/TD500V2-MGNN85-SL0",
-      "shop_sku": "1072654",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Cooler_MasterTD500V2-MGNN85-SL0_10726540.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Cooler_MasterTD500V2-MGNN85-SL0_10726540.webp",
-      "mpn": "TD500V2-MGNN85-SL0",
-      "shop": "m79",
-      "brand": "Cooler Master"
-     }
-    ],
-    "min_price": 211.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Cooler_MasterTD500V2-MGNN85-SL0_10726540.webp"
    },
    {
     "key": "mpn-4044951029105",
@@ -218177,48 +215816,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Z9-00S1WN-00_2759440.webp"
    },
    {
-    "key": "mpn-ca1z900s6wn00",
-    "name": "The Tower 250 Snow White",
-    "offers": [
-     {
-      "title": "The Tower 250 Snow White",
-      "price": 107.0,
-      "url": "https://www.m79.lv/p/products/719117/Datoru+korpusi/Thermaltake/CA-1Z9-00S6WN-00",
-      "shop_sku": "719117",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Z9-00S6WN-00_7191170.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1Z9-00S6WN-00_7191170.webp",
-      "mpn": "CA-1Z9-00S6WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 107.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Z9-00S6WN-00_7191170.webp"
-   },
-   {
-    "key": "mpn-ca1y400scwn00",
-    "name": "The Tower 300 Dark green",
-    "offers": [
-     {
-      "title": "The Tower 300 Dark green",
-      "price": 177.0,
-      "url": "https://www.m79.lv/p/products/700925/Datoru+korpusi/Thermaltake/CA-1Y4-00SCWN-00",
-      "shop_sku": "700925",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y4-00SCWN-00_7009250.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1Y4-00SCWN-00_7009250.webp",
-      "mpn": "CA-1Y4-00SCWN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 177.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y4-00SCWN-00_7009250.webp"
-   },
-   {
     "key": "mpn-ca1y400sgwn00",
     "name": "The Tower 300 Gravel Sand",
     "offers": [
@@ -218488,6 +216085,26 @@
     "image": "https://www.eltek.lv/i/o-thermaltake-the-tower-600-ca-1z1-00m6wn-00.pp.4196567-m1f.jpeg"
    },
    {
+    "key": "m-thermaltake-aht200",
+    "name": "Thermaltake AH T200",
+    "offers": [
+     {
+      "title": "Thermaltake AH T200 Black",
+      "price": 170.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-ah-t200-black",
+      "shop_sku": "75132",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_75132_1.jpg",
+      "mpn": "CA-1R4-00S1WN-00",
+      "shop": "balticdata",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 170.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_75132_1.jpg"
+   },
+   {
     "key": "m-thermaltake-aht200micro",
     "name": "Thermaltake AH T200 Micro",
     "offers": [
@@ -218501,33 +216118,10 @@
       "brand_hint": "THERMALTAKE",
       "shop": "eltek",
       "brand": "Thermaltake"
-     },
-     {
-      "title": "Thermaltake AH T200 Black",
-      "price": 170.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-ah-t200-black",
-      "shop_sku": "75132",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_75132_1.jpg",
-      "mpn": "CA-1R4-00S1WN-00",
-      "shop": "balticdata",
-      "brand": "Thermaltake"
-     },
-     {
-      "title": "Thermaltake AH T200 Micro Tower Melns",
-      "price": 174.0,
-      "url": "https://www.m79.lv/p/products/662987/Datoru+korpusi/Thermaltake/CA-1R4-00S1WN-00",
-      "shop_sku": "662987",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1R4-00S1WN-00_6629870.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1R4-00S1WN-00_6629870.webp",
-      "mpn": "CA-1R4-00S1WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
      }
     ],
     "min_price": 143.72,
-    "shop_count": 3,
+    "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-thermaltake-ah-t200-micro-czarna-ca-1r4-00s1wn-00.spm.3172647-m1C.jpeg"
    },
    {
@@ -219472,27 +217066,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_78260_1.jpg"
    },
    {
-    "key": "m-thermaltake-divider200tgairmicro",
-    "name": "Thermaltake Divider 200 TG Air Micro",
-    "offers": [
-     {
-      "title": "Thermaltake Divider 200 TG Air Micro Micro Towe",
-      "price": 100.0,
-      "url": "https://www.m79.lv/p/products/726152/Datoru+korpusi/Thermaltake/CA-1V1-00S1WN-01",
-      "shop_sku": "726152",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1V1-00S1WN-01_7261520.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1V1-00S1WN-01_7261520.webp",
-      "mpn": "CA-1V1-00S1WN-01",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 100.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1V1-00S1WN-01_7261520.webp"
-   },
-   {
     "key": "m-thermaltake-divider300tg",
     "name": "Thermaltake Divider 300 TG",
     "offers": [
@@ -219611,18 +217184,6 @@
       "brand": "Thermaltake"
      },
      {
-      "title": "H100 TG Black",
-      "price": 95.0,
-      "url": "https://www.m79.lv/p/products/662981/Datoru+korpusi/Thermaltake/CA-1L4-00M1WN-02",
-      "shop_sku": "662981",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1L4-00M1WN-02_6629810.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1L4-00M1WN-02_6629810.webp",
-      "mpn": "CA-1L4-00M1WN-02",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake H100, Tempered Glass, Black",
       "price": 109.38,
       "url": "https://www.dateks.lv/cenas/korpusi/353076-thermaltake-h100-tempered-glass-black",
@@ -219635,7 +217196,7 @@
      }
     ],
     "min_price": 81.05,
-    "shop_count": 4,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/obudowa-thermaltake-h100-ca-1l4-00m1wn-02.spm.2361092-m1Z.jpeg"
    },
    {
@@ -219831,6 +217392,26 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1T9-00M6WN-01_3638720.webp"
    },
    {
+    "key": "m-thermaltake-h590",
+    "name": "Thermaltake H590",
+    "offers": [
+     {
+      "title": "Thermaltake H590 ARGB, Tempered Glass, Black",
+      "price": 91.74,
+      "url": "https://www.dateks.lv/cenas/korpusi/1529865-thermaltake-h590-argb-tempered-glass-black",
+      "shop_sku": "1529865",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/615/2675.jpg",
+      "mpn": "CA-1X4-00M1WN-00",
+      "shop": "dateks",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 91.74,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/615/2675.jpg"
+   },
+   {
     "key": "m-thermaltake-h590tgsnow",
     "name": "Thermaltake H590 TG Snow",
     "offers": [
@@ -219855,29 +217436,6 @@
     "name": "Thermaltake H590 TG tornis",
     "offers": [
      {
-      "title": "Thermaltake H590 TG ARGB Midi tornis, melns",
-      "price": 89.0,
-      "url": "https://www.m79.lv/p/products/782537/Datoru+korpusi/Thermaltake/CA-1X4-00M1WN-00",
-      "shop_sku": "782537",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1X4-00M1WN-00_7825370.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1X4-00M1WN-00_7825370.webp",
-      "mpn": "CA-1X4-00M1WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
-      "title": "Thermaltake H590 ARGB, Tempered Glass, Black",
-      "price": 91.74,
-      "url": "https://www.dateks.lv/cenas/korpusi/1529865-thermaltake-h590-argb-tempered-glass-black",
-      "shop_sku": "1529865",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/615/2675.jpg",
-      "mpn": "CA-1X4-00M1WN-00",
-      "shop": "dateks",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake H590 TG ARGB Midi tornis, balts",
       "price": 104.0,
       "url": "https://www.m79.lv/p/products/601208/Datoru+korpusi/Thermaltake/CA-1X4-00M6WN-00",
@@ -219890,9 +217448,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 89.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1X4-00M1WN-00_7825370.webp"
+    "min_price": 104.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1X4-00M6WN-00_6012080.webp"
    },
    {
     "key": "m-thermaltake-level20gt",
@@ -220000,18 +217558,6 @@
       "mpn": "CA-1X2-00M1WN-00",
       "shop": "dateks",
       "brand": "Thermaltake"
-     },
-     {
-      "title": "Thermaltake S200 TG ARGB Midi Tower, balts",
-      "price": 97.0,
-      "url": "https://www.m79.lv/p/products/727763/Datoru+korpusi/Thermaltake/CA-1X2-00M6WN-00",
-      "shop_sku": "727763",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1X2-00M6WN-00_7277630.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1X2-00M6WN-00_7277630.webp",
-      "mpn": "CA-1X2-00M6WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
      }
     ],
     "min_price": 77.0,
@@ -220057,27 +217603,6 @@
     "min_price": 112.06,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-thermaltake-s300-tg-ca-1p5-00m1wn-00.spm.2623158-m1e.jpeg"
-   },
-   {
-    "key": "m-thermaltake-s300tgsnow",
-    "name": "Thermaltake S300 TG Snow",
-    "offers": [
-     {
-      "title": "Thermaltake S300 TG Snow Midi Tower Balts",
-      "price": 149.0,
-      "url": "https://www.m79.lv/p/products/883674/Datoru+korpusi/Thermaltake/CA-1P5-00MWN-00",
-      "shop_sku": "883674",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1P5-00MWN-00_8836740.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1P5-00MWN-00_8836740.webp",
-      "mpn": "CA-1P5-00MWN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 149.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1P5-00MWN-00_8836740.webp"
    },
    {
     "key": "m-thermaltake-s300tgsnowedition",
@@ -220204,18 +217729,6 @@
     "name": "Thermaltake V200",
     "offers": [
      {
-      "title": "Thermaltake V200 TG RGB Midi Tower Melns",
-      "price": 78.0,
-      "url": "https://www.m79.lv/p/products/1012693/Datoru+korpusi/Thermaltake/CA-1K8-00M1WN-01",
-      "shop_sku": "1012693",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1K8-00M1WN-01_10126930.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1K8-00M1WN-01_10126930.webp",
-      "mpn": "CA-1K8-00M1WN-01",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake V200 RGB Black",
       "price": 78.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-v200-rgb-black-ca-1k8-00m1wn-01",
@@ -220238,9 +217751,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 78.0,
-    "shop_count": 3,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1K8-00M1WN-01_10126930.webp"
+    "min_price": 78.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_63099_1.jpg"
    },
    {
     "key": "m-thermaltake-v200tgedition",
@@ -220287,18 +217800,6 @@
     "name": "Thermaltake V350 TG Air Mid",
     "offers": [
      {
-      "title": "V350 TG ARGB Air Black",
-      "price": 137.0,
-      "url": "https://www.m79.lv/p/products/667678/Datoru+korpusi/Thermaltake/CA-1S3-00M1WN-03",
-      "shop_sku": "667678",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1S3-00M1WN-03_6676780.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1S3-00M1WN-03_6676780.webp",
-      "mpn": "CA-1S3-00M1WN-03",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Datora korpuss Thermaltake V350 TG ARGB Air Mid Tower Chassis Black",
       "price": 146.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-thermaltake-v350-tg-argb-air-mid-tower-chassis-black-ca-1s3-00m1wn-03",
@@ -220310,9 +217811,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 137.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1S3-00M1WN-03_6676780.webp"
+    "min_price": 146.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_107092_1.jpg"
    },
    {
     "key": "m-thermaltake-versaxm1tg",
@@ -220432,18 +217933,6 @@
       "brand": "Thermaltake"
      },
      {
-      "title": "Versa H17 Window",
-      "price": 61.0,
-      "url": "https://www.m79.lv/p/products/771385/Datoru+korpusi/Thermaltake/CA-1J1-00S1WN-00",
-      "shop_sku": "771385",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1J1-00S1WN-00_7713850.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1J1-00S1WN-00_7713850.webp",
-      "mpn": "CA-1J1-00S1WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake Versa H17, Window, Black",
       "price": 70.19,
       "url": "https://www.dateks.lv/cenas/korpusi/248822-thermaltake-versa-h17-window-black",
@@ -220456,7 +217945,7 @@
      }
     ],
     "min_price": 49.0,
-    "shop_count": 4,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/obudowa-thermaltake-versa-h17-window-ca-1j1-00s1wn-00.spm.1268533-m1c.jpeg"
    },
    {
@@ -220672,18 +218161,6 @@
       "brand": "Thermaltake"
      },
      {
-      "title": "Versa T35 Black",
-      "price": 72.0,
-      "url": "https://www.m79.lv/p/products/834755/Datoru+korpusi/Thermaltake/CA-1R7-00M1WN-00",
-      "shop_sku": "834755",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1R7-00M1WN-00_8347550.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1R7-00M1WN-00_8347550.webp",
-      "mpn": "CA-1R7-00M1WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake Versa T35 TG RGB, Tempered Glass, Black",
       "price": 84.81,
       "url": "https://www.dateks.lv/cenas/korpusi/665362-thermaltake-versa-t35-tg-rgb-tempered-glass-black",
@@ -220696,7 +218173,7 @@
      }
     ],
     "min_price": 70.56,
-    "shop_count": 4,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/obudowa-thermaltake-versa-t35-tg-rgb-ca-1r7-00m1wn-00.spm.3172803-m1c.jpeg"
    },
    {
@@ -220838,18 +218315,6 @@
     "name": "Thermaltake View 270 SP Edition",
     "offers": [
      {
-      "title": "View 270 SP Edition Snow White Tower Case",
-      "price": 87.0,
-      "url": "https://www.m79.lv/p/products/700956/Datoru+korpusi/Thermaltake/CA-1Y7-00M6WN-02",
-      "shop_sku": "700956",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y7-00M6WN-02_7009560.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1Y7-00M6WN-02_7009560.webp",
-      "mpn": "CA-1Y7-00M6WN-02",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake View 270 SP Edition, Tempered Glass, Snow (White)",
       "price": 106.36,
       "url": "https://www.dateks.lv/cenas/korpusi/1157197-thermaltake-view-270-sp-edition-tempered-glass-snow-white-",
@@ -220861,9 +218326,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 87.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y7-00M6WN-02_7009560.webp"
+    "min_price": 106.36,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/373/1984.jpg"
    },
    {
     "key": "m-thermaltake-view270tg",
@@ -220897,27 +218362,6 @@
     "image": "https://www.eltek.lv/i/thermaltake-view-270-tg-argb-snow.spm.6957342-m1a.jpeg"
    },
    {
-    "key": "m-thermaltake-view270tgtornis",
-    "name": "Thermaltake View 270 TG tornis",
-    "offers": [
-     {
-      "title": "Thermaltake View 270 TG Midi tornis, balts",
-      "price": 105.0,
-      "url": "https://www.m79.lv/p/products/873447/Datoru+korpusi/Thermaltake/CA-1Y7-00M6WN-00",
-      "shop_sku": "873447",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y7-00M6WN-00_8734470.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1Y7-00M6WN-00_8734470.webp",
-      "mpn": "CA-1Y7-00M6WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 105.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y7-00M6WN-00_8734470.webp"
-   },
-   {
     "key": "m-thermaltake-view28",
     "name": "Thermaltake View 28",
     "offers": [
@@ -220933,18 +218377,6 @@
       "brand": "Thermaltake"
      },
      {
-      "title": "Thermaltake View 28 RGB Midi Tower Melns",
-      "price": 80.0,
-      "url": "https://www.m79.lv/p/products/662976/Datoru+korpusi/Thermaltake/CA-1H2-00M1WN-00",
-      "shop_sku": "662976",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1H2-00M1WN-00_6629760.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1H2-00M1WN-00_6629760.webp",
-      "mpn": "CA-1H2-00M1WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake View 28 RGB, Window, Black",
       "price": 93.97,
       "url": "https://www.dateks.lv/cenas/korpusi/151020-thermaltake-view-28-rgb-window-black",
@@ -220957,7 +218389,7 @@
      }
     ],
     "min_price": 71.73,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/obudowa-thermaltake-view-28-rgb-ca-1h2-00m1wn-00.spm.1339017-m1N.jpeg"
    },
    {
@@ -221013,18 +218445,6 @@
       "image": "https://www.eltek.lv/i/obudowa-thermaltake-view-31-argb-ca-1h8-00m1wn-02.spm.2360746-m1N.jpeg",
       "brand_hint": "THERMALTAKE",
       "shop": "eltek",
-      "brand": "Thermaltake"
-     },
-     {
-      "title": "View 31 TG",
-      "price": 130.0,
-      "url": "https://www.m79.lv/p/products/663822/Datoru+korpusi/Thermaltake/CA-1H8-00M1WN-00",
-      "shop_sku": "663822",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1H8-00M1WN-00_6638220.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1H8-00M1WN-00_6638220.webp",
-      "mpn": "CA-1H8-00M1WN-00",
-      "shop": "m79",
       "brand": "Thermaltake"
      },
      {
@@ -221222,7 +218642,16 @@
       "brand_hint": "THERMALTAKE",
       "shop": "eltek",
       "brand": "Thermaltake"
-     },
+     }
+    ],
+    "min_price": 464.35,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/thermaltake-view-91-tg-rgb-ultra-tower-black.spm.7935729-m1U.jpeg"
+   },
+   {
+    "key": "m-thermaltake-view91temperedglassedition",
+    "name": "Thermaltake View 91 Tempered Glass Edition",
+    "offers": [
      {
       "title": "Thermaltake View 91 Tempered Glass RGB Edition Black",
       "price": 472.95,
@@ -221233,23 +218662,11 @@
       "mpn": "CA-1I9-00F1WN-00",
       "shop": "balticdata",
       "brand": "Thermaltake"
-     },
-     {
-      "title": "Thermaltake View 91 TG RGB Ultra Tower Melns",
-      "price": 484.0,
-      "url": "https://www.m79.lv/p/products/1009924/Datoru+korpusi/Thermaltake/CA-1I9-00F1WN-00",
-      "shop_sku": "1009924",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1I9-00F1WN-00_10099240.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1I9-00F1WN-00_10099240.webp",
-      "mpn": "CA-1I9-00F1WN-00",
-      "shop": "m79",
-      "brand": "Thermaltake"
      }
     ],
-    "min_price": 464.35,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/thermaltake-view-91-tg-rgb-ultra-tower-black.spm.7935729-m1U.jpeg"
+    "min_price": 472.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_75198_1.jpg"
    },
    {
     "key": "m-thermaltake-view51argbtg",
@@ -221311,69 +218728,6 @@
     "min_price": 194.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-TOR1C-02_1577290.webp"
-   },
-   {
-    "key": "mpn-trinityminibkv2",
-    "name": "Trinity Mini V2 Black",
-    "offers": [
-     {
-      "title": "Trinity Mini V2 Black",
-      "price": 48.0,
-      "url": "https://www.m79.lv/p/products/894174/Datoru+korpusi/Aerocool/TRINITYMINIBKV2",
-      "shop_sku": "894174",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolTRINITYMINIBKV2_8941740.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AerocoolTRINITYMINIBKV2_8941740.webp",
-      "mpn": "TRINITYMINIBKV2",
-      "shop": "m79",
-      "brand": "Aerocool"
-     }
-    ],
-    "min_price": 48.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolTRINITYMINIBKV2_8941740.webp"
-   },
-   {
-    "key": "mpn-unc410sbu3op",
-    "name": "UNC-410S-B-U3-OP Black",
-    "offers": [
-     {
-      "title": "UNC-410S-B-U3-OP Black",
-      "price": 223.0,
-      "url": "https://www.m79.lv/p/products/993644/Datoru+korpusi/Chieftec/UNC-410S-B-U3-OP",
-      "shop_sku": "993644",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecUNC-410S-B-U3-OP_9936440.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ChieftecUNC-410S-B-U3-OP_9936440.webp",
-      "mpn": "UNC-410S-B-U3-OP",
-      "shop": "m79",
-      "brand": "Chieftec"
-     }
-    ],
-    "min_price": 223.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecUNC-410S-B-U3-OP_9936440.webp"
-   },
-   {
-    "key": "mpn-cgr5c78brgb",
-    "name": "UNIFACE RGB PC Black",
-    "offers": [
-     {
-      "title": "UNIFACE RGB PC Black",
-      "price": 113.0,
-      "url": "https://www.m79.lv/p/products/722118/Datoru+korpusi/COUGAR+Gaming/CGR-5C78B-RGB",
-      "shop_sku": "722118",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_GamingCGR-5C78B-RGB_7221180.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/COUGAR_GamingCGR-5C78B-RGB_7221180.webp",
-      "mpn": "CGR-5C78B-RGB",
-      "shop": "m79",
-      "brand": "Cougar"
-     }
-    ],
-    "min_price": 113.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/COUGAR_GamingCGR-5C78B-RGB_7221180.webp"
    },
    {
     "key": "vk02-lite-vk-case02lite",
@@ -221498,27 +218852,6 @@
     "min_price": 39.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ENDORFYEY2A001_1001390.webp"
-   },
-   {
-    "key": "mpn-ca1y700m1wn02",
-    "name": "View 270 SP Edition Black",
-    "offers": [
-     {
-      "title": "View 270 SP Edition Black",
-      "price": 113.0,
-      "url": "https://www.m79.lv/p/products/710877/Datoru+korpusi/Thermaltake/CA-1Y7-00M1WN-02",
-      "shop_sku": "710877",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y7-00M1WN-02_7108770.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakeCA-1Y7-00M1WN-02_7108770.webp",
-      "mpn": "CA-1Y7-00M1WN-02",
-      "shop": "m79",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 113.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakeCA-1Y7-00M1WN-02_7108770.webp"
    },
    {
     "key": "mpn-ca11e00m4wn00",
@@ -221997,48 +219330,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/HYTECS-HYTE-Y70-WW_5649970.webp"
    },
    {
-    "key": "mpn-zmachine500",
-    "name": "Z-Machine 500 melna",
-    "offers": [
-     {
-      "title": "Z-Machine 500 melna",
-      "price": 354.0,
-      "url": "https://www.m79.lv/p/products/755382/Datoru+korpusi/Zalman/Z-Machine+500",
-      "shop_sku": "755382",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_ZALMAN_WLONONWCRAAXB_6012016_0_18827091.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_ZALMAN_WLONONWCRAAXB_6012016_0_18827091.webp",
-      "mpn": "Z-Machine 500",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 354.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_ZALMAN_WLONONWCRAAXB_6012016_0_18827091.webp"
-   },
-   {
-    "key": "mpn-z1icebergwhite",
-    "name": "Z1 Iceberg White ATX",
-    "offers": [
-     {
-      "title": "Z1 Iceberg White ATX",
-      "price": 42.0,
-      "url": "https://www.m79.lv/p/products/771286/Datoru+korpusi/Zalman/Z1+ICEBERG+WHITE",
-      "shop_sku": "771286",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZ1_ICEBERG_WHITE_7712860.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanZ1_ICEBERG_WHITE_7712860.webp",
-      "mpn": "Z1 ICEBERG WHITE",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 42.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZ1_ICEBERG_WHITE_7712860.webp"
-   },
-   {
     "key": "mpn-z10duowhite",
     "name": "Z10 DUO ATX ZM-IF120 x4 White",
     "offers": [
@@ -222079,27 +219370,6 @@
     "min_price": 65.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZ10_DUO_1645170.webp"
-   },
-   {
-    "key": "mpn-z10plus",
-    "name": "Z10 Plus Black",
-    "offers": [
-     {
-      "title": "Z10 Plus Black",
-      "price": 73.0,
-      "url": "https://www.m79.lv/p/products/754937/Datoru+korpusi/Zalman/Z10+PLUS",
-      "shop_sku": "754937",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZ10_PLUS_7549370.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanZ10_PLUS_7549370.webp",
-      "mpn": "Z10 PLUS",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 73.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZ10_PLUS_7549370.webp"
    },
    {
     "key": "mpn-z3icebergblack",
@@ -222917,27 +220187,6 @@
     "image": "https://www.eltek.lv/i/zalman-s2-atx-*ir-uz-vietas*-mid-tower-datora-korpuss.pp.3339053-m1V.jpeg"
    },
    {
-    "key": "zalman-s2-midi-tower-case-black-window-melns",
-    "name": "Zalman S2 Midi Tower Case - Black Window Melns",
-    "offers": [
-     {
-      "title": "Zalman S2 Midi Tower Case - Black Window Melns",
-      "price": 39.0,
-      "url": "https://www.m79.lv/p/products/1048819/Datoru+korpusi/Zalman/S2",
-      "shop_sku": "1048819",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanS2_10488190.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanS2_10488190.webp",
-      "mpn": "S2",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 39.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanS2_10488190.webp"
-   },
-   {
     "key": "m-zalman-s2tg",
     "name": "Zalman S2 TG",
     "offers": [
@@ -223152,27 +220401,6 @@
     "image": "https://www.eltek.lv/i/zalman-s4-plus-atx-120mm-rgb-fan.spm.5689973-m1U.jpeg"
    },
    {
-    "key": "mpn-s4case",
-    "name": "Zalman S4 korpuss",
-    "offers": [
-     {
-      "title": "Zalman S4 korpuss",
-      "price": 64.0,
-      "url": "https://www.m79.lv/p/products/887004/Datoru+korpusi/Zalman/S4_CASE",
-      "shop_sku": "887004",
-      "in_stock": false,
-      "image": null,
-      "image_fb": null,
-      "mpn": "S4_CASE",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 64.0,
-    "shop_count": 1,
-    "image": null
-   },
-   {
     "key": "zalman-s5-black-atx-rgb-fan-fan-t-g",
     "name": "Zalman S5 Black ATX, RGB fan + fan, T/G",
     "offers": [
@@ -223344,27 +220572,6 @@
     "image": "https://www.eltek.lv/i/pc-case-t8-atx-mid-tower-120-mm-fan.spm.3605373-m1C.jpeg"
    },
    {
-    "key": "mpn-kozaloc0t800000",
-    "name": "Zalman T8 ATX, melns ventilators x 1",
-    "offers": [
-     {
-      "title": "Zalman T8 ATX, melns ventilators x 1",
-      "price": 28.0,
-      "url": "https://www.m79.lv/p/products/755486/Datoru+korpusi/Zalman/KOZALOC0T800000",
-      "shop_sku": "755486",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_ZALMAN_T8_833629_0_18912845.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_ZALMAN_T8_833629_0_18912845.webp",
-      "mpn": "KOZALOC0T800000",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 28.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_ZALMAN_T8_833629_0_18912845.webp"
-   },
-   {
     "key": "zalman-t8-black",
     "name": "Zalman T8, Black",
     "offers": [
@@ -223403,27 +220610,6 @@
     "min_price": 90.21,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/zalman-x3-black-atx-argb-fan-x4-t-g.spm.3432773-m1b.jpeg"
-   },
-   {
-    "key": "mpn-x3black",
-    "name": "Zalman X3 BLACK datora korpuss Midi Tower",
-    "offers": [
-     {
-      "title": "Zalman X3 BLACK datora korpuss Midi Tower",
-      "price": 94.0,
-      "url": "https://www.m79.lv/p/products/772092/Datoru+korpusi/Zalman/X3+BLACK",
-      "shop_sku": "772092",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanX3_BLACK_7720920.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ZalmanX3_BLACK_7720920.webp",
-      "mpn": "X3 BLACK",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 94.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanX3_BLACK_7720920.webp"
    },
    {
     "key": "m-zalman-x3tg",
@@ -223982,27 +221168,6 @@
     "min_price": 153.94,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/obudowa-be-quiet-dark-base-701-argb-biala-bgw59.spm.7251193-m1B.jpeg"
-   },
-   {
-    "key": "m-be-quiet-darkbase701tornis",
-    "name": "be quiet! Dark Base 701 tornis",
-    "offers": [
-     {
-      "title": "be quiet! Dark Base 701 melns Midi tornis",
-      "price": 198.0,
-      "url": "https://www.m79.lv/p/products/663776/Datoru+korpusi/be+quiet!/BGW58",
-      "shop_sku": "663776",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW58_6637760.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/be_quiet!BGW58_6637760.webp",
-      "mpn": "BGW58",
-      "shop": "m79",
-      "brand": "be quiet!"
-     }
-    ],
-    "min_price": 198.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BGW58_6637760.webp"
    },
    {
     "key": "m-be-quiet-darkbasepro901",
@@ -225030,22 +222195,10 @@
       "brand_hint": "IBOX",
       "shop": "eltek",
       "brand": "iBOX"
-     },
-     {
-      "title": "iBox CETUS 903 Midi Tower, melns",
-      "price": 54.0,
-      "url": "https://www.m79.lv/p/products/1009933/Datoru+korpusi/iBox/oct903",
-      "shop_sku": "1009933",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/iBoxOCT903_10099330.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/iBoxOCT903_10099330.webp",
-      "mpn": "oct903",
-      "shop": "m79",
-      "brand": "iBOX"
      }
     ],
     "min_price": 38.11,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.eltek.lv/i/ibox-cetus-oct903-housing.spm.5731454-m1O.jpeg"
    },
    {
@@ -225197,18 +222350,6 @@
       "brand": "iBOX"
      },
      {
-      "title": "iBox ORCUS X14 Midi Tower, melns",
-      "price": 47.0,
-      "url": "https://www.m79.lv/p/products/779683/Datoru+korpusi/iBox/ORX14",
-      "shop_sku": "779683",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/iBoxORX14_7796830.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/iBoxORX14_7796830.webp",
-      "mpn": "ORX14",
-      "shop": "m79",
-      "brand": "iBOX"
-     },
-     {
       "title": "iBOX Orcus X14, Window, Black",
       "price": 48.52,
       "url": "https://www.dateks.lv/cenas/korpusi/146406-ibox-orcus-x14-window-black",
@@ -225221,7 +222362,7 @@
      }
     ],
     "min_price": 31.13,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/computer-case-orcus-x14-usb-3-0-aud.spm.968633-m1b.jpeg"
    },
    {
@@ -272497,7 +269638,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/402944343/Datoru+dzesetaji/Thermalright/Assassin+X+120+Refined+SE",
       "shop_sku": "402944343",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "mpn": "Assassin X 120 Refined SE",
@@ -301596,17 +298737,6 @@
     "name": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
     "offers": [
      {
-      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
-      "price": 120.47,
-      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
-      "shop_sku": "733172",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
       "price": 140.34,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/88092-asus-sbc-06d2x-u-blu-ray-drive-black",
@@ -301618,9 +298748,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 120.47,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
+    "min_price": 140.34,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg"
    },
    {
     "key": "mpn-sbw06d2xublkgas",
@@ -302086,6 +299216,17 @@
     "name": "Asus - DVD±RW (±R DL)/DVD-RAM/BD-ROM drive - Interface USB 2.0 - Disk drive - CD read speed 24x (CD) / 8x (DVD) / 6x (BD) x - CD write…",
     "offers": [
      {
+      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
+      "price": 120.47,
+      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
+      "shop_sku": "733172",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "model_hint": "Iekšējs: Nē Mērķis, rezultāts: Desktops Optiskās diskierīces tips: Blu-Ray DVD Combo Interfeiss: USB 2.0 DVD+R rakstīšanas ātrums: 8 x | ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "price": 121.0,
@@ -302110,9 +299251,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 121.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
+    "min_price": 120.47,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
     "key": "mpn-90dd027xb10000",
@@ -302734,7 +299875,7 @@
       "price": 27.0,
       "url": "https://www.m79.lv/p/products/401470536/Diskdzini+(Blu-Ray,+CD,+DVD)/Gembird/DVD-SATA-01",
       "shop_sku": "401470536",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "mpn": "DVD-SATA-01",
@@ -307517,7 +304658,7 @@
       "price": 25.0,
       "url": "https://www.m79.lv/p/products/713349/Termopasta+datoram/Thermal+Grizzly/TG-CE-001-R",
       "shop_sku": "713349",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "mpn": "TG-CE-001-R",
@@ -311688,7 +308829,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
