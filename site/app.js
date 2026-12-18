@@ -221,7 +221,7 @@ function cpuInfo(t) {
   if (sock) sock = sock.toUpperCase().replace("STR", "sTR");
   const c = /\b(\d{1,3})\s*C\s*\/\s*\d+\s*T\b|\b(\d{1,3})\s*\/\s*\d{1,3}\s*T\b|\b(\d{1,3})\s*(?:kodol|core\b|cores)|\b(\d{1,3})x\s*\d[.,]\d/i.exec(t);
   const cores = c ? +(c[1] || c[2] || c[3] || c[4]) : null;
-  const pack = /\bbox\b|kaste/i.test(t) ? "BOX (ar kasti)" : /tray|paplāte|\boem\b|\bmpk\b/i.test(t) ? "Tray (bez kastes)" : null;
+  const pack = /\bbox\b|kaste/i.test(t) ? "Ar kasti" : /tray|paplāte|\boem\b|\bmpk\b/i.test(t) ? "Bez kastes" : null;
   return { fam, seg, sock, cores: cores && cores <= 256 ? cores : null, pack };
 }
 const FAM_ORDER = ["Core Ultra 9", "Core Ultra 7", "Core Ultra 5", "Core i9", "Core i7", "Core i5", "Core i3", "Intel Processor", "Pentium", "Celeron", "Core 2", "Intel Xeon",
@@ -292,7 +292,7 @@ const FACETS = [
   { id: "fam", label: "Sērija", val: (o) => o._fam, fmt: (v) => v, sort: bySort(FAM_ORDER) },
   { id: "sock", label: "Ligzda (socket)", val: (o) => o._sock, fmt: (v) => v, sort: alpha },
   { id: "cores", label: "Kodolu skaits", val: (o) => o._cores, fmt: (v) => `${v} kodoli`, num: true },
-  { id: "pack", label: "Iepakojums", val: (o) => o._pack, fmt: (v) => v, sort: alpha },
+  { id: "pack", label: "Iepakojums", val: (o) => o._pack, fmt: (v) => v, sort: bySort(["Ar kasti", "Bez kastes"]) },
   { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: chipSort, search: true },
   { id: "vram", label: "Atmiņas apjoms", val: (o) => o.vram || null, fmt: (v) => `${v} GB`, num: true },
   { id: "mem", label: "Atmiņas veids", val: (o) => o._mem, fmt: (v) => v, sort: alpha },
@@ -304,7 +304,7 @@ const FACETS = [
   { id: "shop", label: "Veikals", val: (o) => o.shop, fmt: (v) => shopName(v), sort: alpha },
   { id: "stock", label: "Pieejamība", val: (o) => (o.in_stock ? "y" : null), fmt: () => "Tikai pieejams uzreiz", always: true },
 ];
-const getFilters = (cat) => { try { const f = JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; if (f.seg) f.seg = f.seg.map((v) => (v === "Galddatoram" ? "Stacionāram datoram" : v)); return f; } catch { return {}; } };
+const getFilters = (cat) => { try { const f = JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; if (f.seg) f.seg = f.seg.map((v) => (v === "Galddatoram" ? "Stacionāram datoram" : v)); if (f.pack) f.pack = f.pack.map((v) => (v.startsWith("BOX") ? "Ar kasti" : v.startsWith("Tray") ? "Bez kastes" : v)); return f; } catch { return {}; } };
 const setFilters = (cat, f) => sessionStorage.setItem(`flt-${cat}`, JSON.stringify(f));
 const priceOk = (o, f) => !f.price || (o.price >= f.price[0] && o.price <= f.price[1]);
 const offerPasses = (o, f, skip) => (skip === "price" || priceOk(o, f)) &&
@@ -831,7 +831,7 @@ function viewCompareGeneric(items) {
       ["Pavedieni", (i) => state.cpu[i.key]?.threads || "–", () => false],
       ["Enerģijas patēriņš (TDP)", (i) => (state.cpu[i.key] ? `${state.cpu[i.key].tdp} W` : "–"), () => false],
       ["Kodolu skaits", (i) => first(i, "_cores") || "–", (i) => first(i, "_cores") && first(i, "_cores") === Math.max(...items.map((x) => first(x, "_cores") || 0))],
-      ["Iepakojums", (i) => esc([...new Set(i.offers.map((o) => o._pack).filter(Boolean))].join(", ") || "–"), () => false],
+      ["Iepakojums", (i) => esc(["Ar kasti", "Bez kastes"].filter((v) => i.offers.some((o) => o._pack === v)).join(" un ") || "–"), () => false],
     ] : []),
     ["Veikali", (i) => esc([...new Set(i.offers.map((o) => shopName(o.shop)))].join(", ")), () => false],
     ["Piedāvājumi", (i) => pl(i.offers.length, "piedāvājums", "piedāvājumi"), () => false],
