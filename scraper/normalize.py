@@ -164,7 +164,8 @@ _DENY_RE = {"videokartes": re.compile(
     # dzesētāji: termopastas, paliktņi, klēpjdatoru paliktņi un istabas ventilatori nav datora dzesētāji
     "dzesetaji": re.compile(
         r"thermal\s?grizzly|conducton|thermal\s?(?:grease|paste|pad|compound)|termopast|minus pad|kapton|\bgrease\b|notebook|laptop|klēpjdator|cooling pad"
-        r"|telp|galda ventilator|grīdas|stāvvent|desk fan|tower fan|ventilators ar|pedestal|\bstand\b|statīv|vīna|mini fan|usb fan|portatīv",
+        r"|telp|galda ventilator|grīdas|stāvvent|desk fan|tower fan|ventilators ar|pedestal|\bstand\b|statīv|vīna|mini fan|usb fan|portatīv"
+        r"|m\.2\b|\bssd\b|nvme|logotip|\blogo\b|tīrīš|\bipa\b|isopropy|clean|rotaļ|plīš|plush|leantoys|dinozaur|fidget|riepu|mērītāj|skrūv|griezēj|termopudel|thermos|\bfiltr|dust filter|spilventiņ|ptm7950|mounting kit|montāžas komplekt|mocowa|thinkcentre|\btoy\b",
         re.I),
     "hdd": re.compile(r"\bssd\b|nvme|external|ārēj|\busb\b|portable|enclosure|korpus|docking|\bdock|adapter|kabel|cable|my passport|elements|armor", re.I),
     "skanas-kartes": re.compile(r"\b\d(?:[.,]\d)?\s?m\b|trrs|kabel|cable|austiņ|headset|mikrofon|microphone|skaļrun|speaker", re.I),

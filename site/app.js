@@ -181,6 +181,8 @@ async function load() {
   };
   // rūpnieciskie / telekomunikāciju (DIN sliedes, 12/24/48 V) bloki, lādētāji u.c. nav datora barošanas bloki
   JUNK["barosanas-bloki"] = /\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d/i;
+  // dzesētājos: M.2 SSD radiatori, filtri, tīrīšanas līdzekļi, rotaļlietas, instrumenti u.c.
+  JUNK.dzesetaji = /m\.2\b|\bssd\b|nvme|logotip|\blogo\b|tīrīš|\bipa\b|isopropy|clean|rotaļ|plīš|plush|leantoys|dinozaur|fidget|riepu|mērītāj|skrūv|griezēj|termopudel|thermos|\bfiltr|dust filter|spilventiņ|ptm7950|mounting kit|montāžas komplekt|mocowa|thinkcentre|\btoy\b/i;
   JUNK.korpusi = /maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ/i;
   // acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
   const MAX_PRICE = { korpusi: 3000, "barosanas-bloki": 3000, matesplates: 5000, "operativa-atmina": 30000, ssd: 40000, procesori: 30000, videokartes: 100000 };
@@ -759,7 +761,7 @@ const colorOf = (t) => (/white|balt|snow|polar/i.test(t) ? "Balts" : /black|meln
 const COOL_TYPES = ["Procesora dzesētājs (gaisa)", "Ūdens dzesēšana (AIO)", "Korpusa ventilators", "Ūdens dzesēšanas detaļas"];
 function coolerInfo(t) {
   const aio = /\baio\b|liquid|ūdens dzes|šķidrum|coreliquid|liquicool|kraken|nautilus|galahad|liqurizer|\bLQ\d{3}\b|\bL[ST]\d{3}\b|\bAIO\b|water ?cool(?:er|ing) (?:120|240|280|360|420)/i.test(t);
-  const parts = !aio && /waterblock|water block|ūdens bloks|pacific|fitting|reservoir|rezervuār|pump\b|sūkn|G ?1\/4|radiator\b/i.test(t);
+  const parts = !aio && /waterblock|water block|ūdens bloks|ūdens bloka|\beisblock|eiszapfen|terminālis|\bfittings?\b|pacific|fitting|reservoir|rezervuār|pump\b|sūkn|G ?1\/4|radiator\b/i.test(t);
   const cpu = !aio && !parts && /freezer|alpine|\bcpu\b|procesor|tower|\bA[GK]\d{3}\b|\bNH-|\bNH\b|pure rock|dark rock|shadow rock|assassin|\bhyper \d|frost|vortex|dzesētājs|cooler(?!\s?master)|heatsink|fansink|\bAX\d{3}\b|\bSE-\d{3}|\bI\d{3}\b|\bA\d{3}PWM|\bM\d{3}\b.*xilence|xilence.*\b[AM]\d{3}|contac|\bK-\d{2,3}\b|\bnic\b/i.test(t);
   const fan = !aio && !parts && !cpu && /\bfan\b|ventil|\bNF-[AFPSB]\d|\bP1[24]\b|riing|\bFN\d|\bXF\d|TL-[A-Z]\d|uni ?fan|wings|\bAF\d{3}|\bSL\d{3}|\bpwm\b/i.test(t);
   const type = aio ? COOL_TYPES[1] : parts ? COOL_TYPES[3] : cpu ? COOL_TYPES[0] : fan ? COOL_TYPES[2] : null;
