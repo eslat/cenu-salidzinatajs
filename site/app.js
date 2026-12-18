@@ -624,16 +624,18 @@ function psuInfo(t) {
   if (!watt) { // modeļa numurā, piem. "MWE 750", "GEX 850", "XP750R10" (ne "230V")
     for (const m of t.matchAll(/(?:^|[^\d.,-])(\d{3,4})(?![\d.,]|\s?V\b|\s?mm)/gi)) { const n = +m[1]; if (n >= 300 && n <= 2500 && n % 50 === 0) { watt = n; break; } }
   }
-  const cm = /80\s*\+?\s*plus\s*(titanium|platin\w*|gold|silver|bronze|white|standard)?|\b(titanium|platinum|gold|bronze|silver)\b/i.exec(t);
+  const cm = /80\s*\+?\s*plus\s*(titanium|platin\w*|gold|silver|bronze|white|standard)?|\b(titanium|platinum|gold|bronze|silver|titān\w*|platīn\w*|zelt\w*)\b/i.exec(t);
   let cert = null;
-  if (cm) { const c = (cm[1] || cm[2] || "").toLowerCase(); cert = c.startsWith("titan") ? PSU_CERTS[0] : c.startsWith("platin") ? PSU_CERTS[1] : c === "gold" ? PSU_CERTS[2] : c === "silver" ? PSU_CERTS[3] : c === "bronze" ? PSU_CERTS[4] : PSU_CERTS[5]; }
+  if (cm) { const c = (cm[1] || cm[2] || "").toLowerCase(); cert = /^tit[aā]n/.test(c) ? PSU_CERTS[0] : /^plat[iī]n/.test(c) ? PSU_CERTS[1] : c === "gold" || c.startsWith("zelt") ? PSU_CERTS[2] : c === "silver" ? PSU_CERTS[3] : c === "bronze" ? PSU_CERTS[4] : PSU_CERTS[5]; }
   else if (/cybernetics|cybenetics/i.test(t)) cert = PSU_CERTS[6];
   const modular = /fully modular|full(?:y)?[- ]modul|pilnībā modul|\bmodular\b(?!.*semi)|modulārs|\bRM\d{3,4}[xe]\b|\bHX\d{3,4}i?\b/i.test(t) && !/semi|daļēji|non[- ]modular|nemodul/i.test(t) ? "Pilnībā modulārs"
     : /semi[- ]?modul|daļēji modul/i.test(t) ? "Daļēji modulārs" : /non[- ]modular|nemodul/i.test(t) ? "Nemodulārs" : null;
-  const server = /redundan|hot[\s-]?plug|htplg|\bplg\b|\b[12]U\b|crps|\bHPE\b|proliant|nrdnt|server|servera|\bDL\d{3}|\bML\d{3}|aspower r[12]a|cisco|cambium/i.test(t);
+  const ts = t.replace(/PC-?\s*\/\s*Server\w*/gi, ""); // "PC/Server" – parasts bloks, der abiem
+  const mining = /mining|kalnrūp|kriptovalūt|\bqoltec\b.*\b(?:1[6-9]\d{2}|2\d{3})\s?W/i.test(t);
+  const server = !mining && /redundan|hot[\s-]?plug|karst\S* spraud|htplg|\bplg\b|htplg|\bplg\b|\b[12]U\b|crps|\bHPE\b|proliant|nrdnt|server|servera|\bDL\d{3}|\bML\d{3}|aspower r[12]a|cisco|cambium/i.test(ts);
   const oem = /\bdell\b|\bHP\b|lenovo|fujitsu|optiplex|thinkcentre|prodesk|elitedesk/i.test(t) && !server;
-  const seg = server ? "Serverim" : oem ? "Rezerves daļa (zīmola datoram)" : "Stacionāram datoram";
-  const form = server ? "Servera (rack)" : /sfx-?l\b/i.test(t) ? "SFX-L (mazs)" : /\bsfx\b|\bSF\d{3,4}|\bSF sērij/i.test(t) ? "SFX (mazs)" : /\btfx\b/i.test(t) ? "TFX (plāns)" : /flex/i.test(t) ? "Flex ATX (mazs)" : oem ? null : "ATX (standarta)";
+  const seg = mining ? "Kriptovalūtu ieguvei" : server ? "Serverim" : oem ? "Rezerves daļa (zīmola datoram)" : "Stacionāram datoram";
+  const form = mining ? null : server ? "Servera (rack)" : /sfx-?l\b/i.test(t) ? "SFX-L (mazs)" : /\bsfx\b|\bSF\d{3,4}|\bSF sērij/i.test(t) ? "SFX (mazs)" : /\btfx\b/i.test(t) ? "TFX (plāns)" : /flex/i.test(t) ? "Flex ATX (mazs)" : oem ? null : "ATX (standarta)";
   const atx3 = /atx\s*3(?:\.\d)?|atx3|pcie\s*5|pci-?e5|12v-?2x6|12vhpwr/i.test(t) ? "Ir (ATX 3 / PCIe 5)" : null;
   return { watt, band: psuBand(watt), cert, modular, seg, form, atx3 };
 }
