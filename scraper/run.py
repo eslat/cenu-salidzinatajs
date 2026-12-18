@@ -7,7 +7,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .normalize import _GPU_VRAM, MAX_PRICE, MODEL_FNS, brand_of, is_junk, mpn_model
+from .normalize import _GPU_VRAM, MAX_PRICE, MODEL_FNS, brand_of, is_accessory, is_junk, mpn_model
 from .details import update_details
 from .shops.registry import SHOPS
 
@@ -194,6 +194,15 @@ def main():
         print("\n".join(log), flush=True)
         for cat, items in got.items():
             raw.setdefault(cat, []).extend(items)
+
+    # konsoļu sarakstos iejukuši aksesuāri (maciņi, stikli, pultis) – pārliek uz "Konsoļu aksesuāri"
+    # (lēta "Switch 2 / PS5 / Xbox Series" prece nav konsole, bet piederums)
+    def acc_of(o):
+        return is_accessory(o["title"]) or (o["price"] < 90 and re.search(r"switch|ps5|playstation 5|xbox series", o["title"], re.I))
+    acc = [o for o in raw.get("konsoles", []) if acc_of(o)]
+    if acc:
+        raw.setdefault("konsolu-aksesuari", []).extend(acc)
+        raw["konsoles"] = [o for o in raw["konsoles"] if not acc_of(o)]
 
     if not any(raw.values()):
         print("Nekas netika savākts - offers.json netiek pārrakstīts.")

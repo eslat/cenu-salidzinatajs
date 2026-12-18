@@ -13,6 +13,7 @@ const CATEGORIES = [
   { id: "skanas-kartes", name: "Skaņas kartes", sec: "pc" },
   { id: "diskdzini", name: "Diskdziņi (DVD, Blu-ray)", sec: "pc" },
   { id: "konsoles", name: "Spēļu konsoles", sec: "games" },
+  { id: "konsolu-aksesuari", name: "Konsoļu aksesuāri un pultis", sec: "games" },
 ];
 // galvenās sadaļas augšējā joslā (katrai sava ikona)
 const SECTIONS = [{ id: "pc", name: "Datoru komponentes" }, { id: "games", name: "Spēļu zona" }];
@@ -98,8 +99,9 @@ const PH_ICONS = {
   konsoles: PH(`<path d="M18 16h28c8 0 12 5 14 13l2 12c1 6-2 10-6 10-3 0-5-2-7-5l-3-4H18l-3 4c-2 3-4 5-7 5-4 0-7-4-6-10l2-12c2-8 6-13 14-13z" fill="#4a7fd4"/>
     <path d="M18 26v12M12 32h12" fill="none" stroke="#fff" stroke-width="4"/><circle cx="44" cy="27" r="3" fill="#7ed957"/><circle cx="50" cy="32" r="3" fill="#f2665e"/><circle cx="44" cy="37" r="3" fill="#f2c14e"/><circle cx="38" cy="32" r="3" fill="#8fd3fe"/>`),
 };
+PH_ICONS["konsolu-aksesuari"] = PH_ICONS.konsoles;
 const catIcon = (cat) => PH_ICONS[cat] || CAT_ICONS[cat] || CAT_ICONS.procesori;
-const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss", dzesetaji: "Dzesētājs", hdd: "Cietais disks", "skanas-kartes": "Skaņas karte", diskdzini: "Diskdzinis", termopasta: "Termopasta", konsoles: "Spēļu konsole" };
+const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss", dzesetaji: "Dzesētājs", hdd: "Cietais disks", "skanas-kartes": "Skaņas karte", diskdzini: "Diskdzinis", termopasta: "Termopasta", konsoles: "Spēļu konsole", "konsolu-aksesuari": "Konsoles aksesuārs" };
 // liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
 const placeholder = (cat) => `<span class="ph"><span class="ph-ic">${catIcon(cat)}</span><span class="ph-t">${esc(CAT_NAMES[cat] || "Prece")}</span><span class="ph-s">Bilde nav pieejama</span></span>`;
 // src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda kategorijas ikonu
@@ -202,6 +204,34 @@ async function load() {
   // veikalu priekšvārdi nosaukumos ("Dzesētājs …", "Cietais disks …", "Ārējais diskdzinis …") – ārā, lai saraksts ir vienāds
   const PRE = /^(?:Dzesētājs|Procesora dzesētājs|CPU|Cietais disks|HDD(?: Desktop| NAS)?|Skaņas karte|USB skaņas karte|Ārējā skaņas karte|Ārējais diskdzinis|Ārējais CD\/DVD rakstītājs|Iekšējais diskdzinis|Termopasta|Spēļu konsole)\s+/i;
   for (const cat of Object.keys(EXTRA)) for (const p of offers.categories[cat] || []) p.name = p.name.replace(PRE, "").replace(/^\w/, (c) => c.toUpperCase());
+  // vienādas konsoles (modelis + atmiņa + ar/bez diskdziņa) no dažādiem veikaliem/krāsām – viena prece
+  // konsoļu sarakstā iejukuši aksesuāri (maciņi, stikli, pultis, peles) – uz "Konsoļu aksesuāri" (tas pats ir skrāpētājā)
+  const ACC_RX = /\bdo (?:nintendo|ps[45]|xbox|konsol)|\bfor (?:nintendo|ps[45]|playstation|xbox)|priekš (?:nintendo|ps|xbox)|\(switch 2\)|\bmAh\b|\bglas|8bitdo|\bmouse\b|\bpele\b|keyboard|tastatūr|guitar|ģitār|\bdrums?\b|bungas|aizsargstikl|maciņ|etui|hartowan|dokując|pokrowiec|ładowar|podstawk|folia|nakładk|szkło|torba|futerał|uchwyt|osłon|remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock|joy-?con|cooler|\bfan\b|\bstand\b|statīv|\bcase\b|soma|\bbag\b|cable|kabel|skin|uzlīm|protector|stiklu|grip|headset|austiņ|\bdock\b|steering|stūre|pouch/i;
+  if (offers.categories.konsoles) {
+    const isAcc = (o) => ACC_RX.test(o.title) || (o.price < 90 && /switch|ps5|playstation 5|xbox series/i.test(o.title));
+    const acc = offers.categories.konsoles.filter((p) => p.offers.every(isAcc));
+    if (acc.length) {
+      offers.categories.konsoles = offers.categories.konsoles.filter((p) => !acc.includes(p));
+      offers.categories["konsolu-aksesuari"] = [...(offers.categories["konsolu-aksesuari"] || []), ...acc];
+    }
+  }
+  if (offers.categories.konsoles) {
+    const FULL = { "PS5 Pro": "Sony PlayStation 5 Pro", "PS5 Slim": "Sony PlayStation 5 Slim", PS5: "Sony PlayStation 5", "PlayStation Portal": "Sony PlayStation Portal", PS4: "Sony PlayStation 4",
+      "Xbox Series X": "Microsoft Xbox Series X", "Xbox Series S": "Microsoft Xbox Series S", "Switch 2": "Nintendo Switch 2", "Switch OLED": "Nintendo Switch OLED", "Switch Lite": "Nintendo Switch Lite", Switch: "Nintendo Switch",
+      "Steam Deck": "Valve Steam Deck", "ROG Ally": "ASUS ROG Ally", "Legion Go": "Lenovo Legion Go", "MSI Claw": "MSI Claw" };
+    const groups = new Map(), rest = [];
+    for (const p of offers.categories.konsoles) {
+      const c = consoleInfo(`${p.name} | ${p.offers[0]?.title || ""}`);
+      if (!c._cmodel || c._bundle) { rest.push(p); continue; }
+      const nm = `${FULL[c._cmodel]}${c._cdisc === "Bez diskdziņa (digitālā)" && !/Series S/.test(c._cmodel) ? " Digital" : ""}${c._cap ? ` ${capFmt(c._cap)}` : ""}`;
+      const k = `con-${nm.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+      const g = groups.get(k);
+      if (!g) { groups.set(k, { ...p, key: k, name: nm, offers: [...p.offers] }); continue; }
+      g.offers.push(...p.offers); g.image = g.image || p.image;
+    }
+    for (const g of groups.values()) { g.offers.sort((a, b) => a.price - b.price); g.min_price = g.offers[0].price; g.shop_count = new Set(g.offers.map((o) => o.shop)).size; }
+    offers.categories.konsoles = [...groups.values(), ...rest];
+  }
   for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
@@ -776,17 +806,31 @@ function pasteInfo(t) {
 const CON_PLAT = ["PlayStation", "Xbox", "Nintendo", "Portatīvās spēļu ierīces", "Retro un citas konsoles"];
 const CON_MODELS = ["PS5 Pro", "PS5 Slim", "PS5", "PlayStation Portal", "PS4", "Xbox Series X", "Xbox Series S", "Switch 2", "Switch OLED", "Switch Lite", "Switch", "Steam Deck", "ROG Ally", "Legion Go", "MSI Claw"];
 function consoleInfo(t) {
-  const plat = /playstation|\bps[2-5]\b/i.test(t) ? CON_PLAT[0] : /xbox/i.test(t) ? CON_PLAT[1] : /nintendo|\bswitch\b/i.test(t) ? CON_PLAT[2]
-    : /steam deck|rog ally|legion go|\bclaw\b|ayaneo|handheld|\bgpd\b|onexplayer|onexfly|zotac zone/i.test(t) ? CON_PLAT[3] : CON_PLAT[4];
-  const model = /ps5 pro|playstation 5 pro/i.test(t) ? "PS5 Pro" : /portal/i.test(t) && plat === CON_PLAT[0] ? "PlayStation Portal" : /(?:ps5|playstation 5)\s*slim|slim.*(?:ps5|playstation 5)/i.test(t) ? "PS5 Slim"
+  const hand = /steam deck|rog (?:xbox )?ally|legion go|\bclaw\b|ayaneo|handheld|\bgpd\b|onexplayer|onexfly|zotac zone|portatīv/i.test(t);
+  const plat = hand ? CON_PLAT[3] : /playstation|\bps[2-5]\b/i.test(t) ? CON_PLAT[0] : /xbox/i.test(t) ? CON_PLAT[1] : /nintendo|\bswitch\b/i.test(t) ? CON_PLAT[2] : CON_PLAT[4];
+  const model = hand ? (/steam deck/i.test(t) ? "Steam Deck" : /rog (?:xbox )?ally/i.test(t) ? "ROG Ally" : /legion go/i.test(t) ? "Legion Go" : /\bclaw\b/i.test(t) ? "MSI Claw" : null)
+    : /ps5 pro|playstation 5 pro/i.test(t) ? "PS5 Pro" : /portal/i.test(t) && plat === CON_PLAT[0] ? "PlayStation Portal" : /(?:ps5|playstation 5)\s*slim|slim.*(?:ps5|playstation 5)/i.test(t) ? "PS5 Slim"
     : /ps5|playstation 5/i.test(t) ? "PS5" : /ps4|playstation 4/i.test(t) ? "PS4" : /series x/i.test(t) ? "Xbox Series X" : /series s/i.test(t) ? "Xbox Series S"
     : /switch 2/i.test(t) ? "Switch 2" : /switch.*oled|oled.*switch/i.test(t) ? "Switch OLED" : /switch lite/i.test(t) ? "Switch Lite" : /\bswitch\b/i.test(t) ? "Switch"
-    : /steam deck/i.test(t) ? "Steam Deck" : /rog ally/i.test(t) ? "ROG Ally" : /legion go/i.test(t) ? "Legion Go" : /\bclaw\b/i.test(t) ? "MSI Claw" : null;
+    : /steam deck/i.test(t) ? "Steam Deck" : /rog (?:xbox )?ally/i.test(t) ? "ROG Ally" : /legion go/i.test(t) ? "Legion Go" : /\bclaw\b/i.test(t) ? "MSI Claw" : null;
   const tb = /(\d+(?:[.,]\d+)?)\s?TB/i.exec(t), gb = /\b(\d{3,4})\s?GB\b/i.exec(t);
   const cap = tb ? Math.round(parseFloat(tb[1].replace(",", ".")) * 1000) : gb && +gb[1] >= 64 ? +gb[1] : null;
   const disc = !/^PS5|^Xbox Series/.test(model || "") ? null : /digital|series s|bez diskdzi/i.test(t) ? "Bez diskdziņa (digitālā)" : "Ar diskdziņu";
   const bundle = /\s\+\s|bundle|komplekt|ar spēl|\bwith\b|(?<!digital )edition|limited/i.test(t) ? "Ar spēli vai īpašs izdevums" : null;
   return { _plat: plat, _cmodel: model, _cap: cap, _gbx: cap, _cdisc: disc, _bundle: bundle, _color: colorOf(t) };
+}
+const ACC_TYPES = ["Pults (kontrolieris)", "Maciņš / soma", "Aizsargstikls / plēve", "Lādētājs / stacija", "Statīvs / turētājs", "Atmiņa / glabāšana", "Austiņas", "Stūre / pedāļi", "Pele / tastatūra", "Mūzikas kontrolieris (ģitāra u.c.)", "Cits"];
+function accInfo(t) {
+  const ty = /steering|stūre|wheel|pedāļ|pedal/i.test(t) ? ACC_TYPES[7]
+    : /\bmouse\b|\bpele\b|keyboard|tastatūr/i.test(t) ? "Pele / tastatūra" : /guitar|ģitār|\bdrums?\b|bungas/i.test(t) ? "Mūzikas kontrolieris (ģitāra u.c.)"
+    : /controller|kontrolier|gamepad|dualsense|dualshock|joy-?con|\bpad\b|pults(?! tālv)/i.test(t) && !/charg|lādē|station|stacij|etui|case|maciņ/i.test(t) ? ACC_TYPES[0]
+    : /etui|case|pouch|maciņ|soma|\bbag\b|torba|futerał|pokrowiec|sleeve|skin/i.test(t) ? ACC_TYPES[1]
+    : /hartowan|glass|stikl|protector|folia|plēv|szkło/i.test(t) ? ACC_TYPES[2]
+    : /charg|lādē|station|stacij|dock|dokując|ładowar/i.test(t) ? ACC_TYPES[3]
+    : /stand|statīv|holder|turētāj|uchwyt|podstawk|mount/i.test(t) ? ACC_TYPES[4]
+    : /storage|expansion|memory card|atmiņas kart|\bkarta\b|\bssd\b|\bTB\b/i.test(t) ? ACC_TYPES[5]
+    : /headset|austiņ|słuchawk/i.test(t) ? ACC_TYPES[6] : "Cits";
+  return { _atype: ty, _plat: consoleInfo(t)._plat, _color: colorOf(t) };
 }
 // katras jaunās kategorijas apraksts: info funkcija, lauki, kartiņas rinda, salīdzināšanas rindas
 const EXTRA = {
@@ -805,6 +849,9 @@ const EXTRA = {
   termopasta: { info: pasteInfo, fill: ["_ttype", "_grams", "_wmk"],
     line: (o) => [o._ttype, o._grams ? `${String(o._grams).replace(".", ",")} g` : "", o._wmk ? `${String(o._wmk).replace(".", ",")} W/mK` : ""],
     rows: [["Veids", (o) => o._ttype], ["Daudzums", (o) => (o._grams ? `${String(o._grams).replace(".", ",")} g` : null)], ["Siltumvadītspēja", (o) => (o._wmk ? `${String(o._wmk).replace(".", ",")} W/mK` : null)], ["Cena par 1 g", (o) => (o._grams ? eur(o.price / o._grams) : null)]] },
+  "konsolu-aksesuari": { info: accInfo, fill: ["_atype", "_plat"],
+    line: (o) => [o._atype, o._plat !== CON_PLAT[4] ? o._plat : "", o._color],
+    rows: [["Veids", (o) => o._atype], ["Konsolei", (o) => (o._plat !== CON_PLAT[4] ? o._plat : null)], ["Krāsa", (o) => o._color]] },
   konsoles: { info: consoleInfo, fill: ["_plat", "_cmodel", "_cap", "_gbx", "_cdisc"],
     line: (o) => [o._cmodel || o._plat, o._cap ? capFmt(o._cap) : "", o._cdisc, o._bundle ? "ar spēli / īpašs izdevums" : ""],
     rows: [["Konsole", (o) => o._plat], ["Modelis", (o) => o._cmodel], ["Atmiņa (vieta spēlēm)", (o) => (o._cap ? capFmt(o._cap) : null)], ["Disku lasītājs", (o) => o._cdisc], ["Komplektā", (o) => o._bundle], ["Krāsa", (o) => o._color]] },
@@ -896,6 +943,7 @@ const port = (k) => (o) => (o.d && o.d[k] != null ? o.d[k] : null);
 const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => (o._brand !== undefined ? o._brand : o.brand || "Cits"), fmt: (v) => v, sort: alpha },
+  { id: "atype", label: "Veids", val: (o) => o._atype, fmt: (v) => v, sort: bySort(ACC_TYPES) },
   { id: "plat", label: "Konsole", val: (o) => o._plat, fmt: (v) => v, sort: bySort(CON_PLAT) },
   { id: "cmodel", label: "Modelis", val: (o) => o._cmodel, fmt: (v) => v, sort: bySort(CON_MODELS) },
   { id: "cdisc", label: "Disku lasītājs", val: (o) => o._cdisc, fmt: (v) => v, sort: alpha },
@@ -1536,7 +1584,7 @@ function viewProduct(cat, key, vram = 0) {
 // ---------- konkrētu piedāvājumu (karšu) salīdzināšana ----------
 const MAX_OCMP = 4;
 const oid = (cat, key, o) => `${cat}|${key}|${o.url}`;
-const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"], "barosanas-bloki": ["Barošanas bloku", "Barošanas bloki", "blokus"], korpusi: ["Korpusu", "Korpusi", "korpusus"], dzesetaji: ["Dzesētāju", "Dzesētāji", "dzesētājus"], hdd: ["Disku", "Diski", "diskus"], "skanas-kartes": ["Skaņas karšu", "Skaņas kartes", "kartes"], diskdzini: ["Diskdziņu", "Diskdziņi", "diskdziņus"], termopasta: ["Termopastu", "Termopastas", "termopastas"], konsoles: ["Konsoļu", "Konsoles", "konsoles"] };
+const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"], "barosanas-bloki": ["Barošanas bloku", "Barošanas bloki", "blokus"], korpusi: ["Korpusu", "Korpusi", "korpusus"], dzesetaji: ["Dzesētāju", "Dzesētāji", "dzesētājus"], hdd: ["Disku", "Diski", "diskus"], "skanas-kartes": ["Skaņas karšu", "Skaņas kartes", "kartes"], diskdzini: ["Diskdziņu", "Diskdziņi", "diskdziņus"], termopasta: ["Termopastu", "Termopastas", "termopastas"], konsoles: ["Konsoļu", "Konsoles", "konsoles"], "konsolu-aksesuari": ["Aksesuāru", "Aksesuāri", "aksesuārus"] };
 const ocmpWords = (cat) => OCMP_WORDS[cat] || ["Preču", "Preces", "preces"];
 function findOffer(id) {
   const [cat, key, ...rest] = id.split("|");

@@ -18,6 +18,10 @@ _PREFIX = re.compile(
 def _tidy(t: str) -> str:
     """Poļu priedēkļus noņem; "serwerowy"/"do laptopa" pārvērš latviskā norādē (vajag filtriem)."""
     t = _PREFIX.sub("", t, count=1)
+    # biežākie poļu vārdi aksesuāru nosaukumos
+    for pl, lv in ((r"\bszkło hartowane\b|\bhartowane\b", "aizsargstikls"), (r"\bEtui\b", "maciņš"), (r"\bprzenośna\b", "portatīvā"), (r"\bdo\b(?= Nintendo| PS5| Xbox)", "priekš")):
+        t = re.sub(pl, lv, t, flags=re.I)
+    t = re.sub(r"\s{2,}", " ", t).strip()
     m = re.match(r"(?:serwerow[aey]|do serwera)\s+(.*)", t, re.I)
     if m:
         return f"{m.group(1)} (serverim)"

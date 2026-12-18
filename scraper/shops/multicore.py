@@ -24,6 +24,7 @@ class Multicore(Shop):
         "dzesetaji": ["https://multicore.lv/catalog/CPU_Coolers", "https://multicore.lv/catalog/System_and_VGA_Coolers"],
         "hdd": "https://multicore.lv/catalog/HDD_Desktop_SATA",
         "diskdzini": "https://multicore.lv/catalog/Optical_Disk_Drives",
+        "konsolu-aksesuari": ["https://multicore.lv/catalog/Gaming_Accessories", "https://multicore.lv/catalog/Gaming_Controllers"],
     }
 
     def page_url(self, first_url: str, page: int) -> str:

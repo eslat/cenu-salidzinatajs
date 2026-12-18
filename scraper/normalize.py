@@ -126,6 +126,10 @@ _MUST_RE = {
         r"playstation|\bps[45]\b|xbox|nintendo switch|switch (?:lite|oled|2)|steam deck|rog ally|legion go|\bclaw\b"
         r"|console|konsol|game box|retro|tetris|anbernic|miyoo|ayaneo|evercade|game stick|gamestick|handheld",
         re.I),
+    # konsoļu aksesuāri: jābūt saistībai ar konsoli
+    "konsolu-aksesuari": re.compile(
+        r"playstation|\bps[345]\b|dualsense|dualshock|xbox|nintendo|switch|joy-?con|steam deck|rog ally|legion go|console|konsol"
+        r"|gamepad|controller|kontrolier|\bpad\b|amiibo|splatoon", re.I),
     # termopasta un termopaliktņi
     "termopasta": re.compile(
         r"past|grease|compound|termo|thermal ?pad|špakt|spilv|plāksn|metāl|cryofuze|paliktn|\bpads?\b|putty|phasesheet|kryosheet|\bsheet\b|heat absorber|siltuma izkliedētāja"
@@ -167,7 +171,7 @@ _DENY_RE = {"videokartes": re.compile(
     "diskdzini": re.compile(r"adapter|zasilacz|bracket|brcket|atskaņotāj|player|\bdisc\b|\b(?:10|25|50|100)\s?(?:pcs|gab|pack)|spindle|cake ?box|matē|printable|tukš|blank", re.I),
     "termopasta": re.compile(r"deltamate|coolant|\b\d(?:[.,]\d)?\s?L\b|fitting|drożn|horizon|matrix|\baio\b|\b(?:240|280|360|420)\b(?!\s?x)|radiator|liqu|\bcl\d{3}|\brl\d{3}|\bfan\b|ventilator|cooler|dzesētāj|rāmi|frame|bracket|mounting|stiprinā|\bkit\b(?!.*past)", re.I),
     "konsoles": re.compile(
-        r"etui|hartowan|dokując|pokrowiec|ładowar|podstawk|folia|nakładk|szkło|torba|futerał|uchwyt|osłon|remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock"
+        r"\bdo (?:nintendo|ps[45]|xbox|konsol)|\bfor (?:nintendo|ps[45]|playstation|xbox)|priekš (?:nintendo|ps|xbox)|\(switch 2\)|\bmAh\b|\bglas|8bitdo|\bmouse\b|\bpele\b|keyboard|tastatūr|guitar|ģitār|\bdrums?\b|bungas|aizsargstikl|maciņ|etui|hartowan|dokując|pokrowiec|ładowar|podstawk|folia|nakładk|szkło|torba|futerał|uchwyt|osłon|remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock"
         r"|joy-?con|mouse|pele|cooler|\bfan\b|\bstand\b|statīv|\bcase\b|soma|maciņ|\bbag\b|cable|kabel|skin|uzlīm|aizsarg|protector|stiklu|grip|headset|austiņ"
         r"|\bkarta\b|memory card|atmiņas kart|\bdock\b|steering|stūre|game\b.*(?:edition|deluxe)|\bspēle\b",
         re.I),
@@ -182,7 +186,12 @@ _PSU_SMALL = re.compile(r"zasila|netzteil|klēpjdator|laptop|notebook|\busb\b|us
 # acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
 MAX_PRICE = {"korpusi": 3000, "barosanas-bloki": 3000, "matesplates": 5000, "operativa-atmina": 30000,
              "ssd": 40000, "procesori": 30000, "videokartes": 100000,
-             "dzesetaji": 2000, "hdd": 10000, "skanas-kartes": 3000, "diskdzini": 1000, "termopasta": 300, "konsoles": 3000}
+             "dzesetaji": 2000, "hdd": 10000, "skanas-kartes": 3000, "diskdzini": 1000, "termopasta": 300, "konsoles": 3000, "konsolu-aksesuari": 1000}
+
+
+def is_accessory(title: str) -> bool:
+    """Konsoles piederums (nevis pati konsole): maciņš, aizsargstikls, pults, lādētājs u.c."""
+    return bool(_DENY_RE["konsoles"].search(title or "")) and bool(_MUST_RE["konsolu-aksesuari"].search(title or ""))
 
 
 def is_junk(title: str, category: str | None = None) -> bool:
@@ -192,7 +201,8 @@ def is_junk(title: str, category: str | None = None) -> bool:
         return True
     j = _JUNK_RE.search(t)
     # termopastas kategorijā pati termopasta nav lieka; konsoļu komplektos mēdz būt "charging" u.c.
-    if j and not (category == "termopasta" and re.search(r"paste|termopast", j.group(0), re.I)):
+    if j and not (category == "termopasta" and re.search(r"paste|termopast", j.group(0), re.I)) \
+            and not (category == "konsolu-aksesuari" and re.search(r"charging|dock|kabelis|cable", j.group(0), re.I)):
         return True
     must = _MUST_RE.get(category or "")
     if must and not must.search(t):

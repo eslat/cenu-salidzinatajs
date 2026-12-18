@@ -26,6 +26,7 @@ class Dateks(Shop):
         "diskdzini": ["https://www.dateks.lv/cenas/dvd-rw-bd-r", "https://www.dateks.lv/cenas/external-dvd-rw"],
         "termopasta": "https://www.dateks.lv/cenas/termopasta",
         "konsoles": "https://www.dateks.lv/cenas/spelu-konsoles",
+        "konsolu-aksesuari": ["https://www.dateks.lv/cenas/aksesuari-spelu-konsolem", "https://www.dateks.lv/cenas/spelu-kontrolieri"],
     }
 
     def page_url(self, first_url: str, page: int) -> str:
