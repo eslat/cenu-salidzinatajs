@@ -249,11 +249,58 @@ def is_junk(title: str, category: str | None = None) -> bool:
     # lādētāji / adapteri barošanas blokos: ja nav īstas datora jaudas (300 W+), tas nav datora barošanas bloks
     if category == "barosanas-bloki" and _PSU_SMALL.search(t) and not re.search(r"\bATX|80\s?\+|80\s?plus|modular|\b(?:[3-9]\d{2}|1\d{3}|2\d{3})\s?(?:W|Watt)\b", t, re.I):
         return True
+    # baltais saraksts: datora barošanas blokam jābūt zināmam ražotājam vai skaidrai jaudai (piem. 500W)
+    if category == "barosanas-bloki" and not brand_of(t) and not re.search(r"\b\d{3,4}\s?(?:W|Watt|vat)", t, re.I):
+        return True
     deny = _DENY_RE.get(category or "")
     return bool(deny and deny.search(t))
 
 
-MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model}
+# ---------- barošanas bloki: viens produkts katram modelim (krāsas un "E" varianti kopā) ----------
+_PSU_W = re.compile(r"\b(\d{3,4})\s?(?:W\b|W(?=[,\s)])|vat|watt)", re.I)
+_PSU_TOK = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*[A-Za-z0-9]")
+_PSU_SKIP = re.compile(r"\d+(?:W|V|mm|cm|pin|mAh)?|80PLUS|ATX\d*|SFX|TFX|PCIe\d*|\d+-pin|V\d|G\d|PG\d", re.I)
+_PSU_GENERIC = set("""barošanas bloks bloka bloku barosanas power supply psu unit datora datoram pc atx sfx sfx-l tfx plus gold bronze silver
+platinum titanium standard white black melns balts melna balta edition series modular fully semi full non pcie atx3 atx 3 0 1 5 v2 v3
+ii iii eu ver pfc active aktīvo with ar w vatu netzteil zasilacz gaming argb rgb cybenet low noise thermalprotect new 2024 2025
+paaudze 3. nm unit mod baro anas avots avotu vienība kont kontakt""".split())
+
+
+def psu_model(title: str) -> dict | None:
+    """'Akyga AK-B1-500E 500W' un 'AK-B1-500 Basic 500W' -> viens produkts 'Akyga AK-B1-500'.
+    Ja nav modeļa koda: ražotājs + sērija + jauda, piem. 'ASUS Prime 750W'."""
+    brand = brand_of(title)
+    wm = _PSU_W.search(title)
+    w = int(wm.group(1)) if wm else None
+    for m in _PSU_TOK.finditer(title):
+        tok = m.group(0)
+        if _PSU_SKIP.fullmatch(tok) or not re.search(r"[A-Za-z]{1,}", tok):
+            continue
+        nums = [int(x) for x in re.findall(r"\d{3,4}", tok)]
+        if not ((w and w in nums) or (not w and any(300 <= n <= 2000 for n in nums))):
+            continue
+        tok = re.sub(r"(-\d{3,4})E$", r"\1", tok, flags=re.I)  # AK-B1-500E = AK-B1-500
+        if not re.match(r"[A-Za-z]", tok):  # "750G": pieliek sērijas vārdu pirms tā (Gamemax GS 750G)
+            prev = [x for x in re.findall(r"[A-Za-z]+", title[:m.start()]) if x.lower() not in _PSU_GENERIC and not (brand and x.lower() in brand.lower().split())]
+            tok = (prev[-1].upper() + " " + tok) if prev else tok
+        key = re.sub(r"[^a-z0-9]", "", tok.lower())
+        bkey = slug(brand) if brand else ""
+        return {"key": "psu-" + (bkey + "-" if bkey else "") + key, "name": f"{brand} {tok.upper() if len(tok) < 12 else tok}".strip() if brand else tok}
+    if not (brand and w):
+        return None
+    keep = {"gold", "bronze", "silver", "platinum", "titanium"}  # vienas sērijas Gold un Bronze ir dažādi bloki
+    words = [x for x in re.findall(r"[A-Za-z][A-Za-z0-9+-]*(?:\s\d{1,2}\b(?![.,]\d))?", re.sub(r"\(.*?\)", " ", title))
+             if (x.lower() not in _PSU_GENERIC or x.lower() in keep) and not re.search(r"\d{3}", x)]
+    words = [x for x in words if not any(x.lower() == b.lower() for b in re.findall(r"\w+", brand)) and x.lower() not in ("xpg", "msi", "mag", "mpg", "meg")]
+    base = [x for x in words if x.lower() not in keep][:2]
+    eff = [x for x in words if x.lower() in keep][:1] if len(base) < 2 else []  # "TUF Gold" ≠ "TUF Bronze"
+    series = " ".join(base + eff).title()
+    if not series:
+        return None
+    return {"key": "psu-" + slug(f"{brand} {series} {w}"), "name": f"{brand} {series} {w}W"}
+
+
+MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model}
 
 
 # ---------- ražotājs (zīmols) ----------
@@ -278,7 +325,7 @@ _BRANDS = [
     ("DeepCool", r"deepcool"), ("FSP", r"\bfsp\b|fortron"), ("Seasonic", r"seasonic"), ("Xilence", r"xilence"),
     ("Inter-Tech", r"inter-?tech"), ("be quiet!", r"be\s?quiet"), ("Lian Li", r"lian\s?li"),
     ("Cooler Master", r"cooler\s?master"), ("SilverStone", r"silverstone"), ("Zalman", r"zalman"),
-    ("Akyga", r"akyga"), ("Aerocool", r"aerocool"), ("Argus", r"\bargus\b"), ("Montech", r"montech"),
+    ("Akyga", r"akyga|\bAK-[BIUP]\d"), ("Aerocool", r"aerocool"), ("Argus", r"\bargus\b"), ("Montech", r"montech"),
     ("Sharkoon", r"sharkoon"), ("iBOX", r"\bibox\b"), ("LC-Power", r"lc-?power"), ("Endorfy", r"endorfy"),
     ("Enermax", r"enermax"), ("Cougar", r"cougar"), ("NZXT", r"nzxt"), ("Ocypus", r"ocypus"), ("Tacens", r"tacens"),
     ("Phanteks", r"phanteks"), ("Fractal Design", r"fractal|meshify"), ("Jonsbo", r"jonsbo"), ("Modecom", r"modecom"),
