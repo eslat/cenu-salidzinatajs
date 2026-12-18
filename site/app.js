@@ -20,6 +20,13 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const pl = (n, one, many) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? one : many}`;
 const safeUrl = (u) => (/^https:\/\//.test(u || "") ? u : "#");
 const shopName = (id) => state.data.shops[id]?.name || id;
+// veikala logo (paša veikala ikona) + nosaukums krāsainā zīmītē, lai veikalu atpazīst bez lasīšanas
+const SHOP_COLORS = { dateks: "#e3262f", balticdata: "#1f6fd1", m79: "#f28c00", multicore: "#18a558", rdveikals: "#8e44ad" };
+const shopBadge = (id, big) => {
+  const sh = state.data.shops[id] || {}, c = SHOP_COLORS[id] || "#5b6b8c";
+  const ini = (sh.name || id).replace(/\.lv$/i, "").slice(0, 2).toUpperCase();
+  return `<span class="shop-badge${big ? " big" : ""}" style="--sc:${c}"><span class="sb-ic"><b>${esc(ini)}</b>${sh.url ? `<img src="${esc(sh.url)}/favicon.ico" alt="" loading="lazy" onerror="this.remove()">` : ""}</span><span class="sb-n">${esc(sh.name || id)}</span></span>`;
+};
 const couponsFor = (shopId) => state.coupons.filter((c) => c.shop === shopId);
 const getJSON = (u, fb) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : fb)).catch(() => fb);
 const allProducts = () => Object.entries(state.data.categories).flatMap(([cat, ps]) => ps.map((p) => ({ cat, ...p })));
@@ -1065,10 +1072,11 @@ function viewProduct(cat, key, vram = 0) {
     return `<div class="offer ${i === 0 ? "first" : ""} ${pick === o ? "picked" : ""}" data-pick="${esc(o.url)}" title="Uzspied, lai šo karti parādītu augšā">
       ${imgWell(offerImgs(cat, p, o), o.title, "sm", cat)}
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
-        <div class="o-meta"><span class="shop">${esc(shopName(o.shop))}</span>
+        <div class="o-meta">
         <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
         ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${lowPrice(o) ? lowWarn : ""}</div>
         ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
+      <div class="o-shop">${shopBadge(o.shop, true)}</div>
       <div class="pr">${eur(o.price)}</div>
       <div class="o-act"><a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
         <button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button></div>
@@ -1104,7 +1112,7 @@ function viewProduct(cat, key, vram = 0) {
         ${s ? `<div class="spec-chips"><span class="chip">${vramTxt(p, s)} ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
         <div class="best"><div><div class="lbl">${pick ? "Izvēlētās kartes cena" : filtersActive(f) ? "Lētākā cena ar izvēlētajiem filtriem" : "Lētākā cena šobrīd"}</div><div class="p">${eur(best.price)}</div>
-          <div class="muted">${esc(shopName(best.shop))}${pick ? "" : ` · ${pl(shownOffers.length || p.offers.length, "piedāvājums", "piedāvājumi")}`}</div>
+          <div class="muted">${shopBadge(best.shop)}${pick ? "" : ` · ${pl(shownOffers.length || p.offers.length, "piedāvājums", "piedāvājumi")}`}</div>
           <div class="muted small">${agoTxt} · <button class="linkbtn" id="to-offers">↓ Visi ${shownOffers.length || p.offers.length} piedāvājumi</button></div>${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
