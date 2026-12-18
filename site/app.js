@@ -152,7 +152,7 @@ async function load() {
     ssd: /batter|energizer|stiprinājum|voip|vertical|external|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr/i,
     procesori: /radiatora ventilator|ventilatora komplekt|termisk\w* ventilator|heatsink|deqster/i,
     "operativa-atmina": /(?<![-/])\b[45]G\b|smartphone|viedtālrun/i,
-    matesplates: /platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b/i,
+    matesplates: /platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b|mini component|skaļrun|speaker|tumba|\bMX[- ]ST\d/i,
   };
   // rūpnieciskie / telekomunikāciju (DIN sliedes, 12/24/48 V) bloki, lādētāji u.c. nav datora barošanas bloki
   JUNK["barosanas-bloki"] = /\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d/i;
@@ -654,8 +654,16 @@ function caseInfo(t) {
   return { seg: rack ? "Serverim" : "Stacionāram datoram", size, glass, rgb, color, psu };
 }
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
+const BRAND_RX = /\b(ASUS|MSI|Gigabyte|ASRock|Biostar|Sapphire|NZXT|Supermicro|Zotac|Palit|PNY|Inno3D|Gainward|XFX|PowerColor|Sparkle|Corsair|Kingston|Samsung|Crucial|Seasonic|be quiet|Lian Li|Fractal|NZXT|Montech|Deepcool|Cooler Master|Thermaltake|Intel|AMD)\b/i;
 function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
+  // ja veikals nav norādījis ražotāju, ņem no citiem tā paša modeļa piedāvājumiem vai no nosaukuma
+  if (p.offers.some((o) => !o.brand)) {
+    const known = p.offers.find((o) => o.brand)?.brand;
+    const m = BRAND_RX.exec(p.name) || BRAND_RX.exec(p.offers[0]?.title || "");
+    const canon = (x) => [...new Set(state.data.categories[cat].flatMap((q) => q.offers.map((o) => o.brand)).filter(Boolean))].find((b) => b.toLowerCase() === x.toLowerCase()) || x;
+    for (const o of p.offers) if (!o.brand) o.brand = known || (m ? canon(m[1]) : null);
+  }
   const s = state.specs[p.key];
   const vend = /^GeForce|^Quadro/.test(p.name) ? "NVIDIA " : /^Radeon/.test(p.name) ? "AMD " : "";
   const chip = /^(mpn|pro)-/.test(p.key) ? (cat === "videokartes" ? chipGroup(p.name) : null) : vend + p.name;
