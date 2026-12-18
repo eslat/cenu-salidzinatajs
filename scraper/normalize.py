@@ -336,7 +336,49 @@ def mobo_model(title: str) -> dict | None:
     return {"key": "mb-" + slug(brand) + "-" + key, "name": f"{brand} {name}"}
 
 
-MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model}
+# ---------- korpusi, dzesētāji u.c.: ražotājs + modeļa nosaukums (bez aprakstiem, krāsām, kodiem iekavās) ----------
+_GEN_STOP = re.compile(r"\s[-–—]\s|[,|(\[]|:", re.I)
+_GEN_SKIP = set("""datora korpuss korpusa korpusi korpus case computer pc chassis obudowa gehäuse midi full tower gaming atx matx itx e-atx eatx
+dzesētājs dzesētāji ventilators ventilatori ventilatoru procesora cpu cooler fan fans chłodzenie wentylator lüfter kühler
+skaņas karte sound card ārējā ārējais iekšējais iekšējā external internal usb diskdzinis drive optiskais
+black white melns melna balts balta pelēks grey gray silver rgb argb a-rgb led with ar un and the new
+termopasta thermal paste grease pasta dzesēšanas sistēma sistēmas augstas veiktspējas kompakts""".split())
+
+
+def generic_model(title: str) -> dict | None:
+    """'Arctic P12 Pro PST, Black' un 'ARCTIC P12 PRO PST melns | Korpusa ventilators' -> viens produkts."""
+    title = _strip_specs(title)
+    brand = brand_of(title)
+    if not brand or title.count("|") >= 3 or brand in ("AMD", "Intel", "NVIDIA"):
+        return None
+    t = re.sub(r"\(.*?\)", " ", title)
+    bw = {w.lower() for w in re.findall(r"\w+", brand)}
+    toks = []
+    for w in re.findall(r"[\w+.-]+|\S", t):
+        if _GEN_STOP.match(w) or w in ("-", "–", "—"):
+            if toks:
+                break
+            continue
+        lw = w.lower().strip(".-")
+        if not re.search(r"\w", lw) or lw in bw or lw in _GEN_SKIP or re.fullmatch(r"\d+(?:[.,]\d+)?(?:mm|cm|rpm|w|db|cfm|g|gb)", lw):
+            continue
+        toks.append(w)
+        if len(toks) == 5:
+            break
+    if not toks:
+        return None
+    name = " ".join(toks)
+    pack = re.search(r"\b(\d)\s?(?:-?\s?pack|gab|gb\.|pcs|x\b)|\b(triple|tripl)", title, re.I)  # 3 gab. komplekts ≠ 1 ventilators
+    if pack:
+        name += f" ({pack.group(1) or 3} gab.)"
+    key = re.sub(r"[^a-z0-9]", "", name.lower())
+    if len(key) < 3:
+        return None
+    return {"key": "m-" + slug(brand) + "-" + key, "name": f"{brand} {name}"}
+
+
+MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model,
+             "korpusi": generic_model, "dzesetaji": generic_model, "skanas-kartes": generic_model}
 
 
 # ---------- ražotājs (zīmols) ----------

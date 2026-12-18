@@ -275,3 +275,12 @@ def test_psu_and_mobo_models():
     assert mobo_model("Mainboard|ASROCK|AMD A520|SAM4|Micro-ATX") is None
     spec = "Mātes plates chipset: AMD B550 Procesora ražotājs: AMD | ASUS PRIME B550M-A WIFI II AMD B550 ligzda AM4"
     assert mobo_model(spec)["name"] == "ASUS PRIME B550M-A WIFI II"
+
+
+def test_generic_model():
+    from scraper.normalize import generic_model
+    a = generic_model("Arctic P12 Pro PST LN, Black")
+    assert a["key"] == generic_model("ARCTIC P12 PRO PST LN melns | Korpusa ventilators")["key"]
+    assert generic_model("Arctic P12 Pro A-RGB, 3 Pack, Black")["key"] != generic_model("Arctic P12 Pro A-RGB, Black")["key"]
+    assert generic_model("Corsair iCUE 4000X RGB ATX White")["key"] != generic_model("Corsair iCUE 7000X RGB Black")["key"]
+    assert generic_model("Gembird Fornax 2000, Tempered Glass")["key"] != generic_model("Gembird Fornax 2500 RGB")["key"]
