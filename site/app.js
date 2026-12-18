@@ -241,6 +241,8 @@ function nav(active) {
   updCmpCount();
 }
 function updCmpCount() { const n = state.compare.length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
+// ligzdas ražotājs: AMD (AM4, AM5, sTR5, SP5…) vai Intel (LGA…)
+const sockMaker = (v) => (/^(?:AM\d|FM\d|sTR|sWRX|SP\d|TR4|sTRX)/i.test(v || "") ? "AMD" : /^(?:FC)?LGA|^BGA|^S?1[0-9]{3}$/i.test(v || "") ? "Intel" : null);
 // garie veikala nosaukumi "Mainboard|MSI|Intel H610|LGA1700|…|PRO H610M-E" → "MSI PRO H610M-E"
 const UPPER_OK = new Set(["ASUS", "MSI", "AMD", "NZXT", "ADATA", "XPG", "AGI", "PNY", "HP", "BTF", "RGB", "ARGB", "ATX", "ITX", "EVO", "PRO", "NVMe", "SSD", "OC", "II", "III", "VE", "TUF", "ROG", "MAG", "MPG", "MEG", "WIFI", "LP", "MAX", "SFX", "ICE"]);
 const BRAND_FIX = { ASROCK: "ASRock", SANDISK: "SanDisk", "AGI TECHNOLOGY": "AGI", "WESTERN DIGITAL": "WD", "LIAN LI": "Lian Li", "BE QUIET": "be quiet!", "GOLDEN TIGER": "Golden Tiger", "COOLER MASTER": "Cooler Master", "FRACTAL DESIGN": "Fractal Design" };
@@ -752,7 +754,8 @@ const FACETS = [
   { id: "mhz", label: "Frekvence", val: (o) => o._mhz, fmt: (v) => `${v} MHz`, num: true },
   { id: "cl", label: "Latentums (CL)", val: (o) => o._cl, fmt: (v) => `CL${v}`, num: true },
   { id: "fam", label: "Sērija", val: (o) => o._fam, fmt: (v) => v, sort: bySort(FAM_ORDER) },
-  { id: "sock", label: "Ligzda (socket)", val: (o) => o._sock, fmt: (v) => v, sort: alpha },
+  { id: "sock", label: "Ligzda (socket)", val: (o) => o._sock, fmt: (v) => { const m = sockMaker(v); return m ? `${v} (${m})` : v; },
+    sort: (a, b) => (sockMaker(a[0]) || "z").localeCompare(sockMaker(b[0]) || "z") || alpha(a, b) },
   { id: "cores", label: "Kodolu skaits", val: (o) => o._cores, fmt: (v) => `${v} kodoli`, num: true },
   { id: "pack", label: "Iepakojums", val: (o) => o._pack, fmt: (v) => v, sort: bySort(["Ar kasti", "Bez kastes"]) },
   { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: chipSort, search: true },
