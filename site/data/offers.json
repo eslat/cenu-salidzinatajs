@@ -22550,48 +22550,6 @@
     "image": "https://multicore.lv/image/254252906/260326110010610763.jpg"
    },
    {
-    "key": "mpn-cpu-heatsink-fan-for-lenovo",
-    "name": "CPU radiatora ventilators priekš Lenovo",
-    "offers": [
-     {
-      "title": "CPU radiatora ventilators priekš Lenovo",
-      "price": 53.0,
-      "url": "https://www.m79.lv/p/products/402507062/Procesori/Lenovo/CPU+heatsink+fan+for+Lenovo",
-      "shop_sku": "402507062",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_01ER497_01ER497_0_Img_38721250.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_01ER497_01ER497_0_Img_38721250.webp",
-      "mpn": "CPU heatsink fan for Lenovo",
-      "shop": "m79",
-      "brand": "Lenovo"
-     }
-    ],
-    "min_price": 53.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_01ER497_01ER497_0_Img_38721250.webp"
-   },
-   {
-    "key": "mpn-m10375-001",
-    "name": "CPU termiskā ventilatora komplekts",
-    "offers": [
-     {
-      "title": "CPU termiskā ventilatora komplekts",
-      "price": 88.0,
-      "url": "https://www.m79.lv/p/products/401166219/Procesori/HP/M10375-001",
-      "shop_sku": "401166219",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/HP_Thermal_FAN_CPU_125W-65W_kit_13175395_0_13175395_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/HP_Thermal_FAN_CPU_125W-65W_kit_13175395_0_13175395_0_f.webp",
-      "mpn": "M10375-001",
-      "shop": "m79",
-      "brand": "HP"
-     }
-    ],
-    "min_price": 88.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/HP_Thermal_FAN_CPU_125W-65W_kit_13175395_0_13175395_0_f.webp"
-   },
-   {
     "key": "mpn-bx8071512400fsrl5z",
     "name": "CPU|INTEL|Desktop|Core i5|i5-12400F|Alder Lake|2500 MHz|Cores 6|18MB|Socket LGA1700|65 Watts|BOX|BX8071512400FSRL5Z",
     "offers": [
@@ -22802,27 +22760,6 @@
     "min_price": 171.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/IntelCM8071505092103_4130520.webp"
-   },
-   {
-    "key": "mpn-40-2000112",
-    "name": "DEQSTER 40-2000112 procesors",
-    "offers": [
-     {
-      "title": "DEQSTER 40-2000112 procesors",
-      "price": 37.0,
-      "url": "https://www.m79.lv/p/products/401718642/Procesori/DEQSTER/40-2000112",
-      "shop_sku": "401718642",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Deqster_40-2000112_15459986_0_15459986_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/f790405f_Deqster_40-2000112_15459986_0_15459986_0_f.webp",
-      "mpn": "40-2000112",
-      "shop": "m79",
-      "brand": "Deqster"
-     }
-    ],
-    "min_price": 37.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Deqster_40-2000112_15459986_0_15459986_0_f.webp"
    },
    {
     "key": "mpn-100-000001570",
@@ -33011,28 +32948,6 @@
     "min_price": 702.95,
     "shop_count": 3,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_132214_1.webp?v=47cec707573499ea1fe59a37"
-   },
-   {
-    "key": "mpn-sp016gxlzu320bsd",
-    "name": "Armor 12 5G 128GB Gray/Black",
-    "offers": [
-     {
-      "title": "Armor 12 5G 128GB Gray/Black",
-      "model_hint": "Iekšējās atmiņas tips: DDR4 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC/serveris Iekšējā atmiņa: 16 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 16 GB | Armor 12 5G 128GB Gray/Black",
-      "price": 156.0,
-      "url": "https://www.m79.lv/p/products/131057/Operativa+atmina+(RAM)/Silicon+Power/SP016GXLZU320BSD",
-      "shop_sku": "131057",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP016GXLZU320BSD_1310570.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Silicon_PowerSP016GXLZU320BSD_1310570.webp",
-      "mpn": "SP016GXLZU320BSD",
-      "shop": "m79",
-      "brand": "Silicon Power"
-     }
-    ],
-    "min_price": 156.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP016GXLZU320BSD_1310570.webp"
    },
    {
     "key": "mpn-snphyxpxc-8g",
