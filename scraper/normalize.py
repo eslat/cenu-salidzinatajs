@@ -249,6 +249,9 @@ def is_junk(title: str, category: str | None = None) -> bool:
     # lādētāji / adapteri barošanas blokos: ja nav īstas datora jaudas (300 W+), tas nav datora barošanas bloks
     if category == "barosanas-bloki" and _PSU_SMALL.search(t) and not re.search(r"\bATX|80\s?\+|80\s?plus|modular|\b(?:[3-9]\d{2}|1\d{3}|2\d{3})\s?(?:W|Watt)\b", t, re.I):
         return True
+    # dzesētāji: veikalu sarakstos iejukušas citas preces (bērnu auto, sastatnes, instrumentu koferi u.c.)
+    if category == "dzesetaji" and re.search(r"akumulator|lamborghini|sastatn|scaffold|rusztowan|ride-?on|bērnu|\bauto\b|\bcars?\b|4x4|pinokio|\bmāja\b|videoreģistr|dashcam|teleskop|stipr[iī]nājum|\bskava\b|eiskoffer|koferis|\bcase\b.*tool|instrument", t, re.I):
+        return True
     # baltais saraksts: datora barošanas blokam jābūt zināmam ražotājam vai skaidrai jaudai (piem. 500W)
     if category == "barosanas-bloki" and not brand_of(t) and not re.search(r"\b\d{3,4}\s?(?:W|Watt|vat)", t, re.I):
         return True

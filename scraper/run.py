@@ -281,8 +281,8 @@ def main():
     update_history(data)
     update_offer_history(data)
     print(f"Saglabāts {OUT}")
-    if "videokartes" in data["categories"]:
-        print("Videokaršu parametri no preču lapām ...")
+    if "videokartes" in data["categories"] or "dzesetaji" in data["categories"]:
+        print("Videokaršu un dzesētāju parametri no preču lapām ...")
         try:
             update_details(data, shops)
         except Exception as e:  # parametri nav obligāti - cenas jau saglabātas

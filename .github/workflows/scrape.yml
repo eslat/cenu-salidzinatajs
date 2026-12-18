@@ -30,7 +30,7 @@ jobs:
         run: python -m pytest -q scraper
       - if: steps.gate.outputs.skip != '1'
         run: python -m scraper.run
-        env: { DETAILS_LIMIT: "40" }   # preču lapu detaļas pa nedaudz, lai viss palaidiens < 30 min
+        env: { DETAILS_LIMIT: "60" }   # preču lapu detaļas pa nedaudz, lai viss palaidiens < 30 min
       - name: Atkļūdošanas HTML (ja kāds veikals atgrieza 0 preces)
         if: always() && steps.gate.outputs.skip != '1'
         uses: actions/upload-artifact@v4

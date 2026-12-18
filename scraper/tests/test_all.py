@@ -292,3 +292,14 @@ def test_storage_model():
     assert a["key"] == storage_model("Cietais disks Samsung 990 PRO 4TB")["key"]
     assert a["key"] != storage_model("Samsung 990 PRO 2TB M.2")["key"]
     assert storage_model('WD Blue 2TB 2.5" SATA III (WD20SPZX)')["key"] != storage_model('WD Blue 2TB 3.5" SATA III (WD20EARZ)')["key"]
+
+
+def test_cooler_details():
+    from scraper.details import extract_cooler_specs
+    html = """<table><tr><td>Trokšņa līmenis</td><td>0 - 22,6 dB(A)</td></tr>
+    <tr><td>Gaisa plūsma</td><td>56,3 CFM</td></tr><tr><td>Statiskais spiediens</td><td>2,2 mmH2O</td></tr>
+    <tr><td>Apgriezieni</td><td>200 - 1 800 RPM</td></tr><tr><td>TDP</td><td>250 W</td></tr>
+    <tr><td>Siltuma caurules</td><td>6</td></tr></table>"""
+    d = extract_cooler_specs(html)
+    assert d == {"noise": 22.6, "airflow": 56.3, "pressure": 2.2, "rpm": 1800, "tdp": 250, "pipes": 6}
+    assert extract_cooler_specs("<p>Air flow: 120 m³/h</p>")["airflow"] == round(120 / 1.699, 1)

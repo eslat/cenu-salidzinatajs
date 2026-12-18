@@ -133,21 +133,111 @@ def extract_specs(html: str) -> dict:
     return out
 
 
-def update_details(data: dict, shops: dict, category: str = "videokartes",
+# ---------- dzesētāji un ventilatori: skaļums, gaisa plūsma, spiediens, apgriezieni, TDP ----------
+def _maxnum(v, lo, hi):
+    xs = [_f(x) for x in re.findall(_NUM, v)]
+    xs = [x for x in xs if lo <= x <= hi]
+    return max(xs) if xs else None
+
+
+def _noise(v):
+    if not re.search(r"db", v, re.I):
+        return None
+    x = _maxnum(re.split(r"db", v, flags=re.I)[0] if v.lower().count("db") == 1 else v, 5, 60)
+    return round(x, 1) if x else None
+
+
+def _airflow(v):
+    if re.search(r"m3|m³|m\^3", v, re.I) and not re.search(r"cfm", v, re.I):
+        x = _maxnum(v, 10, 500)
+        return round(x / 1.699, 1) if x else None
+    x = _maxnum(re.split(r"cfm", v, flags=re.I)[0], 3, 300) if re.search(r"cfm", v, re.I) else None
+    return round(x, 1) if x else None
+
+
+def _pressure(v):
+    x = _maxnum(re.split(r"mm", v, flags=re.I)[0], 0.2, 15) if re.search(r"mm\s?h|mmh2o|mm-?h", v, re.I) else None
+    return round(x, 2) if x else None
+
+
+def _rpm(v):
+    x = _maxnum(v.replace(" ", "").replace("\u00a0", ""), 300, 6000)
+    return int(x) if x else None
+
+
+def _ctdp(v):
+    m = re.search(r"(\d{2,3})\s*W\b", v)
+    return int(m.group(1)) if m and 60 <= int(m.group(1)) <= 400 else None
+
+
+def _pipes(v):
+    m = re.match(r"^\s*(\d{1,2})\b", v)
+    return int(m.group(1)) if m and 1 <= int(m.group(1)) <= 12 else None
+
+
+COOLER_FIELDS = [
+    ("noise", r"troksn|trokšņ|skaļum|noise|akustik|acoustic|głośn|geräusch|lautst", _noise),
+    ("airflow", r"gaisa pl|air ?flow|przepływ|luftstrom|luftdurchsatz|airflow|cfm", _airflow),
+    ("pressure", r"spiedien|pressure|ciśnien|druck", _pressure),
+    ("rpm", r"apgriez|rotācij|griešanās ātr|fan speed|ventilatora ātrums|rotation|prędkość|drehzahl|^rpm|ātrums \(rpm\)", _rpm),
+    ("tdp", r"tdp|dzesēšanas jauda|cooling capacity|thermal design|siltuma izkliedes jauda|max\.? cooling", _ctdp),
+    ("pipes", r"siltuma caurul|heat ?pipe|ciepła rurk|heatpipe|rurki cieplne", _pipes),
+]
+_COOLER_RX = [(k, re.compile(rx, re.I), fn) for k, rx, fn in COOLER_FIELDS]
+
+
+def extract_cooler_specs(html: str) -> dict:
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript", "header", "footer", "nav"]):
+        t.decompose()
+    lines = [ln.strip() for ln in soup.get_text("\n").splitlines() if ln.strip()]
+    out: dict = {}
+    for key, val in _pairs(lines):
+        k = key.lower().rstrip(" :")
+        if len(k) > 60:
+            continue
+        for field, rx, fn in _COOLER_RX:
+            if field in out or not rx.search(k):
+                continue
+            v = fn(val)
+            if v is not None:
+                out[field] = v
+            break
+    text = "\n".join(lines)
+    for field, rx, fn in (("noise", r"(\d{1,2}(?:[.,]\d)?)\s*dB\s?\(?A\)?", lambda m: _f(m)),
+                          ("airflow", r"(\d{1,3}(?:[.,]\d+)?)\s*CFM\b", lambda m: _f(m)),
+                          ("pressure", r"(\d{1,2}(?:[.,]\d+)?)\s*mm\s?H\s?2?\s?O", lambda m: _f(m))):
+        if field not in out:
+            xs = [fn(x) for x in re.findall(rx, text, re.I)]
+            if xs:
+                out[field] = max(xs)
+    return out
+
+
+EXTRACTORS = {"videokartes": extract_specs, "dzesetaji": extract_cooler_specs}
+
+
+def update_details(data: dict, shops: dict, category=("videokartes", "dzesetaji"),
                    path: Path = DETAILS, limit: int = PER_SHOP_LIMIT) -> dict:
     cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     today = date.today()
     stale = (today - timedelta(days=REFRESH_DAYS)).isoformat()
-    offers = [o for p in data["categories"].get(category, []) for o in p["offers"]]
-    live = {o["url"] for o in offers}
+    cats = [category] if isinstance(category, str) else list(category)
+    offers = [dict(o, _cat=c) for c in cats for p in data["categories"].get(c, []) for o in p["offers"]]
+    kind = {o["url"]: o["_cat"] for o in offers}
+    live = set(kind)
     cache = {u: v for u, v in cache.items() if u in live}  # izņem vairs neesošās preces
     todo: dict[str, list[str]] = {}
     for o in offers:
         c = cache.get(o["url"])
         if (not c or c.get("t", "") < stale or c.get("v", 1) < PARSER_VERSION) and o["shop"] in shops:
             todo.setdefault(o["shop"], []).append(o["url"])
-    for urls in todo.values():  # vispirms vēl nekad nenolasītās lapas
+    for urls in todo.values():  # vispirms vēl nekad nenolasītās lapas; kategorijas pamīšus, lai visas virzās uz priekšu
         urls.sort(key=lambda u: u in cache)
+        by = {}
+        for u in urls:
+            by.setdefault(kind.get(u), []).append(u)
+        urls[:] = [u for grp in __import__("itertools").zip_longest(*by.values()) for u in grp if u]
 
     def work(shop_id):
         shop, got = shops[shop_id], {}
@@ -158,13 +248,14 @@ def update_details(data: dict, shops: dict, category: str = "videokartes",
                 print(f"  [{shop_id}] detaļas kļūda: {e}")
                 continue
             if html:
-                got[url] = {"t": today.isoformat(), "v": PARSER_VERSION, **extract_specs(html)}
+                got[url] = {"t": today.isoformat(), "v": PARSER_VERSION, **EXTRACTORS.get(kind.get(url), extract_specs)(html)}
         return shop_id, got
 
     with ThreadPoolExecutor(max_workers=max(1, len(todo))) as ex:
         for shop_id, got in ex.map(work, list(todo)):
             cache.update(got)
             ports = sum(1 for v in got.values() if "hdmi" in v or "dp" in v)
-            print(f"  [{shop_id}] detaļas: {len(got)} lapas ({ports} ar portiem), vēl gaida {max(0, len(todo[shop_id]) - limit)}")
+            cool = sum(1 for v in got.values() if {"noise", "airflow", "rpm", "tdp"} & set(v))
+            print(f"  [{shop_id}] detaļas: {len(got)} lapas ({ports} ar portiem, {cool} dzesētāju dati), vēl gaida {max(0, len(todo[shop_id]) - limit)}")
     path.write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return cache
