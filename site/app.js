@@ -172,6 +172,7 @@ function productCard(p) {
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
       ${cs ? `<div class="specline">${cs.cores} kodoli / ${cs.threads} pavedieni · ${cs.tdp} W</div>` : ""}
+      ${p.cat === "operativa-atmina" ? (() => { const o = p.offers.find((x) => x._gb) || p.offers[0]; const t = [o._gb ? `${o._gb} GB${o._kit > 1 ? ` (${o._kit}×${o._gb / o._kit})` : ""}` : "", o._mem, o._mhz ? `${o._mhz} MHz` : "", o._cl ? `CL${o._cl}` : ""].filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
       ${sp ? `<div class="specline">${vramTxt(p, sp)} ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : (p.vrams || []).length ? `<div class="specline">${vramTxt(p)}</div>` : ""}
       <div class="price-row"><div><div class="from">sākot no</div><div class="price">${eur(p.min_price)}</div></div>
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
@@ -272,6 +273,17 @@ function ramInfo(t) {
   const mem = gsk ? `DDR${gsk[1]}` : null;
   return { gb, kit, mhz, cl, seg, mem };
 }
+// operatīvās atmiņas lietojums: spēlēm = ātra DDR4/DDR5 stacionāram datoram
+const RAM_USES = ["Spēlēm (ātra)", "Mājām un birojam", "Klēpjdatoram", "Serverim"];
+function ramUse(o) {
+  if (o._seg === "Klēpjdatoram") return RAM_USES[2];
+  if (o._seg === "Serverim") return RAM_USES[3];
+  const ddr = o._mem === "DDR5" ? 5 : o._mem === "DDR4" ? 4 : o._mem ? 3 : 0;
+  if (ddr === 3 || (o._mhz && o._mhz < 3000)) return RAM_USES[1];
+  if (!o._mhz || !o._cl || !ddr) return null;
+  const fast = ddr === 5 ? o._mhz >= 5600 && o._lat <= 12.5 : o._mhz >= 3200 && o._lat <= 10.5;
+  return fast ? RAM_USES[0] : RAM_USES[1];
+}
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
@@ -287,6 +299,9 @@ function annotate(cat, p) {
       const r = ramInfo(o.title);
       o._gb = r.gb; o._kit = r.kit; o._mhz = r.mhz; o._cl = r.cl; o._seg = r.seg;
       if (!o._mem && r.mem) o._mem = r.mem;
+      o._lat = r.mhz && r.cl ? (r.cl * 2000) / r.mhz : null; // īstais latentums nanosekundēs
+      if (o._lat && o._lat < 7.5) { o._lat = null; o._cl = null; } // nereāls CL (kļūda nosaukumā)
+      o._use = ramUse(o);
     }
     if (cat === "procesori") {
       const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
@@ -302,6 +317,7 @@ const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => o.brand || "Cits", fmt: (v) => v, sort: alpha },
   { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort(SEG_ORDER) },
+  { id: "use", label: "Lietojums", val: (o) => o._use, fmt: (v) => v, sort: bySort(RAM_USES) },
   { id: "gb", label: "Kopējais apjoms", val: (o) => o._gb, fmt: (v) => `${v} GB`, num: true },
   { id: "kit", label: "Moduļu skaits", val: (o) => o._kit, fmt: (v) => (+v === 1 ? "1 modulis" : `${v} moduļi (komplekts)`), num: true },
   { id: "mhz", label: "Frekvence", val: (o) => o._mhz, fmt: (v) => `${v} MHz`, num: true },
@@ -460,7 +476,19 @@ function viewCategory(cat, sort) {
     "cpu-multi": (a, b) => (cpuOf(b).multi || 0) - (cpuOf(a).multi || 0) || a.min_price - b.min_price,
     "cpu-value": (a, b) => (cpuOf(b).game / b.min_price || 0) - (cpuOf(a).game / a.min_price || 0),
   });
-  const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !sort.startsWith("cpu-") : cat === "procesori" && sort.startsWith("cpu-"));
+  const ramOf = (p) => {
+    const os = p.offers;
+    const lats = os.map((o) => o._lat).filter(Boolean), gbs = os.map((o) => o._gb).filter(Boolean), mhz = os.map((o) => o._mhz).filter(Boolean);
+    const gen = Math.max(0, ...os.map((o) => +((o._mem || "").replace(/\D/g, "")) || 0));
+    return { lat: lats.length ? Math.min(...lats) : 99, gb: gbs.length ? Math.max(...gbs) : 0, mhz: mhz.length ? Math.max(...mhz) : 0, gen };
+  };
+  Object.assign(sorters, {
+    "ram-fast": (a, b) => { const x = ramOf(a), y = ramOf(b); return y.gen - x.gen || x.lat - y.lat || y.mhz - x.mhz || a.min_price - b.min_price; },
+    "ram-gb": (a, b) => ramOf(b).gb - ramOf(a).gb || a.min_price - b.min_price,
+    "ram-pergb": (a, b) => (a.min_price / (ramOf(a).gb || 1e-6)) - (b.min_price / (ramOf(b).gb || 1e-6)),
+  });
+  const pre = { procesori: "cpu-", "operativa-atmina": "ram-" }[cat];
+  const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !/^(cpu|ram)-/.test(sort) : !!pre && sort.startsWith(pre));
   if (!sortOk) sort = "price";
   ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
@@ -479,6 +507,7 @@ function viewCategory(cat, sort) {
             ${cat === "videokartes" ? '<option value="perf">Jaudīgākās vispirms</option><option value="value">Labākā cena/veiktspēja</option>' : ""}
             ${cat === "videokartes" ? '<option value="vram">Vairāk atmiņas vispirms</option>' : ""}
             ${cat === "procesori" ? '<option value="cpu-game">Jaudīgākie spēlēm</option><option value="cpu-multi">Jaudīgākie darbam (daudz kodolu)</option><option value="cpu-value">Labākā cena/veiktspēja spēlēm</option>' : ""}
+            ${cat === "operativa-atmina" ? '<option value="ram-fast">Ātrākās vispirms (spēlēm)</option><option value="ram-gb">Lielākais apjoms vispirms</option><option value="ram-pergb">Lētākā cena par 1 GB</option>' : ""}
             <option value="name">Pēc nosaukuma</option>
           </select></div>
         ${filterChips(f)}
@@ -777,7 +806,9 @@ function viewOfferCompare() {
     ["Moduļu skaits", (it) => v(it.o._kit), () => false],
     ["Atmiņas veids", (it) => esc(v(it.o._mem)), () => false],
     ["Frekvence", (it) => v(it.o._mhz ? `${it.o._mhz} MHz` : null), num((it) => it.o._mhz, true)],
+    ["Lietojums", (it) => esc(v(it.o._use)), () => false],
     ["Latentums (CL)", (it) => v(it.o._cl ? `CL${it.o._cl}` : null), num((it) => it.o._cl, false)],
+    ["Īstais latentums", (it) => v(it.o._lat ? `${it.o._lat.toFixed(1)} ns` : null), num((it) => it.o._lat, false)],
     ["Paredzēts", (it) => esc(v(it.o._seg)), () => false],
   ];
   const gpuRows = [
@@ -883,9 +914,26 @@ function viewCompareGeneric(items) {
       ["Kodolu skaits", (i) => first(i, "_cores") || "–", (i) => first(i, "_cores") && first(i, "_cores") === Math.max(...items.map((x) => first(x, "_cores") || 0))],
       ["Iepakojums", (i) => esc(["Ar kasti", "Bez kastes"].filter((v) => i.offers.some((o) => o._pack === v)).join(" un ") || "–"), () => false],
     ] : []),
+    ...(items[0].cat === "operativa-atmina" ? (() => {
+      const r = (i) => i.offers.find((o) => o._gb) || i.offers[0];
+      const best = (fn, hi) => (i) => { const vs = items.map((x) => fn(r(x))).filter((v) => v != null); return vs.length > 1 && fn(r(i)) === (hi ? Math.max(...vs) : Math.min(...vs)) && Math.max(...vs) !== Math.min(...vs); };
+      return [
+        ["Lietojums", (i) => esc(r(i)._use || "–"), () => false],
+        ["Kopējais apjoms", (i) => (r(i)._gb ? `${r(i)._gb} GB` : "–"), best((o) => o._gb, true)],
+        ["Moduļu skaits", (i) => r(i)._kit || "–", () => false],
+        ["Atmiņas veids", (i) => esc(r(i)._mem || "–"), () => false],
+        ["Frekvence", (i) => (r(i)._mhz ? `${r(i)._mhz} MHz` : "–"), best((o) => o._mhz, true)],
+        ["Latentums (CL)", (i) => (r(i)._cl ? `CL${r(i)._cl}` : "–"), () => false],
+        ["Īstais latentums", (i) => (r(i)._lat ? `${r(i)._lat.toFixed(1)} ns` : "–"), best((o) => o._lat, false)],
+        ["Cena par 1 GB", (i) => (r(i)._gb ? eur(i.min_price / r(i)._gb) : "–"), best((o) => (o._gb ? o.price / o._gb : null), false)],
+        ["Paredzēts", (i) => esc(r(i)._seg || "–"), () => false],
+      ];
+    })() : []),
     ["Veikali", (i) => esc([...new Set(i.offers.map((o) => shopName(o.shop)))].join(", ")), () => false],
     ["Piedāvājumi", (i) => pl(i.offers.length, "piedāvājums", "piedāvājumi"), () => false],
   ];
+  const note = cpu ? "Veiktspēja ir aptuvena, pēc publiskiem testiem (spēlēm: ātrākais Ryzen 7 9850X3D = 100; darbam: ātrākais Ryzen 9 9950X3D2 = 100). "
+    : items[0].cat === "operativa-atmina" ? "Īstais latentums = CL × 2000 / frekvence; jo mazāks, jo ātrāka atmiņa spēlēs. " : "";
   $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Salīdzināšana</div><h1>Salīdzināšana</h1>
     <div class="cmp-wrap"><table class="cmp">
       <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(prodImgs(i), i.name, "", i.cat)}<div class="name">${esc(i.name)}</div></a>
@@ -893,7 +941,7 @@ function viewCompareGeneric(items) {
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
       <tr><th></th>${items.map((i) => `<td><a class="btn" href="#/p/${i.cat}/${i.key}">Skatīt cenas →</a></td>`).join("")}</tr>
     </table></div>
-    <p class="muted small">Parametri nolasīti no veikalu preču nosaukumiem. Veiktspēja ir aptuvena, pēc publiskiem testiem (spēlēm: ātrākais Ryzen 7 9850X3D = 100; darbam: ātrākais Ryzen 9 9950X3D2 = 100). Zaļi iezīmēts labākais rādītājs.</p>`;
+    <p class="muted small">Parametri nolasīti no veikalu preču nosaukumiem. ${note}Zaļi iezīmēts labākais rādītājs.</p>`;
   $app.querySelectorAll("[data-remove]").forEach((b) => (b.onclick = () => { toggleCompare(b.dataset.remove); viewCompare(); }));
 }
 

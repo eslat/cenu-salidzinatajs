@@ -131,6 +131,8 @@ _DENY_RE = {"videokartes": re.compile(
     "procesori": re.compile(
         r"radiatora ventilator|ventilatora komplekt|termisk\w* ventilator|heatsink|\bfan\b(?! ?less)|\bdeqster\b|vāciņ|\bcase\b|\bcover\b",
         re.I),
+    # telefoni u.c. ierīces, kuru nosaukumā ir "128GB"
+    "operativa-atmina": re.compile(r"(?<![-/])\b[45]G\b|smartphone|viedtālrun|mobilais tālrun|planšet|\btablet\b", re.I),
 }
 
 

@@ -238,3 +238,9 @@ def test_is_junk_cpu_accessories():
               "AMD CPU Desktop Ryzen 5 6/12T 9600 (5.2GHz,38MB,65W,AM5) box, with Wraith Stealth Cooler",
               "Procesors bez dzesētāja AMD Ryzen 7 7700, AM5,", "Intel Core i3-10105 procesors 3,7 GHz 6 MB viedā kešatmiņas kaste"]:
         assert not is_junk(t, "procesori"), t
+
+
+def test_is_junk_ram_phones():
+    from scraper.normalize import is_junk
+    assert is_junk("Armor 12 5G 128GB Gray/Black", "operativa-atmina")
+    assert not is_junk("Kingston FURY Beast, DDR5, 32GB, 6000MT/s, CL30, Kit of 2", "operativa-atmina")
