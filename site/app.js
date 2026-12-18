@@ -939,14 +939,15 @@ function trend(cat, key, days) {
   if (base === last) return null;
   return { pct: Math.round(((last.v - base.v) / base.v) * 1000) / 10 || 0, from: base, to: last }; // noapaļots, lai 0.0% nerāda sarkanu
 }
-function chartHtml(cat, key, days) {
+function chartHtml(cat, key, days, big) {
   let s = series(cat, key);
   if (days) { const cut = Date.now() - days * 864e5; s = s.filter((x) => x.d >= cut); }
   if (s.length < 2) {
     const first = series(cat, key)[0];
     return `<div class="chart-empty">Cenu vēsture tiek krāta kopš ${first ? first.d.toLocaleDateString("lv-LV").replace(/\.$/, "") : "šodienas"}. Grafiks parādīsies pēc dažām dienām, kad būs vairāk datu punktu.</div>`;
   }
-  const W = 720, H = 220, L = 56, R = 12, T = 12, B = 28;
+  // lielajā logā: augstāks grafiks, cenu skala labajā pusē, aizpildīts laukums un pēdējās cenas birka
+  const W = big ? 560 : 720, H = big ? 360 : 220, L = big ? 4 : 56, R = big ? 70 : 12, T = 12, B = 28;
   const xs = s.map((p) => +p.d), ys = s.map((p) => p.v);
   let y0 = Math.min(...ys), y1 = Math.max(...ys);
   const pad = Math.max((y1 - y0) * 0.15, y1 * 0.02); y0 -= pad; y1 += pad;
@@ -955,12 +956,14 @@ function chartHtml(cat, key, days) {
   const path = s.map((p, i) => `${i ? "L" : "M"}${X(+p.d).toFixed(1)},${Y(p.v).toFixed(1)}`).join("");
   const ticks = [0, 1, 2, 3].map((i) => y0 + ((y1 - y0) * i) / 3);
   const fmtD = (d) => d.toLocaleDateString("lv-LV", { day: "2-digit", month: "2-digit", year: "2-digit" });
-  return `<div class="chart" data-points='${JSON.stringify(s.map((p) => [X(+p.d), Y(p.v), p.v, fmtD(p.d)]))}'>
-    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Zemākās cenas vēsture">
-      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="${L - 8}" y="${Y(v) + 4}" class="ax" text-anchor="end">${eur0(v)}</text>`).join("")}
+  return `<div class="chart${big ? " big" : ""}" data-w="${W}" data-h="${H}" data-points='${JSON.stringify(s.map((p) => [X(+p.d), Y(p.v), p.v, fmtD(p.d)]))}'>
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="${big ? "xMidYMid meet" : "none"}" role="img" aria-label="Zemākās cenas vēsture">
+      ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="${big ? W - R + 8 : L - 8}" y="${Y(v) + 4}" class="ax" text-anchor="${big ? "start" : "end"}">${eur0(v)}</text>`).join("")}
+      ${big ? `<path d="${path}L${X(+s[s.length - 1].d).toFixed(1)},${H - B}L${X(+s[0].d).toFixed(1)},${H - B}Z" class="area"/>` : ""}
       <text x="${L}" y="${H - 6}" class="ax">${fmtD(s[0].d)}</text>
       <text x="${W - R}" y="${H - 6}" class="ax" text-anchor="end">${fmtD(s[s.length - 1].d)}</text>
       <path d="${path}" class="line"/>
+      ${big ? `<g class="last-tag"><rect x="${W - R + 2}" y="${Y(s[s.length - 1].v) - 11}" width="${R - 4}" height="22" rx="4"/><text x="${W - R / 2}" y="${Y(s[s.length - 1].v) + 4}" text-anchor="middle">${eur0(s[s.length - 1].v)}</text></g>` : ""}
       <line class="xh" y1="${T}" y2="${H - B}" x1="-10" x2="-10"/>
       <circle class="dot" r="4" cx="-10" cy="-10"/>
     </svg><div class="tip" hidden></div></div>`;
@@ -970,11 +973,11 @@ function bindChart(root) {
     const pts = JSON.parse(c.dataset.points), svg = c.querySelector("svg"), tip = c.querySelector(".tip");
     const xh = svg.querySelector(".xh"), dot = svg.querySelector(".dot");
     svg.onmousemove = (e) => {
-      const r = svg.getBoundingClientRect(), vx = ((e.clientX - r.left) / r.width) * 720;
+      const r = svg.getBoundingClientRect(), CW = +c.dataset.w || 720, CH = +c.dataset.h || 220, vx = ((e.clientX - r.left) / r.width) * CW;
       const p = pts.reduce((a, b) => (Math.abs(b[0] - vx) < Math.abs(a[0] - vx) ? b : a));
       xh.setAttribute("x1", p[0]); xh.setAttribute("x2", p[0]); dot.setAttribute("cx", p[0]); dot.setAttribute("cy", p[1]);
       tip.hidden = false; tip.innerHTML = `<b>${eur(p[2])}</b><br><span class="muted">${p[3]}</span>`;
-      tip.style.left = `${(p[0] / 720) * r.width}px`; tip.style.top = `${(p[1] / 220) * r.height}px`;
+      tip.style.left = `${(p[0] / CW) * r.width}px`; tip.style.top = `${(p[1] / CH) * r.height}px`;
     };
     svg.onmouseleave = () => { tip.hidden = true; xh.setAttribute("x1", -10); xh.setAttribute("x2", -10); dot.setAttribute("cx", -10); };
   });
@@ -1026,7 +1029,7 @@ function openPriceModal(cat, key, title, days = 90) {
       <button class="modal-x" aria-label="Aizvērt">✕</button>
       <h2>Cenu vēsture</h2><div class="muted">${esc(title)}</div>
       <div class="pills mt">${[[30, "1 mēn."], [90, "3 mēn."], [180, "6 mēn."], [365, "1 gads"]].map(([v, l]) => `<button data-md="${v}" class="${v === d ? "on" : ""}">${l}</button>`).join("")}</div>
-      <div class="mt">${chartHtml(cat, key, d)}</div>
+      <div class="mt">${chartHtml(cat, key, d, true)}</div>
       ${s.length ? `<table class="pm-stats">
         <tr><th>Zemākā cena<div class="muted small">${ago(lo)}</div></th><td>${eur(lo.v)}</td><td>${diff(lo.v)}</td></tr>
         <tr><th>Vidējā cena<div class="muted small">par ${days0} ${days0 === 1 ? "dienu" : "dienām"}</div></th><td>${eur(avg)}</td><td>${diff(avg)}</td></tr>

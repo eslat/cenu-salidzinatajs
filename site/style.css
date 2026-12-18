@@ -228,3 +228,10 @@ body{padding-bottom:70px}
 .sp-dot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(255,122,26,.25);pointer-events:none}
 .sp-tip{position:absolute;bottom:100%;transform:translateX(-50%);margin-bottom:6px;font-size:12px;line-height:1.35;color:var(--text);text-align:left;white-space:nowrap;pointer-events:none}
 .sp-tip b{font-size:14px}
+/* lielais cenu logs kā piemērā: ~600 px plats, augsts grafiks */
+.modal-box{width:min(620px,100%);padding:26px 26px 20px}.modal-box h2{font-size:22px}.modal-box>.muted{font-size:16px}
+.modal-box .pills button{font-size:14px;padding:7px 12px}
+.chart.big svg{height:auto;aspect-ratio:560/360}.chart.big .ax{font-size:12px}
+.chart.big .area{fill:rgba(255,122,26,.16);stroke:none}.chart.big .grid{stroke-dasharray:2 4}
+.last-tag rect{fill:var(--accent)}.last-tag text{fill:#fff;font-size:12px;font-weight:700}
+.modal-box .pm-stats th{font-size:16px}.modal-box .pm-stats th .small{font-size:13px}.modal-box .pm-stats td{font-size:22px}.modal-box .pm-stats td:last-child{font-size:16px}
