@@ -19,6 +19,14 @@ jobs:
           for shop, u, n in urls:
               h = shop.fetch(u)
               open(f"probe/{n}.html", "w").write(h or "NONE")
+              from bs4 import BeautifulSoup
+              so = BeautifulSoup(h or "", "html.parser")
+              for t in so(["script","style","noscript","header","footer","nav"]): t.decompose()
+              ls = [l.strip() for l in so.get_text("\n").splitlines() if l.strip()]
+              print("=====", n, len(ls))
+              for i, l in enumerate(ls): print(f"{n}|{i}|{l[:160]}")
+              import re
+              for m in re.finditer(r"<(table|dl|ul)[^>]*(spec|param|tech|attr)[^>]*>", h or "", re.I): print(n, "TAG", m.group(0)[:200])
           P
       - uses: actions/upload-artifact@v4
         with: { name: probe, path: probe/ }
