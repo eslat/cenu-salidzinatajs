@@ -10,7 +10,7 @@ async function sha256(s) {
   return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 }
 async function isAdmin(req, env) {
-  const k = req.headers.get("x-admin-key") || "";
+  const k = (req.headers.get("x-admin-key") || "").replace(/\s+/g, "").toLowerCase();
   return k.length >= 16 && env.ADMIN_HASH && (await sha256(k)) === env.ADMIN_HASH;
 }
 

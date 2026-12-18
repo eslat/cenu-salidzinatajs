@@ -7,5 +7,5 @@
   // ziņas no saziņas formas (KV krātuve tiek izveidota automātiski pirmajā publicēšanā)
   "kv_namespaces": [{ "binding": "MSGS" }],
   // administratora atslēgas SHA-256 (pati atslēga nav repozitorijā)
-  "vars": { "ADMIN_HASH": "021b7ae3054214e8ead523d38e60469797acd45297d70149f337d47e30c31b8b" }
+  "vars": { "ADMIN_HASH": "14c8fa34ba8667b351d24ac3ca06f8f9e105c160c3673070208e3b7fd94ee24a" }
 }
