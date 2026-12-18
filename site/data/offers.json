@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T13:38:39+00:00",
+ "updated_at": "2026-12-18T14:09:07+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -1906,18 +1906,6 @@
       "brand": "Inno3D"
      },
      {
-      "title": "MSI GeForce RTX 3050, 6GB GDDR6, VENTUS 2X E OC",
-      "price": 367.84,
-      "url": "https://www.dateks.lv/cenas/videokartes/1158909-microstar-geforce-rtx-3050-6gb-gddr6-ventus-2e-oc",
-      "shop_sku": "1158909",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/890/1836.jpg",
-      "mpn": "V812-055R",
-      "shop": "dateks",
-      "vram": 6,
-      "brand": "MSI"
-     },
-     {
       "title": "MSI GeForce RTX 3050, 6GB GDDR6, LP E",
       "price": 367.84,
       "url": "https://www.dateks.lv/cenas/videokartes/1284286-microstar-geforce-rtx-3050-6gb-gddr6-lp-e",
@@ -1925,6 +1913,18 @@
       "in_stock": true,
       "image": "https://www.dateks.lv/images/pic/400/400/679/2152.jpg",
       "mpn": "RTX 3050 LP E 6G OC",
+      "shop": "dateks",
+      "vram": 6,
+      "brand": "MSI"
+     },
+     {
+      "title": "MSI GeForce RTX 3050, 6GB GDDR6, VENTUS 2X E OC",
+      "price": 367.84,
+      "url": "https://www.dateks.lv/cenas/videokartes/1158909-microstar-geforce-rtx-3050-6gb-gddr6-ventus-2e-oc",
+      "shop_sku": "1158909",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/890/1836.jpg",
+      "mpn": "V812-055R",
       "shop": "dateks",
       "vram": 6,
       "brand": "MSI"
@@ -4785,6 +4785,18 @@
       "brand": "Inno3D"
      },
      {
+      "title": "Videokate Palit GeForce RTX 5060 Ti Dual 8GB GDDR7 DLSS4",
+      "price": 687.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokate-palit-geforce-rtx-5060-ti-dual-8gb-gddr7-dlss4",
+      "shop_sku": "125593",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125593_1.png",
+      "mpn": "NE7506T019P1-GB2062D",
+      "shop": "balticdata",
+      "vram": 8,
+      "brand": "Palit"
+     },
+     {
       "title": "GIGABYTE GeForce RTX 5060 Ti EAGLE OC 8G grafik",
       "price": 688.0,
       "url": "https://www.m79.lv/p/products/717665/Videokartes/GIGABYTE/GV-N506TEAGLE+OC-8GD",
@@ -5247,18 +5259,6 @@
       "shop": "balticdata",
       "vram": 8,
       "brand": "MSI"
-     },
-     {
-      "title": "Videokate Palit GeForce RTX 5060 Ti Dual 8GB GDDR7 DLSS4",
-      "price": 775.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokate-palit-geforce-rtx-5060-ti-dual-8gb-gddr7-dlss4",
-      "shop_sku": "125593",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125593_1.png",
-      "mpn": "NE7506T019P1-GB2062D",
-      "shop": "balticdata",
-      "vram": 8,
-      "brand": "Palit"
      },
      {
       "title": "Inno3D GeForce RTX 5060 Ti X3 OC 8GB",
@@ -5875,6 +5875,18 @@
       "brand": "PNY"
      },
      {
+      "title": "Palit GeForce RTX 5060 Ti, 16GB GDDR7, Infinity 3 (DLSS 4)",
+      "price": 973.32,
+      "url": "https://www.dateks.lv/cenas/videokartes/1215711-palit-geforce-rtx-5060-ti-16gb-gddr7-infinity-3-dlss-4-",
+      "shop_sku": "1215711",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/281/1924.jpg",
+      "mpn": "NE7506T019T1-GB2061S",
+      "shop": "dateks",
+      "vram": 16,
+      "brand": "Palit"
+     },
+     {
       "title": "Gigabyte GeForce RTX 5060 Ti 16GB EAGLE OC (DLSS 4)",
       "price": 973.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-geforce-rtx-5060-ti-16gb-eagle-oc-dlss-4",
@@ -5958,18 +5970,6 @@
       "shop": "eltek",
       "vram": 16,
       "brand": "Zotac"
-     },
-     {
-      "title": "Palit GeForce RTX 5060 Ti, 16GB GDDR7, Infinity 3 (DLSS 4)",
-      "price": 984.12,
-      "url": "https://www.dateks.lv/cenas/videokartes/1215711-palit-geforce-rtx-5060-ti-16gb-gddr7-infinity-3-dlss-4-",
-      "shop_sku": "1215711",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/281/1924.jpg",
-      "mpn": "NE7506T019T1-GB2061S",
-      "shop": "dateks",
-      "vram": 16,
-      "brand": "Palit"
      },
      {
       "title": "Gigabyte GeForce RTX 5060 Ti WINDFORCE OC 16G",
@@ -6189,16 +6189,16 @@
       "brand": "Zotac"
      },
      {
-      "title": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC NVIDIA 16",
-      "price": 1009.0,
-      "url": "https://www.m79.lv/p/products/1301844/Videokartes/INNO3D/N506T2-16D7X-191073W",
-      "shop_sku": "1301844",
+      "title": "Zotac GeForce RTX 5060 Ti Twin Edge OC 16GB",
+      "price": 1007.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-zotac-geforce-rtx-5060-ti-twin-edge-oc-16gb",
+      "shop_sku": "125682",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/INNO3DN506T2-16D7X-191073W_13018440.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/INNO3DN506T2-16D7X-191073W_13018440.webp",
-      "mpn": "N506T2-16D7X-191073W",
-      "shop": "m79",
-      "brand": "Inno3D"
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125682_1.jpg",
+      "mpn": "ZT-B50620H-10M",
+      "shop": "balticdata",
+      "vram": 16,
+      "brand": "Zotac"
      },
      {
       "title": "Gigabyte GeForce RTX 5060 Ti Aero OC 16GB GDDR7 DLSS4",
@@ -6250,6 +6250,18 @@
       "brand": "ASUS"
      },
      {
+      "title": "INNO3D GeForce RTX 5060 Ti TWIN X2 OC NVIDIA 16",
+      "price": 1017.06,
+      "url": "https://www.m79.lv/p/products/1301844/Videokartes/INNO3D/N506T2-16D7X-191073W",
+      "shop_sku": "1301844",
+      "in_stock": true,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/INNO3DN506T2-16D7X-191073W_13018440.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/INNO3DN506T2-16D7X-191073W_13018440.webp",
+      "mpn": "N506T2-16D7X-191073W",
+      "shop": "m79",
+      "brand": "Inno3D"
+     },
+     {
       "title": "Gigabyte GeForce RTX 5060 Ti Eagle MAX OC 16GB",
       "price": 1017.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-geforce-rtx-5060-ti-eagle-max-oc-16gb",
@@ -6273,18 +6285,6 @@
       "shop": "m79",
       "vram": 16,
       "brand": "Gainward"
-     },
-     {
-      "title": "Zotac GeForce RTX 5060 Ti Twin Edge OC 16GB",
-      "price": 1020.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-zotac-geforce-rtx-5060-ti-twin-edge-oc-16gb",
-      "shop_sku": "125682",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125682_1.jpg",
-      "mpn": "ZT-B50620H-10M",
-      "shop": "balticdata",
-      "vram": 16,
-      "brand": "Zotac"
      },
      {
       "title": "Zotac GeForce RTX 5060 Ti, 16GB GDDR7, Twin Edge OC White Edition (DLSS 4)",
@@ -6637,17 +6637,6 @@
       "brand": "Gigabyte"
      },
      {
-      "title": "Gigabyte AORUS RTX 5060 Ti AI BOX",
-      "price": 1131.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-aorus-rtx-5060-ti-ai-box",
-      "shop_sku": "134421",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134421_1.webp?v=9b38379200c3c7ae6d327bb0",
-      "mpn": "GV-N506TIXEB-16GD",
-      "shop": "balticdata",
-      "brand": "Gigabyte"
-     },
-     {
       "title": "Graphics Card|GIGABYTE|NVIDIA|GeForce RTX 5060 Ti|2617 MHz|16 GB|GDDR7|128 bit|PCI Express x16 5.0|Active|N506TEAGLEOCICE-16GD1.0",
       "price": 1134.57,
       "url": "https://multicore.lv/product/gv-n506teagleoc-ice-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n506teagleoc-ice-16gd-1-0-2",
@@ -6719,6 +6708,17 @@
       "brand": "ASUS"
      },
      {
+      "title": "Gigabyte AORUS RTX 5060 Ti AI BOX",
+      "price": 1233.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-aorus-rtx-5060-ti-ai-box",
+      "shop_sku": "134421",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134421_1.webp?v=9b38379200c3c7ae6d327bb0",
+      "mpn": "GV-N506TIXEB-16GD",
+      "shop": "balticdata",
+      "brand": "Gigabyte"
+     },
+     {
       "title": "Gigabyte GeForce RTX 5060 Ti 16GB",
       "price": 1260.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-geforce-rtx-5060-ti",
@@ -6755,6 +6755,19 @@
     "key": "rtx-5070",
     "name": "GeForce RTX 5070",
     "offers": [
+     {
+      "title": "ASUS Prime - RTX5070-O12G-WHITE NVIDIA GeForce",
+      "price": 995.0,
+      "url": "https://www.m79.lv/p/products/152993/Videokartes/ASUS/90YV0M19-M0NA00",
+      "shop_sku": "152993",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0M19-M0NA00_1529930.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0M19-M0NA00_1529930.webp",
+      "mpn": "90YV0M19-M0NA00",
+      "shop": "m79",
+      "brand": "ASUS",
+      "vram": 12
+     },
      {
       "title": "ZOTAC Graphics card GeForce RTX 5070 TWIN EDGE OC WHITE 12GB GDDR7 192bit",
       "price": 1018.62,
@@ -6842,18 +6855,6 @@
       "shop": "eltek",
       "vram": 12,
       "brand": "Gigabyte"
-     },
-     {
-      "title": "ZOTAC GAMING GeForce RTX 5070 Twin Edge OC White Edition",
-      "price": 1056.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-zotac-gaming-geforce-rtx-5070-twin-edge-oc-white-edition",
-      "shop_sku": "134433",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134433_1.webp?v=82dcf7e484658ed05be14d89",
-      "mpn": "ZT-B50700Q-10P",
-      "shop": "balticdata",
-      "brand": "Zotac",
-      "vram": 12
      },
      {
       "title": "Gainward GeForce RTX 5070 Python III NVIDIA 12",
@@ -7258,6 +7259,18 @@
       "brand": "Inno3D"
      },
      {
+      "title": "ZOTAC GAMING GeForce RTX 5070 Twin Edge OC White Edition",
+      "price": 1116.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-zotac-gaming-geforce-rtx-5070-twin-edge-oc-white-edition",
+      "shop_sku": "134433",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134433_1.webp?v=82dcf7e484658ed05be14d89",
+      "mpn": "ZT-B50700Q-10P",
+      "shop": "balticdata",
+      "brand": "Zotac",
+      "vram": 12
+     },
+     {
       "title": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G",
       "price": 1128.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-geforce-rtx-5070-windforce-oc-sff-12g",
@@ -7499,19 +7512,6 @@
       "shop": "m79",
       "vram": 12,
       "brand": "ASUS"
-     },
-     {
-      "title": "ASUS Prime - RTX5070-O12G-WHITE NVIDIA GeForce",
-      "price": 1169.0,
-      "url": "https://www.m79.lv/p/products/152993/Videokartes/ASUS/90YV0M19-M0NA00",
-      "shop_sku": "152993",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0M19-M0NA00_1529930.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0M19-M0NA00_1529930.webp",
-      "mpn": "90YV0M19-M0NA00",
-      "shop": "m79",
-      "brand": "ASUS",
-      "vram": 12
      },
      {
       "title": "GeForce RTX 5070 OC 12GB GDDR7 192bit",
@@ -8096,9 +8096,9 @@
       "brand": "Zotac"
      }
     ],
-    "min_price": 1018.62,
+    "min_price": 995.0,
     "shop_count": 5,
-    "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5070-twin-edge-oc-white-12gb-gddr7-192bit.spm.7373285-m1c.jpeg",
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0M19-M0NA00_1529930.webp",
     "vrams": [
      12
     ]
@@ -8872,7 +8872,7 @@
      },
      {
       "title": "Palit RTX5080 INFINITY 3 16GB GDDR7",
-      "price": 2162.95,
+      "price": 2161.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-palit-rtx5080-infinity-3-16gb-gddr7",
       "shop_sku": "131536",
       "in_stock": false,
@@ -14048,18 +14048,6 @@
     "name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
     "offers": [
      {
-      "title": "NVIDIA RTX PRO 4500 Blackwell Server Edition, 32GB GDDR7",
-      "price": 4791.12,
-      "url": "https://www.dateks.lv/cenas/videokartes/1407948-nvidia-rtx-pro-4500-blackwell-server-edition-32gb-gddr7",
-      "shop_sku": "1407948",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/653/2320.jpg",
-      "mpn": "900-2G147-0000-000",
-      "shop": "dateks",
-      "vram": 32,
-      "brand": "NVIDIA"
-     },
-     {
       "title": "Nvidia RTX PRO 4500 Blackwell Server Edition 32",
       "price": 4965.0,
       "url": "https://www.m79.lv/p/products/402845218/Videokartes/Nvidia/100836636",
@@ -14069,8 +14057,7 @@
       "image_fb": null,
       "mpn": "100836636",
       "shop": "m79",
-      "brand": "NVIDIA",
-      "vram": 32
+      "brand": "NVIDIA"
      },
      {
       "title": "GPU NVIDIA RTX PRO 4500 Blackwell Server Edition",
@@ -14081,16 +14068,12 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_132093_1.webp?v=6d7ae5b75c042410fd31bf19",
       "mpn": "TCSRTXPRO4500SE-PB",
       "shop": "balticdata",
-      "brand": "NVIDIA",
-      "vram": 32
+      "brand": "NVIDIA"
      }
     ],
-    "min_price": 4791.12,
-    "shop_count": 3,
-    "image": "https://www.dateks.lv/images/pic/400/400/653/2320.jpg",
-    "vrams": [
-     32
-    ]
+    "min_price": 4965.0,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_132093_1.webp?v=6d7ae5b75c042410fd31bf19"
    },
    {
     "key": "pro-nvidia-rtx-pro-5000-blackwell",
@@ -14245,18 +14228,6 @@
       "shop": "m79",
       "brand": "PNY",
       "vram": 96
-     },
-     {
-      "title": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 96GB GDDR7 ECC",
-      "price": 18983.08,
-      "url": "https://www.dateks.lv/cenas/videokartes/1404490-nvidia-rtx-pro-6000-blackwell-workstation-edition-96gb-gddr7-ecc",
-      "shop_sku": "1404490",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/857/2315.jpg",
-      "mpn": "900-5G144-2200-000",
-      "shop": "dateks",
-      "vram": 96,
-      "brand": "NVIDIA"
      },
      {
       "title": "Nvidia RTX PRO 6000 Blackwell darbstacijas izde",
@@ -25817,7 +25788,7 @@
     "offers": [
      {
       "title": "AMD Ryzen Threadripper 9960X (24C/48T, 4.20 GHz, 128MB Cache, 350W)",
-      "price": 1559.56,
+      "price": 1615.39,
       "url": "https://www.dateks.lv/cenas/procesori-amd/1250150-amd-ryzen-threadripper-9960x-24c-48t-4-20-ghz-128mb-cache-350w-",
       "shop_sku": "1250150",
       "in_stock": false,
@@ -25850,7 +25821,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 1559.56,
+    "min_price": 1615.39,
     "shop_count": 3,
     "image": "https://www.dateks.lv/images/pic/400/400/578/2106.jpg"
    },
@@ -26632,7 +26603,7 @@
     "offers": [
      {
       "title": "AMD Ryzen Threadripper PRO 9985WX (64C/128T, 3.20 GHz, 256MB Cache, 350W)",
-      "price": 9625.68,
+      "price": 9359.18,
       "url": "https://www.dateks.lv/cenas/procesori-amd/1250386-amd-ryzen-threadripper-pro-9985wx-64c-128t-3-20-ghz-256mb-cache-350w-",
       "shop_sku": "1250386",
       "in_stock": false,
@@ -26654,7 +26625,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 9625.68,
+    "min_price": 9359.18,
     "shop_count": 2,
     "image": "https://www.dateks.lv/images/pic/400/400/464/2106.jpg"
    },
@@ -32135,10 +32106,10 @@
      },
      {
       "title": "Intel Core i5-14600K - Socket 1700 - procesors",
-      "price": 264.0,
+      "price": 270.0,
       "url": "https://www.m79.lv/p/products/402944220/Procesori/Intel/BX8071514600K",
       "shop_sku": "402944220",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Intel_BX8071514600KSRN43_5032037278447_0_aHR0cHM6Ly93d3cuc3BlY3RydW0taW50ZXJuYXRpb25hbC5mci9tZWRpYS9l.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Intel_BX8071514600KSRN43_5032037278447_0_aHR0cHM6Ly93d3cuc3BlY3RydW0taW50ZXJuYXRpb25hbC5mci9tZWRpYS9l.webp",
       "mpn": "BX8071514600K",
@@ -36727,6 +36698,28 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GB_DDR4_3200_MICRO_13113508_0_13113508_0_f.webp"
    },
    {
+    "key": "mpn-5m30v06972",
+    "name": "16 GB DDR4 SoDIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SoDIMM atmiņa",
+      "model_hint": "16 GB DDR4 SoDIMM atmiņa",
+      "price": 231.0,
+      "url": "https://www.m79.lv/p/products/699943/Operativa+atmina+(RAM)/Lenovo/5M30V06972",
+      "shop_sku": "699943",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30V06972_W125926459_0_Img_32569396.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_5M30V06972_W125926459_0_Img_32569396.webp",
+      "mpn": "5M30V06972",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 231.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30V06972_W125926459_0_Img_32569396.webp"
+   },
+   {
     "key": "mpn-l67710001",
     "name": "16 GB DDR4-3200 SO-DIMM atmiņa",
     "offers": [
@@ -37854,19 +37847,6 @@
     "name": "ADATA Premier, 32GB, DDR5, 5600MHz, CL46, Kit of 2",
     "offers": [
      {
-      "title": "Black 2x16GB DDR5 5600MHZ UDIMM AD5U560016G-DT",
-      "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Jā Atmiņas formas standarts: 288-pin DIMM Komponente: PC (dators) Iekšējā atmiņa: 32 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 16 GB | Black 2x16GB DDR5 5600MHZ UDIMM AD5U560016G-DT",
-      "price": 490.0,
-      "url": "https://www.m79.lv/p/products/100406/Operativa+atmina+(RAM)/ADATA/AD5U560016G-DT",
-      "shop_sku": "100406",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ADATAAD5U560016G-DT_1004060.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ADATAAD5U560016G-DT_1004060.webp",
-      "mpn": "AD5U560016G-DT",
-      "shop": "m79",
-      "brand": "ADATA"
-     },
-     {
       "title": "ADATA Premier, 32GB, DDR5, 5600MHz, CL46, Kit of 2",
       "price": 528.11,
       "url": "https://www.dateks.lv/cenas/atmina-ram/939712-adata-premier-32gb-ddr5-5600mhz-cl46-kit-of-2",
@@ -37878,9 +37858,9 @@
       "brand": "ADATA"
      }
     ],
-    "min_price": 490.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ADATAAD5U560016G-DT_1004060.webp"
+    "min_price": 528.11,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/979/1269.jpg"
    },
    {
     "key": "mpn-ad5u48008gs",
@@ -38377,7 +38357,7 @@
     "offers": [
      {
       "title": "ADATA XPG Lancer Blade White, DDR5, 32GB, 6400MT/s, CL32, Kit of 2",
-      "price": 758.05,
+      "price": 738.74,
       "url": "https://www.dateks.lv/cenas/atmina-ram/1260549-adata-xpg-lancer-blade-white-ddr5-32gb-6400mt-s-cl32-kit-of-2",
       "shop_sku": "1260549",
       "in_stock": false,
@@ -38387,7 +38367,7 @@
       "brand": "ADATA"
      }
     ],
-    "min_price": 758.05,
+    "min_price": 738.74,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/230/1869.jpg"
    },
@@ -43221,6 +43201,17 @@
     "name": "Crucial Pro, 32GB, DDR5, 5600MT/s, CL46, Kit of 2",
     "offers": [
      {
+      "title": "Crucial Pro, 32GB, DDR5, 5600MT/s, CL46, Kit of 2",
+      "price": 729.09,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/964910-crucial-pro-32gb-ddr5-5600mt-s-cl46-kit-of-2",
+      "shop_sku": "964910",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/304/1444.jpg",
+      "mpn": "CP2K16G56C46U5",
+      "shop": "dateks",
+      "brand": "Crucial"
+     },
+     {
       "title": "Operatīvā atmiņa Crucial Pro 32GB Kit (2x16GB)",
       "price": 734.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-crucial-pro-32gb-kit-2x16gb",
@@ -43241,22 +43232,11 @@
       "brand_hint": "CRUCIAL",
       "shop": "eltek",
       "brand": "Crucial"
-     },
-     {
-      "title": "Crucial Pro, 32GB, DDR5, 5600MT/s, CL46, Kit of 2",
-      "price": 762.19,
-      "url": "https://www.dateks.lv/cenas/atmina-ram/964910-crucial-pro-32gb-ddr5-5600mt-s-cl46-kit-of-2",
-      "shop_sku": "964910",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/304/1444.jpg",
-      "mpn": "CP2K16G56C46U5",
-      "shop": "dateks",
-      "brand": "Crucial"
      }
     ],
-    "min_price": 734.95,
+    "min_price": 729.09,
     "shop_count": 3,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_104353_1.jpg"
+    "image": "https://www.dateks.lv/images/pic/400/400/304/1444.jpg"
    },
    {
     "key": "mpn-cp32g56c46u5",
@@ -44946,17 +44926,6 @@
       "brand": "G.Skill"
      },
      {
-      "title": "G.SKILL Aegis, DDR4, 16GB, 3200MHz, CL16, Single Stick",
-      "price": 144.66,
-      "url": "https://www.dateks.lv/cenas/atmina-ram/353234-g-skill-aegis-ddr4-16gb-3200mhz-cl16-single-stick",
-      "shop_sku": "353234",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/443/517.jpg",
-      "mpn": "F4-3200C16S-16GIS",
-      "shop": "dateks",
-      "brand": "G.Skill"
-     },
-     {
       "title": "G.Skill - Aegis - 16 GB - DDR4 - 3200 MHz - PC/server - Registered No - ECC No",
       "price": 149.36,
       "url": "https://multicore.lv/product/f4-3200c16s-16gis_memory-dimm-16gb-pc25600-ddr4-f4-3200c16s-16gis-2",
@@ -44965,6 +44934,17 @@
       "image": "https://multicore.lv/image/254496493/original.JPG",
       "mpn": "F4-3200C16S-16GIS",
       "shop": "multicore",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "G.SKILL Aegis, DDR4, 16GB, 3200MHz, CL16, Single Stick",
+      "price": 158.13,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/353234-g-skill-aegis-ddr4-16gb-3200mhz-cl16-single-stick",
+      "shop_sku": "353234",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/443/517.jpg",
+      "mpn": "F4-3200C16S-16GIS",
+      "shop": "dateks",
       "brand": "G.Skill"
      }
     ],
@@ -49038,7 +49018,7 @@
      },
      {
       "title": "G.SKILL Trident Z5 Neo RGB White, DDR5, 32GB, 6400MT/s, CL32, Kit of 2",
-      "price": 828.4,
+      "price": 807.71,
       "url": "https://www.dateks.lv/cenas/atmina-ram/1002592-g-skill-trident-z5-neo-rgb-white-ddr5-32gb-6400mt-s-cl32-kit-of-2",
       "shop_sku": "1002592",
       "in_stock": false,
@@ -54800,26 +54780,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_128912_1.jpg"
    },
    {
-    "key": "mpn-ir6000d564l30s16g",
-    "name": "Goodram IRDM, DDR5, 16GB, 6000MHz, CL30, Single stick",
-    "offers": [
-     {
-      "title": "Goodram IRDM, DDR5, 16GB, 6000MHz, CL30, Single stick",
-      "price": 359.7,
-      "url": "https://www.dateks.lv/cenas/atmina-ram/1169293-goodram-irdm-ddr5-16gb-6000mhz-cl30-single-stick",
-      "shop_sku": "1169293",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/583/1852.jpg",
-      "mpn": "IR-6000D564L30S/16G",
-      "shop": "dateks",
-      "brand": "Goodram"
-     }
-    ],
-    "min_price": 359.7,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/583/1852.jpg"
-   },
-   {
     "key": "mpn-ir6000d564l36s16g",
     "name": "Goodram IRDM, DDR5, 16GB, 6000MHz, CL36, Single stick",
     "offers": [
@@ -55547,26 +55507,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/874/2382.jpg"
    },
    {
-    "key": "mpn-ggrrd432l16sa8g",
-    "name": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
-    "offers": [
-     {
-      "title": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
-      "price": 86.81,
-      "url": "https://www.dateks.lv/cenas/atmina-ram/1429997-goodram-rival-radiant-ddr4-8gb-3200mhz-cl16-single-stick",
-      "shop_sku": "1429997",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/743/2387.jpg",
-      "mpn": "GGRRD4-32L16SA/8G",
-      "shop": "dateks",
-      "brand": "Goodram"
-     }
-    ],
-    "min_price": 86.81,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/743/2387.jpg"
-   },
-   {
     "key": "mpn-ggrgd432l16sa8g",
     "name": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
     "offers": [
@@ -55585,6 +55525,26 @@
     "min_price": 86.81,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/872/2382.jpg"
+   },
+   {
+    "key": "mpn-ggrrd432l16sa8g",
+    "name": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
+    "offers": [
+     {
+      "title": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
+      "price": 86.81,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/1429997-goodram-rival-radiant-ddr4-8gb-3200mhz-cl16-single-stick",
+      "shop_sku": "1429997",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/743/2387.jpg",
+      "mpn": "GGRRD4-32L16SA/8G",
+      "shop": "dateks",
+      "brand": "Goodram"
+     }
+    ],
+    "min_price": 86.81,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/743/2387.jpg"
    },
    {
     "key": "mpn-4m9y1aa",
@@ -57957,6 +57917,17 @@
       "brand": "Kingston"
      },
      {
+      "title": "Kingston Fury 2 x 32 GB Black",
+      "price": 1114.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-2-x-32-gb-black-kf436c18bbk2-64",
+      "shop_sku": "80087",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_80087_1.jpg",
+      "mpn": "KF436C18BBK2/64",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
       "title": "Kingston 64GB, DDR4, 3600MHz, CL18, Kit of 2, Fury Beast Black",
       "price": 1130.49,
       "url": "https://www.dateks.lv/cenas/atmina-ram/746882-kingston-64gb-ddr4-3600mhz-cl18-kit-of-2-fury-beast-black",
@@ -57969,7 +57940,7 @@
      }
     ],
     "min_price": 1022.49,
-    "shop_count": 2,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr4-64-gb-3600mhz-cl18-kf436c18bbk2-64.spm.3376241-m1f.jpeg"
    },
    {
@@ -63061,7 +63032,7 @@
      },
      {
       "title": "Kingston HYNIX A, 16GB, DDR5, 5600MT/s, CL46, Single Stick",
-      "price": 795.3,
+      "price": 831.16,
       "url": "https://www.dateks.lv/cenas/atmina-ram/975277-kingston-hynix-a-16gb-ddr5-5600mt-s-cl46-single-stick",
       "shop_sku": "975277",
       "in_stock": false,
@@ -64641,7 +64612,7 @@
     "offers": [
      {
       "title": "Klevv DDR5, 8GB, 5600MT/s, CL46, Single stick, BULK",
-      "price": 164.22,
+      "price": 162.02,
       "url": "https://www.dateks.lv/cenas/atmina-ram/1454635-klevv-ddr5-8gb-5600mt-s-cl46-single-stick-bulk",
       "shop_sku": "1454635",
       "in_stock": false,
@@ -64651,7 +64622,7 @@
       "brand": "Klevv"
      }
     ],
-    "min_price": 164.22,
+    "min_price": 162.02,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/791/2479.jpg"
    },
@@ -71776,7 +71747,7 @@
      {
       "title": "Patriot Memory Signature Premium PSP516G560081H",
       "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Iekšējā atmiņa: 16 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 16 GB | Patriot Memory Signature Premium PSP516G560081H",
-      "price": 409.0,
+      "price": 421.0,
       "url": "https://www.m79.lv/p/products/596487/Operativa+atmina+(RAM)/Patriot+Memory/PSP516G560081H1",
       "shop_sku": "596487",
       "in_stock": false,
@@ -72717,6 +72688,26 @@
     "min_price": 657.5,
     "shop_count": 2,
     "image": "https://www.dateks.lv/images/pic/400/400/356/1979.jpg"
+   },
+   {
+    "key": "mpn-veu564g6036k",
+    "name": "Patriot Viper Elite 5 Ultra, DDR5, 64GB, 6000MT/s, CL36, Kit of 2",
+    "offers": [
+     {
+      "title": "Patriot Viper Elite 5 Ultra, DDR5, 64GB, 6000MT/s, CL36, Kit of 2",
+      "price": 1376.62,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/1512612-patriot-viper-elite-5-ultra-ddr5-64gb-6000mt-s-cl36-kit-of-2",
+      "shop_sku": "1512612",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/403/2635.jpg",
+      "mpn": "VEU564G6036K",
+      "shop": "dateks",
+      "brand": "Patriot"
+     }
+    ],
+    "min_price": 1376.62,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/403/2635.jpg"
    },
    {
     "key": "mpn-veb516g6030w",
@@ -79692,17 +79683,6 @@
     "name": "ADATA A-Data SU630 1920 GB",
     "offers": [
      {
-      "title": "A-Data SU630 1.92TB",
-      "price": 227.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/a-data-su630-1-92tb",
-      "shop_sku": "83060",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83060_1.jpg",
-      "mpn": "ASU630SS-1T92Q-R",
-      "shop": "balticdata",
-      "brand": "ADATA"
-     },
-     {
       "title": "SU630 1.92TB ASU630SS-1T92Q-R",
       "price": 275.0,
       "url": "https://www.m79.lv/p/products/103593/SSD+diski/ADATA/ASU630SS-1T92Q-R",
@@ -79713,11 +79693,22 @@
       "mpn": "ASU630SS-1T92Q-R",
       "shop": "m79",
       "brand": "ADATA"
+     },
+     {
+      "title": "A-Data SU630 1.92TB",
+      "price": 279.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/a-data-su630-1-92tb",
+      "shop_sku": "83060",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83060_1.jpg",
+      "mpn": "ASU630SS-1T92Q-R",
+      "shop": "balticdata",
+      "brand": "ADATA"
      }
     ],
-    "min_price": 227.95,
+    "min_price": 275.0,
     "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83060_1.jpg"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ADATAASU630SS-1T92Q-R_1035930.webp"
    },
    {
     "key": "st-adata-disc-1920",
@@ -79893,6 +79884,17 @@
       "brand": "ADATA"
      },
      {
+      "title": "SSD disks Adata Legend 710 M.2 1TB",
+      "price": 145.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-adata-legend-710-m-2-1tb",
+      "shop_sku": "101651",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_101651_1.jpeg",
+      "mpn": "ALEG-710-1TCS",
+      "shop": "balticdata",
+      "brand": "ADATA"
+     },
+     {
       "title": "Adata Legend 710 1TB M.2 2280 PCI-E x4 Gen3 NVMe (ALEG-710-1TCS)",
       "price": 151.75,
       "url": "https://www.eltek.lv/dysk-ssd-adata-legend-710-1tb-m-2-2280-pci-e-x4-gen3-nvme-aleg-710-1tcs.3444615.p",
@@ -79901,17 +79903,6 @@
       "image": "https://www.eltek.lv/i/.spm.7047772-m1c.jpeg",
       "brand_hint": "ADATA",
       "shop": "eltek",
-      "brand": "ADATA"
-     },
-     {
-      "title": "SSD disks Adata Legend 710 M.2 1TB",
-      "price": 161.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-adata-legend-710-m-2-1tb",
-      "shop_sku": "101651",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_101651_1.jpeg",
-      "mpn": "ALEG-710-1TCS",
-      "shop": "balticdata",
       "brand": "ADATA"
      },
      {
@@ -80154,7 +80145,7 @@
      },
      {
       "title": "Cietais disks Adata Legend 860 1TB",
-      "price": 185.95,
+      "price": 163.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/cietais-disks-adata-legend-860-1tb",
       "shop_sku": "123296",
       "in_stock": false,
@@ -80922,7 +80913,7 @@
       "price": 41.0,
       "url": "https://www.m79.lv/p/products/158583/SSD+diski/ADATA/ASU630SS-240GQ-R",
       "shop_sku": "158583",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ADATAASU630SS-240GQ-R_1585830.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ADATAASU630SS-240GQ-R_1585830.webp",
       "mpn": "ASU630SS-240GQ-R",
@@ -84381,18 +84372,6 @@
     "name": "Crucial P310 1 TB",
     "offers": [
      {
-      "title": "Crucial P310 1 TB M.2 PCI Express 4.0 NVMe ciet",
-      "price": 182.0,
-      "url": "https://www.m79.lv/p/products/265881/SSD+diski/Crucial/CT1000P310SSD8",
-      "shop_sku": "265881",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/CrucialCT1000P310SSD8_2658810.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/CrucialCT1000P310SSD8_2658810.webp",
-      "mpn": "CT1000P310SSD8",
-      "shop": "m79",
-      "brand": "Crucial"
-     },
-     {
       "title": "Crucial P310 1TB SSD M.2 2280 PCI-E x4 Gen4 NVM",
       "price": 183.0,
       "url": "https://www.m79.lv/p/products/401335358/SSD+diski/Crucial/CT1000P310SSD8-T",
@@ -84401,6 +84380,18 @@
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Crucial_CT1000P310SSD8-T_649528942616_0_8f6b7af2b89b810b14ae78ec4d98e3e4e3c52eae2e5a6c221a751fdd2450.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Crucial_CT1000P310SSD8-T_649528942616_0_8f6b7af2b89b810b14ae78ec4d98e3e4e3c52eae2e5a6c221a751fdd2450.webp",
       "mpn": "CT1000P310SSD8-T",
+      "shop": "m79",
+      "brand": "Crucial"
+     },
+     {
+      "title": "Crucial P310 1 TB M.2 PCI Express 4.0 NVMe ciet",
+      "price": 192.0,
+      "url": "https://www.m79.lv/p/products/265881/SSD+diski/Crucial/CT1000P310SSD8",
+      "shop_sku": "265881",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CrucialCT1000P310SSD8_2658810.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CrucialCT1000P310SSD8_2658810.webp",
+      "mpn": "CT1000P310SSD8",
       "shop": "m79",
       "brand": "Crucial"
      },
@@ -84515,9 +84506,9 @@
       "brand": "Crucial"
      }
     ],
-    "min_price": 182.0,
+    "min_price": 183.0,
     "shop_count": 5,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/CrucialCT1000P310SSD8_2658810.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Crucial_CT1000P310SSD8-T_649528942616_0_8f6b7af2b89b810b14ae78ec4d98e3e4e3c52eae2e5a6c221a751fdd2450.webp"
    },
    {
     "key": "st-crucial-p310-2000",
@@ -92102,6 +92093,17 @@
     "name": "Kingston KC3000 512 GB",
     "offers": [
      {
+      "title": "Cietais disks Kingston KC3000 512GB",
+      "price": 165.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/cietais-disks-kingston-kc3000-512gb",
+      "shop_sku": "109884",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109884_1.jpg",
+      "mpn": "SKC3000S/512G",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
       "title": "Kingston KC3000, 512GB, M.2 Gen4 x4",
       "price": 177.94,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/773901-kingston-kc3000-512gb-m-2-gen4-x4",
@@ -92122,22 +92124,11 @@
       "brand_hint": "KINGSTON",
       "shop": "eltek",
       "brand": "Kingston"
-     },
-     {
-      "title": "Cietais disks Kingston KC3000 512GB",
-      "price": 269.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/cietais-disks-kingston-kc3000-512gb",
-      "shop_sku": "109884",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109884_1.jpg",
-      "mpn": "SKC3000S/512G",
-      "shop": "balticdata",
-      "brand": "Kingston"
      }
     ],
-    "min_price": 177.94,
+    "min_price": 165.95,
     "shop_count": 3,
-    "image": "https://www.dateks.lv/images/pic/400/400/849/1083.jpg"
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109884_1.jpg"
    },
    {
     "key": "st-kingston-kc600-1000",
@@ -102066,7 +102057,7 @@
       "price": 190.0,
       "url": "https://www.m79.lv/p/products/103302/SSD+diski/Samsung/MZ-77E500B=EU",
       "shop_sku": "103302",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-77E500B_EU_1033020.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SamsungMZ-77E500B_EU_1033020.webp",
       "mpn": "MZ-77E500B/EU",
@@ -105762,17 +105753,6 @@
       "brand": "SanDisk"
      },
      {
-      "title": "Western Digital Red SN700, 2TB, M.2 Gen3 x4",
-      "price": 695.06,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/764529-western-digital-red-sn700-2tb-m-2-gen3-x4",
-      "shop_sku": "764529",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/365/1215.jpg",
-      "mpn": "WDS200T1R0C",
-      "shop": "dateks",
-      "brand": "Western Digital"
-     },
-     {
       "title": "SSD disks Sandisk WD Red SN700 2TB M.2",
       "price": 768.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-sandisk-wd-red-sn700-2tb-m2",
@@ -105785,7 +105765,7 @@
      }
     ],
     "min_price": 636.82,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-red-sn700-2tb-m-2-2280-pci-e-x4-gen3-nvme-wds200t1r0c.spm.3603110-m1a.jpeg"
    },
    {
@@ -106810,7 +106790,7 @@
      },
      {
       "title": "Silicon Power A60, 128GB, M.2 Gen3 x4",
-      "price": 50.66,
+      "price": 81.88,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1413452-silicon-power-a60-128gb-m-2-gen3-x4",
       "shop_sku": "1413452",
       "in_stock": true,
@@ -108099,26 +108079,6 @@
     "min_price": 1041.52,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/ssd-snv5420-800g-800gb-m2-nvme-2280.spm.6858363-m1c.jpeg"
-   },
-   {
-    "key": "st-synology-x4-1600",
-    "name": "Synology x4 1600 GB",
-    "offers": [
-     {
-      "title": "Synology 1.6TB, M.2 Gen3 x4",
-      "price": 1872.52,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1255824-synology-1-6tb-m-2-gen3-x4",
-      "shop_sku": "1255824",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/941/2068.jpg",
-      "mpn": "SNV5420-1600G",
-      "shop": "dateks",
-      "brand": "Synology"
-     }
-    ],
-    "min_price": 1872.52,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/941/2068.jpg"
    },
    {
     "key": "st-teamgroup-mp33-1000",
@@ -117706,7 +117666,7 @@
       "price": 242.0,
       "url": "https://www.m79.lv/p/products/401968813/Matesplates/ASRock/90-MXBUK0-A0UAYZ",
       "shop_sku": "401968813",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "mpn": "90-MXBUK0-A0UAYZ",
@@ -121484,7 +121444,7 @@
     "offers": [
      {
       "title": "ASUS mātesplate PRIME B860-PLUS WIFI / 90MB1K50",
-      "price": 193.0,
+      "price": 176.0,
       "url": "https://www.m79.lv/p/products/402067587/Matesplates/Asus/PRIME+B860-PLUS+WIFI",
       "shop_sku": "402067587",
       "in_stock": false,
@@ -121528,7 +121488,7 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 193.0,
+    "min_price": 176.0,
     "shop_count": 4,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ASUS_90MB1K50-M0EAY0_M4711387814697_0_asus_prime_b860-plus_wifi_intel_b860_lga_1851_socket_v1_atx_.webp"
    },
@@ -127514,18 +127474,6 @@
       "brand": "ASUS"
      },
      {
-      "title": "ASUS TUF GAMING B850-E WIFI AMD B850 Socket AM5",
-      "price": 177.0,
-      "url": "https://www.m79.lv/p/products/122016/Matesplates/ASUS/TUF+GAMING+B850-E+WIFI",
-      "shop_sku": "122016",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90MB1L20-M0EAY0_1220160.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90MB1L20-M0EAY0_1220160.webp",
-      "mpn": "TUF GAMING B850-E WIFI",
-      "shop": "m79",
-      "brand": "ASUS"
-     },
-     {
       "title": "Asus TUF GAMING B850M-E WIFI",
       "price": 179.08,
       "url": "https://www.eltek.lv/asus-tuf-gaming-b850m-e-wifi.4427080.p",
@@ -127545,6 +127493,18 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125872_1.webp",
       "mpn": "TUF GAMING B850M-E WIFI",
       "shop": "balticdata",
+      "brand": "ASUS"
+     },
+     {
+      "title": "ASUS TUF GAMING B850-E WIFI AMD B850 Socket AM5",
+      "price": 181.0,
+      "url": "https://www.m79.lv/p/products/122016/Matesplates/ASUS/TUF+GAMING+B850-E+WIFI",
+      "shop_sku": "122016",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90MB1L20-M0EAY0_1220160.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90MB1L20-M0EAY0_1220160.webp",
+      "mpn": "TUF GAMING B850-E WIFI",
+      "shop": "m79",
       "brand": "ASUS"
      },
      {
@@ -131171,7 +131131,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -132499,17 +132459,6 @@
       "brand": "Gigabyte"
      },
      {
-      "title": "Pamatplate Gigabyte B760 GAMING X DDR4 GEN5",
-      "price": 146.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-gigabyte-b760-gaming-x-ddr4-gen5",
-      "shop_sku": "132900",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_132900_1.webp?v=a0899c35bedc281c212081fa",
-      "mpn": "B760 GAMING X D4 GEN5",
-      "shop": "balticdata",
-      "brand": "Gigabyte"
-     },
-     {
       "title": "Gigabyte B760 GAMING X DDR4 GEN5 - Processor family Intel - Processor socket LGA1700 - DDR4 - Supported hard disk drive interfaces M.2…",
       "price": 147.85,
       "url": "https://multicore.lv/product/b760-gaming-x-d4-gen5_mainboard-gigabyte-intel-b760-b760-gaming-x-d4-gen5",
@@ -132518,6 +132467,17 @@
       "image": "https://multicore.lv/image/254618533/original.png",
       "mpn": "B760-GAMING-X-D4-GEN5",
       "shop": "multicore",
+      "brand": "Gigabyte"
+     },
+     {
+      "title": "Gigabyte B760 GAMING X DDR4 GEN5",
+      "price": 157.98,
+      "url": "https://www.dateks.lv/cenas/sistemplates-intel-procesoriem/1305063-gigabyte-b760-gaming-x-ddr4-gen5",
+      "shop_sku": "1305063",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/714/2217.jpg",
+      "mpn": "B760 GAMING X D4 GEN5",
+      "shop": "dateks",
       "brand": "Gigabyte"
      }
     ],
@@ -132918,7 +132878,7 @@
       "price": 109.0,
       "url": "https://www.m79.lv/p/products/401990180/Matesplates/Gigabyte/B760M+DS3H+DDR4",
       "shop_sku": "401990180",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B760M_DS3H_DDR4_M4719331850876_0_gigabyte_b760m_ds3h_ddr4_motherboard-supports_intel_core_14t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B760M_DS3H_DDR4_M4719331850876_0_gigabyte_b760m_ds3h_ddr4_motherboard-supports_intel_core_14t.webp",
       "mpn": "B760M DS3H DDR4",
@@ -136074,7 +136034,7 @@
       "price": 135.0,
       "url": "https://www.m79.lv/p/products/401892042/Matesplates/Gigabyte/B860M+EAGLE+V2",
       "shop_sku": "401892042",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "mpn": "B860M EAGLE V2",
@@ -140004,8 +139964,8 @@
       "url": "https://www.m79.lv/p/products/402913789/Matesplates/MSI/A520M-A+PRO",
       "shop_sku": "402913789",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_A520M-A_PRO_7123393_0_7123393_5_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_A520M-A_PRO_7123393_0_7123393_5_f.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_7C96-001R_MBMC-410_0_MBMC-410_0fe4585337cb7b9b12a5354bf7039250daa56479.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_7C96-001R_MBMC-410_0_MBMC-410_0fe4585337cb7b9b12a5354bf7039250daa56479.webp",
       "mpn": "A520M-A PRO",
       "shop": "m79",
       "brand": "MSI"
@@ -140068,7 +140028,7 @@
     ],
     "min_price": 63.0,
     "shop_count": 5,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_A520M-A_PRO_7123393_0_7123393_5_f.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_7C96-001R_MBMC-410_0_MBMC-410_0fe4585337cb7b9b12a5354bf7039250daa56479.webp"
    },
    {
     "key": "mb-msi-b550",
@@ -141055,7 +141015,7 @@
       "price": 174.0,
       "url": "https://www.m79.lv/p/products/403028393/Matesplates/MSI/MAG+B550+TOMAHAWK+WIFI",
       "shop_sku": "403028393",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "mpn": "MAG B550 TOMAHAWK WIFI",
@@ -142587,7 +142547,7 @@
       "price": 97.0,
       "url": "https://www.m79.lv/p/products/402370760/Matesplates/MSI/PRO+B550M-B",
       "shop_sku": "402370760",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_MSI_7D14-023R_8342485_0_19898088.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_MSI_7D14-023R_8342485_0_19898088.webp",
       "mpn": "PRO B550M-B",
@@ -148355,6 +148315,18 @@
     "name": "ASRock TC-1650T",
     "offers": [
      {
+      "title": "Asrock Taichi TC-1650T barošanas bloks 1650 W 2",
+      "price": 405.0,
+      "url": "https://www.m79.lv/p/products/1600730/Barosanas+bloki+(PSU)/Asrock/TC-1650T",
+      "shop_sku": "1600730",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Asrock90-UXT165-TFEAAB_16007300.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Asrock90-UXT165-TFEAAB_16007300.webp",
+      "mpn": "TC-1650T",
+      "shop": "m79",
+      "brand": "ASRock"
+     },
+     {
       "title": "Power supply ASRock Taichi 1650W Titanium (TC-1650T)",
       "price": 419.17,
       "url": "https://www.eltek.lv/power-supply-asrock-taichi-1650w-titanium-tc-1650t.4254364.p",
@@ -148366,9 +148338,9 @@
       "brand": "ASRock"
      }
     ],
-    "min_price": 419.17,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/power-supply-tc-1650t-1650w-80plus-titanum-full-modular.spm.7934042-m1f.jpeg"
+    "min_price": 405.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Asrock90-UXT165-TFEAAB_16007300.webp"
    },
    {
     "key": "psu-asus-850wats",
@@ -149239,17 +149211,6 @@
       "brand": "ASUS"
      },
      {
-      "title": "Barošanas bloks Asus TUF Gaming Gold EVO 850W",
-      "price": 137.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/barosanas-bloks-asus-tuf-gaming-gold-evo-850w",
-      "shop_sku": "134337",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134337_1.webp?v=45db70bcc25bb60c0c5810c0",
-      "mpn": "90YE00SA-B0NA00",
-      "shop": "balticdata",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS TUF Gaming 850W Gold EVO PSU",
       "price": 151.78,
       "url": "https://multicore.lv/product/90ye00sa-b0na00_asus-tuf-gaming-850w-gold-evo",
@@ -149262,7 +149223,7 @@
      }
     ],
     "min_price": 134.04,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.dateks.lv/images/pic/400/400/773/2352.jpg"
    },
    {
@@ -180977,27 +180938,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM800-EBTII_1652220.webp"
    },
    {
-    "key": "psu-zalman-zm800gv2se",
-    "name": "Zalman ZM800-GV2SE",
-    "offers": [
-     {
-      "title": "Zalman Gigamax ZM800-GV2SE 800W | Datora tīkla",
-      "price": 99.0,
-      "url": "https://www.m79.lv/p/products/1420746/Barosanas+bloki+(PSU)/Zalman/ZM800-GV2SE",
-      "shop_sku": "1420746",
-      "in_stock": false,
-      "image": null,
-      "image_fb": null,
-      "mpn": "ZM800-GV2SE",
-      "shop": "m79",
-      "brand": "Zalman"
-     }
-    ],
-    "min_price": 99.0,
-    "shop_count": 1,
-    "image": null
-   },
-   {
     "key": "psu-zalman-zm850arx",
     "name": "Zalman ZM850-ARX",
     "offers": [
@@ -197363,7 +197303,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/283915/Datoru+korpusi/GENESIS/NPC-2173",
       "shop_sku": "283915",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2173_2839150.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2173_2839150.webp",
       "mpn": "NPC-2173",
@@ -207919,7 +207859,7 @@
       "price": 261.0,
       "url": "https://www.m79.lv/p/products/714854/Datoru+korpusi/Lian+Li/O11DEXL-W",
       "shop_sku": "714854",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiO11DEXL-W_7148540.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiO11DEXL-W_7148540.webp",
       "mpn": "O11DEXL-W",
@@ -212736,17 +212676,6 @@
       "brand": "NZXT"
      },
      {
-      "title": "Datora korpuss NZXT H6 Flow Matte Black",
-      "price": 101.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-nzxt-h6-flow-matte-black",
-      "shop_sku": "120894",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_120894_1.png",
-      "mpn": "CC-H61FB-01",
-      "shop": "balticdata",
-      "brand": "NZXT"
-     },
-     {
       "title": "H6 Flow Black",
       "price": 104.0,
       "url": "https://www.m79.lv/p/products/168127/Datoru+korpusi/NZXT/CC-H61FB-01",
@@ -212756,6 +212685,17 @@
       "image_fb": "https://pictures.m79.lv/img/products/original/NZXTCC-H61FB-01_1681270.webp",
       "mpn": "CC-H61FB-01",
       "shop": "m79",
+      "brand": "NZXT"
+     },
+     {
+      "title": "Datora korpuss NZXT H6 Flow Matte Black",
+      "price": 104.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-nzxt-h6-flow-matte-black",
+      "shop_sku": "120894",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_120894_1.png",
+      "mpn": "CC-H61FB-01",
+      "shop": "balticdata",
       "brand": "NZXT"
      },
      {
@@ -213634,7 +213574,7 @@
       "price": 37.0,
       "url": "https://www.m79.lv/p/products/661358/Datoru+korpusi/NATEC/NPC-2038",
       "shop_sku": "661358",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2038_6613580.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/NATECNPC-2038_6613580.webp",
       "mpn": "NPC-2038",
@@ -213713,7 +213653,7 @@
     "offers": [
      {
       "title": "North XL Charcoal TG Black",
-      "price": 210.0,
+      "price": 206.0,
       "url": "https://www.m79.lv/p/products/114891/Datoru+korpusi/Fractal+Design/FD-C-NOR1X-02",
       "shop_sku": "114891",
       "in_stock": false,
@@ -213724,7 +213664,7 @@
       "brand": "Fractal Design"
      }
     ],
-    "min_price": 210.0,
+    "min_price": 206.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-NOR1X-02_1148910.webp"
    },
@@ -214438,18 +214378,6 @@
     "name": "Phanteks XT Pro Ultra",
     "offers": [
      {
-      "title": "Phanteks XT Pro Ultra Midi Tower, balts",
-      "price": 82.0,
-      "url": "https://www.m79.lv/p/products/168536/Datoru+korpusi/Phanteks/PH-XT523P1_DWT01",
-      "shop_sku": "168536",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/PhanteksPH-XT523P1_DWT01_1685360.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/PhanteksPH-XT523P1_DWT01_1685360.webp",
-      "mpn": "PH-XT523P1_DWT01",
-      "shop": "m79",
-      "brand": "Phanteks"
-     },
-     {
       "title": "Phanteks XT Pro Ultra Midi Tower, melns",
       "price": 88.0,
       "url": "https://www.m79.lv/p/products/362878/Datoru+korpusi/Phanteks/PH-XT523P1_DBK01",
@@ -214473,6 +214401,18 @@
       "brand": "Phanteks"
      },
      {
+      "title": "Phanteks XT Pro Ultra Midi Tower, balts",
+      "price": 89.0,
+      "url": "https://www.m79.lv/p/products/168536/Datoru+korpusi/Phanteks/PH-XT523P1_DWT01",
+      "shop_sku": "168536",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/PhanteksPH-XT523P1_DWT01_1685360.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/PhanteksPH-XT523P1_DWT01_1685360.webp",
+      "mpn": "PH-XT523P1_DWT01",
+      "shop": "m79",
+      "brand": "Phanteks"
+     },
+     {
       "title": "Phanteks XT Pro Ultra, Tempered Glass, White",
       "price": 98.8,
       "url": "https://www.dateks.lv/cenas/korpusi/1081129-phanteks-xt-pro-ultra-tempered-glass-white",
@@ -214484,9 +214424,9 @@
       "brand": "Phanteks"
      }
     ],
-    "min_price": 82.0,
+    "min_price": 88.0,
     "shop_count": 3,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/PhanteksPH-XT523P1_DWT01_1685360.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/PhanteksPH-XT523P1_DBK01_3628780.webp"
    },
    {
     "key": "m-phanteks-xtsilent",
@@ -224605,7 +224545,7 @@
      },
      {
       "title": "Datora korpuss be quiet! LIGHT BASE 600 DX Black Midi Tower",
-      "price": 116.95,
+      "price": 123.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-be-quiet-light-base-600-dx-black-midi-tower",
       "shop_sku": "121368",
       "in_stock": false,
@@ -273202,7 +273142,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/402944343/Datoru+dzesetaji/Thermalright/Assassin+X+120+Refined+SE",
       "shop_sku": "402944343",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "mpn": "Assassin X 120 Refined SE",
@@ -273296,7 +273236,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -308006,7 +307946,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/114778/Diskdzini+(Blu-Ray,+CD,+DVD)/Hitachi-LG/GP60NS60.AUAE12S",
       "shop_sku": "114778",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "mpn": "GP60NS60.AUAE12S",
@@ -311125,7 +311065,7 @@
       "price": 25.0,
       "url": "https://www.m79.lv/p/products/713349/Termopasta+datoram/Thermal+Grizzly/TG-CE-001-R",
       "shop_sku": "713349",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "mpn": "TG-CE-001-R",
@@ -316957,8 +316897,8 @@
       "url": "https://www.m79.lv/p/products/400008097/Termopasta+datoram/Thermal+Grizzly/TG-D-002-R",
       "shop_sku": "400008097",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_Grizzly_TG-D-002-R_14496768_0_14496768_5_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_Grizzly_TG-D-002-R_14496768_0_14496768_5_f.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Thermal_Grizzly_TG-D-002-R_ZUWA-324_0_ZUWA-324_dd174488165c24e2ebaf038be5abb01142aec02a.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Thermal_Grizzly_TG-D-002-R_ZUWA-324_0_ZUWA-324_dd174488165c24e2ebaf038be5abb01142aec02a.webp",
       "mpn": "TG-D-002-R",
       "shop": "m79",
       "brand": "Thermal Grizzly"
@@ -317428,7 +317368,7 @@
       "price": 22.0,
       "url": "https://www.m79.lv/p/products/459571/Termopasta+datoram/Thermal+Grizzly/TG-KS-25-25",
       "shop_sku": "459571",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-KS-25-25_4595710.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-KS-25-25_4595710.webp",
       "mpn": "TG-KS-25-25",
