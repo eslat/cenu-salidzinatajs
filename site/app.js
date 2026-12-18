@@ -796,7 +796,7 @@ function applyFilters(p, f) {
   return { ...p, offers, vram, hkey: vram ? `${p.key}@${vram}` : p.key, min_price: offers[0].price, shop_count: new Set(offers.map((o) => o.shop)).size, filtered: filtersActive(f) };
 }
 // filtru sadaļas pēc lapas ielādes visas aizvērtas; atvērtās atceras tikai līdz pārlādei (vai ja tajā ir izvēlēts filtrs)
-const FOPEN = new Set();
+const FOPEN = new Set(["price"]); // cena atvērta vienmēr
 
 // filtru josla: offers = visi piedāvājumi, no kuriem skaita; skip = filtri, ko šeit nerāda
 function filterSidebar(offers, f, skip = []) {
