@@ -4,10 +4,14 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r scraper/requirements.txt
       - run: |
-          UA="LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
-          curl -s -A "$UA" -c /tmp/c.txt -o /dev/null "https://www.eltek.lv/"; sleep 3
-          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/k.html "https://www.eltek.lv/komponentes.220.g"; sleep 3
-          grep -oE 'href="/[^"]*\.[0-9]+\.g"[^>]*>[^<]{2,50}' /tmp/k.html | grep -iE 'video|grafik|mātes|mates|pamatpl|procesor|operat|ssd|baroš|korpus' | sort -u
-          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/p.html -w "p60 %{http_code} %{size_download}\n" "https://www.eltek.lv/procesori.476.g?i=60&p=1"
-          grep -c 'class="-product"' /tmp/p.html
+          python - <<'P'
+          from scraper.shops.eltek import Eltek
+          s=Eltek(); s.max_pages=2
+          for c in s.categories:
+              it=s.scrape_category(c); print(c,len(it)); [print('  ',i['price'],i['in_stock'],i['title'][:70]) for i in it[:3]]
+          P

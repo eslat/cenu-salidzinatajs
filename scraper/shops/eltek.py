@@ -1,0 +1,74 @@
+import html as htmlmod
+import re
+import time
+
+from .base import DELAY_SECONDS, Shop
+
+_BLOCK = re.compile(r'<div class="-product"\s*>(.*?)<div class="-basket">', re.S)
+_TITLE = re.compile(r'<a class="-title\s*"\s+href="([^"]+)">([^<]+)</a>')
+_MANU = re.compile(r'<a class="-manufacturer"[^>]*>([^<]+)</a>')
+_IMG = re.compile(r'<div class="-thumb">.*?<img[^>]*\ssrc="([^"]+)"', re.S)
+_STOCK = re.compile(r'title="Atlikums">\s*([^<]*)<')
+_PRICE = re.compile(r'<div class="-price">\s*([\d\s.,]+)\s*€')
+
+
+class Eltek(Shop):
+    """eltek.lv — robots.txt atļauj saraksta lapas (aizliegti tikai skata režīmi ?pl[m]=, kārtošana ?o=).
+    Pirmais pieprasījums iedod sīkdatni un īsu JS pāradresāciju uz to pašu lapu; sesija sīkdatni patur kā pārlūks."""
+
+    id = "eltek"
+    name = "Eltek.lv"
+    base_url = "https://www.eltek.lv"
+    max_pages = 40
+    categories = {
+        "videokartes": "https://www.eltek.lv/video-kartes.477.g",
+        "procesori": "https://www.eltek.lv/procesori.476.g",
+        "operativa-atmina": "https://www.eltek.lv/operativa-atmina.467.g",
+        "ssd": "https://www.eltek.lv/cietie-diski-ssd.468.g",
+        "matesplates": "https://www.eltek.lv/pamatplates.475.g",
+        "barosanas-bloki": "https://www.eltek.lv/barosanas-bloki-psu.483.g",
+        "korpusi": "https://www.eltek.lv/korpusi.482.g",
+    }
+
+    def fetch(self, url: str) -> str | None:
+        html = super().fetch(url)
+        # sīkdatnes iestatīšanas lapa: <script>window.setTimeout(...document.location.href = "/"...)</script>
+        if html is not None and len(html) < 400 and "document.location.href" in html:
+            time.sleep(DELAY_SECONDS)
+            r = self.session.get(url, timeout=30)
+            html = r.text if r.status_code == 200 else None
+        return html
+
+    def page_url(self, first_url: str, page: int) -> str:
+        return first_url if page == 1 else f"{first_url}?p={page - 1}"
+
+    def parse_listing(self, html: str) -> list[dict]:
+        out, seen = [], set()
+        for b in _BLOCK.finditer(html):
+            blk = b.group(1)
+            t, p = _TITLE.search(blk), _PRICE.search(blk)
+            if not t or not p:
+                continue
+            url = self.absolute(t.group(1))
+            if url in seen:
+                continue
+            seen.add(url)
+            try:
+                price = round(float(re.sub(r"\s", "", p.group(1)).replace(",", ".")), 2)
+            except ValueError:
+                continue
+            st = _STOCK.search(blk)
+            stock = (st.group(1).strip() if st else "")
+            img = _IMG.search(blk)
+            manu = _MANU.search(blk)
+            sku = re.search(r"\.(\d+)\.p$", t.group(1))
+            out.append({
+                "title": htmlmod.unescape(t.group(2)).strip(),
+                "price": price,
+                "url": url,
+                "shop_sku": sku.group(1) if sku else url,
+                "in_stock": bool(stock) and stock not in ("0", "-"),
+                "image": self.absolute(img.group(1)) if img else None,
+                "brand_hint": htmlmod.unescape(manu.group(1)).strip() if manu and manu.group(1).strip() not in ("", "&nbsp;") else None,
+            })
+        return out
