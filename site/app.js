@@ -46,7 +46,7 @@ const GPU_ICON = `<svg viewBox="0 0 64 40" width="64" height="40" aria-hidden="t
 const SVG = (body, vb = "0 0 64 40") => `<svg viewBox="${vb}" width="64" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">${body}</svg>`;
 // kategorijai atbilstoša ikona, ja preces bildes nav
 const CAT_ICONS = {
-  videokartes: GPU_ICON,
+  videokartes: gpuIcon(),
   procesori: SVG('<rect x="18" y="6" width="28" height="28" rx="3"/><rect x="25" y="13" width="14" height="14" rx="1"/><path d="M23 2v4M32 2v4M41 2v4M23 34v4M32 34v4M41 34v4M14 11h4M14 20h4M14 29h4M46 11h4M46 20h4M46 29h4"/>'),
   "operativa-atmina": SVG('<rect x="4" y="10" width="56" height="18" rx="2"/><path d="M10 15h6v8h-6zM20 15h6v8h-6zM30 15h6v8h-6zM40 15h6v8h-6zM50 15h4v8h-4zM8 28v6M14 28v6M20 28v6M26 28v6M34 28v6M40 28v6M46 28v6M52 28v6"/>'),
   ssd: SVG('<rect x="6" y="8" width="52" height="24" rx="3"/><circle cx="14" cy="20" r="2"/><path d="M24 14h26M24 20h26M24 26h18"/>'),
