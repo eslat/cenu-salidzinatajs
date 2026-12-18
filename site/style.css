@@ -222,3 +222,9 @@ body{padding-bottom:70px}
 .btiles-row{flex-wrap:wrap;overflow:visible;padding-bottom:0}
 .modal-box{overflow-x:hidden}.modal-box .pills{margin-top:14px}
 .pills button{white-space:nowrap}.p-spark h3 .small{font-weight:500;margin-top:2px}
+/* mazais grafiks: roka, punktēta līnija, punkts, cena + datums */
+.spark-btn{cursor:pointer}.spark-wrap{position:relative;margin-top:34px}
+.sp-x{position:absolute;top:-6px;bottom:0;border-left:2px dotted var(--text);opacity:.8;pointer-events:none}
+.sp-dot{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(255,122,26,.25);pointer-events:none}
+.sp-tip{position:absolute;bottom:100%;transform:translateX(-50%);margin-bottom:6px;font-size:12px;line-height:1.35;color:var(--text);text-align:left;white-space:nowrap;pointer-events:none}
+.sp-tip b{font-size:14px}

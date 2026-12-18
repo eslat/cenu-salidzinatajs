@@ -989,7 +989,24 @@ function sparkHtml(cat, key, days) {
   let y0 = Math.min(...ys), y1 = Math.max(...ys); const pad = Math.max((y1 - y0) * 0.15, y1 * 0.02); y0 -= pad; y1 += pad;
   const X = (t) => ((t - xs[0]) / (xs[xs.length - 1] - xs[0] || 1)) * W, Y = (v) => 4 + (1 - (v - y0) / (y1 - y0)) * (H - 8);
   const line = s.map((p, i) => `${i ? "L" : "M"}${X(+p.d).toFixed(1)},${Y(p.v).toFixed(1)}`).join("");
-  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" class="spark-svg"><path d="${line}L${W},${H}L0,${H}Z" class="spark-fill"/><path d="${line}" class="spark-line"/></svg>`;
+  const pts = s.map((p) => [+(X(+p.d) / W * 100).toFixed(2), +(Y(p.v) / H * 100).toFixed(2), p.v, p.d.toLocaleDateString("lv-LV").replace(/\.$/, "")]);
+  return `<div class="spark-wrap" data-pts='${JSON.stringify(pts)}'><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" class="spark-svg"><path d="${line}L${W},${H}L0,${H}Z" class="spark-fill"/><path d="${line}" class="spark-line"/></svg>
+    <div class="sp-x" hidden></div><div class="sp-dot" hidden></div><div class="sp-tip" hidden></div></div>`;
+}
+// mazā grafika kursors: punktēta līnija, punkts un cena ar datumu
+function bindSpark(root) {
+  const w = root.querySelector(".spark-wrap");
+  if (!w) return;
+  const pts = JSON.parse(w.dataset.pts), x = w.querySelector(".sp-x"), dot = w.querySelector(".sp-dot"), tip = w.querySelector(".sp-tip");
+  w.onmousemove = (e) => {
+    const r = w.getBoundingClientRect(), px = ((e.clientX - r.left) / r.width) * 100;
+    const p = pts.reduce((a, b) => (Math.abs(b[0] - px) < Math.abs(a[0] - px) ? b : a));
+    x.hidden = dot.hidden = tip.hidden = false;
+    x.style.left = dot.style.left = `${p[0]}%`; dot.style.top = `${p[1]}%`;
+    tip.innerHTML = `<b>${eur(p[2])}</b><br>${esc(p[3])}`;
+    tip.style.left = `${p[0]}%`; tip.style.transform = `translateX(${p[0] < 30 ? -4 : p[0] > 70 ? -96 : -50}%)`;
+  };
+  w.onmouseleave = () => { x.hidden = dot.hidden = tip.hidden = true; };
 }
 // lielais cenu vēstures logs: periods + zemākā / vidējā / augstākā cena ar starpību pret šodienu
 function openPriceModal(cat, key, title, days = 90) {
@@ -1121,9 +1138,7 @@ function viewProduct(cat, key, vram = 0) {
       <div class="p-spark">
         <div class="panel-head"><h3>Cenu vēsture<div class="muted small">${histLbl}</div></h3>
           <div class="pills" id="range">${[[90, "3M", "3 mēneši"], [180, "6M", "6 mēneši"], [365, "1G", "1 gads"]].map(([v, l, t]) => `<button data-d="${v}" title="${t}" class="${v === 90 ? "on" : ""}">${l}</button>`).join("")}</div></div>
-        <button class="spark-btn" id="spark" title="Atvērt lielu grafiku">${sparkHtml(cat, hkey, 90)}</button>
-        <div class="spark-stats">${trendTxt(t30, "30 dienās")}<div class="stat"><div class="muted">Zemākā jebkad</div><div>${hs.length ? eur(Math.min(...hs)) : "–"}</div></div></div>
-        <button class="linkbtn" id="spark-open">🔍 Atvērt lielu grafiku</button>
+        <button class="spark-btn" id="spark" aria-label="Atvērt lielu cenu grafiku">${sparkHtml(cat, hkey, 90)}</button>
       </div>
     </div>
     <div class="cat-layout p-layout">
@@ -1167,10 +1182,10 @@ function viewProduct(cat, key, vram = 0) {
   let sparkDays = 90;
   $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {
     $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
-    sparkDays = +b.dataset.d; document.getElementById("spark").innerHTML = sparkHtml(cat, hkey, sparkDays);
+    sparkDays = +b.dataset.d; document.getElementById("spark").innerHTML = sparkHtml(cat, hkey, sparkDays); bindSpark($app);
   }));
   const openM = () => openPriceModal(cat, hkey, pick0 ? pick0.title : p.name + (histOf ? " (ar filtriem)" : ""), sparkDays);
-  document.getElementById("spark").onclick = openM; document.getElementById("spark-open").onclick = openM;
+  document.getElementById("spark").onclick = openM; bindSpark($app);
   $app.querySelectorAll("[data-bt]").forEach((b) => (b.onclick = () => {
     const g = getFilters(cat); if (b.dataset.bt) g.brand = [b.dataset.bt]; else delete g.brand;
     setFilters(cat, g); state.pick = null; viewProduct(cat, key);
