@@ -284,3 +284,11 @@ def test_generic_model():
     assert generic_model("Arctic P12 Pro A-RGB, 3 Pack, Black")["key"] != generic_model("Arctic P12 Pro A-RGB, Black")["key"]
     assert generic_model("Corsair iCUE 4000X RGB ATX White")["key"] != generic_model("Corsair iCUE 7000X RGB Black")["key"]
     assert generic_model("Gembird Fornax 2000, Tempered Glass")["key"] != generic_model("Gembird Fornax 2500 RGB")["key"]
+
+
+def test_storage_model():
+    from scraper.normalize import storage_model
+    a = storage_model("Samsung 990 PRO 4TB M.2 2280 PCI-E x4 Gen4 NVMe")
+    assert a["key"] == storage_model("Cietais disks Samsung 990 PRO 4TB")["key"]
+    assert a["key"] != storage_model("Samsung 990 PRO 2TB M.2")["key"]
+    assert storage_model('WD Blue 2TB 2.5" SATA III (WD20SPZX)')["key"] != storage_model('WD Blue 2TB 3.5" SATA III (WD20EARZ)')["key"]

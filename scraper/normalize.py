@@ -377,8 +377,49 @@ def generic_model(title: str) -> dict | None:
     return {"key": "m-" + slug(brand) + "-" + key, "name": f"{brand} {name}"}
 
 
+# ---------- SSD / HDD: ražotājs + sērija + apjoms (1 TB ≠ 2 TB) ----------
+_ST_CAP = re.compile(r"\b(\d+(?:[.,]\d+)?)\s?(TB|GB)\b", re.I)
+_ST_STOP = re.compile(r"^(?:m\.?2|nvme|pcie|pci|pci-?e|sata\w*|2[.,]5\W*|3[.,]5\W*|gen\d|ssd|hdd|internal|iekšēj\w*|cietais|disks?|drive|solid|state|"
+                      r"\d{4}|mb/s|read|cache|rpm|\d+rpm|nas|surveillance|interface|form|tlc|qlc|mlc|3d|nand|v-nand|u\.2|e1\.s|mm)$", re.I)
+_ST_SKIP = {"ssd", "disks", "disk", "cietais", "cietā", "diska", "drive", "western", "digital", "wd", "sandisk", "by", "the", "new"}
+
+
+def storage_model(title: str) -> dict | None:
+    """'Samsung 990 PRO 4TB M.2 ...' un 'Cietais disks Samsung 990 PRO 4 TB' -> 'Samsung 990 PRO 4 TB'."""
+    title = _strip_specs(title)
+    brand = brand_of(title)
+    cap = _ST_CAP.search(title)
+    if not brand or not cap or title.count("|") >= 3:
+        return None
+    size = float(cap.group(1).replace(",", "."))
+    gb = int(size * 1000) if cap.group(2).upper() == "TB" else int(size)
+    t = _ST_CAP.sub(" ", re.sub(r"\(.*?\)", " ", title))
+    bw = {w.lower() for w in re.findall(r"\w+", brand)}
+    toks = []
+    for w in re.findall(r"[\w+.\"-]+|[,|/(—–]", t):
+        lw = w.lower().strip('."-')
+        if w in (",", "|", "/", "(", "—", "–") or _ST_STOP.match(lw):
+            if toks:
+                break
+            continue
+        if not lw or lw in bw or lw in _ST_SKIP or lw in _GEN_SKIP:
+            continue
+        toks.append(w.strip('"'))
+        if len(toks) == 3:
+            break
+    if not toks:
+        return None
+    cap_txt = f"{gb // 1000} TB" if gb >= 1000 and gb % 1000 == 0 else f"{gb} GB"
+    name = " ".join(toks)
+    ff = re.search(r"\b([23])[.,]5\s?(?:\"|''|collu|inch|in\b|”)", title)
+    if ff and re.search(r"\bhdd\b|cietais disks|hard|rpm|apgr|barracuda|ironwolf|skyhawk|exos|ultrastar|\bWD\d", title, re.I) and not re.search(r"ssd|nvme", title, re.I):
+        name += f' {ff.group(1)}.5"'  # 2,5" un 3,5" HDD ir dažādi diski
+    return {"key": "st-" + slug(brand) + "-" + re.sub(r"[^a-z0-9]", "", name.lower()) + f"-{gb}", "name": f"{brand} {name} {cap_txt}"}
+
+
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model,
-             "korpusi": generic_model, "dzesetaji": generic_model, "skanas-kartes": generic_model}
+             "korpusi": generic_model, "dzesetaji": generic_model, "skanas-kartes": generic_model,
+             "ssd": storage_model, "hdd": storage_model}
 
 
 # ---------- ražotājs (zīmols) ----------
