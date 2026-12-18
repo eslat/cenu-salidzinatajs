@@ -120,6 +120,8 @@ _MUST_RE = {
         r"|\bcpu\b|processor|procesor|\ba[468]-\d{4}|\bfx-\d",
         re.I,
     ),
+    # SSD: jābūt diska pazīmei (ne baterijas, sienas stiprinājumi, VoIP plates)
+    "ssd": re.compile(r"ssd|nvme|sata|m\.2|cietviel|legend|internal|iekšēj|cietais disk|solid|\bSAS\b|\bU\.[23]\b|pci|\d+\s*[GT]B?\b|\d+T\d", re.I),
 }
 
 # preces, kas noteikti nepieder kategorijai, pat ja nosaukumā ir kāds atļautais vārds
@@ -133,7 +135,7 @@ _DENY_RE = {"videokartes": re.compile(
         re.I),
     # telefoni u.c. ierīces, kuru nosaukumā ir "128GB"
     # ārējie korpusi un cietie diski (HDD) SSD sarakstā
-    "ssd": re.compile(r"voip|vertical|external|ārēj|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr", re.I),
+    "ssd": re.compile(r"batter|energizer|stiprinājum|voip|vertical|external|ārēj|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr", re.I),
     "operativa-atmina": re.compile(r"(?<![-/])\b[45]G\b|smartphone|viedtālrun|mobilais tālrun|planšet|\btablet\b", re.I),
 }
 

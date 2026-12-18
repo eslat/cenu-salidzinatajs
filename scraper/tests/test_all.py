@@ -251,3 +251,11 @@ def test_is_junk_ssd():
     assert is_junk("Natec - Rhino M.2 NVME Lite USB-C External, Gen 2 Steel Navy", "ssd")
     assert is_junk("ThinkSystem 2,5 collu 600 GB 10 000 datu nesējs", "ssd")
     assert not is_junk("Samsung 990 PRO, 2TB, M.2 Gen4 x4, With Heatsink", "ssd")
+
+
+def test_is_junk_ssd_other():
+    from scraper.normalize import is_junk
+    assert is_junk("Energizer baterijas Ultimate litija LR6/AA 1.5V", "ssd")
+    assert is_junk("TVM 3245 Comfort sienas stiprinājums Motion+ 19", "ssd")
+    assert not is_junk("Cietais disks Kingston NV3 500GB", "ssd")
+    assert not is_junk("ADATA LEGEND 860 SLEG-860-1000GCS internal soli", "ssd")

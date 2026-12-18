@@ -74,6 +74,23 @@ async function load() {
   ]);
   if (!offers) throw new Error("nav cenu datu");
   Object.assign(state, { data: offers, coupons: coupons.coupons || [], history, specs: specs.models || {}, cpu: cpuSpecs.models || {} });
+  // drošības filtrs: svešas preces paslēpj uzreiz, vēl pirms nākamā datu atjaunojuma (tas pats ir arī skrāpētājā)
+  const JUNK = {
+    ssd: /batter|energizer|stiprinājum|voip|vertical|external|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr/i,
+    procesori: /radiatora ventilator|ventilatora komplekt|termisk\w* ventilator|heatsink|deqster/i,
+    "operativa-atmina": /(?<![-/])\b[45]G\b|smartphone|viedtālrun/i,
+  };
+  for (const [cat, rx] of Object.entries(JUNK)) {
+    const ps = offers.categories[cat];
+    if (!ps) continue;
+    offers.categories[cat] = ps.filter((p) => {
+      const os = p.offers.filter((o) => !rx.test(o.title));
+      if (os.length === p.offers.length) return true;
+      if (!os.length) return false;
+      p.offers = os; p.min_price = Math.min(...os.map((o) => o.price)); p.shop_count = new Set(os.map((o) => o.shop)).size;
+      return true;
+    });
+  }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
   window.addEventListener("hashchange", route);
