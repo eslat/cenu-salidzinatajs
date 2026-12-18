@@ -483,6 +483,14 @@ function viewProduct(cat, key, vram = 0) {
   const ex = explain(p);
   const best = p.offers[0];
   const shops = [...new Set(p.offers.map((o) => o.shop))];
+  // neparasti zema cena salīdzinājumā ar citiem tā paša modeļa (un atmiņas) piedāvājumiem: var būt veikala kļūda vai jau mainījusies
+  const lowPrice = (o) => {
+    const xs = p.offers.filter((x) => x !== o && (!o.vram || !x.vram || x.vram === o.vram)).map((x) => x.price).sort((a, b) => a - b);
+    return xs.length >= 3 && o.price < 0.65 * xs[Math.floor(xs.length / 2)];
+  };
+  const hrs = Math.max(0, Math.round((Date.now() - new Date(state.data.updated_at)) / 36e5));
+  const agoTxt = `Cenas pārbaudītas ${hrs < 1 ? "pirms mazāk nekā stundas" : `pirms ${hrs} h`}`;
+  const lowWarn = '<span class="chip warn-chip" title="Cena ir daudz zemāka nekā citiem šī modeļa piedāvājumiem. Veikals to var būt jau mainījis vai tā ir kļūda.">Aizdomīgi zema cena, pārbaudi veikalā</span>';
   const offerRow = (o, i) => {
     const codes = couponsFor(o.shop).filter((c) => c.code);
     const d = o.d || {};
@@ -492,7 +500,7 @@ function viewProduct(cat, key, vram = 0) {
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
         <div class="o-meta"><span class="shop">${esc(shopName(o.shop))}</span>
         <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
-        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}</div>
+        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${lowPrice(o) ? lowWarn : ""}</div>
         ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
       <div class="pr">${eur(o.price)}</div>
       <div class="o-act"><a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
@@ -519,7 +527,8 @@ function viewProduct(cat, key, vram = 0) {
         ${s ? `<div class="spec-chips"><span class="chip">${vramTxt(p, s)} ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
         <div class="best"><div><div class="lbl">Lētākā cena šobrīd</div><div class="p">${eur(best.price)}</div>
-          <div class="muted">${esc(shopName(best.shop))} · ${pl(p.offers.length, "piedāvājums", "piedāvājumi")}</div></div>
+          <div class="muted">${esc(shopName(best.shop))} · ${pl(p.offers.length, "piedāvājums", "piedāvājumi")}</div>
+          <div class="muted small">${agoTxt}</div>${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
