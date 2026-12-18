@@ -35,16 +35,30 @@ const specFor = (p) => { const s = state.specs[p.key]; return s && p.vram ? { ..
 const vramTxt = (p, s) => { const v = p.vram ? [p.vram] : (p.vrams || []).length ? p.vrams : s ? s.vram_opts || [s.vram] : []; return v.length ? `${v.join(" / ")} GB` : ""; };
 const pHref = (p) => `#/p/${p.cat}/${p.key}${p.vram ? `/${p.vram}` : ""}`;
 const GPU_ICON = `<svg viewBox="0 0 64 40" width="64" height="40" aria-hidden="true"><rect x="2" y="6" width="56" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="40" cy="19" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 32v4h20v-4" fill="none" stroke="currentColor" stroke-width="2"/></svg>`;
-// src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda ikonu
-const imgWell = (src, alt, cls = "") => {
-  const list = [...new Set((Array.isArray(src) ? src : [src]).filter(Boolean).map(safeUrl).filter((u) => u !== "#"))];
-  if (!list.length) return `<div class="img-well ${cls}"><span class="ph">${GPU_ICON}</span></div>`;
-  return `<div class="img-well ${cls}"><img src="${esc(list[0])}" data-fb="${esc(JSON.stringify(list.slice(1)))}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="imgFallback(this)"></div>`;
+const SVG = (body, vb = "0 0 64 40") => `<svg viewBox="${vb}" width="64" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">${body}</svg>`;
+// kategorijai atbilstoša ikona, ja preces bildes nav
+const CAT_ICONS = {
+  videokartes: GPU_ICON,
+  procesori: SVG('<rect x="18" y="6" width="28" height="28" rx="3"/><rect x="25" y="13" width="14" height="14" rx="1"/><path d="M23 2v4M32 2v4M41 2v4M23 34v4M32 34v4M41 34v4M14 11h4M14 20h4M14 29h4M46 11h4M46 20h4M46 29h4"/>'),
+  "operativa-atmina": SVG('<rect x="4" y="10" width="56" height="18" rx="2"/><path d="M10 15h6v8h-6zM20 15h6v8h-6zM30 15h6v8h-6zM40 15h6v8h-6zM50 15h4v8h-4zM8 28v6M14 28v6M20 28v6M26 28v6M34 28v6M40 28v6M46 28v6M52 28v6"/>'),
+  ssd: SVG('<rect x="6" y="8" width="52" height="24" rx="3"/><circle cx="14" cy="20" r="2"/><path d="M24 14h26M24 20h26M24 26h18"/>'),
+  matesplates: SVG('<rect x="10" y="2" width="44" height="36" rx="2"/><rect x="18" y="8" width="12" height="12"/><path d="M36 8h12M36 12h12M36 16h12M16 26h32M16 31h32"/>'),
+  "barosanas-bloki": SVG('<rect x="6" y="6" width="52" height="28" rx="3"/><circle cx="24" cy="20" r="9"/><path d="M24 11v18M15 20h18M44 14h8M44 20h8M44 26h8"/>'),
+  korpusi: SVG('<rect x="18" y="2" width="28" height="36" rx="3"/><circle cx="32" cy="12" r="3"/><path d="M24 22h16M24 27h16M24 32h16"/>'),
 };
+const catIcon = (cat) => CAT_ICONS[cat] || CAT_ICONS.procesori;
+// src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda kategorijas ikonu
+const imgWell = (src, alt, cls = "", cat = "videokartes") => {
+  const list = [...new Set((Array.isArray(src) ? src : [src]).filter(Boolean).map(safeUrl).filter((u) => u !== "#"))];
+  if (!list.length) return `<div class="img-well ${cls}"><span class="ph">${catIcon(cat)}</span></div>`;
+  return `<div class="img-well ${cls}"><img src="${esc(list[0])}" data-fb="${esc(JSON.stringify(list.slice(1)))}" data-cat="${esc(cat)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="imgFallback(this)"></div>`;
+};
+// piedāvājuma bilde; procesoriem (viena un tā pati prece visos veikalos) ja nav, ņem cita veikala bildi
+const offerImgs = (cat, p, o) => [o.image, o.image_fb, ...(cat === "procesori" ? prodImgs(p) : [])];
 window.imgFallback = (img) => {
   const rest = JSON.parse(img.dataset.fb || "[]");
   if (rest.length) { img.dataset.fb = JSON.stringify(rest.slice(1)); img.src = rest[0]; return; }
-  img.replaceWith(Object.assign(document.createElement("span"), { className: "ph", innerHTML: GPU_ICON }));
+  img.replaceWith(Object.assign(document.createElement("span"), { className: "ph", innerHTML: catIcon(img.dataset.cat) }));
 };
 // produkta bilžu kandidāti: galvenā + visu piedāvājumu bildes (citā veikalā bilde var būt pieejama)
 const prodImgs = (p) => [p.image, ...(p.offers || []).flatMap((o) => [o.image, o.image_fb])].filter(Boolean).slice(0, 8);
@@ -135,9 +149,9 @@ function renderCompareBar() {
     ${items.map((p) => `<span class="chip">${esc(p.name)}</span>`).join("")}
     <a class="btn" href="#/salidzinat">${items.length >= 2 ? "Salīdzināt" : "Izvēlies vēl vienu"} →</a>
     <button class="linkbtn" id="cb-clear">Notīrīt</button></div>` : ""}
-    ${offs.length ? `<div class="wrap cb-inner"><span class="muted">Kartes salīdzināšanai (${offs.length}/${MAX_OCMP}):</span>
+    ${offs.length ? `<div class="wrap cb-inner"><span class="muted">${ocmpWords(offs[0].cat)[1]} salīdzināšanai (${offs.length}/${MAX_OCMP}):</span>
     ${offs.map((x) => `<span class="chip" title="${esc(x.o.title)}">${esc(x.o.brand || "")} ${esc(shopName(x.o.shop))} ${eur0(x.o.price)}</span>`).join("")}
-    <a class="btn" href="#/salidzinat-kartes">${offs.length >= 2 ? "Salīdzināt kartes" : "Izvēlies vēl vienu"} →</a>
+    <a class="btn" href="#/salidzinat-kartes">${offs.length >= 2 ? `Salīdzināt ${ocmpWords(offs[0].cat)[2]}` : "Izvēlies vēl vienu"} →</a>
     <button class="linkbtn" id="cb-oclear">Notīrīt</button></div>` : ""}`;
   const c1 = document.getElementById("cb-clear"), c2 = document.getElementById("cb-oclear");
   if (c1) c1.onclick = () => { state.compare = []; localStorage.setItem("compare", "[]"); route(); };
@@ -151,7 +165,7 @@ function productCard(p) {
   const cs = p.cat === "procesori" && state.cpu[p.key];
   const tr = trend(p.cat, p.hkey || p.key, 30);
   return `<a class="card" href="${pHref(p)}">
-    ${imgWell(prodImgs(p), p.name)}
+    ${imgWell(prodImgs(p), p.name, "", p.cat)}
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
       ${cs ? `<div class="specline">${cs.cores} kodoli / ${cs.threads} pavedieni · ${cs.tdp} W</div>` : ""}
@@ -606,7 +620,7 @@ function viewProduct(cat, key, vram = 0) {
     const d = o.d || {};
     const facts = [o.vram ? `${o.vram} GB` : "", d.boost ? `${d.boost} MHz` : "", d.hdmi != null ? `${d.hdmi}× HDMI` : "", d.dp != null ? `${d.dp}× DP` : "", d.length ? `${d.length} mm` : ""].filter(Boolean);
     return `<div class="offer ${i === 0 ? "first" : ""}">
-      ${imgWell([o.image, o.image_fb], o.title, "sm")}
+      ${imgWell(offerImgs(cat, p, o), o.title, "sm", cat)}
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
         <div class="o-meta"><span class="shop">${esc(shopName(o.shop))}</span>
         <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
@@ -631,7 +645,7 @@ function viewProduct(cat, key, vram = 0) {
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / <a href="${`#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
     <div class="p-head">
-      ${imgWell(prodImgs(p), p.name, "lg")}
+      ${imgWell(prodImgs(p), p.name, "lg", cat)}
       <div class="p-head-info">
         <h1>${esc(p.name)}</h1>
         ${s ? `<div class="spec-chips"><span class="chip">${vramTxt(p, s)} ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
@@ -693,6 +707,8 @@ function viewProduct(cat, key, vram = 0) {
 // ---------- konkrētu piedāvājumu (karšu) salīdzināšana ----------
 const MAX_OCMP = 4;
 const oid = (cat, key, o) => `${cat}|${key}|${o.url}`;
+const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"] };
+const ocmpWords = (cat) => OCMP_WORDS[cat] || ["Preču", "Preces", "preces"];
 function findOffer(id) {
   const [cat, key, ...rest] = id.split("|");
   const p = findProduct(cat, key);
@@ -701,7 +717,13 @@ function findOffer(id) {
 }
 function toggleOcmp(id) {
   const i = state.ocmp.indexOf(id);
-  if (i >= 0) state.ocmp.splice(i, 1); else { if (state.ocmp.length >= MAX_OCMP) state.ocmp.shift(); state.ocmp.push(id); }
+  if (i >= 0) state.ocmp.splice(i, 1);
+  else {
+    const cat = id.split("|")[0];
+    if (state.ocmp.some((x) => x.split("|")[0] !== cat)) { state.ocmp = []; toast("Salīdzināt var tikai vienas kategorijas preces, tāpēc iepriekšējā izvēle notīrīta."); }
+    if (state.ocmp.length >= MAX_OCMP) state.ocmp.shift();
+    state.ocmp.push(id);
+  }
   localStorage.setItem("ocmp", JSON.stringify(state.ocmp));
   bindOcmpButtons(); renderCompareBar();
 }
@@ -716,9 +738,11 @@ function viewOfferCompare() {
   nav(null);
   const items = state.ocmp.map(findOffer).filter(Boolean);
   if (items.length < 2) {
-    $app.innerHTML = `<h1>Karšu salīdzināšana</h1><p class="empty">Izvēlies vismaz 2 piedāvājumus, spiežot “+ Salīdzināt” pie konkrētas kartes modeļa lapā. <a href="#/k/videokartes">Uz videokartēm →</a></p>`;
+    $app.innerHTML = `<h1>Piedāvājumu salīdzināšana</h1><p class="empty">Izvēlies vismaz 2 piedāvājumus, spiežot “+ Salīdzināt” pie piedāvājuma modeļa lapā. <a href="#/k/videokartes">Uz videokartēm →</a></p>`;
     return;
   }
+  const cat = items[0].cat, W = ocmpWords(cat);
+  items.forEach((it) => annotate(cat, it.p));
   const v = (x) => (x == null || x === "" ? "–" : x);
   const num = (fn, higher) => {
     const vals = items.map(fn).filter((x) => typeof x === "number");
@@ -727,11 +751,33 @@ function viewOfferCompare() {
     return (it) => fn(it) === b;
   };
   const sp = (it) => state.specs[it.key] || {};
-  const rows = [
+  const base = [
     ["Cena", (it) => eur(it.o.price), num((it) => it.o.price, false)],
     ["Veikals", (it) => esc(shopName(it.o.shop)), () => false],
     ["Pieejamība", (it) => (it.o.in_stock ? '<span class="stock y">● Pieejams</span>' : '<span class="stock n">● Pasūtāms</span>'), () => false],
     ["Ražotājs", (it) => esc(v(it.o.brand)), () => false],
+  ];
+  const cs = (it) => state.cpu[it.key] || {};
+  const cpuRows = [
+    ["Modelis", (it) => esc(it.p.name), () => false],
+    ["Sērija", (it) => esc(v(it.o._fam)), () => false],
+    ["Paredzēts", (it) => esc(v(it.o._seg)), () => false],
+    ["Ligzda (socket)", (it) => esc(v(it.o._sock)), () => false],
+    ["Kodoli / pavedieni", (it) => v(cs(it).cores ? `${cs(it).cores} / ${cs(it).threads}` : it.o._cores), num((it) => cs(it).cores || it.o._cores, true)],
+    ["Veiktspēja spēlēs", (it) => v(cs(it).game ? `${cs(it).game}/100` : null), num((it) => cs(it).game, true)],
+    ["Veiktspēja darbā", (it) => v(cs(it).multi ? `${cs(it).multi}/100` : null), num((it) => cs(it).multi, true)],
+    ["Enerģijas patēriņš (TDP)", (it) => v(cs(it).tdp ? `${cs(it).tdp} W` : null), () => false],
+    ["Iepakojums", (it) => esc(v(it.o._pack)), () => false],
+  ];
+  const ramRows = [
+    ["Kopējais apjoms", (it) => v(it.o._gb ? `${it.o._gb} GB` : null), num((it) => it.o._gb, true)],
+    ["Moduļu skaits", (it) => v(it.o._kit), () => false],
+    ["Atmiņas veids", (it) => esc(v(it.o._mem)), () => false],
+    ["Frekvence", (it) => v(it.o._mhz ? `${it.o._mhz} MHz` : null), num((it) => it.o._mhz, true)],
+    ["Latentums (CL)", (it) => v(it.o._cl ? `CL${it.o._cl}` : null), num((it) => it.o._cl, false)],
+    ["Paredzēts", (it) => esc(v(it.o._seg)), () => false],
+  ];
+  const gpuRows = [
     ["Mikroshēma", (it) => esc(v(it.o._chip || it.p.name)), () => false],
     ["Video atmiņa", (it) => v(it.o.vram ? `${it.o.vram} GB ${it.o._mem || ""}` : null), num((it) => it.o.vram, true)],
     ["Atmiņas kopne", (it) => v(it.o._bus ? `${it.o._bus}-bit` : null), () => false],
@@ -748,15 +794,16 @@ function viewOfferCompare() {
     ["Enerģijas patēriņš", (it) => v(it.o.d?.tdp || sp(it).tdp ? `${it.o.d?.tdp || sp(it).tdp} W` : null), () => false],
     ["Ieteicamais barošanas bloks", (it) => v(it.o.d?.psu ? `${it.o.d.psu} W` : null), () => false],
   ];
-  const missing = items.some((it) => !it.o.d);
-  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Karšu salīdzināšana</div><h1>Karšu salīdzināšana</h1>
+  const rows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : [["Modelis", (it) => esc(it.p.name), () => false]])];
+  const missing = cat === "videokartes" && items.some((it) => !it.o.d);
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / ${W[0]} salīdzināšana</div><h1>${W[0]} salīdzināšana</h1>
     <div class="cmp-wrap"><table class="cmp">
-      <tr><th></th>${items.map((it) => `<td class="cmp-head">${imgWell([it.o.image, it.o.image_fb], it.o.title)}<div class="name small">${esc(it.o.title)}</div>
+      <tr><th></th>${items.map((it) => `<td class="cmp-head">${imgWell(offerImgs(it.cat, it.p, it.o), it.o.title, "", it.cat)}<div class="name small">${esc(it.o.title)}</div>
         <a class="btn" href="${safeUrl(it.o.url)}" data-shop="${esc(it.o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
         <button class="linkbtn" data-oremove="${esc(oid(it.cat, it.key, it.o))}">Noņemt ✕</button></td>`).join("")}</tr>
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((it) => `<td class="${isBest(it) ? "win" : ""}">${fn(it)}</td>`).join("")}</tr>`).join("")}
     </table></div>
-    <p class="muted small">Parametri nolasīti no veikalu preču lapām${missing ? "; dažām kartēm tie vēl tiek apkopoti un parādīsies pēc nākamās datu atjaunošanas" : ""}. Pirms pirkuma pārbaudi tos veikala lapā. Zaļi iezīmēta zemākā cena un augstākās frekvences.</p>`;
+    <p class="muted small">Parametri nolasīti no veikalu preču ${cat === "videokartes" ? "lapām" : "nosaukumiem"}${missing ? "; dažām kartēm tie vēl tiek apkopoti un parādīsies pēc nākamās datu atjaunošanas" : ""}. Pirms pirkuma pārbaudi tos veikala lapā. Zaļi iezīmēts labākais rādītājs.</p>`;
   $app.querySelectorAll("[data-oremove]").forEach((b) => (b.onclick = () => { toggleOcmp(b.dataset.oremove); viewOfferCompare(); }));
 }
 
@@ -803,7 +850,7 @@ function viewCompare() {
   $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Salīdzināšana</div><h1>Salīdzināšana</h1>
     ${verdict}
     <div class="cmp-wrap"><table class="cmp">
-      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(prodImgs(i), i.name)}<div class="name">${esc(i.name)}</div></a>
+      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(prodImgs(i), i.name, "", i.cat)}<div class="name">${esc(i.name)}</div></a>
         <button class="linkbtn" data-remove="${ckey(i.cat, i.key)}">Noņemt ✕</button></td>`).join("")}</tr>
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
       <tr><th>Kam piemērota</th>${items.map((i) => `<td class="small">${esc(i.ex?.use || "–")}</td>`).join("")}</tr>
@@ -838,7 +885,7 @@ function viewCompareGeneric(items) {
   ];
   $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Salīdzināšana</div><h1>Salīdzināšana</h1>
     <div class="cmp-wrap"><table class="cmp">
-      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(prodImgs(i), i.name)}<div class="name">${esc(i.name)}</div></a>
+      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(prodImgs(i), i.name, "", i.cat)}<div class="name">${esc(i.name)}</div></a>
         <button class="linkbtn" data-remove="${ckey(i.cat, i.key)}">Noņemt ✕</button></td>`).join("")}</tr>
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
       <tr><th></th>${items.map((i) => `<td><a class="btn" href="#/p/${i.cat}/${i.key}">Skatīt cenas →</a></td>`).join("")}</tr>
