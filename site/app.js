@@ -169,6 +169,14 @@ async function load() {
       return true;
     });
   }
+  // mātesplates bez mikroshēmas un ligzdas (nesaprotami nosaukumi) un klēpjdatoru plates – ārā
+  if (offers.categories.matesplates) offers.categories.matesplates = offers.categories.matesplates.filter((p) => {
+    if (/\bxps\b|klēpj|laptop|notebook|thinkpad|elitebook|latitude|ideapad|vivobook|zenbook|macbook|\bBRZ\b|\|\s*atjau/i.test(p.name)) return false;
+    const m = mbInfo(p.name); if (!(m.chip || m.sock)) return false;
+    p.name = p.name.replace(/^(?:pamatplate|mātesplate)\s+/i, "");
+    return true;
+  });
+  for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
   window.addEventListener("hashchange", route);
@@ -233,6 +241,45 @@ function nav(active) {
   updCmpCount();
 }
 function updCmpCount() { const n = state.compare.length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
+// garie veikala nosaukumi "Mainboard|MSI|Intel H610|LGA1700|…|PRO H610M-E" → "MSI PRO H610M-E"
+const UPPER_OK = new Set(["ASUS", "MSI", "AMD", "NZXT", "ADATA", "XPG", "AGI", "PNY", "HP", "BTF", "RGB", "ARGB", "ATX", "ITX", "EVO", "PRO", "NVMe", "SSD", "OC", "II", "III", "VE", "TUF", "ROG", "MAG", "MPG", "MEG", "WIFI", "LP", "MAX", "SFX", "ICE"]);
+const BRAND_FIX = { ASROCK: "ASRock", SANDISK: "SanDisk", "AGI TECHNOLOGY": "AGI", "WESTERN DIGITAL": "WD", "LIAN LI": "Lian Li", "BE QUIET": "be quiet!", "GOLDEN TIGER": "Golden Tiger", "COOLER MASTER": "Cooler Master", "FRACTAL DESIGN": "Fractal Design" };
+const tidyCaps = (x) => x.replace(/[®™]/g, "").replace(/\b[A-Z]{4,}\b/g, (w) => (UPPER_OK.has(w) ? w : w[0] + w.slice(1).toLowerCase())).replace(/\s+/g, " ").trim();
+const SPEC_SEG = /\b(?:GB|TB|MHz|bit|Watts?|W|V|Cache|Cores?|Desktop|Galddators|NVMe|M\.2|E?ATX|ITX|SFX|DDR\d|Yes|No|rating|speed|MTBF|Box|Tray|Active|Passive|Socket|PCI|slots?|Memory|Alder|Raptor|Arrow|Tower|MidiTower|80 ?PLUS|Gold|Bronze|Platinum|Titanium|Modular|Fansink|GDDR\d|SAM\d|LGA|PC|Not included|features|Supported|Efficiency|PFC|Peak)\b|^(?:Black|White|Silver|Mel\w*|Colour.*)$|^\s*\d|…$|^(?:Intel|AMD|NVIDIA)\s+[A-Z]?\d{3}\w*(?:\s+Express)?$|^(?:Intel|AMD|NVIDIA)$/i;
+const ALT_PREFIX = /^(?:SSD Disks?|SSD|Pamatplate|Mātesplate|Korpuss|Datora korpuss|Barošanas bloks|Videokarte|Procesors|CPU)\s+/i;
+function cleanName(cat, p) {
+  // ja kādā citā veikalā tai pašai precei ir parasts nosaukums, ņem to
+  const alt = p.offers.map((o) => o.title.replace(ALT_PREFIX, "").trim()).filter((t) => !t.includes("|") && t.length >= 8 && /\d/.test(t) && t.split(" ").length >= 2).sort((a, b) => a.length - b.length)[0];
+  const segs = p.name.split("|").map((x) => x.trim()).filter(Boolean);
+  if (segs.length < 3) return p.name.replace(/\s*\|\s*/g, " ").trim();
+  const brand = BRAND_FIX[segs[1].toUpperCase()] || tidyCaps(segs[1]);
+  if (alt && !/^(?:midi|mini|micro)?\s?tower\b/i.test(alt)) {
+    const a = alt.length > 70 ? alt.slice(0, 70).replace(/[\s,]+\S*$/, "") : alt;
+    return a.toLowerCase().includes(brand.split(" ")[0].toLowerCase()) ? a : `${brand} ${a}`;
+  }
+  const rest = segs.slice(2);
+  const free = rest.filter((x) => !SPEC_SEG.test(x) && !/^[A-Z0-9.()-]{9,}$/.test(x));
+  const cap = (rest.find((x) => /^\d+\s?(?:GB|TB)$/i.test(x)) || "").replace(/\s/g, "");
+  const watt = ((rest.join("|").match(/\b(\d{3,4})\s?(?:W|Watts)\b/) || [])[1] || "");
+  let model;
+  if (cat === "procesori") {
+    const m = rest.find((x) => /^(?:i[3579]-\d{4,5}\w*|U[3579]-\d{3}\w*|\d{3}K?F?\b.*|Ryzen.*\d{4}\w*)$/i.test(x)) || "";
+    let fam = (rest.find((x) => /Core|Ryzen|Xeon|Pentium|Celeron/i.test(x)) || "").replace(/^Intel\s*/i, "").replace(/[®™]/g, "");
+    if (/^i\d-/i.test(m)) fam = fam.replace(/\s+i\d$/i, "");
+    model = [fam, m].filter(Boolean).join(" ");
+  } else if (cat === "matesplates") {
+    const last = segs[segs.length - 1];
+    model = !SPEC_SEG.test(last) && /\d/.test(last) ? last : p.key.replace(/^(?:mpn|pro)-/, "").toUpperCase();
+  } else {
+    model = (free[0] || "").replace(/\s*\([^)]*\)/g, "");
+    if (cat === "ssd" && cap) model += ` ${cap}`;
+    if (cat === "barosanas-bloki" && watt && !model.includes(watt)) model += ` ${watt} W`;
+    if (cat === "korpusi" && !model) model = free[0] || "";
+  }
+  model = tidyCaps((model || "").replace(/\bPower Supply\b|\bGraphics Card\b/gi, ""));
+  if (model.toLowerCase().startsWith(brand.toLowerCase() + " ")) model = model.slice(brand.length + 1);
+  return model ? `${brand} ${model}`.replace(/\s+/g, " ").trim() : brand;
+}
 // sadaļas izvēlne: atveras uzvedot peli (CSS) vai uzspiežot (telefonā)
 document.getElementById("cat-nav").addEventListener("click", (e) => {
   const sec = e.target.closest(".sec"); if (!sec) return;
@@ -551,7 +598,7 @@ function mbInfo(t) {
   if (!sock && /\bSAM([45])\b/i.test(t)) sock = `AM${RegExp.$1}`;
   if (!sock && ent) sock = ent[1];
   if (sock) sock = sock.replace(/^str/i, "sTR").replace(/^swrx/i, "sWRX").replace(/^(am|sp)/i, (x) => x.toUpperCase());
-  const oem = /galven\w* bd|\bdell\b.*(?:oem|renew)|optiplex|latitude|\bxps\b|elitedesk|prodesk|elitebook|thinkcentre|thinkpad|\bfru\b|\bsps-mb|planar|\bHP \d{4}|\bDC\d{4}|sistēmas plate|\b\d{4}U\b/i.test(t);
+  const oem = /galven\S* bd|\bdell\b.*(?:oem|renew)|optiplex|latitude|\bxps\b|elitedesk|prodesk|elitebook|thinkcentre|thinkpad|\bfru\b|\bsps-mb|planar|\bHP \d{4}|\bDC\d{4}|sistēmas plate|\b\d{4}U\b/i.test(t);
   const server = /supermicro|asrock rack|\bD[45]U\b|\bD[45]U-|server|servera|\bEPYC\b|xeon|\bSP[356]\b|turin|genoa|\bMZ\d{2}|\bME\d{2}-|\bMC\d{2}-|\bZ1[0-9]P|\bP1[0-9]R|\bC[2-7]\d{2}\b|LGA\s?(?:3647|4189|4677|4710|7529)|\bR680E\b|\bX1[0-4]S/i.test(t);
   const ws = /\bW790|\bW680|\bW880|WRX|TRX|\bPRO WS\b|\bWS\b.*\b(?:W|X|Z)\d{3}|sage/i.test(t);
   const seg = oem ? MB_SEG[3] : ws ? MB_SEG[1] : server ? MB_SEG[2] : MB_SEG[0];
@@ -723,6 +770,8 @@ const getFilters = (cat) => { try { const f = JSON.parse(sessionStorage.getItem(
 const setFilters = (cat, f) => sessionStorage.setItem(`flt-${cat}`, JSON.stringify(f));
 const priceOk = (o, f) => !f.price || (o.price >= f.price[0] && o.price <= f.price[1]);
 const offerPasses = (o, f, skip) => (skip === "price" || priceOk(o, f)) &&
+  // zīmolu datoru rezerves mātesplates rāda tikai, ja tās izvēlas filtrā "Paredzēts"
+  (skip === "seg" || o._seg !== MB_SEG[3] || (f.seg || []).includes(MB_SEG[3])) &&
   FACETS.every((fc) => fc.id === skip || !(f[fc.id] || []).length || facetHas(fc.val(o), f[fc.id]));
 // fasetes vērtība var būt arī saraksts (piem. SSD derīgs gan spēlēm, gan mājām)
 const facetVals = (v) => (v == null ? [] : Array.isArray(v) ? v.map(String) : [String(v)]);
