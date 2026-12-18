@@ -1188,9 +1188,12 @@ function viewProduct(cat, key, vram = 0) {
   // vēsture seko izvēlētajai kartei vai filtriem (piem. tikai Palit); citādi visa modeļa lētākā cena
   const pick0 = state.pick && state.pick.k === `${cat}/${key}` && shownOffers.find((o) => o.url === state.pick.url);
   const histOf = pick0 ? [pick0] : filtersActive(f) && shownOffers.length ? shownOffers : null;
-  if (histOf) state.history[`${cat}/__sel`] = offersHistory(histOf);
-  const hkey = histOf ? "__sel" : p.hkey;
-  const histLbl = pick0 ? "izvēlētajai kartei" : histOf ? "ar izvēlētajiem filtriem" : "zemākā cena dienā";
+  const selH = histOf ? offersHistory(histOf) : null;
+  // ja izvēlētajai kartei vēsture vēl tikai sākusi krāties (<2 dienas), rāda visa modeļa grafiku
+  const selOk = !!selH && Object.keys(selH).length >= 2;
+  if (selOk) state.history[`${cat}/__sel`] = selH;
+  const hkey = selOk ? "__sel" : p.hkey;
+  const histLbl = selOk ? (pick0 ? "izvēlētajai kartei" : "ar izvēlētajiem filtriem") : histOf ? "visam modelim (šai izvēlei vēsture vēl krājas)" : "zemākā cena dienā";
   const meta = CATEGORIES.find((c) => c.id === cat);
   const s = specFor(p);
   const ex = explain(p);
@@ -1297,7 +1300,7 @@ function viewProduct(cat, key, vram = 0) {
     $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
     sparkDays = +b.dataset.d; document.getElementById("spark").innerHTML = sparkHtml(cat, hkey, sparkDays); bindSpark($app);
   }));
-  const openM = () => openPriceModal(cat, hkey, pick0 ? pick0.title : p.name + (histOf ? " (ar filtriem)" : ""), sparkDays);
+  const openM = () => openPriceModal(cat, hkey, selOk && pick0 ? pick0.title : p.name + (selOk ? " (ar filtriem)" : ""), sparkDays);
   document.getElementById("spark").onclick = openM; bindSpark($app);
   $app.querySelectorAll("[data-bt]").forEach((b) => (b.onclick = () => {
     const g = getFilters(cat); if (b.dataset.bt) g.brand = [b.dataset.bt]; else delete g.brand;
