@@ -241,6 +241,8 @@ function nav(active) {
   updCmpCount();
 }
 function updCmpCount() { const n = state.compare.length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
+// ligzdas no jaunākās: vispirms parastie datori, tad darbstacijas/serveri, beigās vecās
+const SOCK_ORDER = ["AM5", "AM4", "sTR5", "sWRX8", "SP5", "SP6", "SP3", "AM3+", "AM3", "FM2+", "FM2", "LGA1851", "LGA1700", "LGA1200", "LGA1151", "LGA1150", "LGA1155", "LGA1156", "LGA4677", "LGA4710", "LGA4189", "LGA3647", "LGA2066", "LGA2011", "LGA775"];
 // ligzdas ražotājs: AMD (AM4, AM5, sTR5, SP5…) vai Intel (LGA…)
 const sockMaker = (v) => (/^(?:AM\d|FM\d|sTR|sWRX|SP\d|TR4|sTRX)/i.test(v || "") ? "AMD" : /^(?:FC)?LGA|^BGA|^S?1[0-9]{3}$/i.test(v || "") ? "Intel" : null);
 // garie veikala nosaukumi "Mainboard|MSI|Intel H610|LGA1700|…|PRO H610M-E" → "MSI PRO H610M-E"
@@ -406,7 +408,12 @@ const CHIP_GROUPS = ["Serveri / AI", "PRO darbstacijas", "Citas"];
 const chipGroup = (n) =>
   /server edition|\bH\d{3}\b|\bL40|Instinct|\bAI PRO\b|AI TOP/i.test(n) ? CHIP_GROUPS[0]
   : /\bPRO\b|Quadro|\bAda\b|\bRTX\s?A\d|\b[AT]\d{3,4}E?\b|\bWX\b/i.test(n) ? CHIP_GROUPS[1] : CHIP_GROUPS[2];
-const chipSort = (a, b) => CHIP_GROUPS.indexOf(a[0]) - CHIP_GROUPS.indexOf(b[0]) || a[0].localeCompare(b[0], "lv", { sensitivity: "base" });
+// jaudīgākā/jaunākā mikroshēma augšā: RTX 5090 > … > GT 210, RX 9070 XT > RX 9070, Arc B570 > A770
+const chipScore = (v) => {
+  const m = /(?:\b([AB])(?=\d{3}\b))?(\d{3,4})\b/.exec(v || ""); if (!m) return 0;
+  return (m[1] ? (m[1] === "B" ? 2000 : 1000) : 0) + +m[2] + (/\bXTX\b/.test(v) ? 8 : /\bXT\b|\bTi\b/.test(v) ? 5 : /SUPER/i.test(v) ? 3 : /\bGRE\b/.test(v) ? -2 : 0);
+};
+const chipSort = (a, b) => CHIP_GROUPS.indexOf(a[0]) - CHIP_GROUPS.indexOf(b[0]) || chipScore(b[0]) - chipScore(a[0]) || a[0].localeCompare(b[0], "lv", { sensitivity: "base" });
 // procesoru parametri no nosaukuma: sērija, paredzētais lietojums, ligzda, kodoli, iepakojums
 function cpuInfo(t) {
   const fam =
@@ -756,21 +763,21 @@ const FACETS = [
   { id: "iface", label: "Savienojums", val: (o) => o._iface, fmt: (v) => v, sort: bySort(["NVMe (PCIe)", "SATA", "SAS"]) },
   { id: "gen", label: "PCIe paaudze", val: (o) => o._gen, fmt: (v) => `PCIe ${v}.0 (Gen${v})`, num: true },
   { id: "form", label: "Forma (izmērs)", val: (o) => o._form, fmt: (v) => v, sort: (a, b) => ((MB_FORMS.indexOf(a[0]) + 1 || 99) - (MB_FORMS.indexOf(b[0]) + 1 || 99)) || alpha(a, b) },
-  { id: "mbchip", label: "Mikroshēmojums (chipset)", val: (o) => o._mbchip, fmt: (v) => v, sort: alpha, search: true },
+  { id: "mbchip", label: "Mikroshēmojums (chipset)", val: (o) => o._mbchip, fmt: (v) => v, sort: (a, b) => (+(b[0].match(/\d+/) || [0])[0] - +(a[0].match(/\d+/) || [0])[0]) || alpha(a, b), search: true },
   { id: "hs", label: "Dzesēšana", val: (o) => o._hs, fmt: () => "Ar radiatoru (heatsink)", always: true },
   { id: "gb", label: "Kopējais apjoms", val: (o) => o._gb, fmt: (v) => `${v} GB`, num: true },
-  { id: "kit", label: "Moduļu skaits", val: (o) => o._kit, fmt: (v) => (+v === 1 ? "1 modulis" : `${v} moduļi (komplekts)`), num: true },
+  { id: "kit", label: "Moduļu skaits", val: (o) => o._kit, fmt: (v) => (+v === 1 ? "1 modulis" : `${v} moduļi (komplekts)`), num: true, asc: true },
   { id: "mhz", label: "Frekvence", val: (o) => o._mhz, fmt: (v) => `${v} MHz`, num: true },
-  { id: "cl", label: "Latentums (CL)", val: (o) => o._cl, fmt: (v) => `CL${v}`, num: true },
+  { id: "cl", label: "Latentums (CL)", val: (o) => o._cl, fmt: (v) => `CL${v}`, num: true, asc: true },
   { id: "fam", label: "Sērija", val: (o) => o._fam, fmt: (v) => v, sort: bySort(FAM_ORDER) },
   { id: "sock", label: "Ligzda (socket)", val: (o) => o._sock, fmt: (v) => { const m = sockMaker(v); return m ? `${v} (${m})` : v; },
-    sort: (a, b) => (sockMaker(a[0]) || "z").localeCompare(sockMaker(b[0]) || "z") || alpha(a, b) },
+    sort: (a, b) => (sockMaker(a[0]) || "z").localeCompare(sockMaker(b[0]) || "z") || ((SOCK_ORDER.indexOf(a[0]) + 1 || 99) - (SOCK_ORDER.indexOf(b[0]) + 1 || 99)) || alpha(a, b) },
   { id: "cores", label: "Kodolu skaits", val: (o) => o._cores, fmt: (v) => `${v} kodoli`, num: true },
   { id: "pack", label: "Iepakojums", val: (o) => o._pack, fmt: (v) => v, sort: bySort(["Ar kasti", "Bez kastes"]) },
   { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: chipSort, search: true },
   { id: "vram", label: "Atmiņas apjoms", val: (o) => o.vram || null, fmt: (v) => `${v} GB`, num: true },
-  { id: "mem", label: "Atmiņas veids", val: (o) => o._mem, fmt: (v) => v, sort: alpha },
-  { id: "wband", label: "Jauda", val: (o) => o._wband, fmt: (v) => v, sort: bySort(PSU_WB) },
+  { id: "mem", label: "Atmiņas veids", val: (o) => o._mem, fmt: (v) => v, sort: (a, b) => b[0].localeCompare(a[0], "lv", { numeric: true }) },
+  { id: "wband", label: "Jauda", val: (o) => o._wband, fmt: (v) => v, sort: bySort([...PSU_WB].reverse()) },
   { id: "cert", label: "Efektivitāte (80 PLUS)", val: (o) => o._cert, fmt: (v) => v, sort: bySort(PSU_CERTS) },
   { id: "modular", label: "Kabeļi (modularitāte)", val: (o) => o._modular, fmt: (v) => v, sort: bySort(["Pilnībā modulārs", "Daļēji modulārs", "Nemodulārs"]) },
   { id: "atx3", label: "Jaunajām videokartēm", val: (o) => o._atx3, fmt: (v) => v, always: true },
@@ -826,7 +833,8 @@ function filterSidebar(offers, f, skip = []) {
       for (const v of vs) counts.set(v, (counts.get(v) || 0) + 1);
     }
     for (const v of f[fc.id] || []) if (!counts.has(v)) counts.set(v, 0); // izvēlētais paliek redzams
-    const vals = [...counts.entries()].sort(fc.num ? (a, b) => a[0] - b[0] : fc.sort || ((a, b) => b[1] - a[1]));
+    // labākie/jaunākie augšā: skaitļiem lielākais pirmais (izņemot CL un moduļu skaitu, kur mazāks ir labāks/vienkāršāks)
+    const vals = [...counts.entries()].sort(fc.num ? (fc.asc ? (a, b) => a[0] - b[0] : (a, b) => b[0] - a[0]) : fc.sort || ((a, b) => b[1] - a[1]));
     return { fc, vals };
   }).filter((g) => g.vals.length > (g.fc.always ? 0 : 1) || (f[g.fc.id] || []).length);
   const isOn = (id) => FOPEN.has(id) || (id === "price" ? !!f.price : (f[id] || []).length > 0);
