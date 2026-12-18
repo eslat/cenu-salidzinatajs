@@ -619,7 +619,7 @@ function mbInfo(t) {
 const PSU_CERTS = ["80 PLUS Titanium", "80 PLUS Platinum", "80 PLUS Gold", "80 PLUS Silver", "80 PLUS Bronze", "80 PLUS", "Cybenetics", "Bez sertifikāta"];
 const PSU_WB = ["līdz 450 W", "500–650 W", "700–850 W", "1000–1200 W", "1300 W un vairāk"];
 const psuBand = (w) => (!w ? null : w < 480 ? PSU_WB[0] : w < 680 ? PSU_WB[1] : w < 950 ? PSU_WB[2] : w < 1290 ? PSU_WB[3] : PSU_WB[4]);
-function psuInfo(t) {
+function psuInfo(t, url = "") {
   const wm = /(\d{3,4})\s*(?:W\b|Watt|vat)/i.exec(t) || /\b(?:RM|HX|SF|CX|UD|GX|PX|TX|FX|A|P|C|NE|ZM|XP|TG-|PF1\s?|GEX|CENTURY II\s?|EDGE GOLD\s?|SGX-|LOKI-|STRIX-)(\d{3,4})(?:[A-Z]{0,3}\b|-|\s)/i.exec(t);
   let watt = wm ? +wm[1] : null;
   if (watt && (watt < 100 || watt > 3000)) watt = null;
@@ -634,11 +634,11 @@ function psuInfo(t) {
     : /semi[- ]?modul|daļēji modul/i.test(t) ? "Daļēji modulārs" : /non[- ]modular|nemodul/i.test(t) ? "Nemodulārs" : null;
   const ts = t.replace(/PC-?\s*\/\s*Server\w*/gi, ""); // "PC/Server" – parasts bloks, der abiem
   const mining = /mining|kalnrūp|kriptovalūt|\bqoltec\b.*\b(?:1[6-9]\d{2}|2\d{3})\s?W/i.test(t);
-  const server = !mining && /redundan|hot[\s-]?plug|karst\S* spraud|htplg|\bplg\b|htplg|\bplg\b|\b[12]U\b|crps|\bHPE\b|proliant|nrdnt|server|servera|\bDL\d{3}|\bML\d{3}|aspower r[12]a|cisco|cambium/i.test(ts);
-  const oem = /\bdell\b|\bHP\b|lenovo|fujitsu|optiplex|thinkcentre|prodesk|elitedesk/i.test(t) && !server;
+  const server = !mining && /redundan|hot[\s-]?plug|karst\S* spraud|htplg|\bplg\b|htplg|\bplg\b|\b[12]U\b|crps|\bHPE\b|proliant|nrdnt|server|servera|\bDL\d{3}|\bML\d{3}|aspower r[12]a|cisco|cambium|sistēmas maiņstrāvas/i.test(ts) || /Hewlett\+Packard\+Enterprise|\/IBM\/|Hewlett\+Packard\+Ente/i.test(url);
+  const oem = (/\bdell\b|\bHP\b|lenovo|fujitsu|optiplex|thinkcentre|prodesk|elitedesk/i.test(t) || /\/(?:HP|Dell|Lenovo|Fujitsu)\//i.test(url)) && !server;
   const seg = mining ? "Kriptovalūtu ieguvei" : server ? "Serverim" : oem ? "Rezerves daļa (zīmola datoram)" : "Stacionāram datoram";
   const form = mining ? null : server ? "Servera (rack)" : /sfx-?l\b/i.test(t) ? "SFX-L (mazs)" : /\bsfx\b|\bSF\d{3,4}|\bSF sērij/i.test(t) ? "SFX (mazs)" : /\btfx\b/i.test(t) ? "TFX (plāns)" : /flex/i.test(t) ? "Flex ATX (mazs)" : oem ? null : "ATX (standarta)";
-  const atx3 = /atx\s*3(?:\.\d)?|atx3|pcie\s*5|pci-?e5|12v-?2x6|12vhpwr/i.test(t) ? "Ir (ATX 3 / PCIe 5)" : null;
+  const atx3 = /atx\s*3(?:\.\d)?|atx3|\bPG5\b|pcie\s*5|pci-?e5|12v-?2x6|12vhpwr/i.test(t) ? "Ir (ATX 3 / PCIe 5)" : null;
   return { watt, band: psuBand(watt), cert, modular, seg, form, atx3 };
 }
 // datoru korpusi: izmērs, kam paredzēts, stikls, apgaismojums, krāsa, barošanas bloks komplektā
@@ -690,7 +690,7 @@ function annotate(cat, p) {
       o._write = d.write; o._iopsR = d.iopsR; o._iopsW = d.iopsW; o._tbw = d.tbw; o._nand = d.nand;
     }
     if (cat === "barosanas-bloki") {
-      const b = psuInfo(`${o.title} | ${p.name}`);
+      const b = psuInfo(`${o.title} | ${p.name}`, o.url);
       o._watt = b.watt; o._wband = b.band; o._cert = b.cert; o._modular = b.modular; o._seg = b.seg; o._form = b.form; o._atx3 = b.atx3;
     }
     if (cat === "korpusi") {
