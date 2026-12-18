@@ -176,7 +176,18 @@ function nav(active) {
     const has = (state.data.categories[c.id] || []).length > 0;
     return `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""} ${has ? "" : "soon"}" title="${has ? "" : "Drīzumā"}">${c.name}</a>`;
   }).join("");
+  document.getElementById("drawer-nav").innerHTML = CATEGORIES.map((c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""}">${c.name}<span class="muted">${pl((state.data.categories[c.id] || []).length, "modelis", "modeļi")}</span></a>`).join("");
+  updCmpCount();
 }
+function updCmpCount() { const n = state.compare.length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
+// ☰ izvēlne: kategoriju saraksts no kreisās puses
+(() => {
+  const d = document.getElementById("drawer"), b = document.getElementById("menu-btn");
+  const set = (open) => { d.hidden = !open; b.setAttribute("aria-expanded", open); };
+  b.onclick = () => set(d.hidden);
+  d.onclick = (e) => { if (e.target === d || e.target.closest("a") || e.target.id === "drawer-x") set(false); };
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") set(false); });
+})();
 
 // ---------- salīdzināšana ----------
 const ckey = (cat, key) => `${cat}/${key}`;
@@ -194,6 +205,7 @@ function toggleCompare(id) {
     state.compare.push(id);
   }
   localStorage.setItem("compare", JSON.stringify(state.compare));
+  updCmpCount();
   document.querySelectorAll("[data-compare]").forEach((b) => setCompareBtn(b));
   document.querySelectorAll(`[data-compare="${CSS.escape(id)}"]`).forEach((b) => setCompareBtn(b));
   renderCompareBar();

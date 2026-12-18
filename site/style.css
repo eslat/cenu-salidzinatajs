@@ -258,3 +258,27 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .chart.big svg{aspect-ratio:560/360;max-height:58vh}.chart.big .ax{font-size:13px}.last-tag text{font-size:13px}
 .modal-box .pm-stats th{font-size:18px}.modal-box .pm-stats th .small{font-size:14px}.modal-box .pm-stats td{font-size:26px}.modal-box .pm-stats td:last-child{font-size:18px}
 .chart .tip{font-size:15px}
+/* galvene: augstāka, liels logo, plats meklētājs centrā, saites labajā pusē, ☰ izvēlne */
+.top-inner{gap:28px;padding-top:18px;padding-bottom:16px;min-height:84px}
+.menu-btn{background:none;border:0;cursor:pointer;width:40px;height:40px;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:8px;border-radius:8px}
+.menu-btn span{display:block;height:2.5px;background:var(--text);border-radius:2px}.menu-btn:hover{background:var(--panel2)}
+.logo{font-size:30px;gap:10px;letter-spacing:-.3px}.logo-mark{width:44px;height:44px;border-radius:11px;font-size:26px}
+.logo-t b{color:var(--accent);font-weight:800}
+.search{max-width:640px;margin:0 auto}
+.search input{height:50px;font-size:17px;padding:0 18px;border-radius:12px 0 0 12px;background:#fff;color:#111;border:2px solid #fff}
+.search input::placeholder{color:#7a8396}.search input:focus{border-color:var(--accent)}
+.search button{width:58px;border-radius:0 12px 12px 0;color:#fff;display:grid;place-items:center}
+.top-links{display:flex;gap:22px;align-items:center}
+.tl{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px;color:var(--text);white-space:nowrap}.tl:hover{color:var(--accent)}
+.tl i{font-style:normal;background:var(--accent);color:#111;border-radius:999px;padding:0 7px;margin-left:6px;font-size:13px}
+.cats{gap:10px;padding-bottom:14px}.cats a{font-size:16px;padding:9px 18px;font-weight:600}
+.drawer{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:120}
+.drawer-box{position:absolute;left:0;top:0;bottom:0;width:min(340px,86vw);background:var(--panel);border-right:1px solid var(--line);padding:20px;overflow:auto}
+.drawer-h{display:flex;justify-content:space-between;align-items:center;font-size:22px;font-weight:800;margin-bottom:14px}
+.drawer-h button{background:none;border:0;color:var(--text);font-size:22px;cursor:pointer}
+#drawer-nav a{display:flex;justify-content:space-between;padding:14px 12px;border-radius:10px;font-size:18px;font-weight:600}
+#drawer-nav a:hover,#drawer-nav a.on{background:var(--panel2);color:var(--accent)}#drawer-nav .muted{font-size:14px;font-weight:400}
+@media(max-width:900px){.top-links .tl span{display:none}.logo-t{display:none}.top-inner{gap:12px}}
+.menu-btn{flex:0 0 40px}.menu-btn span{width:22px}
+.search{flex:1 1 auto;min-width:0}.search input{flex:1;min-width:0;width:100%}
+@media(max-width:600px){.top-links{display:none}.top-inner{gap:10px;min-height:68px;padding-top:12px;padding-bottom:12px}.logo-mark{width:38px;height:38px;font-size:22px}.search input{height:44px;font-size:16px}.search button{width:48px}}
