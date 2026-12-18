@@ -81,6 +81,44 @@ def _mpn_norm(mpn: str | None) -> str | None:
     return m if len(m) >= 8 else None
 
 
+_TOK_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9\-./#]{5,}")
+
+
+def merge_by_title_mpn(products: dict) -> None:
+    """Daži veikali nedod ražotāja kodu (MPN), bet tas ir nosaukumā, piem. "Afox Radeon R5 240 (AFR7240-4096D3L4-V3)".
+    Ja nosaukumā ir kods, kas citos veikalos ir zināms, piedāvājumu pievieno tam pašam produktam."""
+    owner: dict[str, dict[str, int]] = {}
+    for key, p in products.items():
+        for o in p["offers"]:
+            m = _mpn_norm(o.get("mpn"))
+            if m:
+                owner.setdefault(m, {}).setdefault(key, 0)
+                owner[m][key] += 1
+    for key, p in list(products.items()):
+        if not (key.startswith("mpn-") or key == slug_key(p)):
+            continue  # atpazīts modelis (piem. GPU) - to kārto fix_by_mpn
+        keep = []
+        for o in p["offers"]:
+            if o.get("mpn"):
+                keep.append(o)
+                continue
+            toks = {re.sub(r"[^A-Z0-9]", "", t.upper()) for t in _TOK_RE.findall(o["title"])}
+            hits = [owner[t] for t in toks if len(t) >= 7 and re.search(r"\d", t) and re.search(r"[A-Z]", t) and t in owner]
+            dest = max(hits[0], key=hits[0].get) if hits else key
+            if dest != key and dest in products:
+                products[dest]["offers"].append(o)
+            else:
+                keep.append(o)
+        p["offers"] = keep
+    for key in [k for k, p in products.items() if not p["offers"]]:
+        del products[key]
+
+
+def slug_key(p: dict) -> str:
+    from .normalize import slug
+    return slug(p["name"])[:80]
+
+
 def fix_by_mpn(products: dict) -> None:
     """Veikali dažreiz nosaukumā kļūdās (piem. "RTX 5070 ... 16GB", bet ražotāja kods NE7507T... ir 5070 Ti).
     Ja tas pats ražotāja kods citos veikalos ir pie cita modeļa ar vismaz divreiz vairāk 'balsu', piedāvājumu pārceļ.
@@ -145,6 +183,7 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             if model.get("doubtful"):
                 o["_doubtful"] = True
             p["offers"].append(o)
+        merge_by_title_mpn(products)
         fix_by_mpn(products)
         for p in products.values():
             p["offers"].sort(key=lambda o: o["price"])

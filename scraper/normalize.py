@@ -31,14 +31,50 @@ _GPU_VRAM = {
 }
 
 
+_PRO_MODELS = [
+    # (regex, nosaukums no grupām) - darbstaciju kartes: viens produkts katram modelim neatkarīgi no ražotāja/koda
+    (re.compile(r"RTX\s*PRO\s*(\d{4})\b(?:\s*Blackwell)?(?:.*?\b(SFF|Max-?Q|Server))?", re.I),
+     lambda m: f"NVIDIA RTX PRO {m.group(1)} Blackwell" + (f" {_PRO_VAR[m.group(2).lower().replace('-', '')]}" if m.group(2) else "")),
+    (re.compile(r"RTX\s*(\d{4})\s*PRO\s*Blackwell", re.I), lambda m: f"NVIDIA RTX PRO {m.group(1)} Blackwell"),
+    (re.compile(r"(?:RTX|NVIDIA)\s*(\d{4})(E)?\s*Ada|Quadro\s*RTX\s*(2000)(E)?\b", re.I),
+     lambda m: f"NVIDIA RTX {m.group(1) or m.group(3)}{(m.group(2) or m.group(4) or '').upper()} Ada"),
+    (re.compile(r"RTX\s*(\d{4})(E)?\s*Ada", re.I), lambda m: f"NVIDIA RTX {m.group(1)}{(m.group(2) or '').upper()} Ada"),
+    (re.compile(r"RTX\s*A(\d{3,4})\b|(?:NVIDIA|PNY)\s+A(400|1000|2000|4000)\b", re.I), lambda m: f"NVIDIA RTX A{m.group(1) or m.group(2)}"),
+    (re.compile(r"RTX\s*A(\d{3,4})\b", re.I), lambda m: f"NVIDIA RTX A{m.group(1)}"),
+    (re.compile(r"\b(?:Quadro\s*)?T(400|600|1000)(E)?\b", re.I), lambda m: f"NVIDIA T{m.group(1)}{(m.group(2) or '').upper()}"),
+    (re.compile(r"\b(L40S|L4|H100|H200|A100)\b", re.I), lambda m: f"NVIDIA {m.group(1).upper()}"),
+    (re.compile(r"AI\s*PRO\s*R?(9700)", re.I), lambda m: "Radeon AI PRO R9700"),
+    (re.compile(r"\bR9700\b", re.I), lambda m: "Radeon AI PRO R9700"),
+    (re.compile(r"Radeon\s*PRO\s*(WX?)\s*(\d{4})", re.I), lambda m: f"Radeon PRO {m.group(1).upper()} {m.group(2)}" if m.group(1).upper() == "WX" else f"Radeon PRO W{m.group(2)}"),
+    (re.compile(r"Instinct\s*(MI\d{3}X?)", re.I), lambda m: f"Radeon Instinct {m.group(1).upper()}"),
+    (re.compile(r"Arc[\s-]*Pro[\s-]*(B\d{2})(?:[\s-]*(SUPER))?\b", re.I), lambda m: f"Intel Arc Pro {m.group(1).upper()}" + (" SUPER" if m.group(2) else "")),
+    (re.compile(r"Radeon\s*(R[57])\s*(\d{3})\b", re.I), lambda m: f"Radeon {m.group(1).upper()} {m.group(2)}"),
+    (re.compile(r"Matrox\s*(M\d{4})", re.I), lambda m: f"Matrox {m.group(1).upper()}"),
+]
+_PRO_VAR = {"sff": "SFF", "maxq": "Max-Q", "server": "Server Edition"}
+
+
+def pro_gpu_model(title: str) -> dict | None:
+    for rx, fn in _PRO_MODELS:
+        m = rx.search(title)
+        if m:
+            name = fn(m)
+            mem = next((int(x.group(1)) for x in _MEM_RE.finditer(title) if int(x.group(1)) in (2, 4, 8, 12, 16, 20, 24, 32, 48, 64, 72, 96, 141)), None)
+            return {"key": "pro-" + slug(name), "name": name, "vram": mem}
+    return None
+
+
 def gpu_model(title: str) -> dict | None:
     """Atgriež {'key': 'rtx-5070-ti', 'name': 'GeForce RTX 5070 Ti', 'vram': 16} vai None.
     Viens produkts katram GPU modelim; atmiņas apjoms (vram) ir piedāvājuma īpašība, pēc kuras var filtrēt."""
-    if _PRO_GPU_RE.search(title):
-        return None  # darbstaciju kartes (RTX PRO, Quadro, Ada) nejaucam ar spēļu modeļiem
+    if _PRO_GPU_RE.search(title) or re.search(r"\bRTX\s*A\d{3,4}\b|AI\s*PRO|Radeon\s*PRO|Arc[\s-]*Pro|Instinct|\bR9700\b", title, re.I):
+        return pro_gpu_model(title)  # darbstaciju kartes (RTX PRO, Quadro, Ada) nejaucam ar spēļu modeļiem
+    title = re.sub(r"\bGeForce\s+(?=\d{3}\b)", "GeForce GT ", title, flags=re.I)  # "GeForce 210" = GT 210
+    title = re.sub(r"\bGV-N(\d{4})", r"GV-N\1 RTX \1 ", title)  # Gigabyte kods GV-N5080... = RTX 5080
+    title = re.sub(r"\bGV-N(7[13]0)", r"GT \1 ", title)
     m = _GPU_RE.search(title)
     if not m:
-        return None
+        return pro_gpu_model(title)
     fam = re.sub(r"\s+", " ", m.group("fam").upper())
     num = m.group("num")
     suf = (m.group("suf") or "").upper()
@@ -95,8 +131,9 @@ def slug(text: str) -> str:
 
 def mpn_model(title: str, mpn: str | None = None) -> dict | None:
     """Precēm bez īpaša modeļa nosaukuma grupē pēc ražotāja koda (MPN), citādi pēc nosaukuma."""
-    if mpn:
-        return {"key": "mpn-" + slug(mpn), "name": title}
+    m = re.sub(r"[^a-z0-9]", "", (mpn or "").lower())
+    if len(m) >= 4:  # "CT-1000P3" un "CT1000P3" ir viens kods
+        return {"key": "mpn-" + m, "name": title}
     return {"key": slug(title)[:80], "name": title} if title else None
 
 
