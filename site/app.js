@@ -47,10 +47,13 @@ const CAT_ICONS = {
   korpusi: SVG('<rect x="18" y="2" width="28" height="36" rx="3"/><circle cx="32" cy="12" r="3"/><path d="M24 22h16M24 27h16M24 32h16"/>'),
 };
 const catIcon = (cat) => CAT_ICONS[cat] || CAT_ICONS.procesori;
+const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss" };
+// liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
+const placeholder = (cat) => `<span class="ph"><span class="ph-ic">${catIcon(cat)}</span><span class="ph-t">${esc(CAT_NAMES[cat] || "Prece")}</span><span class="ph-s">Bilde nav pieejama</span></span>`;
 // src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda kategorijas ikonu
 const imgWell = (src, alt, cls = "", cat = "videokartes") => {
   const list = [...new Set((Array.isArray(src) ? src : [src]).filter(Boolean).map(safeUrl).filter((u) => u !== "#"))];
-  if (!list.length) return `<div class="img-well ${cls}"><span class="ph">${catIcon(cat)}</span></div>`;
+  if (!list.length) return `<div class="img-well ${cls}">${placeholder(cat)}</div>`;
   return `<div class="img-well ${cls}"><img src="${esc(list[0])}" data-fb="${esc(JSON.stringify(list.slice(1)))}" data-cat="${esc(cat)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="imgFallback(this)"></div>`;
 };
 // piedāvājuma bilde; procesoriem (viena un tā pati prece visos veikalos) ja nav, ņem cita veikala bildi
@@ -58,7 +61,7 @@ const offerImgs = (cat, p, o) => [o.image, o.image_fb, ...(cat === "procesori" ?
 window.imgFallback = (img) => {
   const rest = JSON.parse(img.dataset.fb || "[]");
   if (rest.length) { img.dataset.fb = JSON.stringify(rest.slice(1)); img.src = rest[0]; return; }
-  img.replaceWith(Object.assign(document.createElement("span"), { className: "ph", innerHTML: catIcon(img.dataset.cat) }));
+  const t = document.createElement("template"); t.innerHTML = placeholder(img.dataset.cat); img.replaceWith(t.content.firstChild);
 };
 // produkta bilžu kandidāti: galvenā + visu piedāvājumu bildes (citā veikalā bilde var būt pieejama)
 const prodImgs = (p) => [p.image, ...(p.offers || []).flatMap((o) => [o.image, o.image_fb])].filter(Boolean).slice(0, 8);
