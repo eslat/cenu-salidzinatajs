@@ -321,13 +321,20 @@ function ssdInfo(t0) {
   const rd = /read(?:\/write)?:?\s*(?:speed\s*)?(\d{3,5})|lasīšan\w*\s*(?:ātrums\s*)?(\d{3,5})/i.exec(t);
   let read = rd ? +(rd[1] || rd[2]) : null;
   if (read && (read < 100 || read > 16000)) read = null;
+  const wr = /read\/write:?\s*\d{3,5}\s*\/\s*(\d{3,5})|write speed\s*(\d{3,5})|rakstīšan\w*\s*(?:ātrums\s*)?(\d{3,5})/i.exec(t);
+  let write = wr ? +(wr[1] || wr[2] || wr[3]) : null;
+  if (write && (write < 100 || write > 16000)) write = null;
+  const io = /IOPS:?\s*(\d{2,4})\s*K\s*\/\s*(\d{2,4})\s*K/i.exec(t0);
+  const tbwm = /TBW:?\s*(\d{2,5})|(\d{2,5})\s*x?\s*TBW|TBW\s*(\d{2,5})\s*TB/i.exec(t0);
+  const tbw = tbwm ? +(tbwm[1] || tbwm[2] || tbwm[3]) : null;
+  const nand = (/\b(TLC|QLC|MLC|SLC)\b/i.exec(t0) || [])[1]?.toUpperCase() || null;
   const hs = /heat\s?sink|radiator|dzesētāj/i.test(t);
   const server = sas || /\bU\.[23]\b|\bE[13]\.S\b|\bDC\d{3}|data ?cent|enterprise|\bPM\d{3,4}|\bCD[68]|\b7450\b|\b5400 (?:PRO|MAX)|\bD3-S|\bMU\b|\bRI\b|thinksystem|\bHPE\b|ProLiant/i.test(t);
   const small = /2230|2242/.test(form || "");
   const fast = (gen && gen >= 4) || (read && read >= 5000);
   const use = server ? SSD_USES[3] : small ? SSD_USES[2] : fast ? SSD_USES[0] : iface ? SSD_USES[1] : null;
   const speed = read || (gen === 5 ? 12000 : gen === 4 ? 6500 : gen === 3 ? 3000 : iface === "SATA" ? 530 : null);
-  return { gb, cap, iface, gen, form, read, hs, use, speed };
+  return { gb, cap, iface, gen, form, read, hs, use, speed, write, iopsR: io ? +io[1] : null, iopsW: io ? +io[2] : null, tbw, nand };
 }
 const capFmt = (v) => (+v >= 1000 ? `${+v / 1000} TB` : `${v} GB`);
 // operatīvās atmiņas lietojums: spēlēm = ātra DDR4/DDR5 stacionāram datoram
@@ -363,6 +370,7 @@ function annotate(cat, p) {
     if (cat === "ssd") {
       const d = ssdInfo(o.title);
       o._cap = d.cap; o._iface = d.iface; o._gen = d.gen; o._form = d.form; o._read = d.read; o._hs = d.hs ? "Ar radiatoru" : null; o._use = d.use; o._speed = d.speed; o._gbx = d.gb;
+      o._write = d.write; o._iopsR = d.iopsR; o._iopsW = d.iopsW; o._tbw = d.tbw; o._nand = d.nand;
     }
     if (cat === "procesori") {
       const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
@@ -374,7 +382,7 @@ function annotate(cat, p) {
   }
   // viena modeļa piedāvājumi ir viena prece: trūkstošos SSD parametrus ņem no citiem veikaliem (biežākā vērtība)
   if (cat === "ssd" && p.offers.length > 1) {
-    for (const k of ["_cap", "_gbx", "_iface", "_gen", "_form", "_read", "_use", "_speed"]) {
+    for (const k of ["_cap", "_gbx", "_iface", "_gen", "_form", "_read", "_use", "_speed", "_write", "_iopsR", "_iopsW", "_tbw", "_nand"]) {
       const cnt = new Map();
       for (const o of p.offers) if (o[k] != null) cnt.set(o[k], (cnt.get(o[k]) || 0) + 1);
       if (!cnt.size) continue;
@@ -908,6 +916,10 @@ function viewOfferCompare() {
     ["PCIe paaudze", (it) => v(it.o._gen ? `Gen${it.o._gen}` : null), num((it) => it.o._gen, true)],
     ["Forma", (it) => esc(v(it.o._form)), () => false],
     ["Lasīšanas ātrums", (it) => v(it.o._read ? `līdz ${it.o._read} MB/s` : null), num((it) => it.o._read, true)],
+    ["Rakstīšanas ātrums", (it) => v(it.o._write ? `līdz ${it.o._write} MB/s` : null), num((it) => it.o._write, true)],
+    ["Nejaušā piekļuve (IOPS lasīt/rakstīt)", (it) => v(it.o._iopsR ? `${it.o._iopsR}K / ${it.o._iopsW}K` : null), num((it) => it.o._iopsR, true)],
+    ["Izturība (TBW)", (it) => v(it.o._tbw ? `${it.o._tbw} TB` : null), num((it) => it.o._tbw, true)],
+    ["Atmiņas mikroshēmas (NAND)", (it) => esc(v(it.o._nand)), () => false],
     ["Radiators (heatsink)", (it) => (it.o._hs ? "Ir" : "Nav norādīts"), () => false],
     ["Cena par 1 TB", (it) => v(it.o._gbx ? eur((it.o.price / it.o._gbx) * 1000) : null), num((it) => (it.o._gbx ? it.o.price / it.o._gbx : null), false)],
   ];
@@ -1024,6 +1036,10 @@ function viewCompareGeneric(items) {
         ["PCIe paaudze", (i) => (r(i)._gen ? `Gen${r(i)._gen}` : "–"), best((o) => o._gen, true)],
         ["Forma", (i) => esc(r(i)._form || "–"), () => false],
         ["Lasīšanas ātrums", (i) => (r(i)._read ? `līdz ${r(i)._read} MB/s` : r(i)._speed ? `~${r(i)._speed} MB/s (pēc paaudzes)` : "–"), best((o) => o._speed, true)],
+        ["Rakstīšanas ātrums", (i) => (r(i)._write ? `līdz ${r(i)._write} MB/s` : "–"), best((o) => o._write, true)],
+        ["Nejaušā piekļuve (IOPS lasīt/rakstīt)", (i) => (r(i)._iopsR ? `${r(i)._iopsR}K / ${r(i)._iopsW}K` : "–"), best((o) => o._iopsR, true)],
+        ["Izturība (TBW)", (i) => (r(i)._tbw ? `${r(i)._tbw} TB` : "–"), best((o) => o._tbw, true)],
+        ["Atmiņas mikroshēmas (NAND)", (i) => esc(r(i)._nand || "–"), () => false],
         ["Radiators (heatsink)", (i) => (r(i)._hs ? "Ir" : "Nav norādīts"), () => false],
         ["Cena par 1 TB", (i) => (r(i)._gbx ? eur((i.min_price / r(i)._gbx) * 1000) : "–"), best((o) => (o._gbx ? o.price / o._gbx : null), false)],
       ];
@@ -1047,7 +1063,7 @@ function viewCompareGeneric(items) {
     ["Piedāvājumi", (i) => pl(i.offers.length, "piedāvājums", "piedāvājumi"), () => false],
   ];
   const note = cpu ? "Veiktspēja ir aptuvena, pēc publiskiem testiem (spēlēm: ātrākais Ryzen 7 9850X3D = 100; darbam: ātrākais Ryzen 9 9950X3D2 = 100). "
-    : items[0].cat === "ssd" ? "Lasīšanas ātrums no ražotāja datiem; ja tas nav norādīts, aptuveni pēc PCIe paaudzes. "
+    : items[0].cat === "ssd" ? "Ātrumi, IOPS un TBW no ražotāja datiem veikalu nosaukumos; ja lasīšanas ātrums nav norādīts, tas ir aptuvens pēc PCIe paaudzes. IOPS = cik mazu failu operāciju sekundē (svarīgi spēļu un programmu ielādei); TBW = cik terabaitu var ierakstīt garantijas laikā. "
     : items[0].cat === "operativa-atmina" ? "Īstais latentums = CL × 2000 / frekvence; jo mazāks, jo ātrāka atmiņa spēlēs. " : "";
   $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Salīdzināšana</div><h1>Salīdzināšana</h1>
     <div class="cmp-wrap"><table class="cmp">
