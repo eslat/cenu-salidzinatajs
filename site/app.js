@@ -1007,13 +1007,13 @@ function openPriceModal(cat, key, title, days = 90) {
     m.innerHTML = `<div class="modal-box" role="dialog" aria-label="Cenu vēsture">
       <button class="modal-x" aria-label="Aizvērt">✕</button>
       <h2>Cenu vēsture</h2><div class="muted">${esc(title)}</div>
-      <div class="seg mt">${[[30, "1 mēn."], [90, "3 mēn."], [180, "6 mēn."], [365, "1 gads"]].map(([v, l]) => `<button data-md="${v}" class="${v === d ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div class="pills mt">${[[30, "1 mēn."], [90, "3 mēn."], [180, "6 mēn."], [365, "1 gads"]].map(([v, l]) => `<button data-md="${v}" class="${v === d ? "on" : ""}">${l}</button>`).join("")}</div>
       <div class="mt">${chartHtml(cat, key, d)}</div>
       ${s.length ? `<table class="pm-stats">
         <tr><th>Zemākā cena<div class="muted small">${ago(lo)}</div></th><td>${eur(lo.v)}</td><td>${diff(lo.v)}</td></tr>
         <tr><th>Vidējā cena<div class="muted small">par ${days0} ${days0 === 1 ? "dienu" : "dienām"}</div></th><td>${eur(avg)}</td><td>${diff(avg)}</td></tr>
         <tr><th>Augstākā cena<div class="muted small">${ago(hi)}</div></th><td>${eur(hi.v)}</td><td>${diff(hi.v)}</td></tr>
-      </table><p class="muted small">Bultiņa rāda, cik šodienas cena ir augstāka (↗) vai zemāka (↘) par šo vērtību.</p>` : ""}
+      </table>` : ""}
     </div>`;
     m.querySelector(".modal-x").onclick = close;
     m.querySelectorAll("[data-md]").forEach((b) => (b.onclick = () => render(+b.dataset.md)));
@@ -1117,9 +1117,9 @@ function viewProduct(cat, key, vram = 0) {
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
-      <div class="p-spark panel">
-        <div class="panel-head"><h3>Cenu vēsture <span class="muted small">(${histLbl})</span></h3>
-          <div class="seg sm" id="range">${[[90, "3 mēn."], [180, "6 mēn."], [365, "1 gads"]].map(([v, l]) => `<button data-d="${v}" class="${v === 90 ? "on" : ""}">${l}</button>`).join("")}</div></div>
+      <div class="p-spark">
+        <div class="panel-head"><h3>Cenu vēsture<div class="muted small">${histLbl}</div></h3>
+          <div class="pills" id="range">${[[90, "3M", "3 mēneši"], [180, "6M", "6 mēneši"], [365, "1G", "1 gads"]].map(([v, l, t]) => `<button data-d="${v}" title="${t}" class="${v === 90 ? "on" : ""}">${l}</button>`).join("")}</div></div>
         <button class="spark-btn" id="spark" title="Atvērt lielu grafiku">${sparkHtml(cat, hkey, 90)}</button>
         <div class="spark-stats">${trendTxt(t30, "30 dienās")}<div class="stat"><div class="muted">Zemākā jebkad</div><div>${hs.length ? eur(Math.min(...hs)) : "–"}</div></div></div>
         <button class="linkbtn" id="spark-open">🔍 Atvērt lielu grafiku</button>

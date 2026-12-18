@@ -210,3 +210,16 @@ body{padding-bottom:70px}
 .shop-badge.big .sb-ic{width:34px;height:34px;border-radius:8px}.shop-badge.big .sb-ic b{font-size:13px}.shop-badge.big .sb-n{font-size:13px}
 @media(min-width:641px){.offer{grid-template-columns:72px minmax(0,1fr) auto auto auto}}
 @media(max-width:640px){.o-shop{grid-column:1/-1}.shop-badge.big{flex-direction:row}}
+/* v2: atvērts mazais grafiks bez kastes, pogas labajā pusē, ražotāju kartītes rindās bez ritjoslas */
+.p-spark{background:none;border:0;padding:4px 0 0}
+.p-spark .panel-head{flex-wrap:nowrap}.p-spark h3{font-size:16px}
+.pills{display:flex;gap:6px;justify-content:flex-end;margin-left:auto}
+.pills button{background:transparent;color:var(--text);border:1.5px solid var(--line);border-radius:8px;padding:5px 10px;font-weight:700;font-size:12px;cursor:pointer}
+.pills button:hover{border-color:var(--accent)}.pills button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.spark-btn{background:none;border:0;border-radius:0;padding:0;margin:12px 0 6px;position:relative;
+  background-image:linear-gradient(to right,rgba(141,154,181,.12) 1px,transparent 1px);background-size:33.33% 100%}
+.spark-btn:hover .spark-line{stroke-width:3}
+.spark-stats .stat{background:none;border:0;padding:4px 0}
+.btiles-row{flex-wrap:wrap;overflow:visible;padding-bottom:0}
+.modal-box{overflow-x:hidden}.modal-box .pills{margin-top:14px}
+.pills button{white-space:nowrap}.p-spark h3 .small{font-weight:500;margin-top:2px}
