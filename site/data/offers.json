@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T14:59:36+00:00",
+ "updated_at": "2026-12-18T15:20:49+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -3236,7 +3236,7 @@
     "offers": [
      {
       "title": "ZOTAC GEFORCE RTX 5060 8GB AMP grafiskā karte",
-      "price": 570.0,
+      "price": 572.0,
       "url": "https://www.m79.lv/p/products/402804802/Videokartes/ZOTAC/ZT-B50600F2-10M",
       "shop_sku": "402804802",
       "in_stock": false,
@@ -4439,7 +4439,7 @@
       "brand": "Lenovo"
      }
     ],
-    "min_price": 570.0,
+    "min_price": 572.0,
     "shop_count": 5,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/0c68b5a6_Zotac_ZT-B50600F2-10M_57468388_0_zotac-gaming-geforce-rtx-5060-amp-core-8gb-504659a229.webp",
     "vrams": [
@@ -4450,19 +4450,6 @@
     "key": "rtx-5060-ti",
     "name": "GeForce RTX 5060 Ti",
     "offers": [
-     {
-      "title": "Zotac GeForce RTX 5060 Ti Twin Edge OC 8GB (DLS",
-      "price": 623.0,
-      "url": "https://www.m79.lv/p/products/402753873/Videokartes/ZOTAC/ZT-B50610H-10M",
-      "shop_sku": "402753873",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ZOTAC_ZT-B50610H-10M_M8886307700643_0_zotac_gaming_geforce_rtx_5060_ti_twin_edge_nvidia_8_gb_gddr7.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_ZOTAC_ZT-B50610H-10M_M8886307700643_0_zotac_gaming_geforce_rtx_5060_ti_twin_edge_nvidia_8_gb_gddr7.webp",
-      "mpn": "ZT-B50610H-10M",
-      "shop": "m79",
-      "vram": 8,
-      "brand": "Zotac"
-     },
      {
       "title": "Gigabyte GeForce RTX 5060 Ti EAGLE MAX OC 8G",
       "price": 630.95,
@@ -4484,6 +4471,19 @@
       "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5060-ti-8gb-twin-edge-oc-white-ed-gddr7-3dp-hdmi.spm.7969086-m1b.jpeg",
       "brand_hint": "ZOTAC",
       "shop": "eltek",
+      "vram": 8,
+      "brand": "Zotac"
+     },
+     {
+      "title": "Zotac GeForce RTX 5060 Ti Twin Edge OC 8GB (DLS",
+      "price": 633.0,
+      "url": "https://www.m79.lv/p/products/402753873/Videokartes/ZOTAC/ZT-B50610H-10M",
+      "shop_sku": "402753873",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ZOTAC_ZT-B50610H-10M_M8886307700643_0_zotac_gaming_geforce_rtx_5060_ti_twin_edge_nvidia_8_gb_gddr7.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_ZOTAC_ZT-B50610H-10M_M8886307700643_0_zotac_gaming_geforce_rtx_5060_ti_twin_edge_nvidia_8_gb_gddr7.webp",
+      "mpn": "ZT-B50610H-10M",
+      "shop": "m79",
       "vram": 8,
       "brand": "Zotac"
      },
@@ -6743,9 +6743,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 623.0,
+    "min_price": 630.95,
     "shop_count": 5,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ZOTAC_ZT-B50610H-10M_M8886307700643_0_zotac_gaming_geforce_rtx_5060_ti_twin_edge_nvidia_8_gb_gddr7.webp",
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_128138_1.webp",
     "vrams": [
      8,
      16
@@ -19424,6 +19424,27 @@
     "min_price": 2372.0,
     "shop_count": 1,
     "image": null
+   },
+   {
+    "key": "mpn-100100001480wof",
+    "name": "AMD EPYC 4244P - 3,8 GHz - 6 kodoli - 12 pavedieni",
+    "offers": [
+     {
+      "title": "AMD EPYC 4244P - 3,8 GHz - 6 kodoli - 12 pavedieni",
+      "price": 281.0,
+      "url": "https://www.m79.lv/p/products/401182018/Procesori/AMD/100-100001480WOF",
+      "shop_sku": "401182018",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_AMD_100-100001480WOF_W128925023_0_Img_34723502.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_AMD_100-100001480WOF_W128925023_0_Img_34723502.webp",
+      "mpn": "100-100001480WOF",
+      "shop": "m79",
+      "brand": "AMD"
+     }
+    ],
+    "min_price": 281.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_AMD_100-100001480WOF_W128925023_0_Img_34723502.webp"
    },
    {
     "key": "mpn-100000001555",
@@ -69156,7 +69177,7 @@
      {
       "title": "G.Skill Trident Z5 CK F5-8800C4255H24GX2-TZ5CK",
       "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC (dators) Iekšējā atmiņa: 48 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 24 GB | G.Skill Trident Z5 CK F5-8800C4255H24GX2-TZ5CK",
-      "price": 1929.0,
+      "price": 1931.0,
       "url": "https://www.m79.lv/p/products/154745/Operativa+atmina+(RAM)/G.Skill/F5-8800C4255H24GX2-TZ5CK",
       "shop_sku": "154745",
       "in_stock": false,
@@ -69178,7 +69199,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 1929.0,
+    "min_price": 1931.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/822b33ad_F5-8800C4255H24GX2-TZ5CK_460358_0_original.webp"
    },
@@ -91347,17 +91368,6 @@
     "name": "Kingston KC3000 1 TB",
     "offers": [
      {
-      "title": "SSD Disks Kingston KC3000 1TB",
-      "price": 229.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-kingston-kc3000-1tb-skc3000s-1024g",
-      "shop_sku": "100173",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_100173_1.jpg",
-      "mpn": "SKC3000S/1024G",
-      "shop": "balticdata",
-      "brand": "Kingston"
-     },
-     {
       "title": "Kingston SSD 1024GB 6.0 / 7.0 KC3000 P4 M.2",
       "price": 233.0,
       "url": "https://www.m79.lv/p/products/401161650/SSD+diski/KINGSTON/SKC3000S=1024G",
@@ -91381,6 +91391,17 @@
       "brand": "Kingston"
      },
      {
+      "title": "SSD Disks Kingston KC3000 1TB",
+      "price": 243.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-kingston-kc3000-1tb-skc3000s-1024g",
+      "shop_sku": "100173",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_100173_1.jpg",
+      "mpn": "SKC3000S/1024G",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
       "title": "Kingston KC3000, 1TB, M.2 Gen4 x4",
       "price": 255.89,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/773902-kingston-kc3000-1tb-m-2-gen4-x4",
@@ -91392,9 +91413,9 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 229.95,
+    "min_price": 233.0,
     "shop_count": 4,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_100173_1.jpg"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Kingston_SKC3000S_1024G_M740617324433_0_kingston_technology_1024g_kc3000_m.2_2280_nvme_ssd_1.webp"
    },
    {
     "key": "st-kingston-kc3000-1024",
@@ -101802,7 +101823,7 @@
      },
      {
       "title": "Samsung 990 2 TB (PCIe 4.0 x4, NVMe 2.0, M.2 22",
-      "price": 389.0,
+      "price": 390.0,
       "url": "https://www.m79.lv/p/products/402383031/SSD+diski/Samsung/MZ-V9V2T0BW",
       "shop_sku": "402383031",
       "in_stock": false,
@@ -112129,7 +112150,7 @@
     "offers": [
      {
       "title": "Western Digital Ultrastar DC SN861 3,84 TB U.2",
-      "price": 6042.0,
+      "price": 6037.0,
       "url": "https://www.m79.lv/p/products/1415803/SSD+diski/Western+Digital/0TS2517",
       "shop_sku": "1415803",
       "in_stock": false,
@@ -112140,7 +112161,7 @@
       "brand": "Western Digital"
      }
     ],
-    "min_price": 6042.0,
+    "min_price": 6037.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Western_Digital0TS2517_14158030.webp"
    },
@@ -117874,7 +117895,7 @@
      },
      {
       "title": "Asrock Z890 Pro RS Intel Z890 LGA 1851 (Socket",
-      "price": 252.0,
+      "price": 250.0,
       "url": "https://www.m79.lv/p/products/152445/Matesplates/Asrock/Z890+PRO+RS",
       "shop_sku": "152445",
       "in_stock": false,
@@ -120455,7 +120476,7 @@
      },
      {
       "title": "Prime B840M-A WIFI",
-      "price": 193.0,
+      "price": 191.0,
       "url": "https://www.m79.lv/p/products/114231/Matesplates/ASUS/90MB1J20-M0EAY0",
       "shop_sku": "114231",
       "in_stock": false,
@@ -123521,7 +123542,7 @@
     "offers": [
      {
       "title": "ASUS PROART Z890-CREATOR WIFI Intel Z890 LGA 18",
-      "price": 574.0,
+      "price": 575.0,
       "url": "https://www.m79.lv/p/products/123367/Matesplates/ASUS/PROART+Z890-CREATOR+WIFI",
       "shop_sku": "123367",
       "in_stock": false,
@@ -123543,7 +123564,7 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 574.0,
+    "min_price": 575.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90MB1JD0-M0EAY0_1233670.webp"
    },
@@ -124183,7 +124204,7 @@
      },
      {
       "title": "Pamatplate Asus ROG STRIX B550-F GAMING WIFI II",
-      "price": 183.0,
+      "price": 180.0,
       "url": "https://www.m79.lv/p/products/153165/Matesplates/ASUS/90MB19V0-M0EAY0",
       "shop_sku": "153165",
       "in_stock": false,
@@ -124847,7 +124868,7 @@
      },
      {
       "title": "ROG Strix B850-G Gaming WiFi",
-      "price": 329.0,
+      "price": 311.0,
       "url": "https://www.m79.lv/p/products/1425314/Matesplates/ASUS/ROG+STRIX+B850-G+GAMING+WIFI",
       "shop_sku": "1425314",
       "in_stock": false,
@@ -126585,7 +126606,7 @@
      },
      {
       "title": "TUF Gaming B760-Plus WIFI",
-      "price": 172.0,
+      "price": 173.0,
       "url": "https://www.m79.lv/p/products/153472/Matesplates/ASUS/90MB1ER0-M1EAY0",
       "shop_sku": "153472",
       "in_stock": false,
@@ -128565,7 +128586,7 @@
     "offers": [
      {
       "title": "B860M Max Gaming AX",
-      "price": 175.0,
+      "price": 176.0,
       "url": "https://www.m79.lv/p/products/1602604/Matesplates/ASUS/90MB1JZ0-M0EAY0",
       "shop_sku": "1602604",
       "in_stock": false,
@@ -128576,7 +128597,7 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 175.0,
+    "min_price": 176.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90MB1JZ0-M0EAY0_16026040.webp"
    },
@@ -130521,7 +130542,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -135738,7 +135759,7 @@
      },
      {
       "title": "GigaByte H610M D3W WF6 - Socket 1700 - mātesplate",
-      "price": 78.0,
+      "price": 77.0,
       "url": "https://www.m79.lv/p/products/401895511/Matesplates/Gigabyte/H610M+D3W+WF6",
       "shop_sku": "401895511",
       "in_stock": false,
@@ -136650,7 +136671,7 @@
       "price": 247.0,
       "url": "https://www.m79.lv/p/products/119636/Matesplates/GIGABYTE/X870+A+ELITE+WF7+ICE",
       "shop_sku": "119636",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "mpn": "X870 A ELITE WF7 ICE",
@@ -140407,7 +140428,7 @@
       "price": 174.0,
       "url": "https://www.m79.lv/p/products/403028393/Matesplates/MSI/MAG+B550+TOMAHAWK+WIFI",
       "shop_sku": "403028393",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "mpn": "MAG B550 TOMAHAWK WIFI",
@@ -141936,7 +141957,7 @@
      },
      {
       "title": "MSI PRO B550M-B AM4 1xHDMI 1xDP",
-      "price": 97.0,
+      "price": 96.0,
       "url": "https://www.m79.lv/p/products/402370760/Matesplates/MSI/PRO+B550M-B",
       "shop_sku": "402370760",
       "in_stock": true,
@@ -143420,7 +143441,7 @@
      }
     ],
     "min_price": 256.57,
-    "shop_count": 1,
+    "shop_count": 3,
     "image": "https://www.eltek.lv/i/motherboard-x870e-gaming-plus-wifi-am5-4ddr5-atx.spm.6864549-m1e.jpeg"
    },
    {
@@ -145315,7 +145336,7 @@
      },
      {
       "title": "Sapphire PURE X870A WIFI 7 (balts)",
-      "price": 257.0,
+      "price": 256.0,
       "url": "https://www.m79.lv/p/products/401621751/Matesplates/Sapphire/52122-02-40G",
       "shop_sku": "401621751",
       "in_stock": false,
@@ -145378,7 +145399,7 @@
      },
      {
       "title": "NITRO+ X870EA WIFI7 Polar white/black",
-      "price": 387.0,
+      "price": 385.0,
       "url": "https://www.m79.lv/p/products/401874708/Matesplates/Sapphire/52122-11-40G",
       "shop_sku": "401874708",
       "in_stock": false,
@@ -145715,27 +145736,6 @@
     "min_price": 255.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Asrock90-MXBPJ0-A0UAYZ_6568860.webp"
-   },
-   {
-    "key": "mpn-x870egamingpluswifi",
-    "name": "X870E Gaming Plus WIFI",
-    "offers": [
-     {
-      "title": "X870E Gaming Plus WIFI",
-      "price": 266.0,
-      "url": "https://www.m79.lv/p/products/1620169/Matesplates/MSI/X870E+GAMING+PLUS+WIFI",
-      "shop_sku": "1620169",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIX870E_GAMING_PLUS_WIFI_16201690.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSIX870E_GAMING_PLUS_WIFI_16201690.webp",
-      "mpn": "X870E GAMING PLUS WIFI",
-      "shop": "m79",
-      "brand": "MSI"
-     }
-    ],
-    "min_price": 266.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIX870E_GAMING_PLUS_WIFI_16201690.webp"
    },
    {
     "key": "mpn-90mxbpx0a0uayz",
@@ -148111,7 +148111,7 @@
     "offers": [
      {
       "title": "ASUS ROG Loki SFX-L 750W Platinum power supply",
-      "price": 197.0,
+      "price": 196.0,
       "url": "https://www.m79.lv/p/products/708894/Barosanas+bloki+(PSU)/ASUS/90YE00N4-B0NA00",
       "shop_sku": "708894",
       "in_stock": false,
@@ -148133,7 +148133,7 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 197.0,
+    "min_price": 196.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YE00N4-B0NA00_7088940.webp"
    },
@@ -186822,7 +186822,7 @@
     "offers": [
      {
       "title": "Cabassu G2 Black",
-      "price": 42.0,
+      "price": 43.0,
       "url": "https://www.m79.lv/p/products/362720/Datoru+korpusi/NATEC/NPC-2024",
       "shop_sku": "362720",
       "in_stock": false,
@@ -186833,7 +186833,7 @@
       "brand": "Natec"
      }
     ],
-    "min_price": 42.0,
+    "min_price": 43.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2024_3627200.webp"
    },
@@ -192516,27 +192516,6 @@
     "image": "https://multicore.lv/image/254631340/original.png"
    },
    {
-    "key": "m-corsair-3500xtornis",
-    "name": "Corsair 3500X tornis",
-    "offers": [
-     {
-      "title": "Corsair 3500X ARGB Midi tornis, balts",
-      "price": 182.0,
-      "url": "https://www.m79.lv/p/products/1071083/Datoru+korpusi/Corsair/CC-9011279-WW",
-      "shop_sku": "1071083",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Corsair_CC-9011279-WW_840006686064_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Corsair_CC-9011279-WW_840006686064_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp",
-      "mpn": "CC-9011279-WW",
-      "shop": "m79",
-      "brand": "Corsair"
-     }
-    ],
-    "min_price": 182.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Corsair_CC-9011279-WW_840006686064_0_aHR0cHM6Ly9jZG4uYWN0aW9uLnBsL0ZpbGUuYXNweD9DSUQ9NzcxNjMmVUlE.webp"
-   },
-   {
     "key": "m-corsair-7000dairflow",
     "name": "Corsair 7000D AIRFLOW",
     "offers": [
@@ -196724,7 +196703,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/283915/Datoru+korpusi/GENESIS/NPC-2173",
       "shop_sku": "283915",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2173_2839150.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2173_2839150.webp",
       "mpn": "NPC-2173",
@@ -204519,7 +204498,7 @@
      },
      {
       "title": "Jonsbo D31 MESH Midi Tower, balts",
-      "price": 174.0,
+      "price": 188.0,
       "url": "https://www.m79.lv/p/products/267681/Datoru+korpusi/Jonsbo/D31+MESH+WHITE+SC",
       "shop_sku": "267681",
       "in_stock": false,
@@ -213101,7 +213080,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/151567/Datoru+korpusi/Lian+Li/O11DERGBW",
       "shop_sku": "151567",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiPC-O11DERGBW_1515670.webp",
       "mpn": "O11DERGBW",
@@ -214095,7 +214074,7 @@
     "offers": [
      {
       "title": "ProArt PA602 Wood Edition Black",
-      "price": 219.0,
+      "price": 224.0,
       "url": "https://www.m79.lv/p/products/715662/Datoru+korpusi/ASUS/90DC00J0-B09020",
       "shop_sku": "715662",
       "in_stock": false,
@@ -214106,7 +214085,7 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 219.0,
+    "min_price": 224.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90DC00J0-B09020_7156620.webp"
    },
@@ -214895,7 +214874,7 @@
     "offers": [
      {
       "title": "Ridge Black",
-      "price": 163.0,
+      "price": 168.0,
       "url": "https://www.m79.lv/p/products/124722/Datoru+korpusi/Fractal+Design/FD-C-RID1N-11",
       "shop_sku": "124722",
       "in_stock": false,
@@ -214906,7 +214885,7 @@
       "brand": "Fractal Design"
      }
     ],
-    "min_price": 163.0,
+    "min_price": 168.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-RID1N-11_1247220.webp"
    },
@@ -214916,7 +214895,7 @@
     "offers": [
      {
       "title": "Ridge White",
-      "price": 163.0,
+      "price": 168.0,
       "url": "https://www.m79.lv/p/products/121953/Datoru+korpusi/Fractal+Design/FD-C-RID1N-12",
       "shop_sku": "121953",
       "in_stock": false,
@@ -214927,7 +214906,7 @@
       "brand": "Fractal Design"
      }
     ],
-    "min_price": 163.0,
+    "min_price": 168.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-RID1N-12_1219530.webp"
    },
@@ -216738,7 +216717,7 @@
     "offers": [
      {
       "title": "Silent Base 802 Black",
-      "price": 171.0,
+      "price": 168.0,
       "url": "https://www.m79.lv/p/products/153560/Datoru+korpusi/be+quiet!/BG039",
       "shop_sku": "153560",
       "in_stock": false,
@@ -216749,7 +216728,7 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 171.0,
+    "min_price": 168.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BG039_1535600.webp"
    },
@@ -218410,7 +218389,7 @@
      },
      {
       "title": "Thermaltake AH T200 Micro Tower Melns",
-      "price": 173.0,
+      "price": 174.0,
       "url": "https://www.m79.lv/p/products/662987/Datoru+korpusi/Thermaltake/CA-1R4-00S1WN-00",
       "shop_sku": "662987",
       "in_stock": false,
@@ -220568,7 +220547,7 @@
      },
      {
       "title": "Versa T35 Black",
-      "price": 71.0,
+      "price": 72.0,
       "url": "https://www.m79.lv/p/products/834755/Datoru+korpusi/Thermaltake/CA-1R7-00M1WN-00",
       "shop_sku": "834755",
       "in_stock": false,
@@ -260351,7 +260330,7 @@
     "offers": [
      {
       "title": "Noctua NA-SEC2 Datora dzesēšanas sistēmas detaļ",
-      "price": 10.2,
+      "price": 10.3,
       "url": "https://www.m79.lv/p/products/107981/Datoru+dzesesanas+sistemu+detalas+un+piederumi/Noctua/NA-SEC2",
       "shop_sku": "107981",
       "in_stock": false,
@@ -260362,7 +260341,7 @@
       "brand": "Noctua"
      }
     ],
-    "min_price": 10.2,
+    "min_price": 10.3,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/NoctuaNA-SEC2_1079810.webp"
    },
@@ -288775,7 +288754,7 @@
     "offers": [
      {
       "title": "HPE 881507-001 iekšējais cietais disks 2,4 TB 1",
-      "price": 1597.0,
+      "price": 1620.0,
       "url": "https://www.m79.lv/p/products/973083/Cietie+diski+(HDD)/HPE/881507-001",
       "shop_sku": "973083",
       "in_stock": false,
@@ -288786,7 +288765,7 @@
       "brand": "HP"
      }
     ],
-    "min_price": 1597.0,
+    "min_price": 1620.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/HPE881507-001_9730830.webp"
    },
@@ -293525,7 +293504,7 @@
     "offers": [
      {
       "title": "HAT3310 16TB 3,5\" HAT3310-16T",
-      "price": 753.0,
+      "price": 755.0,
       "url": "https://www.m79.lv/p/products/150974/Cietie+diski+(HDD)/Synology/HAT3310-16T",
       "shop_sku": "150974",
       "in_stock": true,
@@ -293569,7 +293548,7 @@
       "brand": "Synology"
      }
     ],
-    "min_price": 753.0,
+    "min_price": 755.0,
     "shop_count": 4,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SynologyHAT3310-16T_1509740.webp"
    },
@@ -302846,7 +302825,7 @@
       "price": 27.0,
       "url": "https://www.m79.lv/p/products/401470536/Diskdzini+(Blu-Ray,+CD,+DVD)/Gembird/DVD-SATA-01",
       "shop_sku": "401470536",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "mpn": "DVD-SATA-01",
@@ -304404,7 +304383,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/114778/Diskdzini+(Blu-Ray,+CD,+DVD)/Hitachi-LG/GP60NS60.AUAE12S",
       "shop_sku": "114778",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "mpn": "GP60NS60.AUAE12S",
@@ -310159,7 +310138,7 @@
      {
       "title": "Genesis termopasta Silicon 900 2G | NTG-2328",
       "model_hint": "Genesis termopasta Silicon 900 2G | NTG-2328",
-      "price": 5.1,
+      "price": 5.2,
       "url": "https://www.m79.lv/p/products/402134231/Termopasta+datoram/Genesis/NTG-2328",
       "shop_sku": "402134231",
       "in_stock": false,
@@ -310192,7 +310171,7 @@
       "brand": "Natec"
      }
     ],
-    "min_price": 5.1,
+    "min_price": 5.2,
     "shop_count": 3,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_GENESIS_NTG-2328_14773539_0_14773539_0_f.webp"
    },
@@ -311915,6 +311894,19 @@
       "brand_hint": "STARTECH",
       "shop": "eltek",
       "brand": "StarTech"
+     },
+     {
+      "title": "Thermal CPU Paste Compound Tube",
+      "model_hint": "Tips: Termopasta | Thermal CPU Paste Compound Tube",
+      "price": 28.0,
+      "url": "https://www.m79.lv/p/products/402750360/Termopasta+datoram/StarTech.com/SILVGREASE1",
+      "shop_sku": "402750360",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_StarTech_com_SILVGREASE1_SILVGREASE1_0_Img_34830215.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_StarTech_com_SILVGREASE1_SILVGREASE1_0_Img_34830215.webp",
+      "mpn": "SILVGREASE1",
+      "shop": "m79",
+      "brand": "StarTech"
      }
     ],
     "min_price": 16.57,
@@ -313023,10 +313015,10 @@
      },
      {
       "title": "Termopasta Thermal Grizzly Putty advance 30G",
-      "price": 33.95,
+      "price": 34.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/termopastas-un-termopaliktni-termopadi/termopasta-thermal-grizzly-putty-advance-30g",
       "shop_sku": "126903",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_126903_1.png",
       "mpn": "TG-P-A-030-R",
       "shop": "balticdata",
