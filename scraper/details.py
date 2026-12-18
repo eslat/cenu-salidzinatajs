@@ -4,6 +4,7 @@ Preču lapas nolasām lēnām: tikai tās, kuru vēl nav kešā (site/data/detai
 par REFRESH_DAYS, un ne vairāk kā PER_SHOP_LIMIT vienā palaišanā katram veikalam. Katram veikalam
 ievēro robots.txt un 3 s pauzi (Shop.fetch). Veikali tiek apstrādāti paralēli, bet katrs pa vienai lapai.
 """
+import os
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
@@ -14,7 +15,7 @@ from bs4 import BeautifulSoup
 
 DETAILS = Path(__file__).resolve().parent.parent / "site" / "data" / "details.json"
 REFRESH_DAYS = 30
-PER_SHOP_LIMIT = 250
+PER_SHOP_LIMIT = int(os.environ.get("DETAILS_LIMIT", "250"))
 PARSER_VERSION = 2  # palielini, kad extract_specs uzlabots: vecākas versijas ieraksti tiek nolasīti no jauna
 
 _NUM = r"(\d+(?:[.,]\d+)?)"

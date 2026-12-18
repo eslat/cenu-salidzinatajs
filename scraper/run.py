@@ -1,6 +1,7 @@
 """Palaid: python -m scraper.run  (no repozitorija saknes).
 Savāc cenas no visiem veikaliem un ieraksta site/data/offers.json."""
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import json
 import re
 from datetime import datetime, timezone
@@ -170,16 +171,28 @@ def main():
         shop = cls()
         shops[shop.id] = shop
         shops_meta[shop.id] = {"name": shop.name, "url": shop.base_url}
+
+    # veikali paralēli (katram savs pieprasījumu ritms ar pauzi), lai viss palaidiens < 30 min
+    def scrape_shop(shop):
+        got, log = {}, []
         for cat in args.category or list(shop.categories):
-            print(f"[{shop.id}] {cat} ...")
+            log.append(f"[{shop.id}] {cat} ...")
             try:
                 items = shop.scrape_category(cat)
             except Exception as e:  # viens veikals nedrīkst salauzt visu
-                print(f"  KĻŪDA: {e}")
+                log.append(f"  KĻŪDA: {e}")
                 continue
-            print(f"  atrasti {len(items)} piedāvājumi")
+            log.append(f"  atrasti {len(items)} piedāvājumi")
             for i in items:
                 i["shop"] = shop.id
+            got[cat] = items
+        return got, log
+
+    with ThreadPoolExecutor(max_workers=max(1, len(shops))) as ex:
+        results = list(ex.map(scrape_shop, shops.values()))
+    for got, log in results:
+        print("\n".join(log), flush=True)
+        for cat, items in got.items():
             raw.setdefault(cat, []).extend(items)
 
     if not any(raw.values()):

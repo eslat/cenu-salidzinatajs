@@ -1,8 +1,8 @@
 name: Atjaunot cenas
 on:
   schedule:
-    # GitHub ieplānotos palaidienus mēdz izlaist, tāpēc mēģinām katru stundu,
-    # bet pats darbs notiek tikai, ja kopš pēdējās atjaunošanas pagājušas ≥100 min (≈ ik pēc 2 h)
+    # ik pēc 30 min; GitHub dažreiz palaidienus izlaiž vai nokavē,
+    # tāpēc sargs zemāk izlaiž darbu, ja kopš pēdējās atjaunošanas pagājušas <25 min
     - cron: "17 * * * *"
     - cron: "47 * * * *"
   workflow_dispatch: {}
@@ -21,7 +21,7 @@ jobs:
           last=$(git log -1 --format=%ct -- site/data/offers.json || echo 0)
           age=$(( ($(date +%s) - ${last:-0}) / 60 ))
           echo "Pēdējā atjaunošana pirms $age min"
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$age" -lt 100 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$age" -lt 25 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
       - if: steps.gate.outputs.skip != '1'
         uses: actions/setup-python@v5
         with: { python-version: "3.12" }
@@ -31,6 +31,7 @@ jobs:
         run: python -m pytest -q scraper
       - if: steps.gate.outputs.skip != '1'
         run: python -m scraper.run
+        env: { DETAILS_LIMIT: "40" }   # preču lapu detaļas pa nedaudz, lai viss palaidiens < 30 min
       - name: Atkļūdošanas HTML (ja kāds veikals atgrieza 0 preces)
         if: always() && steps.gate.outputs.skip != '1'
         uses: actions/upload-artifact@v4
