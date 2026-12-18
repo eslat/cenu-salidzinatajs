@@ -10,8 +10,29 @@ jobs:
       - run: pip install -q -r scraper/requirements.txt
       - run: |
           python - <<'P'
-          from scraper.shops.eltek import Eltek
-          s=Eltek(); s.max_pages=2
-          for c in s.categories:
-              it=s.scrape_category(c); print(c,len(it)); [print('  ',i['price'],i['in_stock'],i['title'][:70]) for i in it[:3]]
+          import re, base64
+          from scraper.shops.registry import SHOPS
+          KW = re.compile(r"dzes|dzeš|ventil|cool|fan|hdd|cietie|hard|skaņ|skan|sound|audio|diskdzi|optisk|optical|dvd|blu|termo|thermal|pasta|past|konsol|console|playstation|xbox|nintendo|steam|spēļ|spel|gaming|game", re.I)
+          starts = {"dateks":["https://www.dateks.lv/","https://www.dateks.lv/cenas/datoru-komponentes"],
+                    "multicore":["https://multicore.lv/","https://multicore.lv/catalog"],
+                    "balticdata":["https://www.balticdata.lv/lv/datoru-komponentes","https://www.balticdata.lv/lv/"],
+                    "m79":["https://www.m79.lv/"],
+                    "eltek":["https://www.eltek.lv/komponentes.220.g","https://www.eltek.lv/korpuss-un-dzesesana.221.g","https://www.eltek.lv/"]}
+          for S in SHOPS:
+              s=S()
+              links=set()
+              for u in starts.get(s.id,[]):
+                  try:
+                      h=s.fetch(u)
+                  except Exception as e:
+                      print(s.id,u,"ERR",e); continue
+                  if not h: print(s.id,u,"none"); continue
+                  for href,txt in re.findall(r'<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>',h,re.S):
+                      t=re.sub(r"<[^>]+>|\s+"," ",txt).strip()
+                      if KW.search(href) or KW.search(t): links.add((href,t[:50]))
+              print("=====",s.id,len(links))
+              for l in sorted(links): print("  ",l)
+              if s.id=="eltek":
+                  r=s.session.get("https://www.eltek.lv/favicon.ico",timeout=20)
+                  print("FAV",r.status_code,r.headers.get("content-type"),"B64:"+base64.b64encode(r.content).decode())
           P
