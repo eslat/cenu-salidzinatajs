@@ -178,3 +178,27 @@ body{padding-bottom:70px}
 .picked-line{margin:6px 0 4px;font-size:14px;color:var(--muted)}.picked-line b{color:var(--text,#fff)}
 .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.info-grid>.panel{margin-top:14px}
 @media(max-width:900px){.info-grid{grid-template-columns:1fr}}
+/* modeļa lapa: mazs cenu grafiks augšā labajā pusē */
+.p-spark{width:320px;flex:0 0 320px;padding:12px 14px}
+.p-spark .panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.p-spark h3{margin:0;font-size:15px}
+.seg.sm button{padding:3px 8px;font-size:12px}
+.spark-btn{display:block;width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px;margin:10px 0 8px;cursor:zoom-in}
+.spark-btn:hover{border-color:var(--accent)}
+.spark-svg{width:100%;height:110px;display:block}.spark-line{fill:none;stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke}.spark-fill{fill:rgba(255,122,26,.14)}
+.spark-empty{height:110px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:13px;padding:0 10px}
+.spark-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}.spark-stats .stat{padding:8px 10px}
+@media(max-width:1100px){.p-head{flex-wrap:wrap}.p-spark{width:100%;flex-basis:100%}}
+/* lielais cenu vēstures logs */
+.pmodal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:100;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal-box{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;width:min(760px,100%);max-height:92vh;overflow:auto}
+.modal-box h2{margin:0 0 4px}.modal-x{position:absolute;top:12px;right:14px;background:none;border:0;color:var(--text);font-size:22px;cursor:pointer}
+.pm-stats{width:100%;border-collapse:collapse;margin-top:14px}.pm-stats th,.pm-stats td{padding:12px 6px;border-top:1px solid var(--line);text-align:left;font-weight:500}
+.pm-stats td{font-size:20px;font-weight:700}.pm-stats td:last-child{text-align:right;font-size:15px}
+.pm-stats .up{color:var(--red,#ff5a5a)}.pm-stats .down{color:var(--green)}
+/* ražotāju kartītes */
+.btiles{margin-bottom:14px}.btiles-h{font-weight:700;margin-bottom:8px}
+.btiles-row{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.btile{flex:0 0 120px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px;cursor:pointer;color:var(--text);text-align:left}
+.btile:hover{border-color:var(--accent)}.btile.on{border-color:var(--accent);box-shadow:0 0 0 2px rgba(255,122,26,.35)}
+.btile .img-well.sm{width:100%;height:70px}.bt-n{font-weight:700;font-size:13px;margin-top:6px}.bt-p{color:var(--accent2);font-weight:800;font-size:14px}
+.p-layout>.product,.p-layout>.product>section,.btiles{min-width:0}

@@ -972,6 +972,54 @@ function bindChart(root) {
   });
 }
 
+// mazs cenu grafiks modeļa lapas augšā (uzspiežot atveras liels logs)
+function sparkHtml(cat, key, days) {
+  let s = series(cat, key);
+  if (days) { const cut = Date.now() - days * 864e5; s = s.filter((x) => x.d >= cut); }
+  if (s.length < 2) return `<div class="spark-empty">Cenu vēsture krājas kopš ${s[0] ? s[0].d.toLocaleDateString("lv-LV").replace(/\.$/, "") : "šodienas"}</div>`;
+  const W = 300, H = 110, xs = s.map((p) => +p.d), ys = s.map((p) => p.v);
+  let y0 = Math.min(...ys), y1 = Math.max(...ys); const pad = Math.max((y1 - y0) * 0.15, y1 * 0.02); y0 -= pad; y1 += pad;
+  const X = (t) => ((t - xs[0]) / (xs[xs.length - 1] - xs[0] || 1)) * W, Y = (v) => 4 + (1 - (v - y0) / (y1 - y0)) * (H - 8);
+  const line = s.map((p, i) => `${i ? "L" : "M"}${X(+p.d).toFixed(1)},${Y(p.v).toFixed(1)}`).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" class="spark-svg"><path d="${line}L${W},${H}L0,${H}Z" class="spark-fill"/><path d="${line}" class="spark-line"/></svg>`;
+}
+// lielais cenu vēstures logs: periods + zemākā / vidējā / augstākā cena ar starpību pret šodienu
+function openPriceModal(cat, key, title, days = 90) {
+  document.getElementById("pmodal")?.remove();
+  const m = document.createElement("div");
+  m.id = "pmodal"; m.className = "pmodal";
+  const render = (d) => {
+    let s = series(cat, key);
+    if (d) { const cut = Date.now() - d * 864e5; s = s.filter((x) => x.d >= cut); }
+    const now = s.length ? s[s.length - 1] : null;
+    const ago = (x) => { const n = now ? Math.round((now.d - x.d) / 864e5) : 0; return n <= 0 ? "šodien" : n === 1 ? "vakar" : `pirms ${n} dienām`; };
+    const diff = (v) => { if (!now) return ""; const dv = now.v - v; return `<span class="${dv > 0.005 ? "up" : dv < -0.005 ? "down" : "muted"}">${dv > 0.005 ? "↗ +" : dv < -0.005 ? "↘ " : "→ "}${eur(dv).replace("-", "−")}</span>`; };
+    const lo = s.length ? s.reduce((a, b) => (b.v < a.v ? b : a)) : null, hi = s.length ? s.reduce((a, b) => (b.v >= a.v ? b : a)) : null;
+    const avg = s.length ? s.reduce((a, b) => a + b.v, 0) / s.length : null;
+    const days0 = s.length ? Math.round((s[s.length - 1].d - s[0].d) / 864e5) + 1 : 0;
+    m.innerHTML = `<div class="modal-box" role="dialog" aria-label="Cenu vēsture">
+      <button class="modal-x" aria-label="Aizvērt">✕</button>
+      <h2>Cenu vēsture</h2><div class="muted">${esc(title)}</div>
+      <div class="seg mt">${[[30, "1 mēn."], [90, "3 mēn."], [180, "6 mēn."], [365, "1 gads"]].map(([v, l]) => `<button data-md="${v}" class="${v === d ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div class="mt">${chartHtml(cat, key, d)}</div>
+      ${s.length ? `<table class="pm-stats">
+        <tr><th>Zemākā cena<div class="muted small">${ago(lo)}</div></th><td>${eur(lo.v)}</td><td>${diff(lo.v)}</td></tr>
+        <tr><th>Vidējā cena<div class="muted small">par ${days0} ${days0 === 1 ? "dienu" : "dienām"}</div></th><td>${eur(avg)}</td><td>${diff(avg)}</td></tr>
+        <tr><th>Augstākā cena<div class="muted small">${ago(hi)}</div></th><td>${eur(hi.v)}</td><td>${diff(hi.v)}</td></tr>
+      </table><p class="muted small">Bultiņa rāda, cik šodienas cena ir augstāka (↗) vai zemāka (↘) par šo vērtību.</p>` : ""}
+    </div>`;
+    m.querySelector(".modal-x").onclick = close;
+    m.querySelectorAll("[data-md]").forEach((b) => (b.onclick = () => render(+b.dataset.md)));
+    bindChart(m);
+  };
+  const close = () => { m.remove(); document.removeEventListener("keydown", esc_); };
+  const esc_ = (e) => { if (e.key === "Escape") close(); };
+  m.onclick = (e) => { if (e.target === m) close(); };
+  document.addEventListener("keydown", esc_);
+  document.body.appendChild(m);
+  render(days);
+}
+
 // ---------- produkta lapa ----------
 function viewProduct(cat, key, vram = 0) {
   nav(cat);
@@ -1037,6 +1085,15 @@ function viewProduct(cat, key, vram = 0) {
   const t30 = trend(cat, hkey, 30), t365 = trend(cat, hkey, 365);
   const trendTxt = (t, label) => t ? `<div class="stat"><div class="muted">${label}</div><div class="${t.pct < 0 ? "down" : t.pct > 0 ? "up" : ""}">${t.pct > 0 ? "▲ +" : t.pct < 0 ? "▼ " : ""}${t.pct.toFixed(1)}%</div></div>` : `<div class="stat"><div class="muted">${label}</div><div>–</div></div>`;
   const hs = series(cat, hkey).map((x) => x.v);
+  // ražotāju kartītes ("no X €"): uzspiežot atlasa tikai šī ražotāja piedāvājumus
+  const brandOf = (o) => (o._brand !== undefined ? o._brand : o.brand) || null;
+  const bmap = new Map();
+  for (const o of p0.offers) { const b = brandOf(o); if (!b || b === "Cits") continue; const x = bmap.get(b); if (!x || o.price < x.price) bmap.set(b, o); }
+  const selB = f.brand || [];
+  const brandTiles = bmap.size >= 2 ? `<div class="btiles"><div class="btiles-h">${bmap.size} ražotāji – izvēlies:</div><div class="btiles-row">
+    <button class="btile ${selB.length ? "" : "on"}" data-bt="">${imgWell(prodImgs(p0), p0.name, "sm", cat)}<div class="bt-n">Visi</div><div class="bt-p">no ${eur(p0.min_price)}</div></button>
+    ${[...bmap.entries()].sort((a, b) => a[1].price - b[1].price).map(([b, o]) => `<button class="btile ${selB.length === 1 && selB[0] === b ? "on" : ""}" data-bt="${esc(b)}">${imgWell(offerImgs(cat, p0, o), b, "sm", cat)}<div class="bt-n">${esc(b)}</div><div class="bt-p">no ${eur(o.price)}</div></button>`).join("")}
+  </div></div>` : "";
   $app.innerHTML = `
     <div class="crumbs"><a href="#/">Sākums</a> / <a href="${`#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
     <div class="p-head">
@@ -1052,22 +1109,20 @@ function viewProduct(cat, key, vram = 0) {
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
+      <div class="p-spark panel">
+        <div class="panel-head"><h3>Cenu vēsture <span class="muted small">(${histLbl})</span></h3>
+          <div class="seg sm" id="range">${[[90, "3 mēn."], [180, "6 mēn."], [365, "1 gads"]].map(([v, l]) => `<button data-d="${v}" class="${v === 90 ? "on" : ""}">${l}</button>`).join("")}</div></div>
+        <button class="spark-btn" id="spark" title="Atvērt lielu grafiku">${sparkHtml(cat, hkey, 90)}</button>
+        <div class="spark-stats">${trendTxt(t30, "30 dienās")}<div class="stat"><div class="muted">Zemākā jebkad</div><div>${hs.length ? eur(Math.min(...hs)) : "–"}</div></div></div>
+        <button class="linkbtn" id="spark-open">🔍 Atvērt lielu grafiku</button>
+      </div>
     </div>
     <div class="cat-layout p-layout">
     ${sb.html}
     <div class="product${SHOW_COUPONS ? "" : " no-side"}">
       <section>
-        <div class="panel">
-          <div class="panel-head"><h2>Cenu vēsture <span class="muted small">(${histLbl})</span></h2>
-            <div class="seg" id="range"><button data-d="30" class="on">30 d.</button><button data-d="365">1 gads</button><button data-d="0">Viss</button></div></div>
-          <div class="stats">${trendTxt(t30, "Izmaiņas 30 dienās")}${trendTxt(t365, "Izmaiņas gadā")}
-            <div class="stat"><div class="muted">Zemākā jebkad</div><div>${hs.length ? eur(Math.min(...hs)) : "–"}</div></div>
-            <div class="stat"><div class="muted">Augstākā</div><div>${hs.length ? eur(Math.max(...hs)) : "–"}</div></div></div>
-          <div id="chart-box">${chartHtml(cat, hkey, 30)}</div>
-        </div>
-
-        
-        <h2 class="mt" id="offers">Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
+        ${brandTiles}
+        <h2 class="${brandTiles ? "mt" : ""}" id="offers">Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
         ${filterChips(f)}
         ${shownOffers.length ? `<div class="offers">${shownOffers.map(offerRow).join("")}</div>` : '<p class="empty">Šim modelim nav piedāvājumu ar izvēlētajiem filtriem. <button class="linkbtn" id="fclear2">Notīrīt filtrus</button></p>'}
         <div class="info-grid">${ex && (ex.pros.length || ex.cons.length) ? `<div class="panel mt"><h2>Kāpēc izvēlēties (un kam pievērst uzmanību)</h2>
@@ -1100,10 +1155,16 @@ function viewProduct(cat, key, vram = 0) {
   const up = document.getElementById("unpick");
   if (up) up.onclick = () => { state.pick = null; viewProduct(cat, key); };
   $app.querySelectorAll("[data-copy]").forEach((b) => (b.onclick = () => { navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Nokopēts ✓"; }));
+  let sparkDays = 90;
   $app.querySelectorAll("#range button").forEach((b) => (b.onclick = () => {
     $app.querySelectorAll("#range button").forEach((x) => x.classList.toggle("on", x === b));
-    document.getElementById("chart-box").innerHTML = chartHtml(cat, hkey, +b.dataset.d);
-    bindChart($app);
+    sparkDays = +b.dataset.d; document.getElementById("spark").innerHTML = sparkHtml(cat, hkey, sparkDays);
+  }));
+  const openM = () => openPriceModal(cat, hkey, pick0 ? pick0.title : p.name + (histOf ? " (ar filtriem)" : ""), sparkDays);
+  document.getElementById("spark").onclick = openM; document.getElementById("spark-open").onclick = openM;
+  $app.querySelectorAll("[data-bt]").forEach((b) => (b.onclick = () => {
+    const g = getFilters(cat); if (b.dataset.bt) g.brand = [b.dataset.bt]; else delete g.brand;
+    setFilters(cat, g); state.pick = null; viewProduct(cat, key);
   }));
   bindChart($app);
   bindCompareButtons();
