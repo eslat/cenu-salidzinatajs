@@ -308,3 +308,20 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 @keyframes barup{0%,100%{transform:scaleY(1)}35%{transform:scaleY(.3)}70%{transform:scaleY(1.15)}}
 .tl:hover .q1{animation:sqspin .9s ease-in-out}.tl:hover .q2{animation:sqspin .9s ease-in-out .12s}.tl:hover .q3{animation:sqspin .9s ease-in-out .24s}.tl:hover .q4{animation:sqspin .9s ease-in-out .36s}
 @keyframes sqspin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(45deg) scale(.7)}100%{transform:rotate(90deg) scale(1)}}
+/* ☰ Kategorijas: plats nolaižams panelis zem galvenes */
+.menu-btn{width:auto;height:auto;flex:0 0 auto;flex-direction:column;align-items:center;gap:3px;padding:6px 8px;color:var(--text)}
+.menu-btn b{display:flex;flex-direction:column;gap:5px;width:26px;padding:4px 0}
+.menu-btn b span{width:26px;height:2.5px;transition:transform .2s,opacity .2s}
+.menu-btn small{font-size:12px;font-weight:600;color:var(--muted);line-height:1}
+.menu-btn[aria-expanded="true"]{background:var(--panel2)}
+.menu-btn[aria-expanded="true"] b span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] b span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] b span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.drawer{position:absolute;inset:100% 0 auto 0;height:100vh;background:rgba(0,0,0,.55);z-index:120}
+.drop-box{background:var(--panel);border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;box-shadow:0 20px 40px rgba(0,0,0,.45);padding:26px 30px;display:grid;grid-template-columns:240px 1fr;gap:0 30px}
+.drop-sec{border-right:1px solid var(--line);padding-right:20px}
+.drop-sec a{display:block;padding:10px 12px;border-radius:8px;font-size:18px;font-weight:800}.drop-sec a.on{color:var(--accent)}
+#drawer-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2px 20px;align-content:start}
+#drawer-nav a{display:block;padding:10px 12px;font-size:17px}
+@media(max-width:700px){.drop-box{grid-template-columns:1fr;padding:14px}.drop-sec{border-right:0;border-bottom:1px solid var(--line);padding:0 0 8px;margin-bottom:8px}#drawer-nav{grid-template-columns:1fr}.menu-btn small{display:none}}
+.menu-btn small{font-size:13px;color:var(--text)}

@@ -186,7 +186,7 @@ function nav(active) {
   document.getElementById("cat-nav").innerHTML = `<div class="sec"><button type="button" class="sec-btn ${inCat ? "on" : ""}" aria-haspopup="true" aria-expanded="false">
     ${gpuIcon()}
     <span>Datoru komponentes</span></button><div class="mega">${links}</div></div>`;
-  document.getElementById("drawer-nav").innerHTML = CATEGORIES.map((c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""}">${c.name}<span class="muted">${pl((state.data.categories[c.id] || []).length, "modelis", "modeļi")}</span></a>`).join("");
+  document.getElementById("drawer-nav").innerHTML = CATEGORIES.map((c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""}">${c.name}${c.abbr ? ` (${c.abbr})` : ""} <span class="muted">(${n(c.id)})</span></a>`).join("");
   updCmpCount();
 }
 function updCmpCount() { const n = state.compare.length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
@@ -202,7 +202,7 @@ document.addEventListener("click", (e) => { if (!e.target.closest("#cat-nav")) d
   const d = document.getElementById("drawer"), b = document.getElementById("menu-btn");
   const set = (open) => { d.hidden = !open; b.setAttribute("aria-expanded", open); };
   b.onclick = () => set(d.hidden);
-  d.onclick = (e) => { if (e.target === d || e.target.closest("a") || e.target.id === "drawer-x") set(false); };
+  d.onclick = (e) => { if (!e.target.closest(".drop-box") || e.target.closest("a")) set(false); };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") set(false); });
 })();
 
