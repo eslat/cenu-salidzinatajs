@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:08:34+00:00",
+ "updated_at": "2026-12-18T22:38:40+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -4318,11 +4318,11 @@
      },
      {
       "title": "Graphics Card|ASUS|NVIDIA|GeForce RTX 5060|8 GB|GDDR7|128 bit|PCI Express 5.0|Active|DUAL-RTX5060-O8G-A",
-      "price": 847.25,
+      "price": 846.7,
       "url": "https://multicore.lv/product/dual-rtx5060-o8g-a_graphics-card-asus-nvidia-dual-rtx5060-o8g-a",
       "shop_sku": "dual-rtx5060-o8g-a_graphics-card-asus-nvidia-dual-rtx5060-o8g-a",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254643238/f598a511-9f91-4ec0-97d0-b39859a617de.Jpeg",
+      "image": "https://multicore.lv/image/254805267/f598a511-9f91-4ec0-97d0-b39859a617de.Jpeg",
       "mpn": "DUAL-RTX5060-O8G-A",
       "shop": "multicore",
       "vram": 8,
@@ -4330,11 +4330,11 @@
      },
      {
       "title": "Graphics Card|ASUS|NVIDIA|GeForce RTX 5060|8 GB|GDDR7|128 bit|PCI Express 5.0|Active|PRIME-RTX5060-O8G",
-      "price": 882.82,
+      "price": 882.24,
       "url": "https://multicore.lv/product/prime-rtx5060-o8g_graphics-card-asus-nvidia-prime-rtx5060-o8g",
       "shop_sku": "prime-rtx5060-o8g_graphics-card-asus-nvidia-prime-rtx5060-o8g",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254644158/5534fc85-aea1-4c62-b8cc-efb12e32c7f6.Jpeg",
+      "image": "https://multicore.lv/image/254805335/5534fc85-aea1-4c62-b8cc-efb12e32c7f6.Jpeg",
       "mpn": "PRIME-RTX5060-O8G",
       "shop": "multicore",
       "vram": 8,
@@ -5418,11 +5418,11 @@
      },
      {
       "title": "Graphics Card|PALIT|NVIDIA GeForce RTX 5060 Ti|8 GB|GDDR7|128 bit|PCIE 5.0 16x|Dual Slot Fansink|1xHDMI|3xDisplayPort|NE7506T019P1-GB2062D",
-      "price": 897.71,
+      "price": 897.14,
       "url": "https://multicore.lv/product/ne7506t019p1-gb2062d_graphics-card-palit-nvidia-ne7506t019p1-gb2062d",
       "shop_sku": "ne7506t019p1-gb2062d_graphics-card-palit-nvidia-ne7506t019p1-gb2062d",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254644438/ea10504a-8d92-4878-8eb4-5a06bb7b8865.Jpeg",
+      "image": "https://multicore.lv/image/254805356/ea10504a-8d92-4878-8eb4-5a06bb7b8865.Jpeg",
       "mpn": "NE7506T019P1-GB2062D",
       "shop": "multicore",
       "vram": 8,
@@ -5430,11 +5430,11 @@
      },
      {
       "title": "Graphics Card|PALIT|NVIDIA|GeForce RTX 5060 Ti|2407 MHz|8 GB|GDDR7|128 bit|PCI Express 5.0|Active|NE7506TH19P1-B67DR",
-      "price": 907.09,
+      "price": 906.5,
       "url": "https://multicore.lv/product/ne7506th19p1-b67dr_graphics-card-palit-nvidia-3",
       "shop_sku": "ne7506th19p1-b67dr_graphics-card-palit-nvidia-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254644772/df816a0a-b88f-4406-8a52-176fb14ac848.Jpeg",
+      "image": "https://multicore.lv/image/254805380/df816a0a-b88f-4406-8a52-176fb14ac848.Jpeg",
       "mpn": "NE7506TH19P1-B67DR",
       "shop": "multicore",
       "vram": 8,
@@ -5577,11 +5577,11 @@
      },
      {
       "title": "Graphics Card|ASUS|NVIDIA GeForce RTX 5060 Ti|8 GB|GDDR7|128 bit|PCIE 5.0 16x|Dual Slot Fansink|1xHDMI|3xDisplayPort|DUAL-RTX5060TI-O8G",
-      "price": 945.2,
+      "price": 944.6,
       "url": "https://multicore.lv/product/dual-rtx5060ti-o8g_graphics-card-asus-nvidia-1",
       "shop_sku": "dual-rtx5060ti-o8g_graphics-card-asus-nvidia-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254646648/51975fbd-aa8b-40b6-b834-0194d6ed6cd8.Jpeg",
+      "image": "https://multicore.lv/image/254805513/51975fbd-aa8b-40b6-b834-0194d6ed6cd8.Jpeg",
       "mpn": "DUAL-RTX5060TI-O8G",
       "shop": "multicore",
       "vram": 8,
@@ -6228,7 +6228,7 @@
       "price": 1016.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -6565,11 +6565,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA GeForce RTX 5060 Ti|16 GB|GDDR7|128 bit|PCIE 5.0 8x|GPU 2587 MHz|Dual Slot Fansink|GV-N506TWF2OC-16GD1.0",
-      "price": 1111.92,
+      "price": 1111.19,
       "url": "https://multicore.lv/product/gv-n506twf2oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n506twf2oc-16gd-1-0",
       "shop_sku": "gv-n506twf2oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n506twf2oc-16gd-1-0",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254651459/7984b32b-6413-4c10-b0c0-735cde836cae.Jpeg",
+      "image": "https://multicore.lv/image/254805850/7984b32b-6413-4c10-b0c0-735cde836cae.Jpeg",
       "mpn": "GV-N506TWF2OC-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -6601,11 +6601,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA|GeForce RTX 5060 Ti|2587 MHz|16 GB|GDDR7|128 bit|PCI Express 5.0|Active|N506TWF2MAXOC-16GD",
-      "price": 1126.98,
+      "price": 1126.24,
       "url": "https://multicore.lv/product/n506twf2max-oc-16gd_graphics-card-gigabyte-nvidia",
       "shop_sku": "n506twf2max-oc-16gd_graphics-card-gigabyte-nvidia",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254651713/e55b088e-4df1-47f1-918b-ae0ca380eb01.Jpeg",
+      "image": "https://multicore.lv/image/254805870/e55b088e-4df1-47f1-918b-ae0ca380eb01.Jpeg",
       "mpn": "N506TWF2MAX-OC-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -6613,11 +6613,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA|GeForce RTX 5060 Ti|2617 MHz|16 GB|GDDR7|128 bit|PCI Express x16 5.0|Active|GV-N506TEAGLEOC-16GD1.0",
-      "price": 1129.96,
+      "price": 1129.22,
       "url": "https://multicore.lv/product/gv-n506teagle-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n506teagle-oc-16gd-1-0",
       "shop_sku": "gv-n506teagle-oc-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n506teagle-oc-16gd-1-0",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254651729/eb29bada-488b-4dab-b909-64072260a4e8.Jpeg",
+      "image": "https://multicore.lv/image/254805874/eb29bada-488b-4dab-b909-64072260a4e8.Jpeg",
       "mpn": "GV-N506TEAGLE-OC-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -6625,11 +6625,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|NVIDIA|GeForce RTX 5060 Ti|2617 MHz|16 GB|GDDR7|128 bit|PCI Express x16 5.0|Active|N506TEAGLEOCICE-16GD1.0",
-      "price": 1134.57,
+      "price": 1133.83,
       "url": "https://multicore.lv/product/gv-n506teagleoc-ice-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n506teagleoc-ice-16gd-1-0-2",
       "shop_sku": "gv-n506teagleoc-ice-16gd-1-0_graphics-card-gigabyte-nvidia-gv-n506teagleoc-ice-16gd-1-0-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254651773/900b7546-f772-4ea3-8055-88a0e58e22e3.Jpeg",
+      "image": "https://multicore.lv/image/254805879/900b7546-f772-4ea3-8055-88a0e58e22e3.Jpeg",
       "mpn": "GV-N506TEAGLEOC-ICE-16GD-1-0",
       "shop": "multicore",
       "vram": 16,
@@ -6659,6 +6659,18 @@
       "brand": "Zotac"
      },
      {
+      "title": "Graphics Card|ASUS|NVIDIA GeForce RTX 5060 Ti|16 GB|GDDR7|128 bit|PCIE 5.0 16x|Dual Slot Fansink|1xHDMI|3xDisplayPort|DUAL-RTX5060TI-O16G",
+      "price": 1143.6,
+      "url": "https://multicore.lv/product/dual-rtx5060ti-o16g_graphics-card-asus-nvidia-dual-rtx5060ti-o16g",
+      "shop_sku": "dual-rtx5060ti-o16g_graphics-card-asus-nvidia-dual-rtx5060ti-o16g",
+      "in_stock": false,
+      "image": "https://multicore.lv/image/254805889/360e79f5-ff30-4e00-9e19-165dc7e4125a.Jpeg",
+      "mpn": "DUAL-RTX5060TI-O16G",
+      "shop": "multicore",
+      "vram": 16,
+      "brand": "ASUS"
+     },
+     {
       "title": "MSI GeForce RTX 5060 Ti 16G GAMING TRIO OC WHITE",
       "price": 1149.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-msi-geforce-rtx-5060-ti-16g-gaming-trio-oc-white",
@@ -6684,11 +6696,11 @@
      },
      {
       "title": "Graphics Card|ASUS|NVIDIA GeForce RTX 5060 Ti|16 GB|GDDR7|128 bit|PCIE 5.0 16x|Triple slot Fansink|1xHDMI|3xDisplayPort|PRIME-RTX5060TI-O16G",
-      "price": 1161.7,
+      "price": 1160.95,
       "url": "https://multicore.lv/product/prime-rtx5060ti-o16g_graphics-card-asus-nvidia-prime-rtx5060ti-o16g",
       "shop_sku": "prime-rtx5060ti-o16g_graphics-card-asus-nvidia-prime-rtx5060ti-o16g",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254652461/c99bfcb1-1043-43dd-b2eb-de3784f02ecb.Jpeg",
+      "image": "https://multicore.lv/image/254805915/c99bfcb1-1043-43dd-b2eb-de3784f02ecb.Jpeg",
       "mpn": "PRIME-RTX5060TI-O16G",
       "shop": "multicore",
       "vram": 16,
@@ -11978,7 +11990,7 @@
      },
      {
       "title": "PNY GPU NVIDIA 2000 Ada 16GB LowProfile OEM Version PCI-Express x16 Gen 4.0, Dual Slot, 16 GB GDDR6 ECC 128-bit,HDCP 2.2 and HDMI 2.0…",
-      "price": 911.28,
+      "price": 910.67,
       "url": "https://multicore.lv/product/vcnrtx2000ada-sb_graphics-card-pny-nvidia-rtx-2",
       "shop_sku": "vcnrtx2000ada-sb_graphics-card-pny-nvidia-rtx-2",
       "in_stock": true,
@@ -15809,7 +15821,7 @@
       "url": "https://multicore.lv/product/11350-05-20g_graphics-card-sapphire-amd-1",
       "shop_sku": "11350-05-20g_graphics-card-sapphire-amd-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254639767/d17208ce-a408-475d-9ee7-8f2f6cae7a92.Jpeg",
+      "image": "https://multicore.lv/image/254805112/d17208ce-a408-475d-9ee7-8f2f6cae7a92.Jpeg",
       "mpn": "11350-05-20G",
       "shop": "multicore",
       "vram": 8,
@@ -16770,6 +16782,18 @@
       "brand": "XFX"
      },
      {
+      "title": "Graphics Card|ASROCK|AMD Radeon RX 9060 XT|16 GB|GDDR6|128 bit|PCIE 5.0 16x|Dual Slot Fansink|RX9060XTCL16GO",
+      "price": 1143.86,
+      "url": "https://multicore.lv/product/rx9060xt-cl-16go_graphics-card-asrock-amd-1",
+      "shop_sku": "rx9060xt-cl-16go_graphics-card-asrock-amd-1",
+      "in_stock": false,
+      "image": "https://multicore.lv/image/254805890/34c86ab7-9007-4d06-adf8-29779589b7ff.Jpeg",
+      "mpn": "RX9060XT-CL-16GO",
+      "shop": "multicore",
+      "vram": 16,
+      "brand": "ASRock"
+     },
+     {
       "title": "SAPPHIRE Video Card AMD Radeon PULSE RX 9060 XT GAMING OC 16GB DUAL HDMI / DP",
       "price": 1148.68,
       "url": "https://multicore.lv/product/11350-03-20g_graphics-card-sapphire-amd-2",
@@ -16843,11 +16867,11 @@
      },
      {
       "title": "Graphics Card|ASUS|AMD|Radeon RX 9060 XT|16 GB|GDDR6|PCI Express 5.0|Active|DUAL-RX9060XT-16G-WH",
-      "price": 1258.97,
+      "price": 1258.13,
       "url": "https://multicore.lv/product/dual-rx9060xt-16g-wh_graphics-card-asus-amd-radeon-dual-rx9060xt-16g-wh-2",
       "shop_sku": "dual-rx9060xt-16g-wh_graphics-card-asus-amd-radeon-dual-rx9060xt-16g-wh-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254654118/6a620fdb-a465-4447-ab12-5323fe910881.Jpeg",
+      "image": "https://multicore.lv/image/254806025/6a620fdb-a465-4447-ab12-5323fe910881.Jpeg",
       "mpn": "DUAL-RX9060XT-16G-WH",
       "shop": "multicore",
       "vram": 16,
@@ -17655,11 +17679,11 @@
      },
      {
       "title": "Graphics Card|ASROCK|AMD|Radeon RX 9070 GRE|12 GB|GDDR6|192 bit|PCI Express x16 5.0|Active|RX9070GRE",
-      "price": 1113.27,
+      "price": 1112.55,
       "url": "https://multicore.lv/product/rx9070-gre_graphics-card-asrock-amd",
       "shop_sku": "rx9070-gre_graphics-card-asrock-amd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254651491/img.jpg",
+      "image": "https://multicore.lv/image/254805853/img.jpg",
       "mpn": "RX9070-GRE",
       "shop": "multicore",
       "vram": 12,
@@ -17667,11 +17691,11 @@
      },
      {
       "title": "Graphics Card|GIGABYTE|AMD|Radeon RX 9070 GRE|2920 MHz|12 GB|GDDR6|192 bit|PCI Express x16 5.0|Active|GV-R907GREGAMINGOC-12GD",
-      "price": 1130.64,
+      "price": 1129.9,
       "url": "https://multicore.lv/product/gv-r907gregaming-oc-12gd_graphics-card-gigabyte-amd",
       "shop_sku": "gv-r907gregaming-oc-12gd_graphics-card-gigabyte-amd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254651739/95ebebf0-b868-4cc8-9586-16e2175ccd52.Jpeg",
+      "image": "https://multicore.lv/image/254805875/95ebebf0-b868-4cc8-9586-16e2175ccd52.Jpeg",
       "mpn": "GV-R907GREGAMING-OC-12GD",
       "shop": "multicore",
       "vram": 12,
@@ -17691,11 +17715,11 @@
      },
      {
       "title": "Graphics Card|ASUS|AMD|Radeon RX 9070 GRE|2280 MHz|12 GB|GDDR6|192 bit|PCI Express 5.0|Active|PRIME-RX9070GRE-O12G",
-      "price": 1275.38,
+      "price": 1274.54,
       "url": "https://multicore.lv/product/prime-rx9070gre-o12g_graphics-card-asus-amd-radeon-5",
       "shop_sku": "prime-rx9070gre-o12g_graphics-card-asus-amd-radeon-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254654472/a407ee09-313e-4364-96c4-2f19adcabe22.Jpeg",
+      "image": "https://multicore.lv/image/254806044/a407ee09-313e-4364-96c4-2f19adcabe22.Jpeg",
       "mpn": "PRIME-RX9070GRE-O12G",
       "shop": "multicore",
       "vram": 12,
@@ -21325,7 +21349,7 @@
       "price": 145.0,
       "url": "https://www.m79.lv/p/products/149280/Procesori/AMD/100-100000927BOX",
       "shop_sku": "149280",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD100-100000927BOX_1492800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/AMD100-100000927BOX_1492800.webp",
       "mpn": "100-100000927BOX",
@@ -25387,11 +25411,11 @@
      },
      {
       "title": "CPU|AMD|Desktop|Ryzen 9|9950X3D|Granite Ridge AM5|4300 MHz|Cores 16|128MB|Socket SAM5|170 Watts|GPU Radeon|OEM|100-000000719",
-      "price": 805.5,
+      "price": 780.16,
       "url": "https://multicore.lv/product/100-000000719_cpu-amd-desktop-ryzen-9-2",
       "shop_sku": "100-000000719_cpu-amd-desktop-ryzen-9-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254640541/6e1180b4-7b33-4a52-9971-6009dfb25442.Jpeg",
+      "image": "https://multicore.lv/image/254805094/6e1180b4-7b33-4a52-9971-6009dfb25442.Jpeg",
       "mpn": "100-000000719",
       "shop": "multicore",
       "brand": "AMD"
@@ -25474,7 +25498,7 @@
      },
      {
       "title": "AMD CPU Desktop Ryzen 9 16C/32T 9950X3D2 (5.6GHz,208MB,200W,AM5) box, with Radeon Graphics",
-      "price": 1074.75,
+      "price": 957.47,
       "url": "https://multicore.lv/product/100-100001978wof_cpu-amd-desktop-amd-ryzent-9",
       "shop_sku": "100-100001978wof_cpu-amd-desktop-amd-ryzent-9",
       "in_stock": true,
@@ -39008,11 +39032,11 @@
      },
      {
       "title": "MEMORY DIMM 32GB DDR5-6000/KIT2 AGI6CPC16UD858-DC AGI",
-      "price": 767.13,
+      "price": 766.63,
       "url": "https://multicore.lv/product/agi6cpc16ud858-dc_memory-dimm-32gb-ddr5-6000-agi6cpc16ud858-dc",
       "shop_sku": "agi6cpc16ud858-dc_memory-dimm-32gb-ddr5-6000-agi6cpc16ud858-dc",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254638943/img.jpg",
+      "image": "https://multicore.lv/image/254805069/img.jpg",
       "mpn": "AGI6CPC16UD858-DC",
       "shop": "multicore",
       "brand": "AGI"
@@ -41148,7 +41172,7 @@
       "url": "https://multicore.lv/product/cmk32gx5m2d6000z38_corsair-vengeance-ddr5-32gb-cmk32gx5m2d6000z38",
       "shop_sku": "cmk32gx5m2d6000z38_corsair-vengeance-ddr5-32gb-cmk32gx5m2d6000z38",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254637706/f5528276-bcf5-4050-b0fb-bdcf455146fc.Jpeg",
+      "image": "https://multicore.lv/image/254804984/f5528276-bcf5-4050-b0fb-bdcf455146fc.Jpeg",
       "mpn": "CMK32GX5M2D6000Z38",
       "shop": "multicore",
       "brand": "Corsair"
@@ -48958,11 +48982,11 @@
      },
      {
       "title": "MEMORY DIMM 32GB DDR5-6000 K2/6000J3636F16GX2-TZ5RW G.SKILL",
-      "price": 834.94,
+      "price": 834.37,
       "url": "https://multicore.lv/product/f5-6000j3636f16gx2-tz5rw_memory-dimm-32gb-ddr5-6000-k2-f5-6000j3636f16gx2-tz5rw",
       "shop_sku": "f5-6000j3636f16gx2-tz5rw_memory-dimm-32gb-ddr5-6000-k2-f5-6000j3636f16gx2-tz5rw",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254642144/1e7daadd-c81b-4f2c-8ba9-758d4f4a831b.Jpeg",
+      "image": "https://multicore.lv/image/254805228/1e7daadd-c81b-4f2c-8ba9-758d4f4a831b.Jpeg",
       "mpn": "F5-6000J3636F16GX2-TZ5RW",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -59769,6 +59793,17 @@
     "name": "Kingston FURY Beast Black, DDR5, 16GB, 5600MT/s, CL40, Single stick",
     "offers": [
      {
+      "title": "Kingston Fury Beast 1 x 16GB Black",
+      "price": 279.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-1-x-16gb-black",
+      "shop_sku": "88317",
+      "in_stock": true,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_88317_1.jpg",
+      "mpn": "KF556C40BB-16",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
       "title": "Kingston FURY Beast Black, DDR5, 16GB, 5600MT/s, CL40, Single stick",
       "price": 315.34,
       "url": "https://www.dateks.lv/cenas/atmina-ram/793637-kingston-fury-beast-black-ddr5-16gb-5600mt-s-cl40-single-stick",
@@ -59789,22 +59824,11 @@
       "brand_hint": "Urmet",
       "shop": "eltek",
       "brand": "Kingston"
-     },
-     {
-      "title": "Kingston Fury Beast 1 x 16GB Black",
-      "price": 351.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-1-x-16gb-black",
-      "shop_sku": "88317",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_88317_1.jpg",
-      "mpn": "KF556C40BB-16",
-      "shop": "balticdata",
-      "brand": "Kingston"
      }
     ],
-    "min_price": 315.34,
+    "min_price": 279.95,
     "shop_count": 3,
-    "image": "https://www.dateks.lv/images/pic/400/400/850/1111.jpg"
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_88317_1.jpg"
    },
    {
     "key": "mpn-kf552c40bbk232",
@@ -65527,6 +65551,26 @@
     "min_price": 1659.0,
     "shop_count": 4,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3040G32GX2-TZ5K_1012140.webp"
+   },
+   {
+    "key": "mpn-cmk64gx5m2d6000z40",
+    "name": "MEMORY DIMM 64GB DDR5-6000/K2 CMK64GX5M2D6000Z40 CORSAIR",
+    "offers": [
+     {
+      "title": "MEMORY DIMM 64GB DDR5-6000/K2 CMK64GX5M2D6000Z40 CORSAIR",
+      "price": 1366.27,
+      "url": "https://multicore.lv/product/cmk64gx5m2d6000z40_corsair-vengeance-64gb-2x32gb-4",
+      "shop_sku": "cmk64gx5m2d6000z40_corsair-vengeance-64gb-2x32gb-4",
+      "in_stock": false,
+      "image": "https://multicore.lv/image/254806145/95254f9a-a937-42ed-9fc5-61f0e5656062.Jpeg",
+      "mpn": "CMK64GX5M2D6000Z40",
+      "shop": "multicore",
+      "brand": "Corsair"
+     }
+    ],
+    "min_price": 1366.27,
+    "shop_count": 1,
+    "image": "https://multicore.lv/image/254806145/95254f9a-a937-42ed-9fc5-61f0e5656062.Jpeg"
    },
    {
     "key": "mpn-mtc40f2046s1rc56br",
@@ -73512,7 +73556,7 @@
       "url": "https://multicore.lv/product/pvv532g600c36k_patriot-viper-venom-ddr5-32gb-2",
       "shop_sku": "pvv532g600c36k_patriot-viper-venom-ddr5-32gb-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254638175/c1353511-43d2-4726-bff3-0cbd09755abe.Jpeg",
+      "image": "https://multicore.lv/image/254805020/c1353511-43d2-4726-bff3-0cbd09755abe.Jpeg",
       "mpn": "PVV532G600C36K",
       "shop": "multicore",
       "brand": "Patriot"
@@ -73970,7 +74014,7 @@
       "url": "https://multicore.lv/product/pvv532g600c30k_patriot-viper-venom-32gb",
       "shop_sku": "pvv532g600c30k_patriot-viper-venom-32gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254639474/50be0ddb-eebd-4c65-8c50-6344a00f1285.Jpeg",
+      "image": "https://multicore.lv/image/254805096/50be0ddb-eebd-4c65-8c50-6344a00f1285.Jpeg",
       "mpn": "PVV532G600C30K",
       "shop": "multicore",
       "brand": "Patriot"
@@ -80915,7 +80959,7 @@
       "price": 75.0,
       "url": "https://www.m79.lv/p/products/402926043/SSD+diski/ADATA/ASU650SS-512GT-R",
       "shop_sku": "402926043",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "mpn": "ASU650SS-512GT-R",
@@ -93754,6 +93798,17 @@
     "name": "Lexar NM1090 Pro 4 TB",
     "offers": [
      {
+      "title": "Lexar SSD - NM1090 Pro - 4000 GB - SSD form factor M.2 2280 - Solid-state drive interface PCIe Gen 5x4 - Read speed 14000 MB/s - Write…",
+      "price": 657.7,
+      "url": "https://multicore.lv/product/lnm109p004t-rnnng_lexar-ssd-nm1090-pro-4000-gb",
+      "shop_sku": "lnm109p004t-rnnng_lexar-ssd-nm1090-pro-4000-gb",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/254781012/original.png",
+      "mpn": "LNM109P004T-RNNNG",
+      "shop": "multicore",
+      "brand": "Lexar"
+     },
+     {
       "title": "Lexar NM1090 Pro 4TB M.2 2280 PCI-E x4 Gen5 NVMe (LNM109P004T-RNNNG)",
       "price": 716.26,
       "url": "https://www.eltek.lv/dysk-ssd-lexar-nm1090-pro-4tb-m-2-2280-pci-e-x4-gen5-nvme-lnm109p004t-rnnng.4334835.p",
@@ -93765,9 +93820,9 @@
       "brand": "Lexar"
      }
     ],
-    "min_price": 716.26,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/.spm.7059667-m1V.jpeg"
+    "min_price": 657.7,
+    "shop_count": 2,
+    "image": "https://multicore.lv/image/254781012/original.png"
    },
    {
     "key": "st-lexar-nm610pro-1000",
@@ -101101,11 +101156,11 @@
      },
      {
       "title": "SSD|SANDISK|2400xTBW rating|NVMe Yes|PCI Express 5.0|M.2|4000 GB|WDS400T1XHM-00CMT0",
-      "price": 1287.25,
+      "price": 1286.41,
       "url": "https://multicore.lv/product/wds400t1xhm_ssd-sandisk-2400xtbw-rating-1",
       "shop_sku": "wds400t1xhm_ssd-sandisk-2400xtbw-rating-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254654636/fea958f4-2d78-4aef-91b1-27b7dc6c4534.Jpeg",
+      "image": "https://multicore.lv/image/254806062/fea958f4-2d78-4aef-91b1-27b7dc6c4534.Jpeg",
       "mpn": "WDS400T1XHM",
       "shop": "multicore",
       "brand": "SanDisk"
@@ -105444,11 +105499,11 @@
      },
      {
       "title": "SSD|SANDISK|2400xTBW rating|NVMe Yes|PCI Express 5.0|M.2|4000 GB|SN8100|WDS400T1X0M-00CMT0",
-      "price": 1358.45,
+      "price": 1357.58,
       "url": "https://multicore.lv/product/wds400t1x0m-00cmt0_wd-black-4tb-sn8100-pcie-5",
       "shop_sku": "wds400t1x0m-00cmt0_wd-black-4tb-sn8100-pcie-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254655556/018934dd-dfaf-457b-947e-480ad8f4e21e.Jpeg",
+      "image": "https://multicore.lv/image/254806132/018934dd-dfaf-457b-947e-480ad8f4e21e.Jpeg",
       "mpn": "WDS400T1X0M-00CMT0",
       "shop": "multicore",
       "brand": "SanDisk"
@@ -111281,11 +111336,11 @@
      },
      {
       "title": "SSD|SANDISK|Blue SN5100|4TB|M.2|NVMe|3D QLC|Write speed 6700 MBytes/sec|Read speed 6900 MBytes/sec|2.38mm|TBW 1200 TB|MTBF 1750000…",
-      "price": 931.17,
+      "price": 930.55,
       "url": "https://multicore.lv/product/wds400t5b0e-00cpe0_wd-blue-sn5100-nvme-ssd-4tb-m",
       "shop_sku": "wds400t5b0e-00cpe0_wd-blue-sn5100-nvme-ssd-4tb-m",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254646097/2fdaf564-2765-49a8-a5f2-c2d70e65db5a.Jpeg",
+      "image": "https://multicore.lv/image/254805483/2fdaf564-2765-49a8-a5f2-c2d70e65db5a.Jpeg",
       "mpn": "WDS400T5B0E-00CPE0",
       "shop": "multicore",
       "brand": "SanDisk"
@@ -123635,6 +123690,17 @@
       "brand": "ASUS"
      },
      {
+      "title": "Mainboard|ASUS|AMD X870E|SAM5|EATX|Memory DDR5|Memory slots 4|CROSSHAIRX870EEXTREME",
+      "price": 1297.18,
+      "url": "https://multicore.lv/product/rog-crosshair-x870e-extreme_mainboard-asus-amd-x870e-sam5-2",
+      "shop_sku": "rog-crosshair-x870e-extreme_mainboard-asus-amd-x870e-sam5-2",
+      "in_stock": false,
+      "image": "https://multicore.lv/image/254806075/deecaa88-82b2-4d11-8bf6-f281036d52b7.Jpeg",
+      "mpn": "ROG-CROSSHAIR-X870E-EXTREME",
+      "shop": "multicore",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS ROG CROSSHAIR X870E EXTREME",
       "price": 1407.86,
       "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/1231543-asus-rog-crosshair-x870e-extreme",
@@ -123647,7 +123713,7 @@
      }
     ],
     "min_price": 1050.0,
-    "shop_count": 3,
+    "shop_count": 4,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90MB1LB0-M0EAY0_15016821.webp"
    },
    {
@@ -123701,11 +123767,11 @@
      },
      {
       "title": "Mainboard|ASUS|AMD X870E|SAM5|ATX|Memory DDR5|Memory slots 4|2xPCI-Express 4.0 16x|2xPCI-Express 5.0…",
-      "price": 854.99,
+      "price": 854.44,
       "url": "https://multicore.lv/product/rogcrosshairx870ehero_mainboard-asus-amd-x870e-sam5-4",
       "shop_sku": "rogcrosshairx870ehero_mainboard-asus-amd-x870e-sam5-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254643442/d530d354-7f99-476f-851c-fb8a479650c3.Jpeg",
+      "image": "https://multicore.lv/image/254805279/d530d354-7f99-476f-851c-fb8a479650c3.Jpeg",
       "mpn": "ROGCROSSHAIRX870EHERO",
       "shop": "multicore",
       "brand": "ASUS"
@@ -130511,7 +130577,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -131290,7 +131356,7 @@
       "price": 169.0,
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
@@ -135403,7 +135469,7 @@
       "price": 135.0,
       "url": "https://www.m79.lv/p/products/401892042/Matesplates/Gigabyte/B860M+EAGLE+V2",
       "shop_sku": "401892042",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "mpn": "B860M EAGLE V2",
@@ -136629,7 +136695,7 @@
       "price": 247.0,
       "url": "https://www.m79.lv/p/products/119636/Matesplates/GIGABYTE/X870+A+ELITE+WF7+ICE",
       "shop_sku": "119636",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "mpn": "X870 A ELITE WF7 ICE",
@@ -146882,7 +146948,7 @@
     "offers": [
      {
       "title": "AK-C1-800 800W",
-      "price": 72.0,
+      "price": 73.0,
       "url": "https://www.m79.lv/p/products/506843/Barosanas+bloki+(PSU)/Akyga/AK-C1-800",
       "shop_sku": "506843",
       "in_stock": false,
@@ -146893,7 +146959,7 @@
       "brand": "Akyga"
      }
     ],
-    "min_price": 72.0,
+    "min_price": 73.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK-C1-800_5068430.webp"
    },
@@ -150156,7 +150222,7 @@
     "offers": [
      {
       "title": "Akyga AK-C2-500 barošanas avotu vienība 468 W 2",
-      "price": 52.0,
+      "price": 53.0,
       "url": "https://www.m79.lv/p/products/628109/Barosanas+bloki+(PSU)/Akyga/AK-C2-500",
       "shop_sku": "628109",
       "in_stock": false,
@@ -150167,7 +150233,7 @@
       "brand": "Akyga"
      }
     ],
-    "min_price": 52.0,
+    "min_price": 53.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AkygaAK-C2-500_6281090.webp"
    },
@@ -150848,6 +150914,27 @@
     "min_price": 78.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecBDF-650C_1148980.webp"
+   },
+   {
+    "key": "mpn-psspd0550mnfabe3",
+    "name": "BM3 550W",
+    "offers": [
+     {
+      "title": "BM3 550W",
+      "price": 120.0,
+      "url": "https://www.m79.lv/p/products/377699/Barosanas+bloki+(PSU)/Thermaltake/PS-SPD-0550MNFABE-3",
+      "shop_sku": "377699",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakePS-SPD-0550MNFABE-3_3776990.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/ThermaltakePS-SPD-0550MNFABE-3_3776990.webp",
+      "mpn": "PS-SPD-0550MNFABE-3",
+      "shop": "m79",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 120.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakePS-SPD-0550MNFABE-3_3776990.webp"
    },
    {
     "key": "psu-bpx750c",
@@ -168229,18 +168316,6 @@
       "brand": "Mars Gaming"
      },
      {
-      "title": "Mars Gaming MPIII750W barošanas bloks 750 W 20+",
-      "price": 54.0,
-      "url": "https://www.m79.lv/p/products/1586772/Barosanas+bloki+(PSU)/Mars+Gaming/MPIII750W",
-      "shop_sku": "1586772",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Mars_GamingMPIII750W_15867720.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Mars_GamingMPIII750W_15867720.webp",
-      "mpn": "MPIII750W",
-      "shop": "m79",
-      "brand": "Mars Gaming"
-     },
-     {
       "title": "Mars Gaming MPIII750W Power Supply  ATX 750W",
       "price": 65.97,
       "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1237191-mars-gaming-mpiii750w-power-supply-atx-750w",
@@ -168253,7 +168328,7 @@
      }
     ],
     "min_price": 52.56,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/mars-gaming-mpiii750w-barosanas-bloks-atx-750w.spm.7886772-m1V.jpeg"
    },
    {
@@ -196771,7 +196846,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/283915/Datoru+korpusi/GENESIS/NPC-2173",
       "shop_sku": "283915",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2173_2839150.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2173_2839150.webp",
       "mpn": "NPC-2173",
@@ -213120,7 +213195,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/151567/Datoru+korpusi/Lian+Li/O11DERGBW",
       "shop_sku": "151567",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiPC-O11DERGBW_1515670.webp",
       "mpn": "O11DERGBW",
@@ -219928,7 +220003,7 @@
      },
      {
       "title": "Thermaltake S200 TG ARGB Midi Tower, balts",
-      "price": 105.0,
+      "price": 97.0,
       "url": "https://www.m79.lv/p/products/727763/Datoru+korpusi/Thermaltake/CA-1X2-00M6WN-00",
       "shop_sku": "727763",
       "in_stock": false,
@@ -220703,7 +220778,7 @@
      },
      {
       "title": "Thermaltake View 200 TG Snow ARGB Midi Tower, b",
-      "price": 101.0,
+      "price": 85.0,
       "url": "https://www.m79.lv/p/products/100084/Datoru+korpusi/Thermaltake/CA-1X3-00M6WN-00",
       "shop_sku": "100084",
       "in_stock": false,
@@ -272505,7 +272580,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -297879,7 +297954,7 @@
       "url": "https://multicore.lv/product/wd221kfgx_hdd-western-digital-red-pro-wd221kfgx",
       "shop_sku": "wd221kfgx_hdd-western-digital-red-pro-wd221kfgx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254658507/8a84d2cd-5105-408c-8659-5fce239358a1.Jpeg",
+      "image": "https://multicore.lv/image/254806406/8a84d2cd-5105-408c-8659-5fce239358a1.Jpeg",
       "mpn": "WD221KFGX",
       "shop": "multicore",
       "brand": "Western Digital"
@@ -301521,6 +301596,17 @@
     "name": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
     "offers": [
      {
+      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
+      "price": 120.47,
+      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
+      "shop_sku": "733172",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
       "price": 140.34,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/88092-asus-sbc-06d2x-u-blu-ray-drive-black",
@@ -301532,9 +301618,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 140.34,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg"
+    "min_price": 120.47,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
     "key": "mpn-sbw06d2xublkgas",
@@ -302000,17 +302086,6 @@
     "name": "Asus - DVD±RW (±R DL)/DVD-RAM/BD-ROM drive - Interface USB 2.0 - Disk drive - CD read speed 24x (CD) / 8x (DVD) / 6x (BD) x - CD write…",
     "offers": [
      {
-      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
-      "price": 120.47,
-      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
-      "shop_sku": "733172",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "model_hint": "Iekšējs: Nē Mērķis, rezultāts: Desktops Optiskās diskierīces tips: Blu-Ray DVD Combo Interfeiss: USB 2.0 DVD+R rakstīšanas ātrums: 8 x | ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "price": 121.0,
@@ -302035,9 +302110,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 120.47,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
+    "min_price": 121.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
    },
    {
     "key": "mpn-90dd027xb10000",
@@ -302659,7 +302734,7 @@
       "price": 27.0,
       "url": "https://www.m79.lv/p/products/401470536/Diskdzini+(Blu-Ray,+CD,+DVD)/Gembird/DVD-SATA-01",
       "shop_sku": "401470536",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "mpn": "DVD-SATA-01",
@@ -304279,7 +304354,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/114778/Diskdzini+(Blu-Ray,+CD,+DVD)/Hitachi-LG/GP60NS60.AUAE12S",
       "shop_sku": "114778",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "mpn": "GP60NS60.AUAE12S",
@@ -311613,7 +311688,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
