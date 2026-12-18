@@ -34,6 +34,12 @@ class Eltek(Shop):
         "matesplates": "https://www.eltek.lv/pamatplates.475.g",
         "barosanas-bloki": "https://www.eltek.lv/barosanas-bloki-psu.483.g",
         "korpusi": "https://www.eltek.lv/korpusi.482.g",
+        "dzesetaji": "https://www.eltek.lv/dzesetaji.484.g",
+        "hdd": ["https://www.eltek.lv/cietie-diski-hdd.469.g", "https://www.eltek.lv/cietie-diski-mobile.470.g"],
+        "skanas-kartes": "https://www.eltek.lv/skanas-kartes.479.g",
+        "diskdzini": "https://www.eltek.lv/diskdzini-arejie-diskdzini.478.g",
+        "termopasta": "https://www.eltek.lv/piederumi-dzesetajiem-termopasta-ramji-u-c.485.g",
+        "konsoles": "https://www.eltek.lv/spelu-konsoles-arkades-konsoles.533.g",
     }
 
     def fetch(self, url: str) -> str | None:

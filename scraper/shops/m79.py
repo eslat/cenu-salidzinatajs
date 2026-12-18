@@ -23,6 +23,7 @@ class M79(Shop):
         "matesplates": "https://www.m79.lv/c/category/Matesplates",
         "barosanas-bloki": "https://www.m79.lv/c/category/Barosanas+bloki+(PSU)",
         "korpusi": "https://www.m79.lv/c/category/Datoru+korpusi",
+        "termopasta": "https://www.m79.lv/c/category/Termopasta+datoram",
     }
 
     def page_url(self, first_url: str, page: int) -> str:

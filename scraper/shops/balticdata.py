@@ -22,6 +22,11 @@ class BalticData(Shop):
         "matesplates": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates",
         "barosanas-bloki": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu",
         "korpusi": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi",
+        "dzesetaji": ["https://www.balticdata.lv/lv/datoru-komponentes/dzesetaji", "https://www.balticdata.lv/lv/datoru-komponentes/korpusa-ventilatori"],
+        "hdd": "https://www.balticdata.lv/lv/datoru-komponentes/cietie-diski-hdd",
+        "skanas-kartes": "https://www.balticdata.lv/lv/datoru-komponentes/skanas-kartes",
+        "diskdzini": "https://www.balticdata.lv/lv/datoru-komponentes/diskdzini-cd-rom-dvd-rom",
+        "termopasta": "https://www.balticdata.lv/lv/datoru-komponentes/termopastas-un-termopaliktni-termopadi",
     }
 
     def page_url(self, first_url: str, page: int) -> str:

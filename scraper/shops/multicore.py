@@ -21,6 +21,10 @@ class Multicore(Shop):
         "matesplates": ["https://multicore.lv/catalog/Mainboards_for_AMD_CPUs", "https://multicore.lv/catalog/Mainboards_for_Intel_CPUs"],
         "barosanas-bloki": ["https://multicore.lv/catalog/Desktop_PC_PSU", "https://multicore.lv/catalog/Desktop_Computer_PSU"],
         "korpusi": "https://multicore.lv/catalog/Cases",
+        "dzesetaji": ["https://multicore.lv/catalog/CPU_Coolers", "https://multicore.lv/catalog/System_and_VGA_Coolers"],
+        "hdd": "https://multicore.lv/catalog/HDD_Desktop_SATA",
+        "diskdzini": "https://multicore.lv/catalog/Optical_Disk_Drives",
+        "konsoles": ["https://multicore.lv/catalog/Gaming_Consoles", "https://multicore.lv/catalog/Consoles"],
     }
 
     def page_url(self, first_url: str, page: int) -> str:

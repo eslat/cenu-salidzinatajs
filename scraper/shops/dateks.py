@@ -20,6 +20,12 @@ class Dateks(Shop):
         "matesplates": ["https://www.dateks.lv/cenas/sistemplates-amd-procesoriem", "https://www.dateks.lv/cenas/sistemplates-intel-procesoriem"],
         "barosanas-bloki": "https://www.dateks.lv/cenas/psu-barosanas-bloki",
         "korpusi": "https://www.dateks.lv/cenas/korpusi",
+        "dzesetaji": ["https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji", "https://www.dateks.lv/cenas/procesoru-udens-dzesetaji-aio", "https://www.dateks.lv/cenas/ventilatori"],
+        "hdd": ["https://www.dateks.lv/cenas/cietie-diski-hdd-3-5", "https://www.dateks.lv/cenas/cietie-diski-hdd-2-5"],
+        "skanas-kartes": "https://www.dateks.lv/cenas/skanas-kartes",
+        "diskdzini": ["https://www.dateks.lv/cenas/dvd-rw-bd-r", "https://www.dateks.lv/cenas/external-dvd-rw"],
+        "termopasta": "https://www.dateks.lv/cenas/termopasta",
+        "konsoles": "https://www.dateks.lv/cenas/spelu-konsoles",
     }
 
     def page_url(self, first_url: str, page: int) -> str:
