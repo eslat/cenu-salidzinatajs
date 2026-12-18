@@ -1,0 +1,15 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
+          for h in eltek.lv aio.lv 707.lv capital.lv; do
+            echo "=================== $h"
+            curl -s -A "$UA" -L -o /tmp/r.txt -w "robots %{http_code} %{url_effective}\n" "https://www.$h/robots.txt"; head -c 1500 /tmp/r.txt; echo
+            curl -s -A "$UA" -L -o /tmp/h.html -w "home %{http_code} %{url_effective} %{size_download}\n" "https://www.$h/"
+            grep -oiE 'href="[^"]*(videokart|graphic|gpu|vga|komponent|procesor)[^"]*"' /tmp/h.html | sort -u | head -15
+            head -c 300 /tmp/h.html | tr '\n' ' '; echo
+          done
