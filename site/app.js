@@ -644,7 +644,7 @@ function psuInfo(t, url = "") {
 // datoru korpusi: izmērs, kam paredzēts, stikls, apgaismojums, krāsa, barošanas bloks komplektā
 const CASE_SIZES = ["Full Tower (liels)", "Midi Tower (vidējs)", "Mini Tower (mazs)", "Mini-ITX / SFF (ļoti mazs)", "Plaukta (rack)"];
 function caseInfo(t) {
-  const rack = /\b[1-5]U\b|\brack\b|plaukt|\bCSE-|\bIPC\b|\bSST-RM\d|\bRM\d{2}\b|chassis rack|industrial chassis|inter-tech chassis|\bUNI series|server|servera/i.test(t);
+  const rack = /\b[1-5]U\b|\brack\b|plaukt|\bCSE-|\bIPC\b|\bSST-RM\d|\bRM\d{2}\b|chassis rack|industrial chassis|server|servera/i.test(t);
   const size = rack ? CASE_SIZES[4]
     : /full[\s-]?tower|big[\s-]?tower|pilna izmēra|super tower|e-?atx/i.test(t) ? CASE_SIZES[0]
     : /mid(?:i|dle)?[\s-]?tower|midi tornis|vidēj\w* torn|\bmid\b/i.test(t) ? CASE_SIZES[1]
