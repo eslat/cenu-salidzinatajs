@@ -54,7 +54,28 @@ const CAT_ICONS = {
   "barosanas-bloki": SVG('<rect x="6" y="6" width="52" height="28" rx="3"/><circle cx="24" cy="20" r="9"/><path d="M24 11v18M15 20h18M44 14h8M44 20h8M44 26h8"/>'),
   korpusi: SVG('<rect x="18" y="2" width="28" height="36" rx="3"/><circle cx="32" cy="12" r="3"/><path d="M24 22h16M24 27h16M24 32h16"/>'),
 };
-const catIcon = (cat) => CAT_ICONS[cat] || CAT_ICONS.procesori;
+// krāsainas kategoriju ikonas (pašu zīmētas) vietturim "Bilde nav pieejama"
+const PH = (body) => `<svg class="ph-col" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" stroke="#1d2330" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">${body}</svg>`;
+const ramStick = (y) => `<rect x="5" y="${y}" width="54" height="15" rx="1.5" fill="#3fb45e"/>${[9, 22, 35, 46].map((x, i) => `<rect x="${x}" y="${y + 3}" width="${i ? 8 : 10}" height="7" rx="1" fill="#4b5563"/>`).join("")}<path d="M5 ${y + 15}h22v-2h4v2h28" fill="none"/><rect x="7" y="${y + 15}" width="20" height="3" fill="#f2c14e"/><rect x="31" y="${y + 15}" width="26" height="3" fill="#f2c14e"/>`;
+const fanC = (cx, cy, r) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff"/>${[0, 72, 144, 216, 288].map((d) => `<path transform="translate(${cx} ${cy}) rotate(${d})" d="M0 ${-r * 0.25}C${r * 0.45} ${-r * 0.35} ${r * 0.55} ${-r * 0.65} ${r * 0.3} ${-r * 0.85}" fill="none"/>`).join("")}<circle cx="${cx}" cy="${cy}" r="${r * 0.22}" fill="#1d2330"/>`;
+const PH_ICONS = {
+  procesori: PH(`<rect x="6" y="6" width="52" height="52" rx="3" fill="#5fb3a1"/><path d="M6 14l8-8" fill="none"/><rect x="15" y="15" width="34" height="34" rx="5" fill="#ddd3c2"/>
+    <text x="32" y="36.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="13" fill="#1d2330" stroke="none">CPU</text>
+    <path d="M21 24h22M21 41h22" fill="none"/>${[[10, 50], [50, 10], [50, 50]].map(([x, y]) => `<rect x="${x}" y="${y}" width="4" height="4" fill="#1d2330" stroke="none"/>`).join("")}`),
+  "operativa-atmina": PH(ramStick(10) + ramStick(36)),
+  matesplates: PH(`<rect x="6" y="6" width="52" height="52" rx="2" fill="#4caf50"/><rect x="2" y="14" width="8" height="14" rx="1" fill="#4a7fd4"/>
+    <rect x="18" y="16" width="18" height="18" rx="1.5" fill="#f2c14e"/><rect x="22" y="20" width="10" height="10" fill="#3f5560"/>
+    <rect x="42" y="12" width="4" height="26" rx="1" fill="#f2c14e"/><rect x="50" y="12" width="4" height="26" rx="1" fill="#f2c14e"/>
+    <rect x="16" y="42" width="34" height="4" rx="1" fill="#f2c14e"/><circle cx="20" cy="52" r="2.5" fill="#4a7fd4"/>
+    ${[[18, 11], [24, 11], [30, 11], [40, 52], [46, 52]].map(([x, y]) => `<rect x="${x}" y="${y}" width="3" height="3" fill="#1d2330" stroke="none"/>`).join("")}`),
+  ssd: PH(`<path d="M6 18h44v28H6v-10a4 4 0 0 0 0-8z" fill="#22a35a"/><path d="M50 21h6v8h-4v4h4v10h-6z" fill="#f2c14e"/>
+    <rect x="12" y="23" width="14" height="18" rx="2" fill="#3a3f47"/><rect x="29" y="23" width="14" height="18" rx="2" fill="#3a3f47"/><rect x="45" y="23" width="3" height="8" rx="1" fill="#3a3f47"/>`),
+  korpusi: PH(`<rect x="16" y="4" width="32" height="52" rx="2.5" fill="#e9edf2"/><path d="M20 56v4h6v-4M38 56v4h6v-4" fill="#1d2330"/><path d="M20 8v44" fill="none" stroke-width="1.4"/>${fanC(33, 20, 9.5)}${fanC(33, 41, 9.5)}`),
+  "barosanas-bloki": PH(`<path d="M4 14l4-6h48l4 6v32H4z" fill="#a9b6f5"/>${fanC(22, 28, 11)}<rect x="40" y="16" width="12" height="7" rx="1" fill="#fff"/><path d="M43 19.5h2M47 19.5h2" fill="none"/>
+    <circle cx="10" cy="40" r="1.8" fill="#1d2330"/><circle cx="54" cy="40" r="1.8" fill="#1d2330"/><rect x="42" y="28" width="8" height="6" rx="1" fill="#fff"/>
+    <path d="M46 34v14q0 6-6 6H18" fill="none" stroke-width="2.6"/><rect x="10" y="50" width="8" height="8" rx="2" fill="#1d2330"/><path d="M6 52h4M6 56h4" fill="none"/>`),
+};
+const catIcon = (cat) => PH_ICONS[cat] || CAT_ICONS[cat] || CAT_ICONS.procesori;
 const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss" };
 // liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
 const placeholder = (cat) => `<span class="ph"><span class="ph-ic">${catIcon(cat)}</span><span class="ph-t">${esc(CAT_NAMES[cat] || "Prece")}</span><span class="ph-s">Bilde nav pieejama</span></span>`;

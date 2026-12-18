@@ -331,3 +331,4 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .p-specs .spec{width:100%;font-size:14px}.p-specs .spec th{width:48%;font-weight:500;padding:6px 8px 6px 0}.p-specs .spec td{padding:6px 0;font-weight:600}
 .p-specs .na{color:var(--muted);font-weight:400;font-style:italic;font-size:13px}
 .p-specs .bar{width:70px;display:inline-block;vertical-align:middle}
+.img-well .ph-ic svg.ph-col{stroke-width:2.2;width:78%}
