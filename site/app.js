@@ -224,6 +224,7 @@ function route() {
   else if (parts[0] === "salidzinat-kartes") viewOfferCompare();
   else if (parts[0] === "sazinaties") viewContact();
   else if (parts[0] === "admin") viewAdmin();
+  else if (parts[0] === "veikali") viewShops();
   else viewHome();
   renderCompareBar();
 }
@@ -1853,6 +1854,26 @@ function viewSearch(q) {
 
 // ---------- piezīme pirms pārejas uz veikalu ----------
 // Dažiem veikaliem nosaukumi ne vienmēr precīzi atbilst modelim; pirms pārejas parādām neitrālu atgādinājumu.
+// ---------- pircējiem: kuri veikali ir salīdzināti un kāpēc kāda nav ----------
+const NO_SHOPS = [
+  ["RD Electronics", "rdveikals.lv"], ["AIO", "aio.lv"], ["707", "707.lv"], ["Capital", "capital.lv"],
+];
+function viewShops() {
+  nav(null);
+  const ids = Object.keys(state.data.shops || {}).filter((id) => Object.values(state.data.categories).some((ps) => ps.some((p) => p.offers.some((o) => o.shop === id))));
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Veikali</div>
+    <h1>Kurus veikalus salīdzinām?</h1>
+    <div class="shops-page">
+      <section class="sp-box"><h3>Cenas salīdzinām šajos veikalos</h3>
+        <ul class="sp-list">${ids.map((id) => `<li>${shopBadge(id, true)}<span>${esc(shopName(id))}</span></li>`).join("")}</ul>
+        <p class="muted">Cenas atjaunojam automātiski vairākas reizes dienā.</p></section>
+      <section class="sp-box"><h3>Kāpēc nav mana veikala?</h3>
+        <p>Daži veikali savā mājaslapā neļauj automātiski nolasīt cenas. Mēs to ievērojam, tāpēc šo veikalu cenas pagaidām nerādām:</p>
+        <ul class="sp-list no">${NO_SHOPS.map(([n, d]) => `<li><span class="shop-ic txt big">${esc(n.slice(0, 2).toUpperCase())}</span><span>${esc(n)} <span class="muted">(${esc(d)})</span></span></li>`).join("")}</ul>
+        <p>Ja kāds no tiem vēlēsies būt CenuRadars, mēs to labprāt pievienosim.</p>
+        <p><b>Esi veikals?</b> <a class="btn" href="#/sazinaties">Sazināties ar mums →</a></p></section>
+    </div>`;
+}
 // ---------- saziņa: forma veikaliem un citiem; ziņas redzamas lapā #/admin (ar atslēgu) ----------
 function viewContact() {
   nav(null);
@@ -1864,6 +1885,8 @@ function viewContact() {
         <p>Vēlies, lai tavas preces un cenas būtu redzamas CenuRadars? Uzraksti mums, un mēs sazināsimies.</p>
         <h3>Pamanīji kļūdu?</h3>
         <p>Nepareiza cena, prece nepareizā kategorijā vai kas cits – raksti droši.</p>
+        <h3>Neatrodi savu veikalu?</h3>
+        <p><a href="#/veikali" class="ulink">Kurus veikalus salīdzinām un kāpēc kāda nav →</a></p>
       </div>
       <form id="cform" class="cform" novalidate>
         <label>Par ko raksti?

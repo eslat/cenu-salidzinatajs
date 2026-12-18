@@ -1,0 +1,13 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          U=https://cenu-salidzinatajs.cepumstv1.workers.dev
+          sleep 60
+          curl -s -o /dev/null -w "root %{http_code}\n" $U/
+          curl -s -w " msgs %{http_code}\n" $U/api/messages
+          curl -s -w " bad %{http_code}\n" -X POST $U/api/contact -H 'content-type: application/json' -d '{"contact":"","message":""}'
+          curl -s $U/ | grep -o 'v=[0-9]*' | head -1
