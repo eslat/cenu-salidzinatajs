@@ -1481,7 +1481,8 @@ function viewProduct(cat, key, vram = 0) {
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
         <div class="best"><div><div class="lbl">${pick ? "Izvēlētās kartes cena" : filtersActive(f) ? "Lētākā cena ar izvēlētajiem filtriem" : "Lētākā cena šobrīd"}</div><div class="p">${eur(best.price)}</div>
           <div class="best-shop">${shopBadge(best.shop)}<span>${esc(shopName(best.shop))}</span>${pick ? "" : ` · ${pl(shownOffers.length || p.offers.length, "piedāvājums", "piedāvājumi")}`}</div>
-          <div class="muted small">${agoTxt} · <button class="linkbtn" id="to-offers">↓ Visi ${shownOffers.length || p.offers.length} piedāvājumi</button></div>${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
+          <div class="muted small">${agoTxt}</div>
+          <button class="to-offers" id="to-offers"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5 12l7 7 7-7"/></svg>Skatīt visus ${pl(shownOffers.length || p.offers.length, "piedāvājumu", "piedāvājumus")}</button>${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
       </div>
