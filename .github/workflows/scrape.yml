@@ -1,10 +1,11 @@
 name: Atjaunot cenas
 on:
   schedule:
-    - cron: "17 */6 * * *"   # ik pēc 6 stundām
+    - cron: "17 */2 * * *"   # ik pēc 2 stundām (publiskam repo Actions minūtes neierobežotas)
   workflow_dispatch: {}
 permissions:
   contents: write
+concurrency: { group: scrape, cancel-in-progress: false }
 jobs:
   scrape:
     runs-on: ubuntu-latest
