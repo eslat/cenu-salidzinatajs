@@ -593,6 +593,355 @@
    "vram_opts": [
     16
    ]
+  },
+  "pro-rtx-pro-6000-blackwell": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 96,
+   "mem": "GDDR7 ECC",
+   "bus": 512,
+   "cores": 24064,
+   "tdp": 600,
+   "perf": 100,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    96
+   ]
+  },
+  "pro-rtx-pro-5000-blackwell": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 48,
+   "mem": "GDDR7 ECC",
+   "bus": 384,
+   "cores": 14080,
+   "tdp": 300,
+   "perf": 60,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    48,
+    72
+   ]
+  },
+  "pro-rtx-pro-4500-blackwell": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 32,
+   "mem": "GDDR7 ECC",
+   "bus": 256,
+   "cores": 10496,
+   "tdp": 200,
+   "perf": 47,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    32
+   ]
+  },
+  "pro-rtx-pro-4000-blackwell": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 24,
+   "mem": "GDDR7 ECC",
+   "bus": 192,
+   "cores": 8960,
+   "tdp": 140,
+   "perf": 38,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    24
+   ]
+  },
+  "pro-rtx-pro-2000-blackwell": {
+   "vendor": "NVIDIA",
+   "arch": "Blackwell",
+   "vram": 16,
+   "mem": "GDDR7 ECC",
+   "bus": 128,
+   "cores": 4352,
+   "tdp": 70,
+   "perf": 22,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    16
+   ]
+  },
+  "pro-rtx-6000-ada": {
+   "vendor": "NVIDIA",
+   "arch": "Ada Lovelace",
+   "vram": 48,
+   "mem": "GDDR6 ECC",
+   "bus": 384,
+   "cores": 18176,
+   "tdp": 300,
+   "perf": 58,
+   "year": 2022,
+   "pro": true,
+   "vram_opts": [
+    48
+   ]
+  },
+  "pro-rtx-5000-ada": {
+   "vendor": "NVIDIA",
+   "arch": "Ada Lovelace",
+   "vram": 32,
+   "mem": "GDDR6 ECC",
+   "bus": 256,
+   "cores": 12800,
+   "tdp": 250,
+   "perf": 46,
+   "year": 2023,
+   "pro": true,
+   "vram_opts": [
+    32
+   ]
+  },
+  "pro-rtx-4500-ada": {
+   "vendor": "NVIDIA",
+   "arch": "Ada Lovelace",
+   "vram": 24,
+   "mem": "GDDR6 ECC",
+   "bus": 192,
+   "cores": 7680,
+   "tdp": 210,
+   "perf": 36,
+   "year": 2023,
+   "pro": true,
+   "vram_opts": [
+    24
+   ]
+  },
+  "pro-rtx-4000-ada": {
+   "vendor": "NVIDIA",
+   "arch": "Ada Lovelace",
+   "vram": 20,
+   "mem": "GDDR6 ECC",
+   "bus": 160,
+   "cores": 6144,
+   "tdp": 130,
+   "perf": 26,
+   "year": 2023,
+   "pro": true,
+   "vram_opts": [
+    20
+   ]
+  },
+  "pro-rtx-2000-ada": {
+   "vendor": "NVIDIA",
+   "arch": "Ada Lovelace",
+   "vram": 16,
+   "mem": "GDDR6 ECC",
+   "bus": 128,
+   "cores": 2816,
+   "tdp": 70,
+   "perf": 16,
+   "year": 2024,
+   "pro": true,
+   "vram_opts": [
+    16
+   ]
+  },
+  "pro-rtx-a2000": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 12,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 3328,
+   "tdp": 70,
+   "perf": 14,
+   "year": 2021,
+   "pro": true,
+   "vram_opts": [
+    6,
+    12
+   ]
+  },
+  "pro-rtx-a1000": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 2304,
+   "tdp": 50,
+   "perf": 10,
+   "year": 2024,
+   "pro": true,
+   "vram_opts": [
+    8
+   ]
+  },
+  "pro-rtx-a400": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 4,
+   "mem": "GDDR6",
+   "bus": 64,
+   "cores": 768,
+   "tdp": 50,
+   "perf": 4,
+   "year": 2024,
+   "pro": true,
+   "vram_opts": [
+    4
+   ]
+  },
+  "pro-t1000": {
+   "vendor": "NVIDIA",
+   "arch": "Turing",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 896,
+   "tdp": 50,
+   "perf": 8,
+   "year": 2021,
+   "pro": true,
+   "vram_opts": [
+    4,
+    8
+   ]
+  },
+  "pro-t400": {
+   "vendor": "NVIDIA",
+   "arch": "Turing",
+   "vram": 4,
+   "mem": "GDDR6",
+   "bus": 64,
+   "cores": 384,
+   "tdp": 30,
+   "perf": 3,
+   "year": 2021,
+   "pro": true,
+   "vram_opts": [
+    2,
+    4
+   ]
+  },
+  "pro-radeon-pro-w7800": {
+   "vendor": "AMD",
+   "arch": "RDNA 3",
+   "vram": 32,
+   "mem": "GDDR6 ECC",
+   "bus": 256,
+   "cores": 4480,
+   "tdp": 260,
+   "perf": 42,
+   "year": 2023,
+   "pro": true,
+   "vram_opts": [
+    32
+   ]
+  },
+  "pro-radeon-pro-w7600": {
+   "vendor": "AMD",
+   "arch": "RDNA 3",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 2048,
+   "tdp": 130,
+   "perf": 20,
+   "year": 2023,
+   "pro": true,
+   "vram_opts": [
+    8
+   ]
+  },
+  "pro-radeon-pro-w7500": {
+   "vendor": "AMD",
+   "arch": "RDNA 3",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 1792,
+   "tdp": 70,
+   "perf": 12,
+   "year": 2023,
+   "pro": true,
+   "vram_opts": [
+    8
+   ]
+  },
+  "pro-radeon-pro-w6400": {
+   "vendor": "AMD",
+   "arch": "RDNA 2",
+   "vram": 4,
+   "mem": "GDDR6",
+   "bus": 64,
+   "cores": 768,
+   "tdp": 50,
+   "perf": 6,
+   "year": 2022,
+   "pro": true,
+   "vram_opts": [
+    4
+   ]
+  },
+  "pro-radeon-pro-wx-3200": {
+   "vendor": "AMD",
+   "arch": "Polaris",
+   "vram": 4,
+   "mem": "GDDR5",
+   "bus": 128,
+   "cores": 640,
+   "tdp": 50,
+   "perf": 3,
+   "year": 2019,
+   "pro": true,
+   "vram_opts": [
+    4
+   ]
+  },
+  "pro-radeon-ai-pro-r9700": {
+   "vendor": "AMD",
+   "arch": "RDNA 4",
+   "vram": 32,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 4096,
+   "tdp": 300,
+   "perf": 50,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    32
+   ]
+  },
+  "pro-arc-pro-b60": {
+   "vendor": "Intel",
+   "arch": "Battlemage",
+   "vram": 24,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 2560,
+   "tdp": 200,
+   "perf": 25,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    24
+   ]
+  },
+  "pro-arc-pro-b50": {
+   "vendor": "Intel",
+   "arch": "Battlemage",
+   "vram": 16,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 2048,
+   "tdp": 70,
+   "perf": 14,
+   "year": 2025,
+   "pro": true,
+   "vram_opts": [
+    16
+   ]
   }
  }
 }

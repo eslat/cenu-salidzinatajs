@@ -1,1 +1,1443 @@
-{"_info":"Aptuveni rādītāji 0–100: game = spēļu veiktspēja (Ryzen 7 9850X3D = 100), multi = daudzkodolu veiktspēja (Ryzen 9 9950X3D2 = 100). Avots: publiski testi, noapaļots.","models":{"core-i3-8100":{"cores":4,"threads":4,"tdp":65,"multi":7,"game":44},"core-i3-10100f":{"cores":4,"threads":8,"tdp":65,"multi":13,"game":54},"core-i3-10105":{"cores":4,"threads":8,"tdp":65,"multi":13,"game":54},"core-i3-12100":{"cores":4,"threads":8,"tdp":60,"multi":20,"game":65},"core-i3-12100f":{"cores":4,"threads":8,"tdp":58,"multi":20,"game":65},"core-i3-13100f":{"cores":4,"threads":8,"tdp":58,"multi":21,"game":66},"core-i3-13100t":{"cores":4,"threads":8,"tdp":35,"multi":17,"game":61},"core-i3-14100":{"cores":4,"threads":8,"tdp":60,"multi":21,"game":67},"core-i3-14100f":{"cores":4,"threads":8,"tdp":58,"multi":21,"game":67},"core-i5-4460":{"cores":4,"threads":4,"tdp":84,"multi":7,"game":37},"core-i5-6500t":{"cores":4,"threads":4,"tdp":35,"multi":6,"game":35},"core-i5-10400":{"cores":6,"threads":12,"tdp":65,"multi":20,"game":61},"core-i5-12400":{"cores":6,"threads":12,"tdp":65,"multi":29,"game":71},"core-i5-12400f":{"cores":6,"threads":12,"tdp":65,"multi":29,"game":71},"core-i5-12400t":{"cores":6,"threads":12,"tdp":35,"multi":22,"game":64},"core-i5-12500":{"cores":6,"threads":12,"tdp":65,"multi":30,"game":73},"core-i5-12500t":{"cores":6,"threads":12,"tdp":35,"multi":23,"game":65},"core-i5-12600":{"cores":6,"threads":12,"tdp":65,"multi":31,"game":74},"core-i5-12600k":{"cores":10,"threads":16,"tdp":125,"multi":41,"game":76},"core-i5-12600kf":{"cores":10,"threads":16,"tdp":125,"multi":41,"game":76},"core-i5-13400":{"cores":10,"threads":16,"tdp":65,"multi":37,"game":73},"core-i5-13400f":{"cores":10,"threads":16,"tdp":65,"multi":37,"game":73},"core-i5-13500":{"cores":14,"threads":20,"tdp":65,"multi":51,"game":75},"core-i5-13500t":{"cores":14,"threads":20,"tdp":35,"multi":38,"game":69},"core-i5-13600kf":{"cores":14,"threads":20,"tdp":125,"multi":56,"game":82},"core-i5-14400":{"cores":10,"threads":16,"tdp":65,"multi":40,"game":74},"core-i5-14400f":{"cores":10,"threads":16,"tdp":65,"multi":40,"game":74},"core-i5-14400t":{"cores":10,"threads":16,"tdp":35,"multi":31,"game":67},"core-i5-14500":{"cores":14,"threads":20,"tdp":65,"multi":52,"game":76},"core-i5-14600":{"cores":14,"threads":20,"tdp":65,"multi":53,"game":78},"core-i5-14600k":{"cores":14,"threads":20,"tdp":125,"multi":57,"game":84},"core-i5-14600kf":{"cores":14,"threads":20,"tdp":125,"multi":57,"game":84},"core-i5-14600t":{"cores":14,"threads":20,"tdp":35,"multi":40,"game":71},"core-i7-9700e":{"cores":8,"threads":8,"tdp":65,"multi":20,"game":57},"core-i7-12700":{"cores":12,"threads":20,"tdp":65,"multi":49,"game":77},"core-i7-12700f":{"cores":12,"threads":20,"tdp":65,"multi":49,"game":77},"core-i7-12700k":{"cores":12,"threads":20,"tdp":125,"multi":53,"game":80},"core-i7-12700kf":{"cores":12,"threads":20,"tdp":125,"multi":53,"game":80},"core-i7-13700":{"cores":16,"threads":24,"tdp":65,"multi":65,"game":81},"core-i7-13700f":{"cores":16,"threads":24,"tdp":65,"multi":65,"game":81},"core-i7-13700k":{"cores":16,"threads":24,"tdp":125,"multi":71,"game":86},"core-i7-13700kf":{"cores":16,"threads":24,"tdp":125,"multi":71,"game":86},"core-i7-14700":{"cores":20,"threads":28,"tdp":65,"multi":72,"game":83},"core-i7-14700f":{"cores":20,"threads":28,"tdp":65,"multi":72,"game":83},"core-i7-14700k":{"cores":20,"threads":28,"tdp":125,"multi":83,"game":88},"core-i7-14700kf":{"cores":20,"threads":28,"tdp":125,"multi":83,"game":88},"core-i9-10900e":{"cores":10,"threads":20,"tdp":65,"multi":26,"game":59},"core-i9-12900":{"cores":16,"threads":24,"tdp":65,"multi":58,"game":80},"core-i9-12900f":{"cores":16,"threads":24,"tdp":65,"multi":58,"game":80},"core-i9-12900k":{"cores":16,"threads":24,"tdp":125,"multi":64,"game":83},"core-i9-12900kf":{"cores":16,"threads":24,"tdp":125,"multi":64,"game":83},"core-i9-13900":{"cores":24,"threads":32,"tdp":65,"multi":77,"game":84},"core-i9-13900k":{"cores":24,"threads":32,"tdp":125,"multi":91,"game":89},"core-i9-14900":{"cores":24,"threads":32,"tdp":65,"multi":79,"game":85},"core-i9-14900f":{"cores":24,"threads":32,"tdp":65,"multi":79,"game":85},"core-i9-14900k":{"cores":24,"threads":32,"tdp":125,"multi":92,"game":90},"core-i9-14900kf":{"cores":24,"threads":32,"tdp":125,"multi":92,"game":90},"core-i9-14900ks":{"cores":24,"threads":32,"tdp":150,"multi":95,"game":92},"core-ultra-5-225":{"cores":10,"threads":10,"tdp":65,"multi":42,"game":71},"core-ultra-5-225f":{"cores":10,"threads":10,"tdp":65,"multi":42,"game":71},"core-ultra-5-235":{"cores":14,"threads":14,"tdp":65,"multi":53,"game":74},"core-ultra-5-235t":{"cores":14,"threads":14,"tdp":35,"multi":42,"game":69},"core-ultra-5-245k":{"cores":14,"threads":14,"tdp":125,"multi":58,"game":78},"core-ultra-5-245kf":{"cores":14,"threads":14,"tdp":125,"multi":58,"game":78},"core-ultra-5-250k":{"cores":18,"threads":18,"tdp":125,"multi":70,"game":80},"core-ultra-5-250kf":{"cores":18,"threads":18,"tdp":125,"multi":70,"game":80},"core-ultra-7-265":{"cores":20,"threads":20,"tdp":65,"multi":72,"game":80},"core-ultra-7-265f":{"cores":20,"threads":20,"tdp":65,"multi":72,"game":80},"core-ultra-7-265k":{"cores":20,"threads":20,"tdp":125,"multi":84,"game":84},"core-ultra-7-265kf":{"cores":20,"threads":20,"tdp":125,"multi":84,"game":84},"core-ultra-7-270k":{"cores":24,"threads":24,"tdp":125,"multi":93,"game":86},"core-ultra-9-285":{"cores":24,"threads":24,"tdp":65,"multi":86,"game":83},"core-ultra-9-285k":{"cores":24,"threads":24,"tdp":125,"multi":99,"game":87},"ryzen-3-3200g":{"cores":4,"threads":4,"tdp":65,"multi":9,"game":44},"ryzen-3-4100":{"cores":4,"threads":8,"tdp":65,"multi":15,"game":51},"ryzen-3-4300g":{"cores":4,"threads":8,"tdp":65,"multi":16,"game":53},"ryzen-3-4300ge":{"cores":4,"threads":8,"tdp":35,"multi":15,"game":51},"ryzen-3-5300g":{"cores":4,"threads":8,"tdp":65,"multi":19,"game":57},"ryzen-3-8300g":{"cores":4,"threads":8,"tdp":65,"multi":21,"game":61},"ryzen-5-3400g":{"cores":4,"threads":8,"tdp":65,"multi":12,"game":47},"ryzen-5-3600":{"cores":6,"threads":12,"tdp":65,"multi":21,"game":57},"ryzen-5-4500":{"cores":6,"threads":12,"tdp":65,"multi":22,"game":56},"ryzen-5-5500":{"cores":6,"threads":12,"tdp":65,"multi":25,"game":63},"ryzen-5-5500f":{"cores":6,"threads":12,"tdp":65,"multi":25,"game":63},"ryzen-5-5500gt":{"cores":6,"threads":12,"tdp":65,"multi":26,"game":62},"ryzen-5-5600":{"cores":6,"threads":12,"tdp":65,"multi":26,"game":67},"ryzen-5-5600gt":{"cores":6,"threads":12,"tdp":65,"multi":26,"game":63},"ryzen-5-5600x":{"cores":6,"threads":12,"tdp":65,"multi":27,"game":69},"ryzen-5-5600xt":{"cores":6,"threads":12,"tdp":65,"multi":28,"game":70},"ryzen-5-7400":{"cores":6,"threads":12,"tdp":65,"multi":33,"game":75},"ryzen-5-7445":{"cores":6,"threads":12,"tdp":65,"multi":33,"game":75},"ryzen-5-7500f":{"cores":6,"threads":12,"tdp":65,"multi":34,"game":76},"ryzen-5-7500x3d":{"cores":6,"threads":12,"tdp":65,"multi":33,"game":86},"ryzen-5-7600":{"cores":6,"threads":12,"tdp":65,"multi":34,"game":77},"ryzen-5-7600x":{"cores":6,"threads":12,"tdp":105,"multi":35,"game":78},"ryzen-5-7645":{"cores":6,"threads":12,"tdp":65,"multi":34,"game":76},"ryzen-5-8400f":{"cores":6,"threads":12,"tdp":65,"multi":29,"game":69},"ryzen-5-8500g":{"cores":6,"threads":12,"tdp":65,"multi":29,"game":67},"ryzen-5-8600g":{"cores":6,"threads":12,"tdp":65,"multi":33,"game":71},"ryzen-5-9500f":{"cores":6,"threads":12,"tdp":65,"multi":38,"game":80},"ryzen-5-9600":{"cores":6,"threads":12,"tdp":65,"multi":39,"game":81},"ryzen-5-9600x":{"cores":6,"threads":12,"tdp":65,"multi":40,"game":82},"ryzen-7-5700":{"cores":8,"threads":16,"tdp":65,"multi":31,"game":65},"ryzen-7-5700g":{"cores":8,"threads":16,"tdp":65,"multi":33,"game":65},"ryzen-7-5700x":{"cores":8,"threads":16,"tdp":65,"multi":34,"game":70},"ryzen-7-5800x":{"cores":8,"threads":16,"tdp":105,"multi":35,"game":72},"ryzen-7-5800x3d":{"cores":8,"threads":16,"tdp":105,"multi":34,"game":81},"ryzen-7-5800xt":{"cores":8,"threads":16,"tdp":105,"multi":36,"game":73},"ryzen-7-7700":{"cores":8,"threads":16,"tdp":65,"multi":44,"game":79},"ryzen-7-7700x":{"cores":8,"threads":16,"tdp":105,"multi":45,"game":80},"ryzen-7-7700x3d":{"cores":8,"threads":16,"tdp":120,"multi":42,"game":93},"ryzen-7-7745":{"cores":8,"threads":16,"tdp":65,"multi":44,"game":79},"ryzen-7-7800x3d":{"cores":8,"threads":16,"tdp":120,"multi":42,"game":93},"ryzen-7-8700f":{"cores":8,"threads":16,"tdp":65,"multi":40,"game":74},"ryzen-7-8700g":{"cores":8,"threads":16,"tdp":65,"multi":40,"game":74},"ryzen-7-9700x":{"cores":8,"threads":16,"tdp":65,"multi":52,"game":83},"ryzen-7-9800x3d":{"cores":8,"threads":16,"tdp":120,"multi":53,"game":98},"ryzen-7-9850x3d":{"cores":8,"threads":16,"tdp":120,"multi":55,"game":100},"ryzen-9-5900xt":{"cores":16,"threads":32,"tdp":105,"multi":58,"game":73},"ryzen-9-5950x":{"cores":16,"threads":32,"tdp":105,"multi":60,"game":74},"ryzen-9-7900":{"cores":12,"threads":24,"tdp":65,"multi":63,"game":81},"ryzen-9-7900x":{"cores":12,"threads":24,"tdp":170,"multi":67,"game":82},"ryzen-9-7900x3d":{"cores":12,"threads":24,"tdp":120,"multi":64,"game":90},"ryzen-9-7945":{"cores":12,"threads":24,"tdp":65,"multi":63,"game":81},"ryzen-9-9900x":{"cores":12,"threads":24,"tdp":120,"multi":78,"game":85},"ryzen-9-9900x3d":{"cores":12,"threads":24,"tdp":120,"multi":77,"game":93},"ryzen-9-9950x":{"cores":16,"threads":32,"tdp":170,"multi":98,"game":87},"ryzen-9-9950x3d":{"cores":16,"threads":32,"tdp":170,"multi":99,"game":99},"ryzen-9-9950x3d2":{"cores":16,"threads":32,"tdp":200,"multi":100,"game":99}}}
+{
+ "_info": "Aptuveni rādītāji 0–100: game = spēļu veiktspēja (Ryzen 7 9850X3D = 100), multi = daudzkodolu veiktspēja (Ryzen 9 9950X3D2 = 100). Avots: publiski testi, noapaļots. Jaudīgām darbstaciju/serveru CPU (Threadripper, EPYC) veiktspējas punkti nav doti, jo tie pārsniedz parasto datoru skalu.",
+ "models": {
+  "core-i3-8100": {
+   "cores": 4,
+   "threads": 4,
+   "tdp": 65,
+   "multi": 7,
+   "game": 44
+  },
+  "core-i3-10100f": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 13,
+   "game": 54
+  },
+  "core-i3-10105": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 13,
+   "game": 54
+  },
+  "core-i3-12100": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 60,
+   "multi": 20,
+   "game": 65
+  },
+  "core-i3-12100f": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 58,
+   "multi": 20,
+   "game": 65
+  },
+  "core-i3-13100f": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 58,
+   "multi": 21,
+   "game": 66
+  },
+  "core-i3-13100t": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 35,
+   "multi": 17,
+   "game": 61
+  },
+  "core-i3-14100": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 60,
+   "multi": 21,
+   "game": 67
+  },
+  "core-i3-14100f": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 58,
+   "multi": 21,
+   "game": 67
+  },
+  "core-i5-4460": {
+   "cores": 4,
+   "threads": 4,
+   "tdp": 84,
+   "multi": 7,
+   "game": 37
+  },
+  "core-i5-6500t": {
+   "cores": 4,
+   "threads": 4,
+   "tdp": 35,
+   "multi": 6,
+   "game": 35
+  },
+  "core-i5-10400": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 20,
+   "game": 61
+  },
+  "core-i5-12400": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 29,
+   "game": 71
+  },
+  "core-i5-12400f": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 29,
+   "game": 71
+  },
+  "core-i5-12400t": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 35,
+   "multi": 22,
+   "game": 64
+  },
+  "core-i5-12500": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 30,
+   "game": 73
+  },
+  "core-i5-12500t": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 35,
+   "multi": 23,
+   "game": 65
+  },
+  "core-i5-12600": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 31,
+   "game": 74
+  },
+  "core-i5-12600k": {
+   "cores": 10,
+   "threads": 16,
+   "tdp": 125,
+   "multi": 41,
+   "game": 76
+  },
+  "core-i5-12600kf": {
+   "cores": 10,
+   "threads": 16,
+   "tdp": 125,
+   "multi": 41,
+   "game": 76
+  },
+  "core-i5-13400": {
+   "cores": 10,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 37,
+   "game": 73
+  },
+  "core-i5-13400f": {
+   "cores": 10,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 37,
+   "game": 73
+  },
+  "core-i5-13500": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 51,
+   "game": 75
+  },
+  "core-i5-13500t": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 35,
+   "multi": 38,
+   "game": 69
+  },
+  "core-i5-13600kf": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 125,
+   "multi": 56,
+   "game": 82
+  },
+  "core-i5-14400": {
+   "cores": 10,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 40,
+   "game": 74
+  },
+  "core-i5-14400f": {
+   "cores": 10,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 40,
+   "game": 74
+  },
+  "core-i5-14400t": {
+   "cores": 10,
+   "threads": 16,
+   "tdp": 35,
+   "multi": 31,
+   "game": 67
+  },
+  "core-i5-14500": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 52,
+   "game": 76
+  },
+  "core-i5-14600": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 53,
+   "game": 78
+  },
+  "core-i5-14600k": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 125,
+   "multi": 57,
+   "game": 84
+  },
+  "core-i5-14600kf": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 125,
+   "multi": 57,
+   "game": 84
+  },
+  "core-i5-14600t": {
+   "cores": 14,
+   "threads": 20,
+   "tdp": 35,
+   "multi": 40,
+   "game": 71
+  },
+  "core-i7-9700e": {
+   "cores": 8,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 20,
+   "game": 57
+  },
+  "core-i7-12700": {
+   "cores": 12,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 49,
+   "game": 77
+  },
+  "core-i7-12700f": {
+   "cores": 12,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 49,
+   "game": 77
+  },
+  "core-i7-12700k": {
+   "cores": 12,
+   "threads": 20,
+   "tdp": 125,
+   "multi": 53,
+   "game": 80
+  },
+  "core-i7-12700kf": {
+   "cores": 12,
+   "threads": 20,
+   "tdp": 125,
+   "multi": 53,
+   "game": 80
+  },
+  "core-i7-13700": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 65,
+   "multi": 65,
+   "game": 81
+  },
+  "core-i7-13700f": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 65,
+   "multi": 65,
+   "game": 81
+  },
+  "core-i7-13700k": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 125,
+   "multi": 71,
+   "game": 86
+  },
+  "core-i7-13700kf": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 125,
+   "multi": 71,
+   "game": 86
+  },
+  "core-i7-14700": {
+   "cores": 20,
+   "threads": 28,
+   "tdp": 65,
+   "multi": 72,
+   "game": 83
+  },
+  "core-i7-14700f": {
+   "cores": 20,
+   "threads": 28,
+   "tdp": 65,
+   "multi": 72,
+   "game": 83
+  },
+  "core-i7-14700k": {
+   "cores": 20,
+   "threads": 28,
+   "tdp": 125,
+   "multi": 83,
+   "game": 88
+  },
+  "core-i7-14700kf": {
+   "cores": 20,
+   "threads": 28,
+   "tdp": 125,
+   "multi": 83,
+   "game": 88
+  },
+  "core-i9-10900e": {
+   "cores": 10,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 26,
+   "game": 59
+  },
+  "core-i9-12900": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 65,
+   "multi": 58,
+   "game": 80
+  },
+  "core-i9-12900f": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 65,
+   "multi": 58,
+   "game": 80
+  },
+  "core-i9-12900k": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 125,
+   "multi": 64,
+   "game": 83
+  },
+  "core-i9-12900kf": {
+   "cores": 16,
+   "threads": 24,
+   "tdp": 125,
+   "multi": 64,
+   "game": 83
+  },
+  "core-i9-13900": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 65,
+   "multi": 77,
+   "game": 84
+  },
+  "core-i9-13900k": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 125,
+   "multi": 91,
+   "game": 89
+  },
+  "core-i9-14900": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 65,
+   "multi": 79,
+   "game": 85
+  },
+  "core-i9-14900f": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 65,
+   "multi": 79,
+   "game": 85
+  },
+  "core-i9-14900k": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 125,
+   "multi": 92,
+   "game": 90
+  },
+  "core-i9-14900kf": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 125,
+   "multi": 92,
+   "game": 90
+  },
+  "core-i9-14900ks": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 150,
+   "multi": 95,
+   "game": 92
+  },
+  "core-ultra-5-225": {
+   "cores": 10,
+   "threads": 10,
+   "tdp": 65,
+   "multi": 42,
+   "game": 71
+  },
+  "core-ultra-5-225f": {
+   "cores": 10,
+   "threads": 10,
+   "tdp": 65,
+   "multi": 42,
+   "game": 71
+  },
+  "core-ultra-5-235": {
+   "cores": 14,
+   "threads": 14,
+   "tdp": 65,
+   "multi": 53,
+   "game": 74
+  },
+  "core-ultra-5-235t": {
+   "cores": 14,
+   "threads": 14,
+   "tdp": 35,
+   "multi": 42,
+   "game": 69
+  },
+  "core-ultra-5-245k": {
+   "cores": 14,
+   "threads": 14,
+   "tdp": 125,
+   "multi": 58,
+   "game": 78
+  },
+  "core-ultra-5-245kf": {
+   "cores": 14,
+   "threads": 14,
+   "tdp": 125,
+   "multi": 58,
+   "game": 78
+  },
+  "core-ultra-5-250k": {
+   "cores": 18,
+   "threads": 18,
+   "tdp": 125,
+   "multi": 70,
+   "game": 80
+  },
+  "core-ultra-5-250kf": {
+   "cores": 18,
+   "threads": 18,
+   "tdp": 125,
+   "multi": 70,
+   "game": 80
+  },
+  "core-ultra-7-265": {
+   "cores": 20,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 72,
+   "game": 80
+  },
+  "core-ultra-7-265f": {
+   "cores": 20,
+   "threads": 20,
+   "tdp": 65,
+   "multi": 72,
+   "game": 80
+  },
+  "core-ultra-7-265k": {
+   "cores": 20,
+   "threads": 20,
+   "tdp": 125,
+   "multi": 84,
+   "game": 84
+  },
+  "core-ultra-7-265kf": {
+   "cores": 20,
+   "threads": 20,
+   "tdp": 125,
+   "multi": 84,
+   "game": 84
+  },
+  "core-ultra-7-270k": {
+   "cores": 24,
+   "threads": 24,
+   "tdp": 125,
+   "multi": 93,
+   "game": 86
+  },
+  "core-ultra-9-285": {
+   "cores": 24,
+   "threads": 24,
+   "tdp": 65,
+   "multi": 86,
+   "game": 83
+  },
+  "core-ultra-9-285k": {
+   "cores": 24,
+   "threads": 24,
+   "tdp": 125,
+   "multi": 99,
+   "game": 87
+  },
+  "ryzen-3-3200g": {
+   "cores": 4,
+   "threads": 4,
+   "tdp": 65,
+   "multi": 9,
+   "game": 44
+  },
+  "ryzen-3-4100": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 15,
+   "game": 51
+  },
+  "ryzen-3-4300g": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 16,
+   "game": 53
+  },
+  "ryzen-3-4300ge": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 35,
+   "multi": 15,
+   "game": 51
+  },
+  "ryzen-3-5300g": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 19,
+   "game": 57
+  },
+  "ryzen-3-8300g": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 21,
+   "game": 61
+  },
+  "ryzen-5-3400g": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "multi": 12,
+   "game": 47
+  },
+  "ryzen-5-3600": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 21,
+   "game": 57
+  },
+  "ryzen-5-4500": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 22,
+   "game": 56
+  },
+  "ryzen-5-5500": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 25,
+   "game": 63
+  },
+  "ryzen-5-5500f": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 25,
+   "game": 63
+  },
+  "ryzen-5-5500gt": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 26,
+   "game": 62
+  },
+  "ryzen-5-5600": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 26,
+   "game": 67
+  },
+  "ryzen-5-5600gt": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 26,
+   "game": 63
+  },
+  "ryzen-5-5600x": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 27,
+   "game": 69
+  },
+  "ryzen-5-5600xt": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 28,
+   "game": 70
+  },
+  "ryzen-5-7400": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 33,
+   "game": 75
+  },
+  "ryzen-5-7445": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 33,
+   "game": 75
+  },
+  "ryzen-5-7500f": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 34,
+   "game": 76
+  },
+  "ryzen-5-7500x3d": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 33,
+   "game": 86
+  },
+  "ryzen-5-7600": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 34,
+   "game": 77
+  },
+  "ryzen-5-7600x": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 105,
+   "multi": 35,
+   "game": 78
+  },
+  "ryzen-5-7645": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 34,
+   "game": 76
+  },
+  "ryzen-5-8400f": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 29,
+   "game": 69
+  },
+  "ryzen-5-8500g": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 29,
+   "game": 67
+  },
+  "ryzen-5-8600g": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 33,
+   "game": 71
+  },
+  "ryzen-5-9500f": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 38,
+   "game": 80
+  },
+  "ryzen-5-9600": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 39,
+   "game": 81
+  },
+  "ryzen-5-9600x": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "multi": 40,
+   "game": 82
+  },
+  "ryzen-7-5700": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 31,
+   "game": 65
+  },
+  "ryzen-7-5700g": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 33,
+   "game": 65
+  },
+  "ryzen-7-5700x": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 34,
+   "game": 70
+  },
+  "ryzen-7-5800x": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 105,
+   "multi": 35,
+   "game": 72
+  },
+  "ryzen-7-5800x3d": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 105,
+   "multi": 34,
+   "game": 81
+  },
+  "ryzen-7-5800xt": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 105,
+   "multi": 36,
+   "game": 73
+  },
+  "ryzen-7-7700": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 44,
+   "game": 79
+  },
+  "ryzen-7-7700x": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 105,
+   "multi": 45,
+   "game": 80
+  },
+  "ryzen-7-7700x3d": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 120,
+   "multi": 42,
+   "game": 93
+  },
+  "ryzen-7-7745": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 44,
+   "game": 79
+  },
+  "ryzen-7-7800x3d": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 120,
+   "multi": 42,
+   "game": 93
+  },
+  "ryzen-7-8700f": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 40,
+   "game": 74
+  },
+  "ryzen-7-8700g": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 40,
+   "game": 74
+  },
+  "ryzen-7-9700x": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "multi": 52,
+   "game": 83
+  },
+  "ryzen-7-9800x3d": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 120,
+   "multi": 53,
+   "game": 98
+  },
+  "ryzen-7-9850x3d": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 120,
+   "multi": 55,
+   "game": 100
+  },
+  "ryzen-9-5900xt": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 105,
+   "multi": 58,
+   "game": 73
+  },
+  "ryzen-9-5950x": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 105,
+   "multi": 60,
+   "game": 74
+  },
+  "ryzen-9-7900": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 65,
+   "multi": 63,
+   "game": 81
+  },
+  "ryzen-9-7900x": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 170,
+   "multi": 67,
+   "game": 82
+  },
+  "ryzen-9-7900x3d": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 120,
+   "multi": 64,
+   "game": 90
+  },
+  "ryzen-9-7945": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 65,
+   "multi": 63,
+   "game": 81
+  },
+  "ryzen-9-9900x": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 120,
+   "multi": 78,
+   "game": 85
+  },
+  "ryzen-9-9900x3d": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 120,
+   "multi": 77,
+   "game": 93
+  },
+  "ryzen-9-9950x": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 170,
+   "multi": 98,
+   "game": 87
+  },
+  "ryzen-9-9950x3d": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 170,
+   "multi": 99,
+   "game": 99
+  },
+  "ryzen-9-9950x3d2": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 200,
+   "multi": 100,
+   "game": 99
+  },
+  "celeron-e3200": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.4,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 9
+  },
+  "celeron-e3300": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.5,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 9
+  },
+  "celeron-e3400": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.6,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 9
+  },
+  "celeron-g550": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.6,
+   "sock": "LGA1155",
+   "multi": 2,
+   "game": 20
+  },
+  "celeron-g1610": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 55,
+   "ghz": 2.6,
+   "sock": "LGA1155",
+   "multi": 2,
+   "game": 21
+  },
+  "celeron-g6900": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 46,
+   "ghz": 3.4,
+   "sock": "LGA1700",
+   "multi": 5,
+   "game": 36
+  },
+  "core-2-duo-e6550": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.33,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 8
+  },
+  "core-2-duo-e7300": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.66,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 9
+  },
+  "core-2-duo-e7400": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.8,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 10
+  },
+  "core-i5-650": {
+   "cores": 2,
+   "threads": 4,
+   "tdp": 73,
+   "ghz": 3.2,
+   "sock": "LGA1156",
+   "multi": 3,
+   "game": 20
+  },
+  "pentium-4-630": {
+   "cores": 1,
+   "threads": 2,
+   "tdp": 84,
+   "ghz": 3.0,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 4
+  },
+  "pentium-4-631": {
+   "cores": 1,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 3.0,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 4
+  },
+  "pentium-e2160": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 1.8,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 6
+  },
+  "pentium-e5200": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.5,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 9
+  },
+  "pentium-e5300": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.6,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 9
+  },
+  "pentium-e5400": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.7,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 9
+  },
+  "pentium-e5500": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.8,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 10
+  },
+  "pentium-e6500": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.93,
+   "sock": "LGA775",
+   "multi": 1,
+   "game": 10
+  },
+  "pentium-g620": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.6,
+   "sock": "LGA1155",
+   "multi": 2,
+   "game": 20
+  },
+  "pentium-g630": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 2.7,
+   "sock": "LGA1155",
+   "multi": 2,
+   "game": 21
+  },
+  "pentium-g870": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 3.1,
+   "sock": "LGA1155",
+   "multi": 3,
+   "game": 23
+  },
+  "pentium-g2020": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 55,
+   "ghz": 2.9,
+   "sock": "LGA1155",
+   "multi": 3,
+   "game": 23
+  },
+  "pentium-g3220": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 54,
+   "ghz": 3.0,
+   "sock": "LGA1150",
+   "multi": 3,
+   "game": 26
+  },
+  "pentium-g3240": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 53,
+   "ghz": 3.1,
+   "sock": "LGA1150",
+   "multi": 3,
+   "game": 27
+  },
+  "pentium-g3240t": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 35,
+   "ghz": 2.7,
+   "sock": "LGA1150",
+   "multi": 3,
+   "game": 24
+  },
+  "pentium-g6950": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 73,
+   "ghz": 2.8,
+   "sock": "LGA1156",
+   "multi": 2,
+   "game": 14
+  },
+  "pentium-g5600f": {
+   "cores": 2,
+   "threads": 4,
+   "tdp": 54,
+   "ghz": 3.9,
+   "sock": "LGA1151",
+   "multi": 5,
+   "game": 33
+  },
+  "pentium-g7400": {
+   "cores": 2,
+   "threads": 4,
+   "tdp": 46,
+   "ghz": 3.7,
+   "sock": "LGA1700",
+   "multi": 8,
+   "game": 42
+  },
+  "intel-processor-300": {
+   "cores": 2,
+   "threads": 4,
+   "tdp": 46,
+   "ghz": 3.9,
+   "sock": "LGA1700",
+   "multi": 8,
+   "game": 43
+  },
+  "athlon-3000g": {
+   "cores": 2,
+   "threads": 4,
+   "tdp": 35,
+   "ghz": 3.5,
+   "sock": "AM4",
+   "multi": 5,
+   "game": 28
+  },
+  "a4-5300": {
+   "cores": 2,
+   "threads": 2,
+   "tdp": 65,
+   "ghz": 3.4,
+   "sock": "FM2",
+   "multi": 2,
+   "game": 12
+  },
+  "core-i9-14900t": {
+   "cores": 24,
+   "threads": 32,
+   "tdp": 35,
+   "ghz": 1.1,
+   "sock": "LGA1700",
+   "multi": 55,
+   "game": 75
+  },
+  "threadripper-7960x": {
+   "cores": 24,
+   "threads": 48,
+   "tdp": 350,
+   "ghz": 4.2,
+   "sock": "sTR5"
+  },
+  "threadripper-7970x": {
+   "cores": 32,
+   "threads": 64,
+   "tdp": 350,
+   "ghz": 4.0,
+   "sock": "sTR5"
+  },
+  "threadripper-7980x": {
+   "cores": 64,
+   "threads": 128,
+   "tdp": 350,
+   "ghz": 3.2,
+   "sock": "sTR5"
+  },
+  "threadripper-9960x": {
+   "cores": 24,
+   "threads": 48,
+   "tdp": 350,
+   "ghz": 4.2,
+   "sock": "sTR5"
+  },
+  "threadripper-9970x": {
+   "cores": 32,
+   "threads": 64,
+   "tdp": 350,
+   "ghz": 4.0,
+   "sock": "sTR5"
+  },
+  "threadripper-9980x": {
+   "cores": 64,
+   "threads": 128,
+   "tdp": 350,
+   "ghz": 3.2,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-5955wx": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 280,
+   "ghz": 4.0,
+   "sock": "sWRX8"
+  },
+  "threadripper-pro-5965wx": {
+   "cores": 24,
+   "threads": 48,
+   "tdp": 280,
+   "ghz": 3.8,
+   "sock": "sWRX8"
+  },
+  "threadripper-pro-5975wx": {
+   "cores": 32,
+   "threads": 64,
+   "tdp": 280,
+   "ghz": 3.6,
+   "sock": "sWRX8"
+  },
+  "threadripper-pro-5995wx": {
+   "cores": 64,
+   "threads": 128,
+   "tdp": 280,
+   "ghz": 2.7,
+   "sock": "sWRX8"
+  },
+  "threadripper-pro-7955wx": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 350,
+   "ghz": 4.5,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-7965wx": {
+   "cores": 24,
+   "threads": 48,
+   "tdp": 350,
+   "ghz": 4.2,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-7975wx": {
+   "cores": 32,
+   "threads": 64,
+   "tdp": 350,
+   "ghz": 4.0,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-7985wx": {
+   "cores": 64,
+   "threads": 128,
+   "tdp": 350,
+   "ghz": 3.2,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-7995wx": {
+   "cores": 96,
+   "threads": 192,
+   "tdp": 350,
+   "ghz": 2.5,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-9955wx": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 350,
+   "ghz": 4.5,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-9965wx": {
+   "cores": 24,
+   "threads": 48,
+   "tdp": 350,
+   "ghz": 4.2,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-9975wx": {
+   "cores": 32,
+   "threads": 64,
+   "tdp": 350,
+   "ghz": 4.0,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-9985wx": {
+   "cores": 64,
+   "threads": 128,
+   "tdp": 350,
+   "ghz": 3.2,
+   "sock": "sTR5"
+  },
+  "threadripper-pro-9995wx": {
+   "cores": 96,
+   "threads": 192,
+   "tdp": 350,
+   "ghz": 2.5,
+   "sock": "sTR5"
+  },
+  "epyc-4124p": {
+   "cores": 4,
+   "threads": 8,
+   "tdp": 65,
+   "ghz": 3.8,
+   "sock": "AM5"
+  },
+  "epyc-4244p": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "ghz": 3.8,
+   "sock": "AM5"
+  },
+  "epyc-4344p": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "ghz": 3.8,
+   "sock": "AM5"
+  },
+  "epyc-4364p": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 105,
+   "ghz": 4.5,
+   "sock": "AM5"
+  },
+  "epyc-4464p": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 65,
+   "ghz": 3.7,
+   "sock": "AM5"
+  },
+  "epyc-4484px": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 120,
+   "ghz": 4.4,
+   "sock": "AM5"
+  },
+  "epyc-4564p": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 170,
+   "ghz": 4.5,
+   "sock": "AM5"
+  },
+  "epyc-4584px": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 120,
+   "ghz": 4.2,
+   "sock": "AM5"
+  },
+  "epyc-4245p": {
+   "cores": 6,
+   "threads": 12,
+   "tdp": 65,
+   "ghz": 3.9,
+   "sock": "AM5"
+  },
+  "epyc-4345p": {
+   "cores": 8,
+   "threads": 16,
+   "tdp": 65,
+   "ghz": 3.8,
+   "sock": "AM5"
+  },
+  "epyc-4465p": {
+   "cores": 12,
+   "threads": 24,
+   "tdp": 65,
+   "ghz": 3.4,
+   "sock": "AM5"
+  },
+  "epyc-4545p": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 65,
+   "ghz": 3.0,
+   "sock": "AM5"
+  },
+  "epyc-4565p": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 170,
+   "ghz": 4.3,
+   "sock": "AM5"
+  },
+  "epyc-4585px": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 170,
+   "ghz": 4.3,
+   "sock": "AM5"
+  },
+  "ryzen-9-7950x": {
+   "cores": 16,
+   "threads": 32,
+   "tdp": 170,
+   "ghz": 4.5,
+   "sock": "AM5",
+   "multi": 88,
+   "game": 80
+  }
+ }
+}

@@ -74,6 +74,27 @@ async function load() {
   ]);
   if (!offers) throw new Error("nav cenu datu");
   Object.assign(state, { data: offers, coupons: coupons.coupons || [], history, specs: specs.models || {}, cpu: cpuSpecs.models || {} });
+  // profesionālās kartes (bez modeļa atslēgas, tikai MPN): specifikācija pēc nosaukuma
+  const PRO_MAP = [
+    [/rtx\s*pro\s*6000/i, "rtx-pro-6000-blackwell"], [/rtx\s*pro\s*5000/i, "rtx-pro-5000-blackwell"], [/rtx\s*pro\s*4500/i, "rtx-pro-4500-blackwell"],
+    [/rtx\s*pro\s*4000/i, "rtx-pro-4000-blackwell"], [/rtx\s*pro\s*2000/i, "rtx-pro-2000-blackwell"],
+    [/6000\s*ada/i, "rtx-6000-ada"], [/5000\s*ada/i, "rtx-5000-ada"], [/4500\s*ada/i, "rtx-4500-ada"], [/4000\s*ada/i, "rtx-4000-ada"], [/2000E?\s*ada|rtx\s*2000E/i, "rtx-2000-ada"],
+    [/rtx\s*a2000|\bA2000\b/i, "rtx-a2000"], [/rtx\s*a1000|\bA1000\b/i, "rtx-a1000"], [/rtx\s*a400\b|\bA400\b/i, "rtx-a400"],
+    [/\bT1000E?\b/i, "t1000"], [/\bT400E?\b/i, "t400"],
+    [/\bW7800\b/i, "radeon-pro-w7800"], [/\bW7600\b/i, "radeon-pro-w7600"], [/\bW7500\b/i, "radeon-pro-w7500"], [/\bW6400\b/i, "radeon-pro-w6400"], [/WX\s*3200/i, "radeon-pro-wx-3200"],
+    [/\bR?9700\b.*(?:AI|PRO)|AI\s*PRO\s*R?9700/i, "radeon-ai-pro-r9700"], [/arc\s*pro\s*b60/i, "arc-pro-b60"], [/arc\s*pro\s*b50/i, "arc-pro-b50"],
+  ];
+  for (const p of offers.categories.videokartes || []) {
+    if (!p.key.startsWith("mpn-") || state.specs[p.key]) continue;
+    const hit = PRO_MAP.find(([rx]) => rx.test(p.name));
+    if (hit && state.specs[`pro-${hit[1]}`]) state.specs[p.key] = state.specs[`pro-${hit[1]}`];
+  }
+  // procesori bez modeļa atslēgas (tikai MPN): specifikāciju atrod pēc modeļa nosaukumā
+  for (const p of offers.categories.procesori || []) {
+    if (!p.key.startsWith("mpn-") || state.cpu[p.key]) continue;
+    const key = cpuKeyOf(p.name, p.key);
+    if (key && state.cpu[key]) state.cpu[p.key] = state.cpu[key];
+  }
   // drošības filtrs: svešas preces paslēpj uzreiz, vēl pirms nākamā datu atjaunojuma (tas pats ir arī skrāpētājā)
   const JUNK = {
     ssd: /batter|energizer|stiprinājum|voip|vertical|external|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr/i,
@@ -202,7 +223,7 @@ function productCard(p) {
 
 function viewHome() {
   nav(null);
-  const popular = allProducts().filter((p) => state.specs[p.key] && !state.specs[p.key].office)
+  const popular = allProducts().filter((p) => state.specs[p.key] && !state.specs[p.key].office && !state.specs[p.key].pro)
     .sort((a, b) => b.offers.length - a.offers.length).slice(0, 8);
   $app.innerHTML = `
     <section class="hero"><h1>Atrodi lētāko cenu Latvijā</h1>
@@ -264,6 +285,30 @@ const FAM_ORDER = ["Core Ultra 9", "Core Ultra 7", "Core Ultra 5", "Core i9", "C
   "Ryzen 9", "Ryzen 7", "Ryzen 5", "Ryzen 3", "Ryzen Threadripper", "Ryzen Threadripper PRO", "Athlon", "AMD A sērija", "AMD FX", "AMD EPYC"];
 const SEG_ORDER = ["Stacionāram datoram", "Klēpjdatoram", "Darbstacijai", "Serverim"];
 const bySort = (order) => (a, b) => order.indexOf(a[0]) - order.indexOf(b[0]);
+// procesora nosaukums -> cpu-specs.json atslēga, piem. "Intel Pentium G3220" -> "pentium-g3220"
+function cpuKeyOf(name, mpn = "") {
+  const t = name.replace(/[®™?]/g, " ");
+  let m, k = null;
+  if ((m = /ultra\s*(?:core\s*)?([579])[\s|]*(\d{3}[a-z]{0,2})\b|\bU([579])-(\d{3}[a-z]{0,2})\b/i.exec(t))) k = `core-ultra-${m[1] || m[3]}-${m[2] || m[4]}`;
+  else if ((m = /\bi([3579])-(\d{3,5}[a-z]{0,2})\b/i.exec(t))) k = `core-i${m[1]}-${m[2]}`;
+  else if ((m = /\bR([3579])-(\d{4}[a-z0-9]{0,4})\b/i.exec(t))) k = `ryzen-${m[1]}-${m[2]}`;
+  else if ((m = /threadripper\s*pro\s*(\d{4}wx)/i.exec(t))) k = `threadripper-pro-${m[1]}`;
+  else if ((m = /threadripper\s*(\d{4}x)\b|ryz\w*\s*(\d{4}x)\b.*\bsp6/i.exec(t))) k = `threadripper-${m[1] || m[2]}`;
+  else if ((m = /ryz\w*\s*(?:x\d+\s*)?(?:([3579])\s+|R([3579])-)(\d{4}[a-z0-9]{0,4})\b/i.exec(t))) k = `ryzen-${m[1] || m[2]}-${m[3]}`;
+  else if ((m = /epyc\s*(4\d{3}px?)\b/i.exec(t))) k = `epyc-${m[1]}`;
+  else if ((m = /core\s*2\s*duo\s*(e\d{4})/i.exec(t))) k = `core-2-duo-${m[1]}`;
+  else if ((m = /pentium\s*4\s*(\d{3})/i.exec(t))) k = `pentium-4-${m[1]}`;
+  else if ((m = /(pentium|celeron)\s*(?:gold\s*)?([eg]\d{3,4}[a-z]?)\b/i.exec(t))) k = `${m[1]}-${m[2]}`;
+  else if ((m = /athl\w*\s*(\d{4}g)/i.exec(t))) k = `athlon-${m[1]}`;
+  else if ((m = /\bA(\d{1,2})-(\d{4}k?)\b/i.exec(t))) k = `a${m[1]}-${m[2]}`;
+  else if ((m = /intel\s*(?:processor\s*|procesors\s*)?(300t?)\b/i.exec(t))) k = `intel-processor-${m[1]}`;
+  if (!k) return null;
+  k = k.toLowerCase();
+  // saīsinātā nosaukumā var trūkt K/KF, bet tas ir MPN kodā (piem. bx8071514700k)
+  const num = /(\d{3,5})$/.exec(k);
+  if (num) { const suf = new RegExp(`${num[1]}(kf|k|f|t)`).exec(mpn.replace(/^mpn-/, "")); if (suf) k += suf[1]; }
+  return k;
+}
 // operatīvās atmiņas parametri no nosaukuma: kopējais apjoms, moduļu skaits, frekvence, CL, kam paredzēta
 function ramInfo(t) {
   const gsk = /\bF([345])-(\d{4})[A-Z](\d{2})\d{2}[A-Z]?(\d{1,3})GX(\d)/i.exec(t); // G.Skill kods, piem. F5-6000J3636F16GX2
@@ -279,16 +324,29 @@ function ramInfo(t) {
     gb = m && m2 && m.index === m2.index + m2[0].indexOf(m2[2]) ? +m2[1] * +m2[2] : m ? +m[1] : m3 ? +m3[1] : null;
   }
   if (gb && ![1, 2, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192, 256].includes(gb)) gb = null;
-  let mhz = gsk ? +gsk[2] : null;
+  // JEDEC moduļu kods, piem. PC2-5300F (DDR2 667), PC3L-12800R (DDR3L 1600 RDIMM), PC4-2400T-R, PC5-4800B
+  const pc = /\bPC([2-5])(L)?-?(\d{4,5})([A-Z]{0,3})(?:-([A-Z]))?/i.exec(t);
+  let pcMhz = null, pcSeg = null;
+  if (pc) {
+    const n = +pc[3], g = +pc[1];
+    const STD = [400, 533, 667, 800, 1066, 1333, 1600, 1866, 2133, 2400, 2666, 2933, 3200, 4800, 5600, 6400];
+    const raw = g >= 4 && n < 10000 ? n : n / 8;
+    pcMhz = STD.reduce((b, c) => (Math.abs(c - raw) < Math.abs(b - raw) ? c : b));
+    // DDR4/DDR5 pirmais burts ir ātruma klase, moduļa tips ir aiz domuzīmes (PC4-2400T-R)
+    const suf = (g >= 4 ? pc[5] || "" : pc[4]).toUpperCase();
+    if (/^[FREL]/.test(suf)) pcSeg = "Serverim";
+    else if (/^S/.test(suf)) pcSeg = "Klēpjdatoram";
+  }
+  let mhz = gsk ? +gsk[2] : pcMhz;
   if (!mhz) {
     const m = /(\d{4})\s*(?:MT\/s|MHz|mhz)|DDR[345]L?-(\d{4})|PC[345]?-?(\d{5})|,\s*(\d{4})\s*(?:,|CL|$)|\b(\d{4})\s*CL/i.exec(t);
     if (m) mhz = m[3] ? Math.round(+m[3] / 8 / 100) * 100 : +(m[1] || m[2] || m[4] || m[5]);
   }
-  if (mhz && (mhz < 1000 || mhz > 12000)) mhz = null;
+  if (mhz && (mhz < 400 || mhz > 12000)) mhz = null;
   const cl = +((/\bCL\s*-?\s*(\d{2})\b/i.exec(t) || [])[1] || (gsk ? gsk[3] : 0)) || null;
   const seg = /so-?dimm|notebook|laptop|klēpjdator|portatīv/i.test(t) ? "Klēpjdatoram"
-    : /rdimm|registered|\breg\b|server|servera|\bECC\b(?! No)/i.test(t) && !/ECC No/i.test(t) ? "Serverim" : "Stacionāram datoram";
-  const mem = gsk ? `DDR${gsk[1]}` : null;
+    : pcSeg ? pcSeg : (/rdimm|lrdimm|registered|\breg\b|server|servera|fb-?dimm|\bFBD\b|\b[12]R\s?X\s?4\b|\bECC\b(?! No)/i.test(t) && !/ECC No/i.test(t)) ? "Serverim" : "Stacionāram datoram";
+  const mem = gsk ? `DDR${gsk[1]}` : pc ? `DDR${pc[1]}` : null;
   return { gb, kit, mhz, cl, seg, mem };
 }
 // SSD parametri no nosaukuma: apjoms, savienojums, PCIe paaudze, forma, lasīšanas ātrums, lietojums
@@ -376,7 +434,7 @@ function annotate(cat, p) {
       const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
       // procesora ražotājs ir Intel vai AMD (nevis Dell/HP/Lenovo, kas to pārdod savās detaļās)
       o._brand = a.fam ? (/Core|Pentium|Celeron|Xeon|Intel/.test(a.fam) ? "Intel" : "AMD") : /intel|xeon|core\s?i\d/i.test(o.title) ? "Intel" : /amd|ryzen|epyc/i.test(o.title) ? "AMD" : null;
-      o._fam = a.fam; o._seg = a.seg; o._sock = a.sock; o._cores = a.cores || state.cpu[p.key]?.cores || null; o._pack = a.pack;
+      o._fam = a.fam; o._seg = a.seg; o._sock = a.sock || state.cpu[p.key]?.sock || null; o._cores = a.cores || state.cpu[p.key]?.cores || null; o._pack = a.pack;
     }
     o._ann = true;
   }
@@ -635,7 +693,7 @@ function viewCategory(cat, sort) {
 
 // ---------- paskaidrojumi ----------
 function medianValue() {
-  const vals = allProducts().map((p) => state.specs[p.key] && !state.specs[p.key].office ? p.min_price / state.specs[p.key].perf : null).filter(Boolean).sort((a, b) => a - b);
+  const vals = allProducts().map((p) => state.specs[p.key] && !state.specs[p.key].office && !state.specs[p.key].pro ? p.min_price / state.specs[p.key].perf : null).filter(Boolean).sort((a, b) => a - b);
   return vals.length ? vals[Math.floor(vals.length / 2)] : null;
 }
 function explain(p) {
@@ -643,13 +701,20 @@ function explain(p) {
   if (!s) return null;
   const pros = [], cons = [];
   let use;
-  if (s.office) use = "Paredzēta birojam, video skatīšanai un papildu monitoriem. Mūsdienu spēlēm tā nav piemērota.";
+  if (s.pro) use = "Profesionālā darba karte: CAD, 3D modelēšana, video montāža, AI. Sertificēti draiveri un stabilitāte, bieži ECC atmiņa. Spēlēm tā nav izdevīga – par to pašu cenu spēļu karte ir ātrāka.";
+  else if (s.office) use = "Paredzēta birojam, video skatīšanai un papildu monitoriem. Mūsdienu spēlēm tā nav piemērota.";
   else if (s.perf >= 55) use = "Ļoti jaudīga karte: 4K spēlēm un 1440p ar augstu kadru skaitu un staru izsekošanu (ray tracing).";
   else if (s.perf >= 40) use = "Lieliski piemērota 1440p spēlēm ar augstiem iestatījumiem, iespējama arī 4K ar upscaling.";
   else if (s.perf >= 28) use = "Laba 1080p spēlēm ar augstiem iestatījumiem un vieglākām 1440p spēlēm.";
   else if (s.perf >= 15) use = "Budžeta karte 1080p spēlēm ar vidējiem iestatījumiem.";
   else use = "Ieejas līmeņa karte vieglām un vecākām spēlēm.";
-  if (!s.office) {
+  if (s.pro) {
+    if (s.vram >= 12) pros.push(`${s.vram} GB video atmiņa${/ECC/.test(s.mem) ? " ar ECC kļūdu labošanu" : ""} – lieliem 3D modeļiem, renderēšanai un AI.`);
+    else pros.push("Sertificēti draiveri biroja CAD un vairākiem monitoriem.");
+    if (s.tdp <= 75) pros.push(`Zems patēriņš (${s.tdp} W) – nevajag papildu barošanu, der mazos un kompaktos datoros.`);
+    cons.push("Dārgāka nekā spēļu karte ar līdzīgu ātrumu spēlēs.");
+  }
+  if (!s.office && !s.pro) {
     if (s.vram >= 16) pros.push(`${s.vram} GB video atmiņa – pietiks arī nākamo gadu spēlēm ar augstas kvalitātes tekstūrām.`);
     else if (s.vram >= 12) pros.push(`${s.vram} GB video atmiņa – pietiekami 1440p spēlēm.`);
     else if (s.vram <= 8) cons.push(`Tikai ${s.vram} GB video atmiņas – jaunākajās spēlēs ar augstām tekstūrām tās var pietrūkt.`);
@@ -979,7 +1044,7 @@ function viewCompare() {
   const rows = [
     ["Lētākā cena", (i) => eur(i.min_price), (i) => i.min_price === Math.min(...items.map((x) => x.min_price))],
     ["Relatīvā veiktspēja", (i) => (i.s ? `<div class="bar"><span style="width:${i.s.perf}%"></span></div> ${i.s.perf}/100` : "–"), bestBy((i) => i.s.perf)],
-    ["Cena par veiktspējas punktu", (i) => (i.s && !i.s.office ? eur(i.min_price / i.s.perf) : "–"), bestBy((i) => i.min_price / i.s.perf, false)],
+    ["Cena par veiktspējas punktu", (i) => (i.s && !i.s.office && !i.s.pro ? eur(i.min_price / i.s.perf) : "–"), bestBy((i) => i.min_price / i.s.perf, false)],
     ["Video atmiņa", (i) => (i.s ? `${i.s.vram} GB ${esc(i.s.mem)}` : "–"), bestBy((i) => i.s.vram)],
     ["Atmiņas kopne", (i) => (i.s ? `${i.s.bus}-bit` : "–"), bestBy((i) => i.s.bus)],
     ["Enerģijas patēriņš", (i) => (i.s ? `${i.s.tdp} W` : "–"), bestBy((i) => i.s.tdp, false)],
@@ -991,7 +1056,7 @@ function viewCompare() {
   if (withS.length >= 2) {
     const fastest = [...withS].sort((a, b) => b.s.perf - a.s.perf)[0];
     const cheapest = [...items].sort((a, b) => a.min_price - b.min_price)[0];
-    const value = [...withS].filter((i) => !i.s.office).sort((a, b) => a.min_price / a.s.perf - b.min_price / b.s.perf)[0];
+    const value = [...withS].filter((i) => !i.s.office && !i.s.pro).sort((a, b) => a.min_price / a.s.perf - b.min_price / b.s.perf)[0];
     const parts = [];
     const slow = [...withS].sort((a, b) => a.s.perf - b.s.perf)[0];
     if (fastest !== slow) {
@@ -1030,10 +1095,11 @@ function viewCompareGeneric(items) {
     ...(cpu ? [
       ["Sērija", (i) => esc(first(i, "_fam") || "–"), () => false],
       ["Paredzēts", (i) => esc(first(i, "_seg") || "–"), () => false],
-      ["Ligzda (socket)", (i) => esc(first(i, "_sock") || "–"), () => false],
-      ["Veiktspēja spēlēs", (i) => (state.cpu[i.key] ? `<div class="bar"><span style="width:${Math.min(100, state.cpu[i.key].game)}%"></span></div> ${state.cpu[i.key].game}/100` : "–"), (i) => state.cpu[i.key] && state.cpu[i.key].game === Math.max(...items.map((x) => state.cpu[x.key]?.game || 0))],
-      ["Veiktspēja darbā (daudz kodolu)", (i) => (state.cpu[i.key] ? `<div class="bar"><span style="width:${Math.min(100, state.cpu[i.key].multi)}%"></span></div> ${state.cpu[i.key].multi}/100` : "–"), (i) => state.cpu[i.key] && state.cpu[i.key].multi === Math.max(...items.map((x) => state.cpu[x.key]?.multi || 0))],
+      ["Ligzda (socket)", (i) => esc(first(i, "_sock") || state.cpu[i.key]?.sock || "–"), () => false],
+      ["Veiktspēja spēlēs", (i) => (state.cpu[i.key]?.game ? `<div class="bar"><span style="width:${Math.min(100, state.cpu[i.key].game)}%"></span></div> ${state.cpu[i.key].game}/100` : "–"), (i) => !!state.cpu[i.key]?.game && state.cpu[i.key].game === Math.max(...items.map((x) => state.cpu[x.key]?.game || 0))],
+      ["Veiktspēja darbā (daudz kodolu)", (i) => (state.cpu[i.key]?.multi ? `<div class="bar"><span style="width:${Math.min(100, state.cpu[i.key].multi)}%"></span></div> ${state.cpu[i.key].multi}/100` : "–"), (i) => !!state.cpu[i.key]?.multi && state.cpu[i.key].multi === Math.max(...items.map((x) => state.cpu[x.key]?.multi || 0))],
       ["Pavedieni", (i) => state.cpu[i.key]?.threads || "–", () => false],
+      ["Bāzes frekvence", (i) => (state.cpu[i.key]?.ghz ? `${String(state.cpu[i.key].ghz).replace(".", ",")} GHz` : "–"), () => false],
       ["Enerģijas patēriņš (TDP)", (i) => (state.cpu[i.key] ? `${state.cpu[i.key].tdp} W` : "–"), () => false],
       ["Kodolu skaits", (i) => first(i, "_cores") || "–", (i) => first(i, "_cores") && first(i, "_cores") === Math.max(...items.map((x) => first(x, "_cores") || 0))],
       ["Iepakojums", (i) => esc(["Ar kasti", "Bez kastes"].filter((v) => i.offers.some((o) => o._pack === v)).join(" un ") || "–"), () => false],
