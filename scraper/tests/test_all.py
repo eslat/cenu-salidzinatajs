@@ -25,8 +25,10 @@ def test_gpu_model():
     assert gpu_model("Palit GeForce RTX 5070 GamingPro-S NVIDIA 16GB")["vram"] is None
     assert gpu_model("ZOTAC GeForce RTX 5060 Twin Edge")["vram"] is None
     assert gpu_model("Termopasta Arctic MX-4") is None
-    assert gpu_model("PNY GPU NVIDIA RTX 4000 PRO Blackwell PCI-Express x16") is None
-    assert gpu_model("NVIDIA RTX PRO 2000 Blackwell, 16GB GDDR7 ECC") is None
+    # darbstaciju kartes: atsevišķi "pro-" modeļi, nejaucas ar spēļu kartēm
+    assert gpu_model("PNY GPU NVIDIA RTX 4000 PRO Blackwell PCI-Express x16")["key"] == "pro-nvidia-rtx-pro-4000-blackwell"
+    assert gpu_model("NVIDIA RTX PRO 2000 Blackwell, 16GB GDDR7 ECC")["key"] == "pro-nvidia-rtx-pro-2000-blackwell"
+    assert gpu_model("Biostar GeForce 210 NVIDIA 1 GB GDDR3")["key"] == "gt-210"
 
 
 RD_HTML = """<ul><li>
