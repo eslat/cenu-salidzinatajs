@@ -509,7 +509,7 @@ function ramInfo(t) {
 }
 // SSD parametri no nosaukuma: apjoms, savienojums, PCIe paaudze, forma, lasīšanas ātrums, lietojums
 const SSD_USES = ["Spēlēm", "Mājām un birojam", "Klēpjdatoram (mazs M.2)", "Serverim"];
-const CAP_STEPS = [128, 256, 512, 800, 1000, 1600, 2000, 3200, 4000, 6400, 8000, 12800, 16000, 32000, 64000];
+const CAP_STEPS = [128, 200, 256, 400, 512, 800, 1000, 1600, 2000, 3200, 4000, 6400, 8000, 12800, 16000, 32000, 64000];
 // populāras sērijas, kuru nosaukumā savienojums nav minēts: [regex, savienojums, PCIe paaudze]
 const SSD_SERIES = [
   [/870 evo|860 evo|870 qvo|\bA400\b|\bKC600\b|\bSA510\b|\bNQ100\b|\bCX400\b|\bP2[12]0\b|intenso top|\bCS900\b|\bSS3S5\d|\bA5[56]\b|\bAS350\b|\bBX500\b|\bMX500\b|\bS55\b|\bS56\b|\bSU6[35]0\b|\bSU8[0-9]0\b|\b5400 (?:pro|max)\b|\bS270\b|\bX150\b|\b430S\b|\bQ5\b/i, "SATA", null],
@@ -654,15 +654,15 @@ function caseInfo(t) {
   return { seg: rack ? "Serverim" : "Stacionāram datoram", size, glass, rgb, color, psu };
 }
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
-const BRAND_RX = /\b(ASUS|MSI|Gigabyte|ASRock|Biostar|Sapphire|NZXT|Supermicro|Zotac|Palit|PNY|Inno3D|Gainward|XFX|PowerColor|Sparkle|Corsair|Kingston|Samsung|Crucial|Seasonic|be quiet|Lian Li|Fractal|NZXT|Montech|Deepcool|Cooler Master|Thermaltake|Intel|AMD)\b/i;
+const BRAND_RX = /\b(ASUS|MSI|Gigabyte|ASRock|Biostar|Sapphire|NZXT|Supermicro|Zotac|Palit|PNY|Inno3D|Gainward|XFX|PowerColor|Sparkle|Corsair|Kingston|Samsung|Crucial|Seasonic|be quiet|Lian Li|Fractal|Montech|Deepcool|Cooler Master|Thermaltake|Innovation IT|Origin Storage|Hynix|Mushkin|Arctic|Golden Tiger|Jonsplus|Savio|1stCool|Tecnoware|Aspower|Antec|Azza|Effitek|EuroCase|Dahua|ProXtend|Integral|Eagle Power|Intel|AMD)\b/i;
+const BRAND_NAME = { hynix: "SK Hynix", "be quiet": "be quiet!", eurocase: "EuroCase", "1stcool": "1stCool", proxtend: "ProXtend" };
 function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
   // ja veikals nav norādījis ražotāju, ņem no citiem tā paša modeļa piedāvājumiem vai no nosaukuma
   if (p.offers.some((o) => !o.brand)) {
     const known = p.offers.find((o) => o.brand)?.brand;
-    const m = BRAND_RX.exec(p.name) || BRAND_RX.exec(p.offers[0]?.title || "");
-    const canon = (x) => [...new Set(state.data.categories[cat].flatMap((q) => q.offers.map((o) => o.brand)).filter(Boolean))].find((b) => b.toLowerCase() === x.toLowerCase()) || x;
-    for (const o of p.offers) if (!o.brand) o.brand = known || (m ? canon(m[1]) : null);
+    const canon = (x) => BRAND_NAME[x.toLowerCase()] || [...new Set(state.data.categories[cat].flatMap((q) => q.offers.map((o) => o.brand)).filter(Boolean))].find((b) => b.toLowerCase() === x.toLowerCase()) || x.replace(/\b\w/g, (c) => c.toUpperCase());
+    for (const o of p.offers) if (!o.brand) { const m = BRAND_RX.exec(o.title) || BRAND_RX.exec(p.name); o.brand = known || (m ? canon(m[1]) : null); }
   }
   const s = state.specs[p.key];
   const vend = /^GeForce|^Quadro/.test(p.name) ? "NVIDIA " : /^Radeon/.test(p.name) ? "AMD " : "";

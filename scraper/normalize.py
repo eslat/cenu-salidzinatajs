@@ -199,6 +199,11 @@ _BRANDS = [
     ("Kolink", r"kolink"), ("Akasa", r"akasa"), ("Darkflash", r"darkflash"), ("HYTE", r"\bhyte\b"),
     ("Raijintek", r"raijintek"), ("Mars Gaming", r"mars\s?gaming|\bmars\b"), ("Qoltec", r"qoltec"),
     ("Rebeltec", r"rebeltec"), ("Evolveo", r"evolveo"), ("Deqster", r"deqster"),
+    ("Innovation IT", r"innovation\s?it"), ("Origin Storage", r"origin\s?storage"), ("SK Hynix", r"hynix"),
+    ("Mushkin", r"mushkin"), ("Arctic", r"\barctic\b"), ("Golden Tiger", r"golden\s?tiger"), ("Jonsplus", r"jonsplus"),
+    ("Savio", r"\bsavio\b"), ("1stCool", r"1st\s?cool"), ("Tecnoware", r"tecnoware"), ("Aspower", r"aspower"),
+    ("Antec", r"\bantec\b"), ("Azza", r"\bazza\b"), ("Effitek", r"effitek"), ("EuroCase", r"euro\s?case"),
+    ("Dahua", r"\bdahua\b"), ("ProXtend", r"proxtend"), ("Integral", r"\bintegral\b"), ("Eagle Power", r"eagle\s?power"),
 ]
 # mikroshēmu ražotāji - tikai ja nav atrasts neviens cits (piem. videokartei "NVIDIA" nav kartes ražotājs)
 _CHIP_BRANDS = [("AMD", r"\bamd\b|ryzen|radeon|epyc|athlon"), ("Intel", r"intel|\bcore\s?i\d|xeon|pentium|celeron"),
