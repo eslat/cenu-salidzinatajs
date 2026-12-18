@@ -472,17 +472,21 @@ function cpuKeyOf(name, mpn = "") {
 // operatīvās atmiņas parametri no nosaukuma: kopējais apjoms, moduļu skaits, frekvence, CL, kam paredzēta
 function ramInfo(t) {
   const gsk = /\bF([345])-(\d{4})[A-Z](\d{2})\d{2}[A-Z]?(\d{1,3})GX(\d)/i.exec(t); // G.Skill kods, piem. F5-6000J3636F16GX2
+  // ADATA kods AD4S320016G22 (DDR4, SO-DIMM, 3200, 16 GB, CL22); Patriot PSD416G24002S (DDR4, 16 GB, 2400, SO-DIMM)
+  const adc = /\bAD([45])([SU])(\d{4})(\d{1,3})G(\d{2})/i.exec(t), ptc = /\bPS[DV]([45])\d{1,3}G(\d{4})\d*(S?)\b/i.exec(t);
   let kit = gsk ? +gsk[5] : null;
   for (const rx of [/kit of (\d)/i, /\b(\d)\s*x\s*\d{1,3}\s*GB/i, /\d{1,3}\s*GB\s*x\s*(\d)\b/i, /\/K(\d)\b/, /\bK(\d)\b/, /\b(\d)\s*moduļ/i]) {
     const k = !kit && rx.exec(t);
     if (k) kit = +k[1];
   }
   if (!kit && /single\s*stick|\b1\s*x\s*\d|viena\b/i.test(t)) kit = 1;
+  if (!kit && !/\bkit\b|komplekt|\b\d\s*x\s*\d/i.test(t)) kit = 1; // nav norādīts komplekts – viens modulis
   let gb = gsk ? +gsk[4] * +gsk[5] : null;
   if (!gb) {
     const m = /(\d{1,3})\s*GB\b/i.exec(t), m2 = /(\d)\s*x\s*(\d{1,3})\s*GB/i.exec(t), m3 = /\/\s?(\d{1,3})(?:G\b|\s|$)/.exec(t);
     gb = m && m2 && m.index === m2.index + m2[0].indexOf(m2[2]) ? +m2[1] * +m2[2] : m ? +m[1] : m3 ? +m3[1] : null;
   }
+  if (!gb && adc) gb = +adc[4];
   if (gb && ![1, 2, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192, 256].includes(gb)) gb = null;
   // JEDEC moduļu kods, piem. PC2-5300F (DDR2 667), PC3L-12800R (DDR3L 1600 RDIMM), PC4-2400T-R, PC5-4800B
   const pc = /\bPC([2-5])(L)?-?(\d{4,5})([A-Z]{0,3})(?:-([A-Z]))?/i.exec(t);
@@ -497,16 +501,21 @@ function ramInfo(t) {
     if (/^[FREL]/.test(suf)) pcSeg = "Serverim";
     else if (/^S/.test(suf)) pcSeg = "Klēpjdatoram";
   }
-  let mhz = gsk ? +gsk[2] : pcMhz;
+  let mhz = gsk ? +gsk[2] : adc ? +adc[3] : ptc ? +ptc[2] : pcMhz;
   if (!mhz) {
     const m = /(\d{4})\s*(?:MT\/s|MHz|mhz)|DDR[345]L?-(\d{4})|PC[345]?-?(\d{5})|,\s*(\d{4})\s*(?:,|CL|$)|\b(\d{4})\s*CL/i.exec(t);
     if (m) mhz = m[3] ? Math.round(+m[3] / 8 / 100) * 100 : +(m[1] || m[2] || m[4] || m[5]);
   }
   if (mhz && (mhz < 400 || mhz > 12000)) mhz = null;
-  const cl = +((/\bCL\s*-?\s*(\d{2})\b/i.exec(t) || [])[1] || (gsk ? gsk[3] : 0)) || null;
-  const seg = /so-?dimm|notebook|laptop|klēpjdator|portatīv/i.test(t) ? "Klēpjdatoram"
-    : pcSeg ? pcSeg : (/rdimm|lrdimm|registered|\breg\b|server|servera|fb-?dimm|\bFBD\b|\b[12]R\s?X\s?4\b|\bECC\b(?! No)/i.test(t) && !/ECC No/i.test(t)) ? "Serverim" : "Stacionāram datoram";
-  const mem = gsk ? `DDR${gsk[1]}` : pc ? `DDR${pc[1]}` : null;
+  // DDR2/DDR3 JEDEC kodā CL ir beigās: PC3L-10600R-9, PC3L12800R11, PC3L10600E9
+  const pcCl = /\bPC[23]L?-?\d{4,5}[A-Z]{1,2}-?(\d{1,2})\b/i.exec(t);
+  const cl = +((/\bCL\s*-?\s*(\d{1,2})\b/i.exec(t) || [])[1] || (gsk ? gsk[3] : 0) || (adc ? adc[5] : 0) || (pcCl ? pcCl[1] : 0)) || null;
+  // "PC/server", "Non-ECC", "bez ECC" un nogriezts "Registe…" nenozīmē servera atmiņu
+  const tS = t.replace(/PC\s*\/\s*server/gi, "").replace(/non-?\s?ECC|bez\s+ECC/gi, "").replace(/-\s*Registe\w*\s*$/i, "")
+    .replace(/Registered\s*(?:No|Nē)\b(.*?)ECC\s*Yes/i, "$1"); // Multicore: DDR5 iebūvētais ECC parastai atmiņai
+  const seg = /so-?dimm|notebook|laptop|klēpjdator|portatīv/i.test(t) || (adc && adc[2].toUpperCase() === "S") || (ptc && ptc[3]) ? "Klēpjdatoram"
+    : pcSeg ? pcSeg : (/rdimm|lrdimm|registered|\breg\b|server|servera|fb-?dimm|\bFBD\b|\b[124]R\s?X\s?4\b|\bECC\b(?! No)/i.test(tS) && !/ECC No/i.test(tS)) ? "Serverim" : "Stacionāram datoram";
+  const mem = gsk ? `DDR${gsk[1]}` : adc ? `DDR${adc[1]}` : ptc ? `DDR${ptc[1]}` : pc ? `DDR${pc[1]}` : null;
   return { gb, kit, mhz, cl, seg, mem };
 }
 // SSD parametri no nosaukuma: apjoms, savienojums, PCIe paaudze, forma, lasīšanas ātrums, lietojums
@@ -1626,7 +1635,6 @@ function viewCompareGeneric(items) {
         ["Latentums (CL)", (i) => (r(i)._cl ? `CL${r(i)._cl}` : "–"), () => false],
         ["Īstais latentums", (i) => (r(i)._lat ? `${r(i)._lat.toFixed(1)} ns` : "–"), best((o) => o._lat, false)],
         ["Cena par 1 GB", (i) => (r(i)._gb ? eur(i.min_price / r(i)._gb) : "–"), best((o) => (o._gb ? o.price / o._gb : null), false)],
-        ["Paredzēts", (i) => esc(r(i)._seg || "–"), () => false],
       ];
     })() : []),
     ["Veikali", (i) => esc([...new Set(i.offers.map((o) => shopName(o.shop)))].join(", ")), () => false],
