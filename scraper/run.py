@@ -14,6 +14,44 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "data" / "offers.json"
 HISTORY = ROOT / "site" / "data" / "history.json"
 HISTORY_DAYS = 400
+OFFER_HISTORY = ROOT / "site" / "data" / "offer-history.json"
+
+
+def offer_id(url: str) -> str:
+    """Īss, stabils piedāvājuma id (FNV-1a 32 bit no URL UTF-8 baitiem, base36) - tāds pats aprēķins ir arī app.js."""
+    h = 0x811C9DC5
+    for b in url.encode("utf-8"):
+        h = ((h ^ b) * 0x01000193) & 0xFFFFFFFF
+    out, digits = "", "0123456789abcdefghijklmnopqrstuvwxyz"
+    while True:
+        h, r = divmod(h, 36)
+        out = digits[r] + out
+        if not h:
+            return out
+
+
+def update_offer_history(data: dict, path: Path = OFFER_HISTORY) -> dict:
+    """Katra konkrētā piedāvājuma cenu maiņas: {"id": {"2026-12-18": 2277.0, "2026-12-20": 2199.0}}.
+    Saglabā tikai dienas, kad cena mainījās (lapa vērtību velk līdz šodienai); pazudušos piedāvājumus izmet."""
+    hist = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    day = data["updated_at"][:10]
+    out = {}
+    for products in data["categories"].values():
+        for p in products:
+            for o in p["offers"]:
+                oid = offer_id(o["url"])
+                s = hist.get(oid, {})
+                last = s[max(s)] if s else None
+                if last != o["price"]:
+                    if s and max(s) == day:
+                        s[day] = min(s[day], o["price"])
+                    else:
+                        s[day] = o["price"]
+                for old in sorted(s)[:-HISTORY_DAYS]:
+                    del s[old]
+                out[oid] = s
+    path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return out
 
 
 def update_history(data: dict, path: Path = HISTORY) -> dict:
@@ -150,6 +188,7 @@ def main():
     data = build(raw, shops_meta)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     update_history(data)
+    update_offer_history(data)
     print(f"Saglabāts {OUT}")
     if "videokartes" in data["categories"]:
         print("Videokaršu parametri no preču lapām ...")

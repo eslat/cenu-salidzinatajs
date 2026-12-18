@@ -68,10 +68,11 @@ const prodImgs = (p) => [p.image, ...(p.offers || []).flatMap((o) => [o.image, o
 window.GPU_ICON = GPU_ICON;
 
 async function load() {
-  const [offers, coupons, history, specs, details, cpuSpecs] = await Promise.all([
+  const [offers, coupons, history, specs, details, cpuSpecs, ohist] = await Promise.all([
     getJSON("data/offers.json", null), getJSON("data/coupons.json", { coupons: [] }),
-    getJSON("data/history.json", {}), getJSON("data/gpu-specs.json", { models: {} }), getJSON("data/details.json", {}), getJSON("data/cpu-specs.json", { models: {} }),
+    getJSON("data/history.json", {}), getJSON("data/gpu-specs.json", { models: {} }), getJSON("data/details.json", {}), getJSON("data/cpu-specs.json", { models: {} }), getJSON("data/offer-history.json", {}),
   ]);
+  state.ohist = ohist;
   if (!offers) throw new Error("nav cenu datu");
   Object.assign(state, { data: offers, coupons: coupons.coupons || [], history, specs: specs.models || {}, cpu: cpuSpecs.models || {} });
   // profesionālās kartes (bez modeļa atslēgas, tikai MPN): specifikācija pēc nosaukuma
@@ -899,6 +900,25 @@ function explain(p) {
 }
 
 // ---------- cenu vēsture ----------
+// konkrēta piedāvājuma id (tāds pats aprēķins ir skrāpētājā: FNV-1a no URL)
+const offerId = (url) => { let h = 0x811c9dc5; for (const b of new TextEncoder().encode(url)) { h ^= b; h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
+// izvēlēto piedāvājumu cenu vēsture: katru dienu zemākā cena starp tiem (cena paliek spēkā līdz nākamajai maiņai)
+function offersHistory(offers) {
+  const end = (state.data.updated_at || "").slice(0, 10), out = {};
+  for (const o of offers) {
+    const ch = Object.entries(state.ohist?.[offerId(o.url)] || {}).sort();
+    if (!ch.length) { out[end] = Math.min(out[end] ?? Infinity, o.price); continue; }
+    for (let i = 0; i < ch.length; i++) {
+      const stop = i + 1 < ch.length ? new Date(ch[i + 1][0] + "T12:00:00") : new Date(end + "T12:00:00");
+      for (let d = new Date(ch[i][0] + "T12:00:00"); d <= stop; d = new Date(+d + 864e5)) {
+        if (i + 1 < ch.length && +d === +stop) break;
+        const k = d.toISOString().slice(0, 10);
+        out[k] = Math.min(out[k] ?? Infinity, ch[i][1]);
+      }
+    }
+  }
+  return out;
+}
 function series(cat, key) {
   const h = state.history[`${cat}/${key}`] || {};
   return Object.entries(h).map(([d, v]) => ({ d: new Date(d + "T12:00:00"), v })).sort((a, b) => a.d - b.d);
@@ -968,7 +988,12 @@ function viewProduct(cat, key, vram = 0) {
   let p = fp || { cat, ...p0, vram: 0, hkey: p0.key };
   const shownOffers = fp ? fp.offers : [];
   const sb = filterSidebar(p0.offers, f, ["chip"]);
-  const hkey = p.hkey;
+  // vēsture seko izvēlētajai kartei vai filtriem (piem. tikai Palit); citādi visa modeļa lētākā cena
+  const pick0 = state.pick && state.pick.k === `${cat}/${key}` && shownOffers.find((o) => o.url === state.pick.url);
+  const histOf = pick0 ? [pick0] : filtersActive(f) && shownOffers.length ? shownOffers : null;
+  if (histOf) state.history[`${cat}/__sel`] = offersHistory(histOf);
+  const hkey = histOf ? "__sel" : p.hkey;
+  const histLbl = pick0 ? "izvēlētajai kartei" : histOf ? "ar izvēlētajiem filtriem" : "zemākā cena dienā";
   const meta = CATEGORIES.find((c) => c.id === cat);
   const s = specFor(p);
   const ex = explain(p);
@@ -1033,7 +1058,7 @@ function viewProduct(cat, key, vram = 0) {
     <div class="product${SHOW_COUPONS ? "" : " no-side"}">
       <section>
         <div class="panel">
-          <div class="panel-head"><h2>Cenu vēsture <span class="muted small">(zemākā cena dienā)</span></h2>
+          <div class="panel-head"><h2>Cenu vēsture <span class="muted small">(${histLbl})</span></h2>
             <div class="seg" id="range"><button data-d="30" class="on">30 d.</button><button data-d="365">1 gads</button><button data-d="0">Viss</button></div></div>
           <div class="stats">${trendTxt(t30, "Izmaiņas 30 dienās")}${trendTxt(t365, "Izmaiņas gadā")}
             <div class="stat"><div class="muted">Zemākā jebkad</div><div>${hs.length ? eur(Math.min(...hs)) : "–"}</div></div>
@@ -1041,6 +1066,10 @@ function viewProduct(cat, key, vram = 0) {
           <div id="chart-box">${chartHtml(cat, hkey, 30)}</div>
         </div>
 
+        
+        <h2 class="mt" id="offers">Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
+        ${filterChips(f)}
+        ${shownOffers.length ? `<div class="offers">${shownOffers.map(offerRow).join("")}</div>` : '<p class="empty">Šim modelim nav piedāvājumu ar izvēlētajiem filtriem. <button class="linkbtn" id="fclear2">Notīrīt filtrus</button></p>'}
         <div class="info-grid">${ex && (ex.pros.length || ex.cons.length) ? `<div class="panel mt"><h2>Kāpēc izvēlēties (un kam pievērst uzmanību)</h2>
           <ul class="pc">${ex.pros.map((x) => `<li class="pro">${esc(x)}</li>`).join("")}${ex.cons.map((x) => `<li class="con">${esc(x)}</li>`).join("")}</ul>
           <p class="muted small">Ieteicamais barošanas bloks: vismaz ${ex.psu} W.</p></div>` : ""}
@@ -1053,9 +1082,6 @@ function viewProduct(cat, key, vram = 0) {
           <tr><th>Enerģijas patēriņš</th><td>${s.tdp} W</td></tr>
           <tr><th>Relatīvā veiktspēja*</th><td><div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100</td></tr>
           </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100, pēc publiskiem neatkarīgiem testiem.</p></div>` : ""}</div>
-        <h2 class="mt" id="offers">Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
-        ${filterChips(f)}
-        ${shownOffers.length ? `<div class="offers">${shownOffers.map(offerRow).join("")}</div>` : '<p class="empty">Šim modelim nav piedāvājumu ar izvēlētajiem filtriem. <button class="linkbtn" id="fclear2">Notīrīt filtrus</button></p>'}
 
       </section>
       ${SHOW_COUPONS ? `<aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}

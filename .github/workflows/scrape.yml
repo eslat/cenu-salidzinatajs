@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name "cenu-bots"
           git config user.email "actions@users.noreply.github.com"
-          git add site/data/offers.json site/data/history.json site/data/details.json
+          git add site/data/offers.json site/data/history.json site/data/details.json site/data/offer-history.json
           git diff --cached --quiet || git commit -m "Cenas atjaunotas $(date -u +%F\ %H:%M)"
           git pull --rebase -q || true
           git push
