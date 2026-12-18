@@ -176,7 +176,7 @@ function gpuIcon() {
   const fan = (x) => `<g transform="translate(${x} 24)"><circle r="9.5"/><g class="fan">${[0, 60, 120, 180, 240, 300].map((d) => `<path transform="rotate(${d})" d="M0 -2.4 C3.2 -3.6 4.6 -6.2 3.4 -8.6"/>`).join("")}<circle r="2.4"/></g></g>`;
   return `<svg class="gpu-ic" viewBox="0 0 68 48" width="68" height="48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
     <path d="M3 7h5v34H3M8 12h2M8 36h2"/><rect x="10" y="9" width="54" height="30" rx="3"/><rect x="13.5" y="12" width="47" height="24" rx="7"/>
-    ${fan(25)}${fan(49)}<path d="M22 39v4h30v-4M36 39v4"/></svg>`;
+    ${fan(25)}${fan(49)}<path d="M18 39v6h5.5v-3h2v3H56v-6"/><path stroke-width=".8" d="${[19.8, 21.6].map((x) => `M${x} 40.5v3`).join("")}${[...Array(17)].map((_, i) => `M${27.4 + i * 1.7} 40.5v3`).join("")}"/></svg>`;
 }
 function nav(active) {
   // sadaļu josla (kā lielajos veikalos): pagaidām viena sadaļa "Datoru komponentes" ar izkrītošu sarakstu
