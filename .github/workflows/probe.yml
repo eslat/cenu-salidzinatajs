@@ -1,0 +1,24 @@
+name: probe
+on: { workflow_dispatch: {} }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r scraper/requirements.txt
+      - run: |
+          mkdir -p probe
+          python - <<'P'
+          from scraper.shops.base import Shop
+          s = Shop(); s.base_url = "https://www.balticdata.lv"; s.id = "bd"
+          m = Shop(); m.base_url = "https://multicore.lv"; m.id = "mc"
+          urls = [(s, "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-msi-geforce-gt-1030-4ghd4-lp-oc-4gb", "bd1"),
+                  (m, "https://multicore.lv/product/90yv0k60-m0na00_asus-dual-rtx-3050-oc-6gb", "mc1")]
+          for shop, u, n in urls:
+              h = shop.fetch(u)
+              open(f"probe/{n}.html", "w").write(h or "NONE")
+          P
+      - uses: actions/upload-artifact@v4
+        with: { name: probe, path: probe/ }
