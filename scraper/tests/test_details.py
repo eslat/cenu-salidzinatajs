@@ -42,3 +42,19 @@ def test_m79_specs():
     assert s["clock"] == 2295 and s["boost"] == 2452
     assert s["length"] == 332 and s["slots"] == 2.5 and s["fans"] == 3
     assert s["power"] == "1x 16-pin" and s["psu"] == 750 and s["tdp"] == 300
+
+
+def test_balticdata_layout():
+    # BalticData: "Visi parametri" bloks, atslēga un vērtība atsevišķos elementos
+    html = """<div><h3>PAMATPARAMETRI</h3>
+    <div><span>Mikroshēmu tips</span><span>Nvidia GeForce GT 1030</span></div>
+    <div><span>Takts frekvence</span><span>1430 MHz</span></div>
+    <div><span>Takts frekvence atmiņai</span><span>2100 MHz</span></div>
+    <h3>PIESLĒGUMA VEIDI MONITORAM</h3>
+    <div><span>DVI</span><span>Nav</span></div>
+    <div><span>VGA (D-Sub)</span><span>Nav</span></div>
+    <div><span>HDMI</span><span>1</span></div>
+    <div><span>Display Port</span><span>1</span></div></div>"""
+    d = extract_specs(html)
+    assert d["hdmi"] == 1 and d["dp"] == 1 and d["dvi"] == 0 and d["vga"] == 0
+    assert d["clock"] == 1430

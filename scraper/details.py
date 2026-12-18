@@ -15,6 +15,7 @@ from bs4 import BeautifulSoup
 DETAILS = Path(__file__).resolve().parent.parent / "site" / "data" / "details.json"
 REFRESH_DAYS = 30
 PER_SHOP_LIMIT = 250
+PARSER_VERSION = 2  # palielini, kad extract_specs uzlabots: vecākas versijas ieraksti tiek nolasīti no jauna
 
 _NUM = r"(\d+(?:[.,]\d+)?)"
 
@@ -88,11 +89,11 @@ def _fans(v):
 
 FIELDS = [
     ("hdmi", r"hdmi.*(skait|daudz|pieslēgvieta|ports?$|number|quantity)|^pieslēgvieta hdmi$|^hdmi$", _count),
-    ("dp", r"(displayport|display port).*(skait|daudz|pieslēgvieta|ports?$|number|quantity)|^pieslēgvieta displayport$|^displayports?$", _count),
-    ("dvi", r"dvi-?[di]?.*(skait|daudz|pieslēgvieta|number)|^pieslēgvieta dvi", _count),
-    ("vga", r"(d-?sub|vga).*(skait|daudz|pieslēgvieta|number)|^pieslēgvieta d-sub", _count),
+    ("dp", r"(displayport|display port).*(skait|daudz|pieslēgvieta|ports?$|number|quantity)|^pieslēgvieta displayport$|^display ?ports?$", _count),
+    ("dvi", r"dvi-?[di]?.*(skait|daudz|pieslēgvieta|number)|^pieslēgvieta dvi|^dvi(-[di])?$", _count),
+    ("vga", r"(d-?sub|vga).*(skait|daudz|pieslēgvieta|number)|^pieslēgvieta d-sub|^vga( \(d-?sub\))?$|^d-?sub$", _count),
     ("boost", r"boost|veicinātāj|maksimāl\w* kodola|max\w*\.? (core )?clock|paātrinātā", _mhz),
-    ("clock", r"dzinēja ātrums|procesora takts frekvence|^kodola frekvence|core clock|bāzes frekvence|gpu speed", _mhz),
+    ("clock", r"dzinēja ātrums|procesora takts frekvence|^kodola frekvence|core clock|bāzes frekvence|gpu speed|^takts frekvence$", _mhz),
     ("length", r"^garums|garums \(mm\)|^length|kartes garums|: garums$", _mm),
     ("slots", r"slotu skaits|slot|aizņemto laika nišu|nišu skaits", _slots),
     ("power", r"barošanas ligzdas|papildus strāvas savienotāj|strāvas savienotāj|power connector|papildu barošana", _power),
@@ -142,8 +143,10 @@ def update_details(data: dict, shops: dict, category: str = "videokartes",
     todo: dict[str, list[str]] = {}
     for o in offers:
         c = cache.get(o["url"])
-        if (not c or c.get("t", "") < stale) and o["shop"] in shops:
+        if (not c or c.get("t", "") < stale or c.get("v", 1) < PARSER_VERSION) and o["shop"] in shops:
             todo.setdefault(o["shop"], []).append(o["url"])
+    for urls in todo.values():  # vispirms vēl nekad nenolasītās lapas
+        urls.sort(key=lambda u: u in cache)
 
     def work(shop_id):
         shop, got = shops[shop_id], {}
@@ -154,7 +157,7 @@ def update_details(data: dict, shops: dict, category: str = "videokartes",
                 print(f"  [{shop_id}] detaļas kļūda: {e}")
                 continue
             if html:
-                got[url] = {"t": today.isoformat(), **extract_specs(html)}
+                got[url] = {"t": today.isoformat(), "v": PARSER_VERSION, **extract_specs(html)}
         return shop_id, got
 
     with ThreadPoolExecutor(max_workers=max(1, len(todo))) as ex:
