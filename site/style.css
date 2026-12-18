@@ -300,3 +300,4 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 @keyframes fanspin{from{transform:rotate(0)}to{transform:rotate(1080deg)}}
 .sec-btn .gpu-ic{width:84px;height:60px}
 .sec-btn .gpu-ic{width:62px;height:44px}.sec-btn{gap:4px;padding:6px 16px 8px}
+.sec-btn .gpu-ic{width:48px;height:34px}
