@@ -391,4 +391,6 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .pw{position:relative;display:inline-flex}.pw input{padding-right:46px!important}
 .eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--muted);cursor:pointer;padding:4px;display:flex}
 .eye:hover{color:var(--accent)}.eye.on{color:var(--accent)}.eye .slash{display:none}.eye.on .slash{display:inline}
-@media(min-width:761px){.p-head>.img-well.lg,.p-head>.p-head-info{align-self:center}}
+.p-chart{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.p-chart .panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.p-chart h3{margin:0;font-size:15px}.p-chart{margin-top:12px}.p-chart .spark-btn{margin-bottom:0}
+@media(min-width:761px){.p-head{align-items:stretch}.p-head>.img-well.lg{aspect-ratio:auto;min-height:225px}.p-head>.p-spark{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 16px 12px}.p-head>.p-spark>*:first-child{border-top:0;margin-top:0}}
+.p-head>.p-spark:not(:has(*)){display:none}

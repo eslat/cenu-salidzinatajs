@@ -1535,11 +1535,13 @@ function viewProduct(cat, key, vram = 0) {
           ${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
           <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
           <button class="cmp-btn big" data-compare="${ckey(cat, key)}"></button></div></div>
-      </div>
-      <div class="p-spark">
+      <div class="p-chart">
         <div class="panel-head"><h3>Cenu vēsture<div class="muted small">${histLbl}</div></h3>
           <div class="pills" id="range">${[[90, "3M", "3 mēneši"], [180, "6M", "6 mēneši"], [365, "1G", "1 gads"]].map(([v, l, t]) => `<button data-d="${v}" title="${t}" class="${v === 90 ? "on" : ""}">${l}</button>`).join("")}</div></div>
         <button class="spark-btn" id="spark" aria-label="Atvērt lielu cenu grafiku">${sparkHtml(cat, hkey, 90)}</button>
+      </div>
+      </div>
+      <div class="p-spark">
         ${s ? specPanel(p, s, best, !!pick) : EXTRA[cat] ? (() => { const rows = EXTRA[cat].rows.map(([l, fn]) => [l, fn(best) ?? p.offers.map(fn).find((x) => x != null)]).filter(([, v]) => v != null); return rows.length ? `<div class="p-specs"><h3>Specifikācijas</h3><div class="muted small">nolasīts no veikala apraksta</div><table class="spec">${rows.map(([th, td]) => `<tr><th>${esc(th)}</th><td>${esc(td)}</td></tr>`).join("")}</table></div>` : ""; })() : ""}
       </div>
     </div>
