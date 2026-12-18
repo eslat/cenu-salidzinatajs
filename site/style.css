@@ -391,3 +391,4 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .pw{position:relative;display:inline-flex}.pw input{padding-right:46px!important}
 .eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--muted);cursor:pointer;padding:4px;display:flex}
 .eye:hover{color:var(--accent)}.eye.on{color:var(--accent)}.eye .slash{display:none}.eye.on .slash{display:inline}
+@media(min-width:761px){.p-head>.img-well.lg{align-self:center}}
