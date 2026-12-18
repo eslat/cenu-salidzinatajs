@@ -22,7 +22,7 @@ async function contact(req, env) {
     name: clip(b.name, 100), company: clip(b.company, 150), contact: clip(b.contact, 150),
     topic: clip(b.topic, 60), message: clip(b.message, 3000),
   };
-  if (!msg.contact || msg.message.length < 5) return json({ error: "Lūdzu, ieraksti kontaktu un ziņu." }, 400);
+  if (!msg.contact || !msg.message) return json({ error: "Lūdzu, ieraksti kontaktu un ziņu." }, 400);
   // ne vairāk kā 5 ziņas stundā no vienas adreses
   const ip = req.headers.get("cf-connecting-ip") || "?";
   const rk = `rl:${await sha256(ip)}`;

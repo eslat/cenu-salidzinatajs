@@ -1904,7 +1904,9 @@ function viewContact() {
   fm.onsubmit = async (e) => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(fm));
-    if (!d.contact.trim() || d.message.trim().length < 5) { out.className = "cform-msg err"; out.textContent = "Lūdzu, ieraksti e-pastu vai tālruni un ziņu."; return; }
+    fm.querySelectorAll(".bad").forEach((x) => x.classList.remove("bad"));
+    const miss = [!d.contact.trim() && ["contact", "Ieraksti e-pastu vai tālruni."], !d.message.trim() && ["message", "Ieraksti ziņu."]].filter(Boolean);
+    if (miss.length) { miss.forEach(([n]) => fm.elements[n].classList.add("bad")); fm.elements[miss[0][0]].focus(); out.className = "cform-msg err"; out.textContent = miss.map((m) => m[1]).join(" "); return; }
     fm.querySelector("button").disabled = true; out.className = "cform-msg"; out.textContent = "Sūta…";
     try {
       const r = await fetch("/api/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) });
