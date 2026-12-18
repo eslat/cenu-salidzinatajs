@@ -381,6 +381,8 @@ function annotate(cat, p) {
       const top = [...cnt.entries()].sort((a, b) => b[1] - a[1])[0][0];
       for (const o of p.offers) if (o[k] == null) o[k] = top;
     }
+    // ātrums: īstais (no ražotāja datiem), ja kādā veikalā tas ir norādīts; citādi aptuveni pēc paaudzes
+    for (const o of p.offers) if (o._read) o._speed = o._read;
   }
   p._ann = true;
 }
