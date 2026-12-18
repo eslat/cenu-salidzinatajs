@@ -350,13 +350,13 @@ function ramInfo(t) {
   return { gb, kit, mhz, cl, seg, mem };
 }
 // SSD parametri no nosaukuma: apjoms, savienojums, PCIe paaudze, forma, lasīšanas ātrums, lietojums
-const SSD_USES = ["Spēlēm (ātrs)", "Mājām un birojam", "Klēpjdatoram (mazs M.2)", "Serverim"];
-const CAP_STEPS = [128, 256, 512, 1000, 2000, 4000, 8000, 16000, 32000, 64000];
+const SSD_USES = ["Spēlēm", "Mājām un birojam", "Klēpjdatoram (mazs M.2)", "Serverim"];
+const CAP_STEPS = [128, 256, 512, 800, 1000, 1600, 2000, 3200, 4000, 6400, 8000, 12800, 16000, 32000, 64000];
 // populāras sērijas, kuru nosaukumā savienojums nav minēts: [regex, savienojums, PCIe paaudze]
 const SSD_SERIES = [
   [/870 evo|860 evo|870 qvo|\bA400\b|\bKC600\b|\bSA510\b|\bNQ100\b|\bCX400\b|\bP2[12]0\b|intenso top|\bCS900\b|\bSS3S5\d|\bA5[56]\b|\bAS350\b|\bBX500\b|\bMX500\b|\bS55\b|\bS56\b|\bSU6[35]0\b|\bSU8[0-9]0\b|\b5400 (?:pro|max)\b|\bS270\b|\bX150\b|\b430S\b|\bQ5\b/i, "SATA", null],
   [/\b9100\b|\bSN8100\b|\bT7[01]0\b|\bGX PRO 8100\b|legend 970|\bMP700\b|\bE27T\b|\bGC PRO\b|exceria g3/i, "NVMe (PCIe)", 5],
-  [/990 (?:pro|evo)|980 pro|\bSN[578][5-9]0X?\b|\bNV[23]\b|\bKC3000\b|fury renegade|\bP3 plus\b|\bP310\b|\bT500\b|\bNM790\b|\bNM[89]\d0\b|\bPX[67]00\b|\bP[34]00\b|\bVP4300\b|\bMI500\b|legend (?:8[0-9]0|9[0-6]0)|\bXS70\b|\bUD90\b|\bM450\b|\bM46[01]\b|\bMP600\b|\bVI7000\b|\b850[XP]\b|\bS65G\b|\bCS2241\b|\bNQ790\b|gammix s[67]0|\bUS75\b|\bXS75\b/i, "NVMe (PCIe)", 4],
+  [/990 (?:pro|evo)|980 pro|\bSN[578][5-9]0X?\b|\bNV[23]\b|\bKC3000\b|fury renegade|\bP3 plus\b|\bP310\b|\bT500\b|\bNM790\b|\bNM[89]\d0\b|\bPX[67]00\b|\bP400\b|\bVP4300\b|\bMI500\b|legend (?:8[0-9]0|9[0-6]0)|\bXS70\b|\bUD90\b|\bM450\b|\bM46[01]\b|\bMP600\b|\bVI7000\b|\b850[XP]\b|\bS65G\b|\bCS2241\b|\bNQ790\b|gammix s[67]0|\bUS75\b|\bXS75\b/i, "NVMe (PCIe)", 4],
   [/\b970 evo\b|\bSN5[0-6]0\b|\bP3\b(?! plus)|\bNM[67][0-2]0\b|\bP300\b|legend 7[01]0|\bVi3000\b|\bCS1030\b|\bA2000\b|\bNV1\b|\bMP33\b|\bPX600 Lite\b|\bP34A[68]0\b|\bAS2280P4\b|\bUD70\b/i, "NVMe (PCIe)", 3],
 ];
 function ssdInfo(t0) {
@@ -387,14 +387,22 @@ function ssdInfo(t0) {
   const tbw = tbwm ? +(tbwm[1] || tbwm[2] || tbwm[3]) : null;
   const nand = (/\b(TLC|QLC|MLC|SLC)\b/i.exec(t0) || [])[1]?.toUpperCase() || null;
   const hs = /heat\s?sink|radiator|dzesētāj/i.test(t);
-  const server = sas || /\bU\.[23]\b|\bE[13]\.S\b|\bDC\d{3}|data ?cent|enterprise|\bPM\d{3,4}|\bCD[68]|\b7450\b|\b5400 (?:PRO|MAX)|\bD3-S|\bMU\b|\bRI\b|thinksystem|\bHPE\b|ProLiant/i.test(t);
+  const server = sas || /\bU\.[23]\b|\bE[13]\.S\b|\bDC\d{3}|data ?cent|enterprise|\bPM\d{3,4}|\bCD[68]|\b7450\b|\b5400 (?:PRO|MAX)|\bD3-S|\bMU\b|\bRI\b|thinksystem|\bHPE\b|ProLiant|synology|\bSNV\d{4}|\bSAT5\d{3}|\bNAS\b|ironwolf|\bWD red\b/i.test(t);
   const small = /2230|2242/.test(form || "");
   const fast = (gen && gen >= 4) || (read && read >= 5000);
   const use = server ? SSD_USES[3] : small ? SSD_USES[2] : fast ? SSD_USES[0] : iface ? SSD_USES[1] : null;
   const speed = read || (gen === 5 ? 12000 : gen === 4 ? 6500 : gen === 3 ? 3000 : iface === "SATA" ? 530 : null);
   return { gb, cap, iface, gen, form, read, hs, use, speed, write, iopsR: io ? +io[1] : null, iopsW: io ? +io[2] : null, tbw, nand };
 }
-const capFmt = (v) => (+v >= 1000 ? `${+v / 1000} TB` : `${v} GB`);
+// SSD var derēt vairākiem mērķiem: jebkurš SSD no 500 GB der arī spēlēm (SATA ielādē tikai nedaudz lēnāk)
+function ssdUses(o) {
+  if (o._use === SSD_USES[3]) return [SSD_USES[3]];
+  if (o._use === SSD_USES[2]) return [SSD_USES[2]];
+  if (!o._iface && !o._use) return [];
+  const fast = (o._gen && o._gen >= 4) || (o._speed && o._speed >= 5000);
+  return fast || (o._cap && o._cap >= 500) ? [SSD_USES[0], SSD_USES[1]] : [SSD_USES[1]];
+}
+const capFmt = (v) => (+v >= 1000 ? `${String(+v / 1000).replace(".", ",")} TB` : `${v} GB`);
 // operatīvās atmiņas lietojums: spēlēm = ātra DDR4/DDR5 stacionāram datoram
 const RAM_USES = ["Spēlēm (ātra)", "Mājām un birojam", "Klēpjdatoram", "Serverim"];
 function ramUse(o) {
@@ -459,6 +467,7 @@ function annotate(cat, p) {
       o._use = ramUse(o);
     }
   }
+  if (cat === "ssd") for (const o of p.offers) { o._uses = ssdUses(o); o._useTxt = o._uses.join(", ") || null; }
   p._ann = true;
 }
 const alpha = (a, b) => (a[0] === "Cits") - (b[0] === "Cits") || a[0].localeCompare(b[0], "lv", { sensitivity: "base" });
@@ -467,7 +476,7 @@ const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => (o._brand !== undefined ? o._brand : o.brand || "Cits"), fmt: (v) => v, sort: alpha },
   { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort(SEG_ORDER) },
-  { id: "use", label: "Lietojums", val: (o) => o._use, fmt: (v) => v, sort: bySort([...SSD_USES, ...RAM_USES]) },
+  { id: "use", label: "Lietojums", val: (o) => o._uses || o._use, fmt: (v) => v, sort: bySort([...SSD_USES, ...RAM_USES]) },
   { id: "cap", label: "Apjoms", val: (o) => o._cap, fmt: capFmt, num: true },
   { id: "iface", label: "Savienojums", val: (o) => o._iface, fmt: (v) => v, sort: bySort(["NVMe (PCIe)", "SATA", "SAS"]) },
   { id: "gen", label: "PCIe paaudze", val: (o) => o._gen, fmt: (v) => `PCIe ${v}.0 (Gen${v})`, num: true },
@@ -492,11 +501,14 @@ const FACETS = [
   { id: "shop", label: "Veikals", val: (o) => o.shop, fmt: (v) => shopName(v), sort: alpha },
   { id: "stock", label: "Pieejamība", val: (o) => (o.in_stock ? "y" : null), fmt: () => "Tikai pieejams uzreiz", always: true },
 ];
-const getFilters = (cat) => { try { const f = JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; if (f.seg) f.seg = f.seg.map((v) => (v === "Galddatoram" ? "Stacionāram datoram" : v)); if (f.pack) f.pack = f.pack.map((v) => (v.startsWith("BOX") ? "Ar kasti" : v.startsWith("Tray") ? "Bez kastes" : v)); return f; } catch { return {}; } };
+const getFilters = (cat) => { try { const f = JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; if (f.seg) f.seg = f.seg.map((v) => (v === "Galddatoram" ? "Stacionāram datoram" : v)); if (f.use) f.use = f.use.map((v) => (v === "Spēlēm (ātrs)" ? "Spēlēm" : v)); if (f.pack) f.pack = f.pack.map((v) => (v.startsWith("BOX") ? "Ar kasti" : v.startsWith("Tray") ? "Bez kastes" : v)); return f; } catch { return {}; } };
 const setFilters = (cat, f) => sessionStorage.setItem(`flt-${cat}`, JSON.stringify(f));
 const priceOk = (o, f) => !f.price || (o.price >= f.price[0] && o.price <= f.price[1]);
 const offerPasses = (o, f, skip) => (skip === "price" || priceOk(o, f)) &&
-  FACETS.every((fc) => fc.id === skip || !(f[fc.id] || []).length || f[fc.id].includes(String(fc.val(o))));
+  FACETS.every((fc) => fc.id === skip || !(f[fc.id] || []).length || facetHas(fc.val(o), f[fc.id]));
+// fasetes vērtība var būt arī saraksts (piem. SSD derīgs gan spēlēm, gan mājām)
+const facetVals = (v) => (v == null ? [] : Array.isArray(v) ? v.map(String) : [String(v)]);
+const facetHas = (v, sel) => facetVals(v).some((x) => sel.includes(x));
 const nActive = (f) => FACETS.reduce((n, fc) => n + (f[fc.id] || []).length, 0) + (f.price ? 1 : 0);
 const filtersActive = (f) => nActive(f) > 0;
 const eurR = (v) => `${Math.round(v)} €`;
@@ -519,9 +531,9 @@ function filterSidebar(offers, f, skip = []) {
   const groups = FACETS.filter((fc) => !skip.includes(fc.id)).map((fc) => {
     const counts = new Map();
     for (const o of offers) {
-      const v = fc.val(o);
-      if (v == null || !offerPasses(o, f, fc.id)) continue;
-      counts.set(String(v), (counts.get(String(v)) || 0) + 1);
+      const vs = facetVals(fc.val(o));
+      if (!vs.length || !offerPasses(o, f, fc.id)) continue;
+      for (const v of vs) counts.set(v, (counts.get(v) || 0) + 1);
     }
     for (const v of f[fc.id] || []) if (!counts.has(v)) counts.set(v, 0); // izvēlētais paliek redzams
     const vals = [...counts.entries()].sort(fc.num ? (a, b) => a[0] - b[0] : fc.sort || ((a, b) => b[1] - a[1]));
@@ -978,13 +990,13 @@ function viewOfferCompare() {
     ["Moduļu skaits", (it) => v(it.o._kit), () => false],
     ["Atmiņas veids", (it) => esc(v(it.o._mem)), () => false],
     ["Frekvence", (it) => v(it.o._mhz ? `${it.o._mhz} MHz` : null), num((it) => it.o._mhz, true)],
-    ["Lietojums", (it) => esc(v(it.o._use)), () => false],
+    ["Lietojums", (it) => esc(v(it.o._useTxt || it.o._use)), () => false],
     ["Latentums (CL)", (it) => v(it.o._cl ? `CL${it.o._cl}` : null), num((it) => it.o._cl, false)],
     ["Īstais latentums", (it) => v(it.o._lat ? `${it.o._lat.toFixed(1)} ns` : null), num((it) => it.o._lat, false)],
     ["Paredzēts", (it) => esc(v(it.o._seg)), () => false],
   ];
   const ssdRows = [
-    ["Lietojums", (it) => esc(v(it.o._use)), () => false],
+    ["Lietojums", (it) => esc(v(it.o._useTxt || it.o._use)), () => false],
     ["Apjoms", (it) => v(it.o._cap ? capFmt(it.o._cap) : null), num((it) => it.o._gbx, true)],
     ["Savienojums", (it) => esc(v(it.o._iface)), () => false],
     ["PCIe paaudze", (it) => v(it.o._gen ? `Gen${it.o._gen}` : null), num((it) => it.o._gen, true)],
@@ -1108,7 +1120,7 @@ function viewCompareGeneric(items) {
       const r = (i) => i.offers.find((o) => o._cap) || i.offers[0];
       const best = (fn, hi) => (i) => { const vs = items.map((x) => fn(r(x))).filter((v) => v != null); return vs.length > 1 && fn(r(i)) === (hi ? Math.max(...vs) : Math.min(...vs)) && Math.max(...vs) !== Math.min(...vs); };
       return [
-        ["Lietojums", (i) => esc(r(i)._use || "–"), () => false],
+        ["Lietojums", (i) => esc(r(i)._useTxt || r(i)._use || "–"), () => false],
         ["Apjoms", (i) => (r(i)._cap ? capFmt(r(i)._cap) : "–"), best((o) => o._gbx, true)],
         ["Savienojums", (i) => esc(r(i)._iface || "–"), () => false],
         ["PCIe paaudze", (i) => (r(i)._gen ? `Gen${r(i)._gen}` : "–"), best((o) => o._gen, true)],
