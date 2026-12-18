@@ -6,7 +6,13 @@ jobs:
     steps:
       - run: |
           UA="LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
-          curl -s -A "$UA" -D - -o /tmp/a.html -c /tmp/c.txt "https://www.eltek.lv/" | head -20; cat /tmp/a.html; echo; cat /tmp/c.txt
-          curl -s -A "$UA" -b /tmp/c.txt -c /tmp/c.txt -o /tmp/b.html -w "second %{http_code} %{size_download}\n" "https://www.eltek.lv/"
-          head -c 400 /tmp/b.html; echo
-          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/r.txt -w "robots %{http_code}\n" "https://www.eltek.lv/robots.txt"; head -c 1200 /tmp/r.txt
+          curl -s -A "$UA" -c /tmp/c.txt -o /dev/null "https://www.eltek.lv/"; sleep 3
+          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/b.html "https://www.eltek.lv/"
+          grep -oE 'href="[^"]*"[^>]*>[^<]{2,40}' /tmp/b.html | grep -iE 'video|procesor|atmi|ssd|cietie|mātes|mates|baroš|baros|korpus|komponent' | sort -u | head -40
+          U=$(grep -oE 'href="[^"]*"[^>]*>[^<]*Videokartes' /tmp/b.html | head -1 | sed -E 's/href="([^"]*)".*/\1/'); echo "URL=$U"; sleep 3
+          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/v.html -w "cat %{http_code} %{size_download}\n" "https://www.eltek.lv$U"
+          grep -oE 'class="[^"]*(price|product|item)[^"]*"' /tmp/v.html | sort | uniq -c | sort -rn | head -20
+          python3 - <<'P'
+          import re;h=open('/tmp/v.html',encoding='utf-8',errors='ignore').read()
+          i=h.find('€');print(h[max(0,i-2500):i+400])
+          P
