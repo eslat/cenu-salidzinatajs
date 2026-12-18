@@ -1,7 +1,10 @@
 name: Atjaunot cenas
 on:
   schedule:
-    - cron: "17 */2 * * *"   # ik pēc 2 stundām (publiskam repo Actions minūtes neierobežotas)
+    # GitHub ieplānotos palaidienus mēdz izlaist, tāpēc mēģinām katru stundu,
+    # bet pats darbs notiek tikai, ja kopš pēdējās atjaunošanas pagājušas ≥100 min (≈ ik pēc 2 h)
+    - cron: "17 * * * *"
+    - cron: "47 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -11,16 +14,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+        with: { fetch-depth: 50 }
+      - name: Vai jau nesen atjaunots?
+        id: gate
+        run: |
+          last=$(git log -1 --format=%ct -- site/data/offers.json || echo 0)
+          age=$(( ($(date +%s) - ${last:-0}) / 60 ))
+          echo "Pēdējā atjaunošana pirms $age min"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$age" -lt 100 ]; then echo "skip=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.gate.outputs.skip != '1'
+        uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -r scraper/requirements.txt
-      - run: python -m pytest -q scraper
-      - run: python -m scraper.run
+      - if: steps.gate.outputs.skip != '1'
+        run: pip install -r scraper/requirements.txt
+      - if: steps.gate.outputs.skip != '1'
+        run: python -m pytest -q scraper
+      - if: steps.gate.outputs.skip != '1'
+        run: python -m scraper.run
       - name: Atkļūdošanas HTML (ja kāds veikals atgrieza 0 preces)
-        if: always()
+        if: always() && steps.gate.outputs.skip != '1'
         uses: actions/upload-artifact@v4
         with: { name: debug-html, path: debug/, if-no-files-found: ignore }
       - name: Saglabāt jaunās cenas
+        if: steps.gate.outputs.skip != '1'
         run: |
           git config user.name "cenu-bots"
           git config user.email "actions@users.noreply.github.com"
