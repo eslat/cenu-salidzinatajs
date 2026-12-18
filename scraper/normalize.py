@@ -266,9 +266,16 @@ ii iii eu ver pfc active aktīvo with ar w vatu netzteil zasilacz gaming argb rg
 paaudze 3. nm unit mod baro anas avots avotu vienība kont kontakt""".split())
 
 
+def _strip_specs(t: str) -> str:
+    """M79 pieliek nosaukumam priekšā tehnisko aprakstu ("Mātes plates chipset: ... | ASUS PRIME ...")."""
+    head, sep, tail = t.rpartition(" | ")
+    return tail if sep and ":" in head else t
+
+
 def psu_model(title: str) -> dict | None:
     """'Akyga AK-B1-500E 500W' un 'AK-B1-500 Basic 500W' -> viens produkts 'Akyga AK-B1-500'.
     Ja nav modeļa koda: ražotājs + sērija + jauda, piem. 'ASUS Prime 750W'."""
+    title = _strip_specs(title)
     brand = brand_of(title)
     wm = _PSU_W.search(title)
     w = int(wm.group(1)) if wm else None
@@ -300,7 +307,36 @@ def psu_model(title: str) -> dict | None:
     return {"key": "psu-" + slug(f"{brand} {series} {w}"), "name": f"{brand} {series} {w}W"}
 
 
-MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model}
+# ---------- mātesplates: ražotājs + sērija + čipsets + modelis, bez tehniskajiem aprakstiem ----------
+_MB_CHIP = re.compile(r"\b([ABHQWXZ]\d{3}[A-Z]{0,2}|TRX\d{2}|WRX\d{2})(?=[-\s/,]|$)", re.I)
+_MB_SERIES = {"mag", "mpg", "meg", "pro", "prime", "tuf", "rog", "strix", "proart", "crosshair", "maximus", "phantom", "steel", "legend", "taichi", "nova", "lightning", "livemixer", "challenger"}
+_MB_STOP = re.compile(r"\b(?:ddr[345]|lga\s?\d+|am[45]\b|socket|ligzda|intel|amd|e-?atx|m-?atx|micro\s?atx|mini[-\s]?itx|\batx\b|\bitx\b|mātesplat|motherboard|płyta|mainboard|pamatplat|s\d{4}|\d+\s?gb|ar\b|with\b|procesor\w*|ražotāj\w*)|[,(|:]|\s[-–]\s", re.I)
+_MB_DROP = {"white", "balts", "balta", "black", "melns", "gaming", "edition"}
+
+
+def mobo_model(title: str) -> dict | None:
+    """'MSI MAG B760M MORTAR WIFI II DDR5' un 'Mātesplate MSI MAG B760M MORTAR WIFI II (7D96-...)' -> viens produkts."""
+    title = _strip_specs(title)
+    brand = brand_of(title)
+    m = _MB_CHIP.search(title)
+    if not (brand and m) or brand in ("AMD", "Intel", "NVIDIA"):
+        return None
+    pre = [w for w in re.findall(r"[A-Za-z]+", title[:m.start()]) if w.lower() in _MB_SERIES]
+    rest = title[m.start():]
+    stop = _MB_STOP.search(rest, m.end() - m.start())
+    rest = rest[:stop.start()] if stop else rest
+    words = [w for w in re.split(r"[\s/]+", rest) if w and w.lower() not in _MB_DROP][:6]
+    name = " ".join([*(w.upper() for w in pre), *words]).strip()
+    ddr = re.search(r"\bDDR([45])\b", title, re.I)
+    if ddr and not re.search(r"ddr", name, re.I):
+        name += f" DDR{ddr.group(1)}"  # PRO H610M-E DDR4 un DDR5 ir dažādas plates
+    key = re.sub(r"[^a-z0-9]", "", name.lower())
+    if len(key) < 4:
+        return None
+    return {"key": "mb-" + slug(brand) + "-" + key, "name": f"{brand} {name}"}
+
+
+MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model}
 
 
 # ---------- ražotājs (zīmols) ----------

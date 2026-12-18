@@ -261,3 +261,17 @@ def test_is_junk_ssd_other():
     assert is_junk("TVM 3245 Comfort sienas stiprinājums Motion+ 19", "ssd")
     assert not is_junk("Cietais disks Kingston NV3 500GB", "ssd")
     assert not is_junk("ADATA LEGEND 860 SLEG-860-1000GCS internal soli", "ssd")
+
+
+def test_psu_and_mobo_models():
+    from scraper.normalize import mobo_model, psu_model
+    a = psu_model("Akyga AK-B1-500E power supply unit 500 W 20+4 pin ATX")
+    assert a["key"] == psu_model("Basic AK-B1-500 500W")["key"] == psu_model("Akyga AK-B1-500, 500W")["key"]
+    assert psu_model("Corsair RM850e (2025), 850W")["key"] != psu_model("Corsair RM850x, 850W")["key"]
+    assert psu_model("ASUS TUF Gaming 750W Bronze")["key"] != psu_model("ASUS TUF Gaming 750W Gold")["key"]
+    m = mobo_model("Mātesplate MSI MAG B760M MORTAR WIFI II DDR5 (7D96-001R)")
+    assert m["key"] == mobo_model("MSI MAG B760M MORTAR WIFI II DDR5")["key"]
+    assert mobo_model("MSI PRO H610M-E DDR4")["key"] != mobo_model("MSI PRO H610M-E DDR5")["key"]
+    assert mobo_model("Mainboard|ASROCK|AMD A520|SAM4|Micro-ATX") is None
+    spec = "Mātes plates chipset: AMD B550 Procesora ražotājs: AMD | ASUS PRIME B550M-A WIFI II AMD B550 ligzda AM4"
+    assert mobo_model(spec)["name"] == "ASUS PRIME B550M-A WIFI II"

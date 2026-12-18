@@ -119,6 +119,34 @@ def slug_key(p: dict) -> str:
     return slug(p["name"])[:80]
 
 
+def merge_shared_mpn(products: dict) -> None:
+    """Ja divās kartītēs ir piedāvājumi ar vienu un to pašu ražotāja kodu, tā ir viena prece - apvieno (lielākā paliek)."""
+    parent = {k: k for k in products}
+
+    def find(k):
+        while parent[k] != k:
+            parent[k] = parent[parent[k]]
+            k = parent[k]
+        return k
+    seen: dict[str, str] = {}
+    for key, p in products.items():
+        for o in p["offers"]:
+            m = _mpn_norm(o.get("mpn"))
+            if not m:
+                continue
+            if m in seen:
+                a, b = find(seen[m]), find(key)
+                if a != b:
+                    big, small = (a, b) if len(products[a]["offers"]) >= len(products[b]["offers"]) else (b, a)
+                    parent[small] = big
+            else:
+                seen[m] = key
+    for key in list(products):
+        root = find(key)
+        if root != key:
+            products[root]["offers"].extend(products.pop(key)["offers"])
+
+
 def fix_by_mpn(products: dict) -> None:
     """Veikali dažreiz nosaukumā kļūdās (piem. "RTX 5070 ... 16GB", bet ražotāja kods NE7507T... ir 5070 Ti).
     Ja tas pats ražotāja kods citos veikalos ir pie cita modeļa ar vismaz divreiz vairāk 'balsu', piedāvājumu pārceļ.
@@ -184,6 +212,8 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
                 o["_doubtful"] = True
             p["offers"].append(o)
         merge_by_title_mpn(products)
+        if cat not in ("videokartes", "procesori"):  # tur modeli nosaka nosaukums, kodi mēdz būt kļūdaini
+            merge_shared_mpn(products)
         fix_by_mpn(products)
         for p in products.values():
             p["offers"].sort(key=lambda o: o["price"])
