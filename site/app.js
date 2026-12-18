@@ -381,8 +381,12 @@ function annotate(cat, p) {
     o._ann = true;
   }
   // viena modeļa piedāvājumi ir viena prece: trūkstošos SSD parametrus ņem no citiem veikaliem (biežākā vērtība)
-  if (cat === "ssd" && p.offers.length > 1) {
-    for (const k of ["_cap", "_gbx", "_iface", "_gen", "_form", "_read", "_use", "_speed", "_write", "_iopsR", "_iopsW", "_tbw", "_nand"]) {
+  const FILL = {
+    ssd: ["_cap", "_gbx", "_iface", "_gen", "_form", "_read", "_use", "_speed", "_write", "_iopsR", "_iopsW", "_tbw", "_nand"],
+    "operativa-atmina": ["_gb", "_kit", "_mhz", "_cl", "_mem", "_seg"],
+  }[cat];
+  if (FILL && p.offers.length > 1) {
+    for (const k of FILL) {
       const cnt = new Map();
       for (const o of p.offers) if (o[k] != null) cnt.set(o[k], (cnt.get(o[k]) || 0) + 1);
       if (!cnt.size) continue;
@@ -390,7 +394,12 @@ function annotate(cat, p) {
       for (const o of p.offers) if (o[k] == null) o[k] = top;
     }
     // ātrums: īstais (no ražotāja datiem), ja kādā veikalā tas ir norādīts; citādi aptuveni pēc paaudzes
-    for (const o of p.offers) if (o._read) o._speed = o._read;
+    if (cat === "ssd") for (const o of p.offers) if (o._read) o._speed = o._read;
+    if (cat === "operativa-atmina") for (const o of p.offers) {
+      o._lat = o._mhz && o._cl ? (o._cl * 2000) / o._mhz : null;
+      if (o._lat && o._lat < 7.5) o._lat = null;
+      o._use = ramUse(o);
+    }
   }
   p._ann = true;
 }
@@ -1045,7 +1054,7 @@ function viewCompareGeneric(items) {
       ];
     })() : []),
     ...(items[0].cat === "operativa-atmina" ? (() => {
-      const r = (i) => i.offers.find((o) => o._gb) || i.offers[0];
+      const r = (i) => i.offers.find((o) => o._gb && o._cl) || i.offers.find((o) => o._gb) || i.offers[0];
       const best = (fn, hi) => (i) => { const vs = items.map((x) => fn(r(x))).filter((v) => v != null); return vs.length > 1 && fn(r(i)) === (hi ? Math.max(...vs) : Math.min(...vs)) && Math.max(...vs) !== Math.min(...vs); };
       return [
         ["Lietojums", (i) => esc(r(i)._use || "–"), () => false],
