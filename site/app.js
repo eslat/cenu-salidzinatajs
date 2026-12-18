@@ -156,7 +156,7 @@ async function load() {
   };
   // rūpnieciskie / telekomunikāciju (DIN sliedes, 12/24/48 V) bloki, lādētāji u.c. nav datora barošanas bloki
   JUNK["barosanas-bloki"] = /\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d/i;
-  JUNK.korpusi = /maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop/i;
+  JUNK.korpusi = /maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ/i;
   // acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
   const MAX_PRICE = { korpusi: 3000, "barosanas-bloki": 3000, matesplates: 5000, "operativa-atmina": 30000, ssd: 40000, procesori: 30000, videokartes: 100000 };
   for (const [cat, ps] of Object.entries(offers.categories)) {
