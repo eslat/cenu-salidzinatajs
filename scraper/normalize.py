@@ -145,6 +145,11 @@ _DENY_RE = {"videokartes": re.compile(
 }
 
 
+# acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
+MAX_PRICE = {"korpusi": 3000, "barosanas-bloki": 3000, "matesplates": 5000, "operativa-atmina": 30000,
+             "ssd": 40000, "procesori": 30000, "videokartes": 100000}
+
+
 def is_junk(title: str, category: str | None = None) -> bool:
     """True, ja nosaukums nav komponente, ir atjaunota prece vai tikai zīmola nosaukums (piem. "AMD")."""
     t = (title or "").strip()

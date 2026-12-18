@@ -102,11 +102,12 @@ async function load() {
     "operativa-atmina": /(?<![-/])\b[45]G\b|smartphone|viedtālrun/i,
     matesplates: /platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b/i,
   };
-  for (const [cat, rx] of Object.entries(JUNK)) {
-    const ps = offers.categories[cat];
-    if (!ps) continue;
+  // acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
+  const MAX_PRICE = { korpusi: 3000, "barosanas-bloki": 3000, matesplates: 5000, "operativa-atmina": 30000, ssd: 40000, procesori: 30000, videokartes: 100000 };
+  for (const [cat, ps] of Object.entries(offers.categories)) {
+    const rx = JUNK[cat], max = MAX_PRICE[cat] || Infinity;
     offers.categories[cat] = ps.filter((p) => {
-      const os = p.offers.filter((o) => !rx.test(o.title));
+      const os = p.offers.filter((o) => !(rx && rx.test(o.title)) && o.price > 0 && o.price <= max);
       if (os.length === p.offers.length) return true;
       if (!os.length) return false;
       p.offers = os; p.min_price = Math.min(...os.map((o) => o.price)); p.shop_count = new Set(os.map((o) => o.shop)).size;
