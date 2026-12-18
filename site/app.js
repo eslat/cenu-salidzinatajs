@@ -909,7 +909,7 @@ function trend(cat, key, days) {
   const last = s[s.length - 1], cutoff = new Date(last.d - days * 864e5);
   const base = s.find((x) => x.d >= cutoff) || s[0];
   if (base === last) return null;
-  return { pct: ((last.v - base.v) / base.v) * 100, from: base, to: last };
+  return { pct: Math.round(((last.v - base.v) / base.v) * 1000) / 10 || 0, from: base, to: last }; // noapaļots, lai 0.0% nerāda sarkanu
 }
 function chartHtml(cat, key, days) {
   let s = series(cat, key);
