@@ -128,10 +128,12 @@ _MUST_RE = {
         re.I),
     # termopasta un termopaliktņi
     "termopasta": re.compile(
-        r"past|grease|compound|thermal|termo|\bmx-\d|kryo|hydron|duronaut|\bnt-h\d|\bpad\b|putty|phasesheet|heat absorber"
-        r"|silicon \d|husky|siltuma|\btp-\d|\btg-",
+        r"past|grease|compound|termo|thermal ?pad|špakt|spilv|plāksn|metāl|cryofuze|paliktn|\bpads?\b|putty|phasesheet|kryosheet|\bsheet\b|heat absorber|siltuma izkliedētāja"
+        r"|\bmx-\d|kryonaut|kryo|hydron|duronaut|conductonaut|\bnt-h\d|\btp-\d|husky|silicon \d|\bTG-\d|termošpakt|termopapīr|W\s?/?\s?m\s?·?\s?K",
         re.I),
+    "diskdzini": re.compile(r"dvd|\bcd\b|blu-?ray|\bbd\b|\bodd\b|optisk|optycz|optical|sdrw|\bGP\d{2}|\bGH\d{2}|zendrive|rakstītāj|writer|recorder|diskdzin|burner|\bSB[CW]-|\bDW\d{3}|hlds|\bGUD\d|\bodd\b", re.I),
     "hdd": re.compile(r"\bhdd\b|hard|cietais|disk|drive|\d+\s?[GT]B|\brpm\b|barracuda|ironwolf|skyhawk|exos|ultrastar|\bwd\b|toshiba", re.I),
+    "operativa-atmina": re.compile(r"ddr|dimm|\bram\b|memory|atmiņ|pamięć|\b\d+\s?GB\b|\d+G[BX]?\d|\bKVR|\bKF\d|\bKCP|\bCT\d|\bF[345]-", re.I),
     "ssd": re.compile(r"ssd|nvme|sata|m\.2|cietviel|legend|internal|iekšēj|cietais disk|solid|\bSAS\b|\bU\.[23]\b|pci|\d+\s*[GT]B?\b|\d+T\d", re.I),
 }
 
@@ -147,31 +149,34 @@ _DENY_RE = {"videokartes": re.compile(
     # telefoni u.c. ierīces, kuru nosaukumā ir "128GB"
     # ārējie korpusi un cietie diski (HDD) SSD sarakstā
     "ssd": re.compile(r"batter|energizer|stiprinājum|voip|vertical|external|ārēj|\busb\b|usb-c|\b(?:10|15) ?000\b|\brpm\b|apgr", re.I),
-    "operativa-atmina": re.compile(r"(?<![-/])\b[45]G\b|smartphone|viedtālrun|mobilais tālrun|planšet|\btablet\b", re.I),
+    "operativa-atmina": re.compile(r"wyświetlacz|\blcd\b|batter|bater|akumul|cmos|notatnik|\baxis\b|charger|lādētāj|adapter|(?<![-/])\b[45]G\b|smartphone|viedtālrun|mobilais tālrun|planšet|\btablet\b", re.I),
     # servera platformas, barošanas bloki, sīkas plates un moduļi, kas nav mātesplates
     "matesplates": re.compile(
-        r"platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate"
+        r"komputer\b|\bshuttle\b|platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate"
         r"|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b|mini component|skaļrun|speaker|tumba|\bMX[- ]ST\d",
         re.I),
     # rūpnieciskie / telekomunikāciju (DIN sliedes, 12/24/48 V) bloki, lādētāji u.c. nav datora barošanas bloki
-    "barosanas-bloki": re.compile(r"\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d", re.I),
+    "barosanas-bloki": re.compile(r"przetwornic|buforow|impulsow|przetwornic|buforow|\bgan\b|swissten|pulsar|vidos|\bDRF-|\d+\s?V\s?\d+(?:[.,]\d)?\s?A\b|\b\d{1,2}V\d|\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d", re.I),
     # dzesētāji: termopastas, paliktņi, klēpjdatoru paliktņi un istabas ventilatori nav datora dzesētāji
     "dzesetaji": re.compile(
-        r"thermal\s?(?:grease|paste|pad|compound)|termopast|minus pad|kapton|\bgrease\b|notebook|laptop|klēpjdator|cooling pad"
+        r"thermal\s?grizzly|conducton|thermal\s?(?:grease|paste|pad|compound)|termopast|minus pad|kapton|\bgrease\b|notebook|laptop|klēpjdator|cooling pad"
         r"|telp|galda ventilator|grīdas|stāvvent|desk fan|tower fan|ventilators ar|pedestal|\bstand\b|statīv|vīna|mini fan|usb fan|portatīv",
         re.I),
     "hdd": re.compile(r"\bssd\b|nvme|external|ārēj|\busb\b|portable|enclosure|korpus|docking|\bdock|adapter|kabel|cable|my passport|elements|armor", re.I),
-    "skanas-kartes": re.compile(r"kabel|cable|austiņ|headset|mikrofon|microphone|skaļrun|speaker", re.I),
-    "diskdzini": re.compile(r"atskaņotāj|player|\bdisc\b|\b(?:10|25|50|100)\s?(?:pcs|gab|pack)|spindle|cake ?box|matē|printable|tukš|blank", re.I),
-    "termopasta": re.compile(r"radiator|liqu|\bcl\d{3}|\brl\d{3}|\bfan\b|ventilator|cooler|dzesētāj|rāmi|frame|bracket|mounting|stiprinā|\bkit\b(?!.*past)", re.I),
+    "skanas-kartes": re.compile(r"\b\d(?:[.,]\d)?\s?m\b|trrs|kabel|cable|austiņ|headset|mikrofon|microphone|skaļrun|speaker", re.I),
+    "diskdzini": re.compile(r"adapter|zasilacz|bracket|brcket|atskaņotāj|player|\bdisc\b|\b(?:10|25|50|100)\s?(?:pcs|gab|pack)|spindle|cake ?box|matē|printable|tukš|blank", re.I),
+    "termopasta": re.compile(r"deltamate|coolant|\b\d(?:[.,]\d)?\s?L\b|fitting|drożn|horizon|matrix|\baio\b|\b(?:240|280|360|420)\b(?!\s?x)|radiator|liqu|\bcl\d{3}|\brl\d{3}|\bfan\b|ventilator|cooler|dzesētāj|rāmi|frame|bracket|mounting|stiprinā|\bkit\b(?!.*past)", re.I),
     "konsoles": re.compile(
-        r"remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock"
+        r"etui|hartowan|dokując|pokrowiec|ładowar|podstawk|folia|nakładk|szkło|torba|futerał|uchwyt|osłon|remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock"
         r"|joy-?con|mouse|pele|cooler|\bfan\b|\bstand\b|statīv|\bcase\b|soma|maciņ|\bbag\b|cable|kabel|skin|uzlīm|aizsarg|protector|stiklu|grip|headset|austiņ"
         r"|\bkarta\b|memory card|atmiņas kart|\bdock\b|steering|stūre|game\b.*(?:edition|deluxe)|\bspēle\b",
         re.I),
     # klēpjdatoru somas, maciņi u.c.
     "korpusi": re.compile(r"maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ", re.I),
 }
+
+
+_PSU_SMALL = re.compile(r"zasila|netzteil|klēpjdator|laptop|notebook|\busb\b|usb-?[ac]\b|adapter|lādētāj|charger", re.I)
 
 
 # acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
@@ -191,6 +196,9 @@ def is_junk(title: str, category: str | None = None) -> bool:
         return True
     must = _MUST_RE.get(category or "")
     if must and not must.search(t):
+        return True
+    # lādētāji / adapteri barošanas blokos: ja nav īstas datora jaudas (300 W+), tas nav datora barošanas bloks
+    if category == "barosanas-bloki" and _PSU_SMALL.search(t) and not re.search(r"\bATX|80\s?\+|80\s?plus|modular|\b(?:[3-9]\d{2}|1\d{3}|2\d{3})\s?(?:W|Watt)\b", t, re.I):
         return True
     deny = _DENY_RE.get(category or "")
     return bool(deny and deny.search(t))

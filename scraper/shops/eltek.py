@@ -12,9 +12,21 @@ _STOCK = re.compile(r'title="Atlikums">\s*([^<]*)<')
 # Daļa nosaukumu nāk ar poļu kategorijas priedēkli ("Karta graficzna", "Zasilacz" …) vai lieku "O ".
 _PREFIX = re.compile(
     r"^(?:Karta graficzna|Procesor|Pamięć(?: RAM)?|Dysk SSD|Dysk|Zasilacz(?: komputerowy)?|Obudowa(?: komputerowa)?|"
-    r"Płyta główna|Chłodzenie|Karta owa|Karta dźwiękowa|Nagrywarka(?: zewnętrzna)?|serwerowy|HDD|Wentylator|Pasta termoprzewodząca|Karta dźwiękowa|Napęd(?: optyczny)?|O)\s+",
+    r"Płyta główna|Chłodzenie|Karta owa|Karta dźwiękowa|Nagrywarka(?: zewnętrzna)?|dedykowana|HDD|Wentylator|Pasta termoprzewodząca|Karta dźwiękowa|Napęd(?: optyczny)?|O)\s+",
     re.I,
 )
+def _tidy(t: str) -> str:
+    """Poļu priedēkļus noņem; "serwerowy"/"do laptopa" pārvērš latviskā norādē (vajag filtriem)."""
+    t = _PREFIX.sub("", t, count=1)
+    m = re.match(r"(?:serwerow[aey]|do serwera)\s+(.*)", t, re.I)
+    if m:
+        return f"{m.group(1)} (serverim)"
+    m = re.match(r"do (?:laptopa|notebooka)\s+(.*)", t, re.I)
+    if m:
+        return f"{m.group(1)} (klēpjdatoram)"
+    return t
+
+
 _PRICE = re.compile(r'<div class="-price">\s*([\d\s.,]+)\s*€')
 
 
@@ -75,7 +87,7 @@ class Eltek(Shop):
             manu = _MANU.search(blk)
             sku = re.search(r"\.(\d+)\.p$", t.group(1))
             out.append({
-                "title": _PREFIX.sub("", htmlmod.unescape(t.group(2)).strip(), count=1),
+                "title": _tidy(htmlmod.unescape(t.group(2)).strip()),
                 "price": price,
                 "url": url,
                 "shop_sku": sku.group(1) if sku else url,
