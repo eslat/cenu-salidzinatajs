@@ -298,7 +298,7 @@ def psu_model(title: str) -> dict | None:
     keep = {"gold", "bronze", "silver", "platinum", "titanium"}  # vienas sērijas Gold un Bronze ir dažādi bloki
     words = [x for x in re.findall(r"[A-Za-z][A-Za-z0-9+-]*(?:\s\d{1,2}\b(?![.,]\d))?", re.sub(r"\(.*?\)", " ", title))
              if (x.lower() not in _PSU_GENERIC or x.lower() in keep) and not re.search(r"\d{3}", x)]
-    words = [x for x in words if not any(x.lower() == b.lower() for b in re.findall(r"\w+", brand)) and x.lower() not in ("xpg", "msi", "mag", "mpg", "meg")]
+    words = [x for x in words if x.lower() != brand.lower() and not any(x.lower() == b.lower() for b in re.findall(r"\w+", brand)) and x.lower() not in ("xpg", "msi", "mag", "mpg", "meg")]
     base = [x for x in words if x.lower() not in keep][:2]
     eff = [x for x in words if x.lower() in keep][:1] if len(base) < 2 else []  # "TUF Gold" ≠ "TUF Bronze"
     series = " ".join(base + eff).title()
@@ -352,7 +352,7 @@ def generic_model(title: str) -> dict | None:
     if not brand or title.count("|") >= 3 or brand in ("AMD", "Intel", "NVIDIA"):
         return None
     t = re.sub(r"\(.*?\)", " ", title)
-    bw = {w.lower() for w in re.findall(r"\w+", brand)}
+    bw = {w.lower() for w in re.findall(r"\w+", brand)} | {brand.lower(), brand.lower().replace(" ", "-")}
     toks = []
     for w in re.findall(r"[\w+.-]+|\S", t):
         if _GEN_STOP.match(w) or w in ("-", "–", "—"):
@@ -394,7 +394,7 @@ def storage_model(title: str) -> dict | None:
     size = float(cap.group(1).replace(",", "."))
     gb = int(size * 1000) if cap.group(2).upper() == "TB" else int(size)
     t = _ST_CAP.sub(" ", re.sub(r"\(.*?\)", " ", title))
-    bw = {w.lower() for w in re.findall(r"\w+", brand)}
+    bw = {w.lower() for w in re.findall(r"\w+", brand)} | {brand.lower(), brand.lower().replace(" ", "-")}
     toks = []
     for w in re.findall(r"[\w+.\"-]+|[,|/(—–]", t):
         lw = w.lower().strip('."-')
