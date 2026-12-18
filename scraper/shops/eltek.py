@@ -12,7 +12,7 @@ _STOCK = re.compile(r'title="Atlikums">\s*([^<]*)<')
 # Daļa nosaukumu nāk ar poļu kategorijas priedēkli ("Karta graficzna", "Zasilacz" …) vai lieku "O ".
 _PREFIX = re.compile(
     r"^(?:Karta graficzna|Procesor|Pamięć(?: RAM)?|Dysk SSD|Dysk|Zasilacz(?: komputerowy)?|Obudowa(?: komputerowa)?|"
-    r"Płyta główna|Chłodzenie|Wentylator|Pasta termoprzewodząca|Karta dźwiękowa|Napęd(?: optyczny)?|O)\s+",
+    r"Płyta główna|Chłodzenie|Karta owa|Karta dźwiękowa|Nagrywarka(?: zewnętrzna)?|serwerowy|HDD|Wentylator|Pasta termoprzewodząca|Karta dźwiękowa|Napęd(?: optyczny)?|O)\s+",
     re.I,
 )
 _PRICE = re.compile(r'<div class="-price">\s*([\d\s.,]+)\s*€')

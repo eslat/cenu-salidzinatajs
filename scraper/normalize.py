@@ -121,6 +121,17 @@ _MUST_RE = {
         re.I,
     ),
     # SSD: jābūt diska pazīmei (ne baterijas, sienas stiprinājumi, VoIP plates)
+    # konsoles: tikai pašas spēļu ierīces (ne pulti, lādētāji, figūriņas)
+    "konsoles": re.compile(
+        r"playstation|\bps[45]\b|xbox|nintendo switch|switch (?:lite|oled|2)|steam deck|rog ally|legion go|\bclaw\b"
+        r"|console|konsol|game box|retro|tetris|anbernic|miyoo|ayaneo|evercade|game stick|gamestick|handheld",
+        re.I),
+    # termopasta un termopaliktņi
+    "termopasta": re.compile(
+        r"past|grease|compound|thermal|termo|\bmx-\d|kryo|hydron|duronaut|\bnt-h\d|\bpad\b|putty|phasesheet|heat absorber"
+        r"|silicon \d|husky|siltuma|\btp-\d|\btg-",
+        re.I),
+    "hdd": re.compile(r"\bhdd\b|hard|cietais|disk|drive|\d+\s?[GT]B|\brpm\b|barracuda|ironwolf|skyhawk|exos|ultrastar|\bwd\b|toshiba", re.I),
     "ssd": re.compile(r"ssd|nvme|sata|m\.2|cietviel|legend|internal|iekšēj|cietais disk|solid|\bSAS\b|\bU\.[23]\b|pci|\d+\s*[GT]B?\b|\d+T\d", re.I),
 }
 
@@ -144,6 +155,20 @@ _DENY_RE = {"videokartes": re.compile(
         re.I),
     # rūpnieciskie / telekomunikāciju (DIN sliedes, 12/24/48 V) bloki, lādētāji u.c. nav datora barošanas bloki
     "barosanas-bloki": re.compile(r"\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d", re.I),
+    # dzesētāji: termopastas, paliktņi, klēpjdatoru paliktņi un istabas ventilatori nav datora dzesētāji
+    "dzesetaji": re.compile(
+        r"thermal\s?(?:grease|paste|pad|compound)|termopast|minus pad|kapton|\bgrease\b|notebook|laptop|klēpjdator|cooling pad"
+        r"|telp|galda ventilator|grīdas|stāvvent|desk fan|tower fan|ventilators ar|pedestal|\bstand\b|statīv|vīna|mini fan|usb fan|portatīv",
+        re.I),
+    "hdd": re.compile(r"\bssd\b|nvme|external|ārēj|\busb\b|portable|enclosure|korpus|docking|\bdock|adapter|kabel|cable|my passport|elements|armor", re.I),
+    "skanas-kartes": re.compile(r"kabel|cable|austiņ|headset|mikrofon|microphone|skaļrun|speaker", re.I),
+    "diskdzini": re.compile(r"atskaņotāj|player|\bdisc\b|\b(?:10|25|50|100)\s?(?:pcs|gab|pack)|spindle|cake ?box|matē|printable|tukš|blank", re.I),
+    "termopasta": re.compile(r"radiator|liqu|\bcl\d{3}|\brl\d{3}|\bfan\b|ventilator|cooler|dzesētāj|rāmi|frame|bracket|mounting|stiprinā|\bkit\b(?!.*past)", re.I),
+    "konsoles": re.compile(
+        r"remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock"
+        r"|joy-?con|mouse|pele|cooler|\bfan\b|\bstand\b|statīv|\bcase\b|soma|maciņ|\bbag\b|cable|kabel|skin|uzlīm|aizsarg|protector|stiklu|grip|headset|austiņ"
+        r"|\bkarta\b|memory card|atmiņas kart|\bdock\b|steering|stūre|game\b.*(?:edition|deluxe)|\bspēle\b",
+        re.I),
     # klēpjdatoru somas, maciņi u.c.
     "korpusi": re.compile(r"maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ", re.I),
 }
@@ -151,13 +176,18 @@ _DENY_RE = {"videokartes": re.compile(
 
 # acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
 MAX_PRICE = {"korpusi": 3000, "barosanas-bloki": 3000, "matesplates": 5000, "operativa-atmina": 30000,
-             "ssd": 40000, "procesori": 30000, "videokartes": 100000}
+             "ssd": 40000, "procesori": 30000, "videokartes": 100000,
+             "dzesetaji": 2000, "hdd": 10000, "skanas-kartes": 3000, "diskdzini": 1000, "termopasta": 300, "konsoles": 3000}
 
 
 def is_junk(title: str, category: str | None = None) -> bool:
     """True, ja nosaukums nav komponente, ir atjaunota prece vai tikai zīmola nosaukums (piem. "AMD")."""
     t = (title or "").strip()
-    if len(t.split()) < 2 or _JUNK_RE.search(t):
+    if len(t.split()) < 2:
+        return True
+    j = _JUNK_RE.search(t)
+    # termopastas kategorijā pati termopasta nav lieka; konsoļu komplektos mēdz būt "charging" u.c.
+    if j and not (category == "termopasta" and re.search(r"paste|termopast", j.group(0), re.I)):
         return True
     must = _MUST_RE.get(category or "")
     if must and not must.search(t):
@@ -204,6 +234,15 @@ _BRANDS = [
     ("Savio", r"\bsavio\b"), ("1stCool", r"1st\s?cool"), ("Tecnoware", r"tecnoware"), ("Aspower", r"aspower"),
     ("Antec", r"\bantec\b"), ("Azza", r"\bazza\b"), ("Effitek", r"effitek"), ("EuroCase", r"euro\s?case"),
     ("Dahua", r"\bdahua\b"), ("ProXtend", r"proxtend"), ("Integral", r"\bintegral\b"), ("Eagle Power", r"eagle\s?power"),
+    ("Noctua", r"noctua"), ("Thermal Grizzly", r"thermal\s?grizzly"), ("Thermalright", r"thermalright"),
+    ("ID-Cooling", r"id-?cooling"), ("Alphacool", r"alphacool"), ("Scythe", r"scythe"), ("PCCooler", r"pc\s?cooler"),
+    ("Dynatron", r"dynatron"), ("Accura", r"accura"), ("Toshiba", r"toshiba"), ("Creative", r"creative|sound\s?blaster"),
+    ("LogiLink", r"logilink"), ("Media-Tech", r"media-?tech"), ("Axagon", r"axagon"), ("Unitek", r"unitek"),
+    ("Speedlink", r"speedlink"), ("Delock", r"delock"), ("StarTech", r"startech"), ("InLine", r"\binline\b"),
+    ("Lindy", r"\blindy\b"), ("Sandberg", r"sandberg"), ("Manhattan", r"manhattan"), ("UGREEN", r"ugreen"),
+    ("Audio-Technica", r"audio-?technica"), ("LG", r"\blg\b|\bhlds\b|h\.?l\.? data"), ("Pioneer", r"pioneer"),
+    ("Sony", r"\bsony\b|playstation"), ("Nintendo", r"nintendo"), ("Microsoft", r"microsoft|xbox"),
+    ("Valve", r"\bvalve\b|steam deck"), ("RoGer", r"\broger\b"), ("Anbernic", r"anbernic"),
 ]
 # mikroshēmu ražotāji - tikai ja nav atrasts neviens cits (piem. videokartei "NVIDIA" nav kartes ražotājs)
 _CHIP_BRANDS = [("AMD", r"\bamd\b|ryzen|radeon|epyc|athlon"), ("Intel", r"intel|\bcore\s?i\d|xeon|pentium|celeron"),

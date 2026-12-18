@@ -1,13 +1,21 @@
 // CenuRadars – statisks frontends: data/offers.json, coupons.json, history.json, gpu-specs.json
 const CATEGORIES = [
-  { id: "videokartes", name: "Videokartes", abbr: "GPU" },
-  { id: "procesori", name: "Procesori", abbr: "CPU" },
-  { id: "operativa-atmina", name: "Operatīvā atmiņa", abbr: "RAM" },
-  { id: "ssd", name: "SSD diski" },
-  { id: "matesplates", name: "Mātesplates" },
-  { id: "barosanas-bloki", name: "Barošanas bloki", abbr: "PSU" },
-  { id: "korpusi", name: "Korpusi" },
+  { id: "videokartes", name: "Videokartes", abbr: "GPU", sec: "pc" },
+  { id: "procesori", name: "Procesori", abbr: "CPU", sec: "pc" },
+  { id: "operativa-atmina", name: "Operatīvā atmiņa", abbr: "RAM", sec: "pc" },
+  { id: "ssd", name: "SSD diski", sec: "pc" },
+  { id: "hdd", name: "Cietie diski", abbr: "HDD", sec: "pc" },
+  { id: "matesplates", name: "Mātesplates", sec: "pc" },
+  { id: "barosanas-bloki", name: "Barošanas bloki", abbr: "PSU", sec: "pc" },
+  { id: "korpusi", name: "Korpusi", sec: "pc" },
+  { id: "dzesetaji", name: "Dzesētāji un ventilatori", sec: "pc" },
+  { id: "termopasta", name: "Termopasta", sec: "pc" },
+  { id: "skanas-kartes", name: "Skaņas kartes", sec: "pc" },
+  { id: "diskdzini", name: "Diskdziņi (DVD, Blu-ray)", sec: "pc" },
+  { id: "konsoles", name: "Spēļu konsoles", sec: "games" },
 ];
+// galvenās sadaļas augšējā joslā (katrai sava ikona)
+const SECTIONS = [{ id: "pc", name: "Datoru komponentes" }, { id: "games", name: "Spēļu zona" }];
 const MAX_COMPARE = 3;
 // Atlaižu kodu panelis pagaidām izslēgts; kad būs kodi, ieliec true
 const SHOW_COUPONS = false;
@@ -74,9 +82,24 @@ const PH_ICONS = {
   "barosanas-bloki": PH(`<path d="M4 14l4-6h48l4 6v32H4z" fill="#a9b6f5"/>${fanC(22, 28, 11)}<rect x="40" y="16" width="12" height="7" rx="1" fill="#fff"/><path d="M43 19.5h2M47 19.5h2" fill="none"/>
     <circle cx="10" cy="40" r="1.8" fill="#1d2330"/><circle cx="54" cy="40" r="1.8" fill="#1d2330"/><rect x="42" y="28" width="8" height="6" rx="1" fill="#fff"/>
     <path d="M46 34v14q0 6-6 6H18" fill="none" stroke-width="2.6"/><rect x="10" y="50" width="8" height="8" rx="2" fill="#1d2330"/><path d="M6 52h4M6 56h4" fill="none"/>`),
+  dzesetaji: PH(`${[10, 15, 20, 25, 30, 35, 40, 45].map((y) => `<rect x="20" y="${y}" width="38" height="3.2" rx="1" fill="#c9d1db" stroke-width="1.4"/>`).join("")}
+    <path d="M27 50v6M51 50v6" fill="none" stroke="#b87333" stroke-width="3"/><rect x="22" y="55" width="34" height="5" rx="1.5" fill="#b87333"/>
+    <rect x="4" y="12" width="20" height="36" rx="3" fill="#3a3f47"/>${fanC(14, 30, 8.5)}`),
+  hdd: PH(`<rect x="8" y="4" width="48" height="56" rx="4" fill="#c9d1db"/><circle cx="32" cy="27" r="17" fill="#eef1f5"/><circle cx="32" cy="27" r="4" fill="#3a3f47"/>
+    <path d="M50 52L36 30" fill="none" stroke-width="3"/><circle cx="50" cy="52" r="3.5" fill="#3a3f47"/>${[[12, 8], [48, 8], [12, 52]].map(([x, y]) => `<circle cx="${x + 2}" cy="${y + 2}" r="1.6" fill="#1d2330" stroke="none"/>`).join("")}`),
+  "skanas-kartes": PH(`<path d="M10 14h46v28H20l-4 6h-6z" fill="#2e8b57"/><rect x="4" y="10" width="6" height="44" rx="1" fill="#c9d1db"/>
+    <circle cx="7" cy="20" r="2.6" fill="#7ed957"/><circle cx="7" cy="30" r="2.6" fill="#f48fb1"/><circle cx="7" cy="40" r="2.6" fill="#64b5f6"/>
+    <rect x="26" y="20" width="14" height="14" rx="1.5" fill="#3a3f47"/><rect x="44" y="20" width="8" height="6" rx="1" fill="#f2c14e"/>
+    <path d="M22 42v6h26v-6" fill="#f2c14e"/>`),
+  diskdzini: PH(`<rect x="4" y="10" width="56" height="18" rx="2" fill="#3a3f47"/><rect x="10" y="17" width="34" height="3" rx="1" fill="#1d2330"/><circle cx="52" cy="19" r="2" fill="#7ed957" stroke="none"/>
+    <circle cx="30" cy="44" r="16" fill="#dfe7f2"/><path d="M18 36a14 14 0 0 1 10-6" fill="none" stroke="#8fd3fe" stroke-width="3"/><path d="M42 52a14 14 0 0 1-10 6" fill="none" stroke="#f8b7d6" stroke-width="3"/><circle cx="30" cy="44" r="4" fill="#fff"/>`),
+  termopasta: PH(`<g transform="rotate(-35 32 32)"><rect x="14" y="24" width="32" height="14" rx="2" fill="#e9edf2"/><rect x="18" y="27" width="20" height="8" rx="1" fill="#9aa5b1"/>
+    <path d="M46 28h8v6h-8M54 30h6v2h-6" fill="#c9d1db"/><path d="M14 31H6M6 25v12" fill="none" stroke-width="3"/></g><ellipse cx="48" cy="54" rx="9" ry="4" fill="#9aa5b1"/>`),
+  konsoles: PH(`<path d="M18 16h28c8 0 12 5 14 13l2 12c1 6-2 10-6 10-3 0-5-2-7-5l-3-4H18l-3 4c-2 3-4 5-7 5-4 0-7-4-6-10l2-12c2-8 6-13 14-13z" fill="#4a7fd4"/>
+    <path d="M18 26v12M12 32h12" fill="none" stroke="#fff" stroke-width="4"/><circle cx="44" cy="27" r="3" fill="#7ed957"/><circle cx="50" cy="32" r="3" fill="#f2665e"/><circle cx="44" cy="37" r="3" fill="#f2c14e"/><circle cx="38" cy="32" r="3" fill="#8fd3fe"/>`),
 };
 const catIcon = (cat) => PH_ICONS[cat] || CAT_ICONS[cat] || CAT_ICONS.procesori;
-const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss" };
+const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss", dzesetaji: "Dzesētājs", hdd: "Cietais disks", "skanas-kartes": "Skaņas karte", diskdzini: "Diskdzinis", termopasta: "Termopasta", konsoles: "Spēļu konsole" };
 // liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
 const placeholder = (cat) => `<span class="ph"><span class="ph-ic">${catIcon(cat)}</span><span class="ph-t">${esc(CAT_NAMES[cat] || "Prece")}</span><span class="ph-s">Bilde nav pieejama</span></span>`;
 // src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda kategorijas ikonu
@@ -176,6 +199,9 @@ async function load() {
     p.name = p.name.replace(/^(?:pamatplate|mātesplate)\s+/i, "");
     return true;
   });
+  // veikalu priekšvārdi nosaukumos ("Dzesētājs …", "Cietais disks …", "Ārējais diskdzinis …") – ārā, lai saraksts ir vienāds
+  const PRE = /^(?:Dzesētājs|Procesora dzesētājs|CPU|Cietais disks|HDD(?: Desktop| NAS)?|Skaņas karte|USB skaņas karte|Ārējā skaņas karte|Ārējais diskdzinis|Ārējais CD\/DVD rakstītājs|Iekšējais diskdzinis|Termopasta|Spēļu konsole)\s+/i;
+  for (const cat of Object.keys(EXTRA)) for (const p of offers.categories[cat] || []) p.name = p.name.replace(PRE, "").replace(/^\w/, (c) => c.toUpperCase());
   for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
@@ -207,6 +233,14 @@ function gpuIcon() {
     <path d="M4 8h4v32H4"/><rect x="10" y="9" width="54" height="30" rx="6"/>
     ${fan(25)}${fan(49)}<path d="M18 39v6h5.5v-3h2v3H56v-6"/><path stroke-width=".8" d="${[19.8, 21.6].map((x) => `M${x} 40.5v3`).join("")}${[...Array(17)].map((_, i) => `M${27.4 + i * 1.7} 40.5v3`).join("")}"/></svg>`;
 }
+// spēļu pults ikona (pašu zīmēta): uzvedot peli, pogas "nospiežas" un pults nedaudz sašūpojas ~2 sekundes
+function padIcon() {
+  return `<svg class="pad-ic" viewBox="0 0 68 48" width="68" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><g class="pad">
+    <path d="M20 10h28c8 0 12 5 14 13l3 12c1 5-2 9-6 9-3 0-5-2-7-5l-3-4H19l-3 4c-2 3-4 5-7 5-4 0-7-4-6-9l3-12c2-8 6-13 14-13z"/>
+    <path d="M18 19v10M13 24h10" stroke-width="3"/>
+    <circle class="pb b1" cx="47" cy="19" r="2.4"/><circle class="pb b2" cx="52.5" cy="24" r="2.4"/><circle class="pb b3" cx="47" cy="29" r="2.4"/><circle class="pb b4" cx="41.5" cy="24" r="2.4"/>
+    <path d="M30 16h3M35 16h3" /></g></svg>`;
+}
 // specifikācijas labajā pusē: modeļa dati + konkrētās (izvēlētās vai lētākās) kartes dati
 function specPanel(p, s, o, picked) {
   // tikai svarīgākais; rindas bez datiem nerāda vispār
@@ -230,14 +264,17 @@ function specPanel(p, s, o, picked) {
     <p class="muted small">* Spēlēs 1440p, RTX 5090 = 100.</p></div>`;
 }
 function nav(active) {
-  // sadaļu josla (kā lielajos veikalos): pagaidām viena sadaļa "Datoru komponentes" ar izkrītošu sarakstu
+  // sadaļu josla (kā lielajos veikalos): katrai sadaļai sava ikona un izkrītošs kategoriju saraksts
   const n = (id) => (state.data.categories[id] || []).length;
-  const links = CATEGORIES.map((c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""} ${n(c.id) ? "" : "soon"}">${c.name}${c.abbr ? ` (${c.abbr})` : ""} <span class="muted">(${n(c.id)})</span></a>`).join("");
-  const inCat = CATEGORIES.some((c) => c.id === active);
-  document.getElementById("cat-nav").innerHTML = `<div class="sec"><button type="button" class="sec-btn ${inCat ? "on" : ""}" aria-haspopup="true" aria-expanded="false">
-    ${gpuIcon()}
-    <span>Datoru komponentes</span></button><div class="mega">${links}</div></div>`;
-  document.getElementById("drawer-nav").innerHTML = CATEGORIES.map((c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""}">${c.name}${c.abbr ? ` (${c.abbr})` : ""} <span class="muted">(${n(c.id)})</span></a>`).join("");
+  const link = (c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""} ${n(c.id) ? "" : "soon"}">${c.name}${c.abbr ? ` (${c.abbr})` : ""} <span class="muted">(${n(c.id)})</span></a>`;
+  const curSec = CATEGORIES.find((c) => c.id === active)?.sec;
+  document.getElementById("cat-nav").innerHTML = SECTIONS.map((sec) => `<div class="sec" data-sec="${sec.id}"><button type="button" class="sec-btn ${curSec === sec.id ? "on" : ""}" aria-haspopup="true" aria-expanded="false">
+    ${sec.id === "games" ? padIcon() : gpuIcon()}
+    <span>${sec.name}</span></button><div class="mega">${CATEGORIES.filter((c) => c.sec === sec.id).map(link).join("")}</div></div>`).join("");
+  // ☰ izvēlne: kreisajā pusē sadaļas, labajā izvēlētās sadaļas kategorijas
+  const pick = state.drawerSec || curSec || "pc";
+  document.getElementById("drawer-secs").innerHTML = SECTIONS.map((sec) => `<button type="button" data-dsec="${sec.id}" class="${sec.id === pick ? "on" : ""}">${sec.id === "games" ? padIcon() : gpuIcon()}<span>${sec.name}</span></button>`).join("");
+  document.getElementById("drawer-nav").innerHTML = CATEGORIES.filter((c) => c.sec === pick).map(link).join("");
   updCmpCount();
 }
 function updCmpCount() { const n = state.compare.length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
@@ -298,6 +335,15 @@ document.addEventListener("click", (e) => { if (!e.target.closest("#cat-nav")) d
   b.onclick = () => set(d.hidden);
   d.onclick = (e) => { if (!e.target.closest(".drop-box") || e.target.closest("a")) set(false); };
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") set(false); });
+  // sadaļas maiņa izvēlnē: uzvedot peli vai uzspiežot
+  const pickSec = (e) => {
+    const btn = e.target.closest("[data-dsec]"); if (!btn || state.drawerSec === btn.dataset.dsec) return;
+    state.drawerSec = btn.dataset.dsec;
+    const cur = location.hash.match(/^#\/k\/([^/]+)/)?.[1] || location.hash.match(/^#\/p\/([^/]+)/)?.[1] || null;
+    nav(cur);
+  };
+  d.addEventListener("click", pickSec);
+  d.addEventListener("mouseover", pickSec);
 })();
 
 // ---------- salīdzināšana ----------
@@ -374,6 +420,7 @@ function productCard(p) {
       ${p.cat === "matesplates" ? (() => { const o = p.offers.find((x) => x._sock) || p.offers[0]; const t = [o._sock, o._mbchip, o._form, o._mem, o._wifi && o._wifi !== "Bez WiFi" ? o._wifi : ""].filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
       ${p.cat === "ssd" ? (() => { const o = p.offers.find((x) => x._cap) || p.offers[0]; const t = [o._cap ? capFmt(o._cap) : "", o._iface === "NVMe (PCIe)" ? `NVMe${o._gen ? ` Gen${o._gen}` : ""}` : o._iface, o._form, o._read ? `līdz ${o._read} MB/s` : ""].filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
       ${p.cat === "operativa-atmina" ? (() => { const o = p.offers.find((x) => x._gb) || p.offers[0]; const t = [o._gb ? `${o._gb} GB${o._kit > 1 ? ` (${o._kit}×${o._gb / o._kit})` : ""}` : "", o._mem, o._mhz ? `${o._mhz} MHz` : "", o._cl ? `CL${o._cl}` : ""].filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
+      ${EXTRA[p.cat] ? (() => { const o = p.offers[0]; const t = EXTRA[p.cat].line(o).filter(Boolean); return t.length ? `<div class="specline">${esc(t.join(" · "))}</div>` : ""; })() : ""}
       ${sp ? `<div class="specline">${vramTxt(p, sp)} ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : (p.vrams || []).length ? `<div class="specline">${vramTxt(p)}</div>` : ""}
       <div class="price-row"><div><div class="from">sākot no</div><div class="price">${eur(p.min_price)}</div></div>
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
@@ -390,11 +437,11 @@ function viewHome() {
   $app.innerHTML = `
     <section class="hero"><h1>Atrodi lētāko cenu Latvijā</h1>
       <p>Izvēlies kategoriju un uzreiz redzi, kurš veikals piedāvā lētāk, kā cena mainījusies un vai ir atlaižu kods.</p></section>
-    <div class="cat-grid">${CATEGORIES.map((c) => {
+    ${SECTIONS.map((sec) => `<h2 class="home-sec">${sec.name}</h2><div class="cat-grid">${CATEGORIES.filter((c) => c.sec === sec.id).map((c) => {
       const n = (state.data.categories[c.id] || []).length;
       return `<a class="cat-tile ${n ? "" : "soon"}" href="#/k/${c.id}"><div class="name">${c.name}</div>
         <div class="shops">${n ? `${n} modeļi` : "Drīzumā"}</div></a>`;
-    }).join("")}</div>
+    }).join("")}</div>`).join("")}
     <h2>Populārākās videokartes</h2>
     <div class="grid">${popular.map(productCard).join("")}</div>`;
   bindCompareButtons();
@@ -673,6 +720,92 @@ function caseInfo(t) {
   const psu = /\b\d{3}\s?W\b|ar barošanas bloku|with psu|\bPSU included/i.test(t) && !/not included|bez barošanas/i.test(t) ? "Ar barošanas bloku" : null;
   return { seg: rack ? "Serverim" : "Stacionāram datoram", size, glass, rgb, color, psu };
 }
+// ---------- jaunās kategorijas: dzesētāji, HDD, skaņas kartes, diskdziņi, termopasta, spēļu konsoles ----------
+const RGB_RX = /\bA?-?RGB\b|argb|apgaismoj|\bled\b/i;
+const colorOf = (t) => (/white|balt|snow|polar/i.test(t) ? "Balts" : /black|melns|melna|\bBK\b|chromax/i.test(t) ? "Melns" : /grey|gray|pelēk|silver|sudrab/i.test(t) ? "Pelēks / sudrabs" : null);
+const COOL_TYPES = ["Procesora dzesētājs (gaisa)", "Ūdens dzesēšana (AIO)", "Korpusa ventilators", "Ūdens dzesēšanas detaļas"];
+function coolerInfo(t) {
+  const aio = /\baio\b|liquid|ūdens dzes|šķidrum|coreliquid|liquicool|kraken|nautilus|galahad|liqurizer|\bLQ\d{3}\b|\bL[ST]\d{3}\b|\bAIO\b|water ?cool(?:er|ing) (?:120|240|280|360|420)/i.test(t);
+  const parts = !aio && /waterblock|water block|ūdens bloks|pacific|fitting|reservoir|rezervuār|pump\b|sūkn|G ?1\/4|radiator\b/i.test(t);
+  const cpu = !aio && !parts && /freezer|alpine|\bcpu\b|procesor|tower|\bA[GK]\d{3}\b|\bNH-|\bNH\b|pure rock|dark rock|shadow rock|assassin|\bhyper \d|frost|vortex|dzesētājs|cooler(?!\s?master)|heatsink|fansink|\bAX\d{3}\b|\bSE-\d{3}|\bI\d{3}\b|\bA\d{3}PWM|\bM\d{3}\b.*xilence|xilence.*\b[AM]\d{3}|contac|\bK-\d{2,3}\b|\bnic\b/i.test(t);
+  const fan = !aio && !parts && !cpu && /\bfan\b|ventil|\bNF-[AFPSB]\d|\bP1[24]\b|riing|\bFN\d|\bXF\d|TL-[A-Z]\d|uni ?fan|wings|\bAF\d{3}|\bSL\d{3}|\bpwm\b/i.test(t);
+  const type = aio ? COOL_TYPES[1] : parts ? COOL_TYPES[3] : cpu ? COOL_TYPES[0] : fan ? COOL_TYPES[2] : null;
+  const rad = aio ? +((/\b(120|140|240|280|360|420)\s?(?:mm)?\b/.exec(t) || [])[1] || 0) || null : null;
+  let fs = null;
+  if (fan) { const m = /\b(40|50|60|70|80|92|120|140|180|200|230)\s?mm\b/i.exec(t) || /\bNF-[AFPSB](\d{1,2})\b/i.exec(t) || /\bFN(1[24])/i.exec(t) || /\bP(1[24])\b/.exec(t); if (m) fs = +m[1] < 30 ? +m[1] * 10 : +m[1]; if (fs === 90) fs = 92; }
+  const pk = fan && /\b([2-9])\s?(?:-?pack|gab|pcs|vnt|in ?1|x\s?(?:120|140))|(?:triple|3)\s?pack/i.exec(t);
+  const tdp = /\b(\d{2,3})\s?W\b/.exec(t);
+  return { _ctype: type, _rad: rad, _fsize: fs, _fpack: pk ? `${pk[1] || 3} gab. komplekts` : null, _tdp: cpu && tdp ? +tdp[1] : null, _rgb: RGB_RX.test(t) ? "Ar apgaismojumu (RGB)" : null, _color: colorOf(t) };
+}
+const HDD_USES = ["Mājām un birojam", "Video novērošanai", "NAS (tīkla glabātuvei)", "Serverim"];
+function hddInfo(t) {
+  const tb = /(\d+(?:[.,]\d+)?)\s?TB/i.exec(t), gb = /\b(\d{3,5})\s?GB\b/i.exec(t);
+  const cap = tb ? Math.round(parseFloat(tb[1].replace(",", ".")) * 1000) : gb && +gb[1] >= 80 ? +gb[1] : null;
+  const form = /2[.,]5\s?(?:"|''|”|inch|coll)|\b2[.,]5\b|mobile|laptop|klēpj/i.test(t) ? '2,5" (klēpjdatoram)' : /3[.,]5|desktop/i.test(t) ? '3,5" (stacionāram datoram)' : null;
+  const sas = /\bSAS\b/i.test(t);
+  const use = sas || /exos|ultrastar|\bgold\b|[FK]RYZ\b|enterprise|\bMG\d{2}|\bHC\d{3}|\bdell\b|\bhpe?\b|fujitsu|lenovo|\bibm\b|cisco|serwer|server|servera|nearline/i.test(t) ? HDD_USES[3]
+    : /\bred\b|ironwolf|EF[RZP]X\b|FFBX\b|\bN300\b|\bnas\b|\bHAT\d|synology/i.test(t) ? HDD_USES[2]
+    : /purple|PUR[XZ]\b|skyhawk|surveillance|\bS300\b|novēroš/i.test(t) ? HDD_USES[1] : HDD_USES[0];
+  const r = /(5400|5600|5900|7200|10\s?000|10k|15\s?000|15k)\s?(?:rpm|apgr)/i.exec(t);
+  const rpm = r ? ({ "10k": 10000, "15k": 15000 }[r[1].toLowerCase()] || +r[1].replace(/\s/g, "")) : null;
+  const cache = /\b(\d{2,3})\s?MB\b/i.exec(t);
+  return { _cap: cap, _gbx: cap, _hform: form, _huse: use, _rpm: rpm, _iface: sas ? "SAS" : "SATA", _cache: cache ? +cache[1] : null };
+}
+function soundInfo(t) {
+  const st = /pci-?e|\bpci\b|internal|iekšēj|\bAE-\d|xonar (?:ae|se|dsx|d[gx])|audigy|sound blaster z/i.test(t) ? "Iekšējā (PCIe)" : "Ārējā (USB)";
+  const ch = /7[.,]1/.test(t) ? "7.1 (telpiskā skaņa)" : /5[.,]1/.test(t) ? "5.1" : "Stereo (2.0)";
+  return { _stype: st, _ch: ch, _usbc: /usb-?c|type-?c/i.test(t) ? "Ar USB-C" : null };
+}
+function odInfo(t) {
+  const intl = /internal|iekšēj|5[.,]25|\bsata\b|\bGH\d{2}|\bBH\d{2}|\bWH\d{2}/i.test(t);
+  const ext = !intl && /\bDW\d{3}|usb|external|ārēj|portable|zendrive|\bU[89]M\b|08D2S|08U\d|\bGP\d{2}|DVD-USB|SBC-\d|slim/i.test(t);
+  const disc = /blu-?ray|\bBD\b|\bBD-|BDXL|\bSBC-|\b[BW]H\d{2}|\bBP\d{2}/i.test(t) ? "Blu-ray (arī DVD un CD)" : /dvd|sdrw|\bGP\d{2}|\bU[89]M\b|writer|rakstīt|recorder|\bDW\d{3}/i.test(t) ? "DVD un CD" : /\bcd\b/i.test(t) ? "Tikai CD" : null;
+  return { _dtype: ext ? "Ārējais (USB)" : intl ? "Iekšējais (SATA)" : null, _disc: disc, _usbc: /usb-?c|type-?c/i.test(t) ? "Ar USB-C" : null };
+}
+const PASTE_TYPES = ["Termopasta", "Termopaliktnis (pad)", "Termomastika (putty)", "Šķidrais metāls"];
+function pasteInfo(t) {
+  const ty = /liquid metal|conductonaut|šķidr\S* metāl/i.test(t) ? PASTE_TYPES[3] : /putty/i.test(t) ? PASTE_TYPES[2]
+    : /\bpads?\b|paliktn|termopad|thermal pad|\bTP-\d|phasesheet|\bsheet\b|\d+\s?x\s?\d+\s?(?:x\s?[\d.,]+\s?)?mm/i.test(t) ? PASTE_TYPES[1] : PASTE_TYPES[0];
+  const g = /(\d+(?:[.,]\d+)?)\s?(?:g|gr|grami?)\b/i.exec(t);
+  const w = /(\d+(?:[.,]\d+)?)\s?W\s?\/\s?m\s?[·*]?\s?K/i.exec(t);
+  return { _ttype: ty, _grams: g && ty !== PASTE_TYPES[1] ? parseFloat(g[1].replace(",", ".")) : null, _wmk: w ? parseFloat(w[1].replace(",", ".")) : null };
+}
+const CON_PLAT = ["PlayStation", "Xbox", "Nintendo", "Portatīvās spēļu ierīces", "Retro un citas konsoles"];
+const CON_MODELS = ["PS5 Pro", "PS5 Slim", "PS5", "PlayStation Portal", "PS4", "Xbox Series X", "Xbox Series S", "Switch 2", "Switch OLED", "Switch Lite", "Switch", "Steam Deck", "ROG Ally", "Legion Go", "MSI Claw"];
+function consoleInfo(t) {
+  const plat = /playstation|\bps[2-5]\b/i.test(t) ? CON_PLAT[0] : /xbox/i.test(t) ? CON_PLAT[1] : /nintendo|\bswitch\b/i.test(t) ? CON_PLAT[2]
+    : /steam deck|rog ally|legion go|\bclaw\b|ayaneo|handheld|\bgpd\b|onexplayer|onexfly|zotac zone/i.test(t) ? CON_PLAT[3] : CON_PLAT[4];
+  const model = /ps5 pro|playstation 5 pro/i.test(t) ? "PS5 Pro" : /portal/i.test(t) && plat === CON_PLAT[0] ? "PlayStation Portal" : /(?:ps5|playstation 5)\s*slim|slim.*(?:ps5|playstation 5)/i.test(t) ? "PS5 Slim"
+    : /ps5|playstation 5/i.test(t) ? "PS5" : /ps4|playstation 4/i.test(t) ? "PS4" : /series x/i.test(t) ? "Xbox Series X" : /series s/i.test(t) ? "Xbox Series S"
+    : /switch 2/i.test(t) ? "Switch 2" : /switch.*oled|oled.*switch/i.test(t) ? "Switch OLED" : /switch lite/i.test(t) ? "Switch Lite" : /\bswitch\b/i.test(t) ? "Switch"
+    : /steam deck/i.test(t) ? "Steam Deck" : /rog ally/i.test(t) ? "ROG Ally" : /legion go/i.test(t) ? "Legion Go" : /\bclaw\b/i.test(t) ? "MSI Claw" : null;
+  const tb = /(\d+(?:[.,]\d+)?)\s?TB/i.exec(t), gb = /\b(\d{3,4})\s?GB\b/i.exec(t);
+  const cap = tb ? Math.round(parseFloat(tb[1].replace(",", ".")) * 1000) : gb && +gb[1] >= 64 ? +gb[1] : null;
+  const disc = !/^PS5|^Xbox Series/.test(model || "") ? null : /digital|series s|bez diskdzi/i.test(t) ? "Bez diskdziņa (digitālā)" : "Ar diskdziņu";
+  const bundle = /\s\+\s|bundle|komplekt|ar spēl|\bwith\b|(?<!digital )edition|limited/i.test(t) ? "Ar spēli vai īpašs izdevums" : null;
+  return { _plat: plat, _cmodel: model, _cap: cap, _gbx: cap, _cdisc: disc, _bundle: bundle, _color: colorOf(t) };
+}
+// katras jaunās kategorijas apraksts: info funkcija, lauki, kartiņas rinda, salīdzināšanas rindas
+const EXTRA = {
+  dzesetaji: { info: coolerInfo, fill: ["_ctype", "_rad", "_fsize", "_rgb", "_color"],
+    line: (o) => [o._ctype, o._rad ? `${o._rad} mm radiators` : "", o._fsize ? `${o._fsize} mm` : "", o._fpack, o._tdp ? `līdz ${o._tdp} W` : "", o._rgb ? "RGB" : "", o._color],
+    rows: [["Veids", (o) => o._ctype], ["Radiatora izmērs", (o) => (o._rad ? `${o._rad} mm` : null)], ["Ventilatora izmērs", (o) => (o._fsize ? `${o._fsize} mm` : null)], ["Komplektā", (o) => o._fpack], ["Dzesēšanas jauda (TDP)", (o) => (o._tdp ? `līdz ${o._tdp} W` : null)], ["Apgaismojums (RGB)", (o) => (o._rgb ? "Jā" : null)], ["Krāsa", (o) => o._color]] },
+  hdd: { info: hddInfo, fill: ["_cap", "_gbx", "_hform", "_huse", "_rpm", "_cache"],
+    line: (o) => [o._cap ? capFmt(o._cap) : "", o._hform ? o._hform.split(" ")[0] : "", o._rpm ? `${o._rpm} apgr./min` : "", o._huse],
+    rows: [["Apjoms", (o) => (o._cap ? capFmt(o._cap) : null)], ["Paredzēts", (o) => o._huse], ["Izmērs", (o) => o._hform], ["Apgriezieni", (o) => (o._rpm ? `${o._rpm} apgr./min` : null)], ["Kešatmiņa", (o) => (o._cache ? `${o._cache} MB` : null)], ["Savienojums", (o) => o._iface], ["Cena par 1 TB", (o) => (o._gbx ? eur((o.price / o._gbx) * 1000) : null)]] },
+  "skanas-kartes": { info: soundInfo, fill: ["_stype", "_ch"],
+    line: (o) => [o._stype, o._ch, o._usbc],
+    rows: [["Pieslēgums", (o) => o._stype], ["Kanāli", (o) => o._ch], ["USB-C", (o) => (o._usbc ? "Jā" : null)]] },
+  diskdzini: { info: odInfo, fill: ["_dtype", "_disc"],
+    line: (o) => [o._dtype, o._disc, o._usbc],
+    rows: [["Veids", (o) => o._dtype], ["Disku veids", (o) => o._disc], ["USB-C", (o) => (o._usbc ? "Jā" : null)]] },
+  termopasta: { info: pasteInfo, fill: ["_ttype", "_grams", "_wmk"],
+    line: (o) => [o._ttype, o._grams ? `${String(o._grams).replace(".", ",")} g` : "", o._wmk ? `${String(o._wmk).replace(".", ",")} W/mK` : ""],
+    rows: [["Veids", (o) => o._ttype], ["Daudzums", (o) => (o._grams ? `${String(o._grams).replace(".", ",")} g` : null)], ["Siltumvadītspēja", (o) => (o._wmk ? `${String(o._wmk).replace(".", ",")} W/mK` : null)], ["Cena par 1 g", (o) => (o._grams ? eur(o.price / o._grams) : null)]] },
+  konsoles: { info: consoleInfo, fill: ["_plat", "_cmodel", "_cap", "_gbx", "_cdisc"],
+    line: (o) => [o._cmodel || o._plat, o._cap ? capFmt(o._cap) : "", o._cdisc, o._bundle ? "ar spēli / īpašs izdevums" : ""],
+    rows: [["Konsole", (o) => o._plat], ["Modelis", (o) => o._cmodel], ["Atmiņa (vieta spēlēm)", (o) => (o._cap ? capFmt(o._cap) : null)], ["Disku lasītājs", (o) => o._cdisc], ["Komplektā", (o) => o._bundle], ["Krāsa", (o) => o._color]] },
+};
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 const BRAND_RX = /\b(ASUS|MSI|Gigabyte|ASRock|Biostar|Sapphire|NZXT|Supermicro|Zotac|Palit|PNY|Inno3D|Gainward|XFX|PowerColor|Sparkle|Corsair|Kingston|Samsung|Crucial|Seasonic|be quiet|Lian Li|Fractal|Montech|Deepcool|Cooler Master|Thermaltake|Innovation IT|Origin Storage|Hynix|Mushkin|Arctic|Golden Tiger|Jonsplus|Savio|1stCool|Tecnoware|Aspower|Antec|Azza|Effitek|EuroCase|Dahua|ProXtend|Integral|Eagle Power|Intel|AMD)\b/i;
 const BRAND_NAME = { hynix: "SK Hynix", "be quiet": "be quiet!", eurocase: "EuroCase", "1stcool": "1stCool", proxtend: "ProXtend" };
@@ -713,6 +846,7 @@ function annotate(cat, p) {
       const k = caseInfo(`${o.title} | ${p.name}`);
       o._seg = k.seg; o._size = k.size; o._glass = k.glass; o._rgb = k.rgb; o._color = k.color; o._psuinc = k.psu;
     }
+    if (EXTRA[cat]) Object.assign(o, EXTRA[cat].info(`${o.title} | ${p.name}`));
     if (cat === "matesplates") {
       const m = mbInfo(`${o.title} | ${p.name}`);
       o._mbchip = m.chip; o._sock = m.sock; o._seg = m.seg; o._form = m.form; o._mem = m.mem || o._mem; o._wifi = m.wifi; o._mbgen = m.gen;
@@ -732,7 +866,7 @@ function annotate(cat, p) {
     matesplates: ["_mbchip", "_sock", "_form", "_mem", "_wifi", "_mbgen"],
     "barosanas-bloki": ["_watt", "_wband", "_cert", "_modular", "_form", "_atx3"],
     korpusi: ["_size", "_glass", "_rgb", "_color"],
-  }[cat];
+  }[cat] || EXTRA[cat]?.fill;
   if (FILL && p.offers.length > 1) {
     for (const k of FILL) {
       const cnt = new Map();
@@ -757,6 +891,23 @@ const port = (k) => (o) => (o.d && o.d[k] != null ? o.d[k] : null);
 const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => (o._brand !== undefined ? o._brand : o.brand || "Cits"), fmt: (v) => v, sort: alpha },
+  { id: "plat", label: "Konsole", val: (o) => o._plat, fmt: (v) => v, sort: bySort(CON_PLAT) },
+  { id: "cmodel", label: "Modelis", val: (o) => o._cmodel, fmt: (v) => v, sort: bySort(CON_MODELS) },
+  { id: "cdisc", label: "Disku lasītājs", val: (o) => o._cdisc, fmt: (v) => v, sort: alpha },
+  { id: "bundle", label: "Komplektā", val: (o) => o._bundle, fmt: (v) => v, always: true },
+  { id: "ctype", label: "Veids", val: (o) => o._ctype, fmt: (v) => v, sort: bySort(COOL_TYPES) },
+  { id: "rad", label: "Radiatora izmērs", val: (o) => o._rad, fmt: (v) => `${v} mm`, num: true },
+  { id: "fsize", label: "Ventilatora izmērs", val: (o) => o._fsize, fmt: (v) => `${v} mm`, num: true },
+  { id: "huse", label: "Paredzēts", val: (o) => o._huse, fmt: (v) => v, sort: bySort(HDD_USES) },
+  { id: "hform", label: "Izmērs", val: (o) => o._hform, fmt: (v) => v, sort: alpha },
+  { id: "rpm", label: "Apgriezieni", val: (o) => o._rpm, fmt: (v) => `${v} apgr./min`, num: true },
+  { id: "stype", label: "Pieslēgums", val: (o) => o._stype, fmt: (v) => v, sort: alpha },
+  { id: "ch", label: "Kanāli", val: (o) => o._ch, fmt: (v) => v, sort: bySort(["7.1 (telpiskā skaņa)", "5.1", "Stereo (2.0)"]) },
+  { id: "dtype", label: "Veids", val: (o) => o._dtype, fmt: (v) => v, sort: alpha },
+  { id: "disc", label: "Disku veids", val: (o) => o._disc, fmt: (v) => v, sort: bySort(["Blu-ray (arī DVD un CD)", "DVD un CD", "Tikai CD"]) },
+  { id: "usbc", label: "USB-C", val: (o) => o._usbc, fmt: (v) => v, always: true },
+  { id: "ttype", label: "Veids", val: (o) => o._ttype, fmt: (v) => v, sort: bySort(PASTE_TYPES) },
+  { id: "grams", label: "Daudzums", val: (o) => o._grams, fmt: (v) => `${String(v).replace(".", ",")} g`, num: true, asc: true },
   { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort([...SEG_ORDER, ...MB_SEG.slice(3)]) },
   { id: "use", label: "Lietojums", val: (o) => o._uses || o._use, fmt: (v) => v, sort: bySort([...SSD_USES, ...RAM_USES]) },
   { id: "cap", label: "Apjoms", val: (o) => o._cap, fmt: capFmt, num: true },
@@ -999,8 +1150,14 @@ function viewCategory(cat, sort) {
     "psu-cert": (a, b) => certRank(a) - certRank(b) || a.min_price - b.min_price,
     "psu-perw": (a, b) => a.min_price / (psuOf(a) || 1e-6) - b.min_price / (psuOf(b) || 1e-6),
   });
-  const pre = { procesori: "cpu-", "barosanas-bloki": "psu-", "operativa-atmina": "ram-", ssd: "ssd-", matesplates: "mb-" }[cat];
-  const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !/^(cpu|ram|ssd|mb|psu)-/.test(sort) : !!pre && sort.startsWith(pre));
+  const hddOf = (p) => Math.max(0, ...p.offers.map((o) => o._gbx || 0)), gOf = (p) => Math.max(0, ...p.offers.map((o) => o._grams || 0));
+  Object.assign(sorters, {
+    "hdd-gb": (a, b) => hddOf(b) - hddOf(a) || a.min_price - b.min_price,
+    "hdd-pertb": (a, b) => a.min_price / (hddOf(a) || 1e-6) - b.min_price / (hddOf(b) || 1e-6),
+    "tp-perg": (a, b) => a.min_price / (gOf(a) || 1e-6) - b.min_price / (gOf(b) || 1e-6),
+  });
+  const pre = { hdd: "hdd-", termopasta: "tp-", procesori: "cpu-", "barosanas-bloki": "psu-", "operativa-atmina": "ram-", ssd: "ssd-", matesplates: "mb-" }[cat];
+  const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !/^(cpu|ram|ssd|mb|psu|hdd|tp)-/.test(sort) : !!pre && sort.startsWith(pre));
   if (!sortOk) sort = "price";
   ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
@@ -1023,6 +1180,8 @@ function viewCategory(cat, sort) {
             ${cat === "ssd" ? '<option value="ssd-fast">Ātrākie vispirms</option><option value="ssd-gb">Lielākais apjoms vispirms</option><option value="ssd-pertb">Lētākā cena par 1 TB</option>' : ""}
             ${cat === "barosanas-bloki" ? '<option value="psu-w">Jaudīgākie vispirms</option><option value="psu-cert">Efektīvākie (80 PLUS) vispirms</option><option value="psu-perw">Lētākā cena par 100 W</option>' : ""}
             ${cat === "matesplates" ? '<option value="mb-new">Jaunākā platforma vispirms</option><option value="mb-wifi">Ar WiFi vispirms</option>' : ""}
+            ${cat === "hdd" ? '<option value="hdd-gb">Lielākais apjoms vispirms</option><option value="hdd-pertb">Lētākā cena par 1 TB</option>' : ""}
+            ${cat === "termopasta" ? '<option value="tp-perg">Lētākā cena par 1 g</option>' : ""}
             <option value="name">Pēc nosaukuma</option>
           </select></div>
         ${filterChips(f)}
@@ -1323,7 +1482,7 @@ function viewProduct(cat, key, vram = 0) {
         <div class="panel-head"><h3>Cenu vēsture<div class="muted small">${histLbl}</div></h3>
           <div class="pills" id="range">${[[90, "3M", "3 mēneši"], [180, "6M", "6 mēneši"], [365, "1G", "1 gads"]].map(([v, l, t]) => `<button data-d="${v}" title="${t}" class="${v === 90 ? "on" : ""}">${l}</button>`).join("")}</div></div>
         <button class="spark-btn" id="spark" aria-label="Atvērt lielu cenu grafiku">${sparkHtml(cat, hkey, 90)}</button>
-        ${s ? specPanel(p, s, best, !!pick) : ""}
+        ${s ? specPanel(p, s, best, !!pick) : EXTRA[cat] ? (() => { const rows = EXTRA[cat].rows.map(([l, fn]) => [l, fn(best) ?? p.offers.map(fn).find((x) => x != null)]).filter(([, v]) => v != null); return rows.length ? `<div class="p-specs"><h3>Specifikācijas</h3><div class="muted small">nolasīts no veikala apraksta</div><table class="spec">${rows.map(([th, td]) => `<tr><th>${esc(th)}</th><td>${esc(td)}</td></tr>`).join("")}</table></div>` : ""; })() : ""}
       </div>
     </div>
     <div class="cat-layout p-layout">
@@ -1370,7 +1529,7 @@ function viewProduct(cat, key, vram = 0) {
 // ---------- konkrētu piedāvājumu (karšu) salīdzināšana ----------
 const MAX_OCMP = 4;
 const oid = (cat, key, o) => `${cat}|${key}|${o.url}`;
-const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"], "barosanas-bloki": ["Barošanas bloku", "Barošanas bloki", "blokus"], korpusi: ["Korpusu", "Korpusi", "korpusus"] };
+const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"], "barosanas-bloki": ["Barošanas bloku", "Barošanas bloki", "blokus"], korpusi: ["Korpusu", "Korpusi", "korpusus"], dzesetaji: ["Dzesētāju", "Dzesētāji", "dzesētājus"], hdd: ["Disku", "Diski", "diskus"], "skanas-kartes": ["Skaņas karšu", "Skaņas kartes", "kartes"], diskdzini: ["Diskdziņu", "Diskdziņi", "diskdziņus"], termopasta: ["Termopastu", "Termopastas", "termopastas"], konsoles: ["Konsoļu", "Konsoles", "konsoles"] };
 const ocmpWords = (cat) => OCMP_WORDS[cat] || ["Preču", "Preces", "preces"];
 function findOffer(id) {
   const [cat, key, ...rest] = id.split("|");
@@ -1497,7 +1656,7 @@ function viewOfferCompare() {
     ["Enerģijas patēriņš", (it) => v(it.o.d?.tdp || sp(it).tdp ? `${it.o.d?.tdp || sp(it).tdp} W` : null), () => false],
     ["Ieteicamais barošanas bloks", (it) => v(it.o.d?.psu ? `${it.o.d.psu} W` : null), () => false],
   ];
-  const allRows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : cat === "matesplates" ? mbRows : cat === "barosanas-bloki" ? psuRows : cat === "korpusi" ? caseRows : [["Modelis", (it) => esc(it.p.name), () => false]])];
+  const allRows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : cat === "matesplates" ? mbRows : cat === "barosanas-bloki" ? psuRows : cat === "korpusi" ? caseRows : EXTRA[cat] ? EXTRA[cat].rows.map(([l, fn]) => [l, (it) => esc(v(fn(it.o))), () => false]) : [["Modelis", (it) => esc(it.p.name), () => false]])];
   // rindas, kurās nevienam salīdzināmajam nav datu, nerāda
   const rows = allRows.filter(([, fn]) => items.some((it) => !/^\s*(–|-|Nav norādīts)?\s*$/.test(String(fn(it)))));
   const hidden = allRows.length - rows.length;
@@ -1596,6 +1755,7 @@ function viewCompareGeneric(items) {
       ["Jaunajām videokartēm (ATX 3 / PCIe 5)", (i) => (first(i, "_atx3") ? "Jā" : "–"), () => false],
       ["Cena par 100 W", (i) => (first(i, "_watt") ? eur((i.min_price / first(i, "_watt")) * 100) : "–"), (i) => !!first(i, "_watt") && i.min_price / first(i, "_watt") === Math.min(...items.filter((x) => first(x, "_watt")).map((x) => x.min_price / first(x, "_watt")))],
     ] : []),
+    ...(EXTRA[items[0].cat] ? EXTRA[items[0].cat].rows.map(([l, fn]) => [l, (i) => esc(i.offers.map(fn).find((x) => x != null) ?? "–"), () => false]) : []),
     ...(items[0].cat === "korpusi" ? [
       ["Paredzēts", (i) => esc(first(i, "_seg") || "–"), () => false],
       ["Izmērs", (i) => esc(first(i, "_size") || "–"), () => false],

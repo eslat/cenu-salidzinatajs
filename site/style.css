@@ -338,3 +338,20 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .fmore>summary::before{content:"▸ ";}.fmore[open]>summary::before{content:"▾ ";}.fmore>summary::-webkit-details-marker{display:none}
 .fvend{margin:2px 0}.fvend>summary{color:var(--text);font-size:16px}.fvend .fcount{color:var(--muted);font-weight:400}
 .fvend[open]>summary{color:var(--accent)}.fvend .fopt{padding-left:14px}
+/* spēļu zonas pults ikona: uzvedot peli, pogas pamirgo un pults sašūpojas ~2 s */
+.sec-btn .pad-ic{width:48px;height:34px}
+.pad-ic .pad{transform-box:fill-box;transform-origin:center}
+.pad-ic .pb{transform-box:fill-box;transform-origin:center}
+.sec:hover .pad-ic .pad,.sec.open .pad-ic .pad,#drawer-secs button:hover .pad-ic .pad{animation:padwob 2s ease-in-out 1}
+.sec:hover .pad-ic .pb,.sec.open .pad-ic .pb,#drawer-secs button:hover .pad-ic .pb{animation:padpress .5s ease-in-out 4}
+.pad-ic .b2{animation-delay:.12s!important}.pad-ic .b3{animation-delay:.24s!important}.pad-ic .b4{animation-delay:.36s!important}
+@keyframes padwob{0%,100%{transform:rotate(0)}15%{transform:rotate(-7deg)}35%{transform:rotate(6deg)}55%{transform:rotate(-4deg)}75%{transform:rotate(2deg)}}
+@keyframes padpress{0%,100%{transform:scale(1);fill:transparent}50%{transform:scale(.6);fill:currentColor}}
+.sec.open .pad-ic,.sec-btn.on .pad-ic{color:var(--accent)}
+/* ☰ izvēlnes sadaļas kreisajā pusē */
+#drawer-secs{display:flex;flex-direction:column;gap:4px}
+#drawer-secs button{display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:10px;padding:10px 12px;color:var(--text);font:inherit;font-size:18px;font-weight:800;cursor:pointer;text-align:left}
+#drawer-secs button svg{width:44px;height:31px;flex:none}
+#drawer-secs button:hover,#drawer-secs button.on{background:var(--panel2);color:var(--accent)}
+@media(max-width:700px){#drawer-secs{flex-direction:row;flex-wrap:wrap}#drawer-secs button{font-size:16px}}
+#drawer-secs button:hover .gpu-ic .fan{animation:fanspin 2s cubic-bezier(.25,.6,.35,1) 1}

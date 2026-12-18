@@ -23,6 +23,9 @@ class M79(Shop):
         "matesplates": "https://www.m79.lv/c/category/Matesplates",
         "barosanas-bloki": "https://www.m79.lv/c/category/Barosanas+bloki+(PSU)",
         "korpusi": "https://www.m79.lv/c/category/Datoru+korpusi",
+        "dzesetaji": "https://www.m79.lv/c/category/Datoru+dzesetaji",
+        "hdd": "https://www.m79.lv/c/category/Cietie+diski+(HDD)",
+        "diskdzini": "https://www.m79.lv/c/category/Diskdzini+(Blu-Ray,+CD,+DVD)",
         "termopasta": "https://www.m79.lv/c/category/Termopasta+datoram",
     }
 
