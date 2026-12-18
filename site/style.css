@@ -333,3 +333,6 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .p-specs .bar{width:70px;display:inline-block;vertical-align:middle}
 .img-well .ph-ic svg.ph-col{stroke-width:2.2;width:78%}
 .top{position:relative}
+.fpop{font-size:13px;color:var(--muted);margin:2px 0 4px;text-transform:uppercase;letter-spacing:.04em}
+.fmore{margin-top:6px}.fmore>summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:15px;padding:6px 0;list-style:none}
+.fmore>summary::before{content:"▸ ";}.fmore[open]>summary::before{content:"▾ ";}.fmore>summary::-webkit-details-marker{display:none}

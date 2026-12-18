@@ -816,11 +816,24 @@ function filterSidebar(offers, f, skip = []) {
   }).filter((g) => g.vals.length > (g.fc.always ? 0 : 1) || (f[g.fc.id] || []).length);
   const closed = closedGroups();
   const sect = (id, label, body) => `<details class="fgroup" data-g="${id}" ${closed.includes(id) ? "" : "open"}><summary>${label}</summary>${body}</details>`;
+  const opt = (fc, sel) => ([v, n]) => `<label class="fopt ${n ? "" : "zero"}"><input type="checkbox" data-facet="${fc.id}" value="${esc(v)}" ${sel.includes(v) ? "checked" : ""}>
+        <span class="fname">${esc(fc.fmt(v))} <span class="fcount">(${n})</span></span></label>`;
+  const POP_BRANDS = new Set(["Samsung", "Western Digital", "Kingston", "Crucial", "Lexar", "SanDisk", "ADATA", "Kioxia", "Corsair", "Seagate", "Goodram", "Patriot", "G.Skill", "TeamGroup",
+    "ASUS", "MSI", "Gigabyte", "ASRock", "Palit", "Zotac", "Sapphire", "PowerColor", "XFX", "Inno3D", "Gainward", "PNY", "Intel", "AMD",
+    "Seasonic", "be quiet!", "DeepCool", "Cooler Master", "Thermaltake", "FSP", "Chieftec", "NZXT", "Lian Li", "Fractal Design", "Phanteks", "Montech", "HYTE", "Jonsbo"]);
+  // ražotāji: populārākie (visvairāk preču) redzami uzreiz, pārējie sakļauti zem "Citi ražotāji"
+  const optsHtml = (fc, vals, sel) => {
+    if (fc.id !== "brand" || vals.length <= 10) return vals.map(opt(fc, sel)).join("");
+    const top = new Set(vals.filter(([v]) => POP_BRANDS.has(v)).map(([v]) => v));
+    const main = vals.filter(([v]) => top.has(v)), rest = vals.filter(([v]) => !top.has(v)).sort((a, b) => (a[0] === "Cits") - (b[0] === "Cits"));
+    const open = rest.some(([v]) => sel.includes(v));
+    return `<div class="fpop">Populārākie</div>${main.map(opt(fc, sel)).join("")}
+      <details class="fmore" ${open ? "open" : ""}><summary>Citi ražotāji (${rest.length})</summary>${rest.map(opt(fc, sel)).join("")}</details>`;
+  };
   const groupHtml = ({ fc, vals }) => {
     const sel = f[fc.id] || [];
     return sect(fc.id, fc.label, `${fc.search && vals.length > 8 ? `<input type="search" class="fsearch" placeholder="Meklēt" data-fs="${fc.id}">` : ""}
-      <div class="fopts" data-fo="${fc.id}">${vals.map(([v, n]) => `<label class="fopt ${n ? "" : "zero"}"><input type="checkbox" data-facet="${fc.id}" value="${esc(v)}" ${sel.includes(v) ? "checked" : ""}>
-        <span class="fname">${esc(fc.fmt(v))} <span class="fcount">(${n})</span></span></label>`).join("")}</div>`);
+      <div class="fopts" data-fo="${fc.id}">${optsHtml(fc, vals, sel)}</div>`);
   };
   const priceHtml = pMax > pMin ? sect("price", "Cena", `<div class="prange">
       <div class="dual"><div class="track"></div><div class="fill" id="pfill"></div>
@@ -864,6 +877,7 @@ function bindSidebar(cat, f, rerender0, { pMin, pMax }) {
   $app.querySelectorAll("[data-fs]").forEach((inp) => (inp.oninput = () => {
     const t = inp.value.toLowerCase().trim();
     $app.querySelectorAll(`[data-fo="${inp.dataset.fs}"] .fopt`).forEach((l) => { l.hidden = t && !l.textContent.toLowerCase().includes(t); });
+    $app.querySelectorAll(`[data-fo="${inp.dataset.fs}"] .fmore`).forEach((d) => { if (t) d.open = true; });
   }));
   const plo = document.getElementById("plo");
   if (plo) {
