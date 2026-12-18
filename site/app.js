@@ -795,7 +795,8 @@ function applyFilters(p, f) {
   const vram = vs.length === 1 && (p.vrams || []).includes(+vs[0]) ? +vs[0] : 0;
   return { ...p, offers, vram, hkey: vram ? `${p.key}@${vram}` : p.key, min_price: offers[0].price, shop_count: new Set(offers.map((o) => o.shop)).size, filtered: filtersActive(f) };
 }
-const closedGroups = () => { try { return JSON.parse(localStorage.getItem("fclosed")) || []; } catch { return []; } };
+// filtru sadaļas pēc lapas ielādes visas aizvērtas; atvērtās atceras tikai līdz pārlādei (vai ja tajā ir izvēlēts filtrs)
+const FOPEN = new Set();
 
 // filtru josla: offers = visi piedāvājumi, no kuriem skaita; skip = filtri, ko šeit nerāda
 function filterSidebar(offers, f, skip = []) {
@@ -814,8 +815,8 @@ function filterSidebar(offers, f, skip = []) {
     const vals = [...counts.entries()].sort(fc.num ? (a, b) => a[0] - b[0] : fc.sort || ((a, b) => b[1] - a[1]));
     return { fc, vals };
   }).filter((g) => g.vals.length > (g.fc.always ? 0 : 1) || (f[g.fc.id] || []).length);
-  const closed = closedGroups();
-  const sect = (id, label, body) => `<details class="fgroup" data-g="${id}" ${closed.includes(id) ? "" : "open"}><summary>${label}</summary>${body}</details>`;
+  const isOn = (id) => FOPEN.has(id) || (id === "price" ? !!f.price : (f[id] || []).length > 0);
+  const sect = (id, label, body) => `<details class="fgroup" data-g="${id}" ${isOn(id) ? "open" : ""}><summary>${label}</summary>${body}</details>`;
   const opt = (fc, sel) => ([v, n]) => `<label class="fopt ${n ? "" : "zero"}"><input type="checkbox" data-facet="${fc.id}" value="${esc(v)}" ${sel.includes(v) ? "checked" : ""}>
         <span class="fname">${esc(fc.fmt(v))} <span class="fcount">(${n})</span></span></label>`;
   const POP_BRANDS = new Set(["Samsung", "Western Digital", "Kingston", "Crucial", "Lexar", "SanDisk", "ADATA", "Kioxia", "Corsair", "Seagate", "Goodram", "Patriot", "G.Skill", "TeamGroup",
@@ -832,7 +833,7 @@ function filterSidebar(offers, f, skip = []) {
         if (!items.length) return "";
         const n = items.reduce((a, [, c]) => a + c, 0), open = items.some(([v]) => sel.includes(v));
         const o2 = (x) => opt({ ...fc, fmt: (v) => v.replace(rx, "").replace(/^GeForce /, "") }, sel)(x);
-        return `<details class="fmore fvend" ${open ? "open" : ""}><summary>${g} <span class="fcount">(${n})</span></summary>${items.map(o2).join("")}</details>`;
+        return `<details class="fmore fvend" data-g="chip:${g}" ${open || FOPEN.has(`chip:${g}`) ? "open" : ""}><summary>${g} <span class="fcount">(${n})</span></summary>${items.map(o2).join("")}</details>`;
       }).join("");
       return html + vals.filter(([v]) => !used.has(v)).map(opt(fc, sel)).join("");
     }
@@ -841,7 +842,7 @@ function filterSidebar(offers, f, skip = []) {
     const main = vals.filter(([v]) => top.has(v)), rest = vals.filter(([v]) => !top.has(v)).sort((a, b) => (a[0] === "Cits") - (b[0] === "Cits"));
     const open = rest.some(([v]) => sel.includes(v));
     return `<div class="fpop">Populārākie</div>${main.map(opt(fc, sel)).join("")}
-      <details class="fmore" ${open ? "open" : ""}><summary>Citi ražotāji (${rest.length})</summary>${rest.map(opt(fc, sel)).join("")}</details>`;
+      <details class="fmore" data-g="brand:more" ${open || FOPEN.has("brand:more") ? "open" : ""}><summary>Citi ražotāji (${rest.length})</summary>${rest.map(opt(fc, sel)).join("")}</details>`;
   };
   const groupHtml = ({ fc, vals }) => {
     const sel = f[fc.id] || [];
@@ -883,9 +884,8 @@ function bindSidebar(cat, f, rerender0, { pMin, pMax }) {
     if (b.dataset.rm === "price") delete f.price; else f[b.dataset.rm] = (f[b.dataset.rm] || []).filter((x) => x !== b.dataset.v);
     setFilters(cat, f); rerender();
   }));
-  $app.querySelectorAll(".fgroup").forEach((d) => d.addEventListener("toggle", () => {
-    const c = new Set(closedGroups()); d.open ? c.delete(d.dataset.g) : c.add(d.dataset.g);
-    localStorage.setItem("fclosed", JSON.stringify([...c]));
+  $app.querySelectorAll("details[data-g]").forEach((d) => d.addEventListener("toggle", (e) => {
+    e.stopPropagation(); d.open ? FOPEN.add(d.dataset.g) : FOPEN.delete(d.dataset.g);
   }));
   $app.querySelectorAll("[data-fs]").forEach((inp) => (inp.oninput = () => {
     const t = inp.value.toLowerCase().trim();
