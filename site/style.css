@@ -355,3 +355,21 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 #drawer-secs button:hover,#drawer-secs button.on{background:var(--panel2);color:var(--accent)}
 @media(max-width:700px){#drawer-secs{flex-direction:row;flex-wrap:wrap}#drawer-secs button{font-size:16px}}
 #drawer-secs button:hover .gpu-ic .fan{animation:fanspin 2s cubic-bezier(.25,.6,.35,1) 1}
+/* saziņas forma un ziņu skats */
+.contact{display:grid;grid-template-columns:1fr 1.4fr;gap:30px;align-items:start}
+.contact-info{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
+.contact-info h3{margin:6px 0 6px;font-size:19px}.contact-info p{margin:0 0 14px;font-size:17px;line-height:1.5;color:var(--muted)}
+.cform{display:flex;flex-direction:column;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.cform label{display:flex;flex-direction:column;gap:6px;font-size:17px;font-weight:600}
+.cform input,.cform select,.cform textarea{font:inherit;font-size:17px;font-weight:400;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+.cform textarea{resize:vertical}.cform .btn{align-self:flex-start;font-size:18px;padding:12px 22px;border:0;cursor:pointer}
+.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cform-msg{margin:0;font-size:17px}.cform-msg.ok{color:#34d399}.cform-msg.err{color:#f87171}
+@media(max-width:800px){.contact{grid-template-columns:1fr}}
+.akey{display:flex;gap:10px;align-items:center;margin-bottom:18px}.akey input{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);min-width:280px}
+.akey .btn{border:0;cursor:pointer}
+.amsg{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:12px}
+.amsg-h{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.amsg-who{margin-top:4px}.amsg-t{white-space:pre-wrap;margin:10px 0}
+.tl-mail .flap{transform-box:fill-box;transform-origin:50% 0}
+.tl-mail:hover .flap{animation:flap 1.2s ease-in-out 1}
+@keyframes flap{0%,100%{transform:scaleY(1)}40%{transform:scaleY(-.6)}70%{transform:scaleY(1.1)}}

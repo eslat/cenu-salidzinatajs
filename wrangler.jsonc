@@ -1,6 +1,11 @@
-// Cloudflare Workers statiskā lapa: publicē tikai mapi site/
+// Cloudflare Worker: statiskā lapa (mape site/) + mazs API saziņas formai (/api/*)
 {
   "name": "cenu-salidzinatajs",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./site" }
+  "main": "worker/index.js",
+  "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  // ziņas no saziņas formas (KV krātuve tiek izveidota automātiski pirmajā publicēšanā)
+  "kv_namespaces": [{ "binding": "MSGS" }],
+  // administratora atslēgas SHA-256 (pati atslēga nav repozitorijā)
+  "vars": { "ADMIN_HASH": "021b7ae3054214e8ead523d38e60469797acd45297d70149f337d47e30c31b8b" }
 }

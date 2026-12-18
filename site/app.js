@@ -222,6 +222,8 @@ function route() {
   else if (parts[0] === "meklet") viewSearch(parts.slice(1).join("/"));
   else if (parts[0] === "salidzinat") viewCompare();
   else if (parts[0] === "salidzinat-kartes") viewOfferCompare();
+  else if (parts[0] === "sazinaties") viewContact();
+  else if (parts[0] === "admin") viewAdmin();
   else viewHome();
   renderCompareBar();
 }
@@ -1851,6 +1853,71 @@ function viewSearch(q) {
 
 // ---------- piezīme pirms pārejas uz veikalu ----------
 // Dažiem veikaliem nosaukumi ne vienmēr precīzi atbilst modelim; pirms pārejas parādām neitrālu atgādinājumu.
+// ---------- saziņa: forma veikaliem un citiem; ziņas redzamas lapā #/admin (ar atslēgu) ----------
+function viewContact() {
+  nav(null);
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Sazināties</div>
+    <h1>Sazināties ar mums</h1>
+    <div class="contact">
+      <div class="contact-info">
+        <h3>Esi veikals?</h3>
+        <p>Vēlies, lai tavas preces un cenas būtu redzamas CenuRadars? Uzraksti mums, un mēs sazināsimies.</p>
+        <h3>Pamanīji kļūdu?</h3>
+        <p>Nepareiza cena, prece nepareizā kategorijā vai kas cits – raksti droši.</p>
+      </div>
+      <form id="cform" class="cform" novalidate>
+        <label>Par ko raksti?
+          <select name="topic"><option>Esmu veikals – gribu būt CenuRadars</option><option>Sadarbība / reklāma</option><option>Kļūda lapā</option><option>Cits jautājums</option></select></label>
+        <label>Vārds <input name="name" maxlength="100" autocomplete="name"></label>
+        <label>Uzņēmums (ja ir) <input name="company" maxlength="150" autocomplete="organization"></label>
+        <label>E-pasts vai tālrunis * <input name="contact" maxlength="150" required></label>
+        <label>Ziņa * <textarea name="message" rows="6" maxlength="3000" required></textarea></label>
+        <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" type="submit">Nosūtīt ziņu</button>
+        <p class="cform-msg" id="cmsg" role="status"></p>
+      </form>
+    </div>`;
+  const fm = document.getElementById("cform"), out = document.getElementById("cmsg");
+  fm.onsubmit = async (e) => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(fm));
+    if (!d.contact.trim() || d.message.trim().length < 5) { out.className = "cform-msg err"; out.textContent = "Lūdzu, ieraksti e-pastu vai tālruni un ziņu."; return; }
+    fm.querySelector("button").disabled = true; out.className = "cform-msg"; out.textContent = "Sūta…";
+    try {
+      const r = await fetch("/api/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(d) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || "Neizdevās nosūtīt");
+      fm.reset(); out.className = "cform-msg ok"; out.textContent = "Paldies! Ziņa nosūtīta. Mēs atbildēsim drīzumā.";
+    } catch (err) { out.className = "cform-msg err"; out.textContent = err.message; }
+    fm.querySelector("button").disabled = false;
+  };
+}
+async function viewAdmin() {
+  nav(null);
+  const key = localStorage.getItem("adminKey") || "";
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Ziņas</div><h1>Saņemtās ziņas</h1>
+    <form id="akey" class="akey"><input type="password" name="k" placeholder="Administratora atslēga" value="${esc(key)}" autocomplete="current-password"><button class="btn" type="submit">Atvērt</button>
+    ${key ? '<button type="button" class="linkbtn" id="alogout">Iziet</button>' : ""}</form><div id="alist"></div>`;
+  document.getElementById("akey").onsubmit = (e) => { e.preventDefault(); localStorage.setItem("adminKey", e.target.k.value.trim()); viewAdmin(); };
+  const lo = document.getElementById("alogout"); if (lo) lo.onclick = () => { localStorage.removeItem("adminKey"); viewAdmin(); };
+  if (!key) return;
+  const box = document.getElementById("alist");
+  box.innerHTML = '<p class="muted">Ielādē…</p>';
+  const r = await fetch("/api/messages", { headers: { "x-admin-key": key } }).catch(() => null);
+  const j = r ? await r.json().catch(() => ({})) : {};
+  if (!r || !r.ok) { box.innerHTML = `<p class="empty">${esc(j.error || "Neizdevās ielādēt")}</p>`; return; }
+  const ms = j.messages || [];
+  box.innerHTML = ms.length ? `<p class="muted">${pl(ms.length, "ziņa", "ziņas")}</p>` + ms.map((m) => `<div class="amsg">
+      <div class="amsg-h"><b>${esc(m.topic || "Ziņa")}</b><span class="muted">${esc(new Date(m.at).toLocaleString("lv-LV"))}${m.country ? ` · ${esc(m.country)}` : ""}</span></div>
+      <div class="amsg-who">${esc([m.name, m.company].filter(Boolean).join(", ") || "—")} · <b>${esc(m.contact)}</b></div>
+      <p class="amsg-t">${esc(m.message)}</p>
+      <button class="linkbtn" data-del="${esc(m.id)}">Dzēst</button></div>`).join("") : '<p class="empty">Ziņu vēl nav.</p>';
+  box.querySelectorAll("[data-del]").forEach((b) => (b.onclick = async () => {
+    if (b.dataset.sure !== "1") { b.dataset.sure = "1"; b.textContent = "Tiešām dzēst? Spied vēlreiz"; return; }
+    await fetch(`/api/messages/${encodeURIComponent(b.dataset.del)}`, { method: "DELETE", headers: { "x-admin-key": key } });
+    viewAdmin();
+  }));
+}
 const SHOP_NOTES = {
   m79: "Šī veikala preču nosaukumos modelis vai atmiņas apjoms ne vienmēr ir norādīts precīzi. CenuRadars preci piesaista pēc ražotāja preces koda, nevis tikai pēc nosaukuma. Pirms pirkuma lūdzu pārbaudi preces kodu un tehniskos parametrus veikala lapā.",
 };
