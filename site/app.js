@@ -208,15 +208,15 @@ function cpuInfo(t) {
     /epyc|xeon|serwer|servera|\bCLX\s?\d{4}/i.test(t) ? "Serverim"
     : /threadripper|\d{4}wx\b|sp6/i.test(t) ? "Darbstacijai"
     : /mobile|laptop|notebook|klēpjdator|\b(?:i[3579]-\d{4,5}|ryzen\s*\d\s*\d{4})(?:hx|hs|h|u)\b/i.test(t) ? "Klēpjdatoram"
-    : fam ? "Galddatoram" : null;
+    : fam ? "Stacionāram datoram" : null;
   let sock = (/\bS?(AM[45]|AM3\+?|FM2\+?|sTR5|sTRX4|SP[356])\b/i.exec(t) || [])[1];
   const lga = /(?:FC)?LGA\s?-?(\d{4})|\bS(\d{4})\b|socket\s*(\d{4})/i.exec(t);
   if (!sock && lga) sock = `LGA${lga[1] || lga[2] || lga[3]}`;
   if (!sock) {
     const r = /ryz(?:en)?\s*(?:[3579]\s*)?(?:pro\s*)?(\d)\d{3}/i.exec(t), ic = /\bi[3579][- ]?(\d{4,5})/i.exec(t), u = /ultra\s*(?:core\s*)?[579]\s*(\d)\d{2}/i.exec(t);
-    if (r && seg === "Galddatoram") sock = +r[1] >= 7 ? "AM5" : "AM4";
-    else if (u && seg === "Galddatoram") sock = u[1] === "2" ? "LGA1851" : null;
-    else if (ic && seg === "Galddatoram") { const g = ic[1].length === 5 ? +ic[1].slice(0, 2) : +ic[1][0]; sock = g >= 12 ? "LGA1700" : g >= 10 ? "LGA1200" : g >= 6 ? "LGA1151" : null; }
+    if (r && seg === "Stacionāram datoram") sock = +r[1] >= 7 ? "AM5" : "AM4";
+    else if (u && seg === "Stacionāram datoram") sock = u[1] === "2" ? "LGA1851" : null;
+    else if (ic && seg === "Stacionāram datoram") { const g = ic[1].length === 5 ? +ic[1].slice(0, 2) : +ic[1][0]; sock = g >= 12 ? "LGA1700" : g >= 10 ? "LGA1200" : g >= 6 ? "LGA1151" : null; }
   }
   if (sock) sock = sock.toUpperCase().replace("STR", "sTR");
   const c = /\b(\d{1,3})\s*C\s*\/\s*\d+\s*T\b|\b(\d{1,3})\s*\/\s*\d{1,3}\s*T\b|\b(\d{1,3})\s*(?:kodol|core\b|cores)|\b(\d{1,3})x\s*\d[.,]\d/i.exec(t);
@@ -226,7 +226,7 @@ function cpuInfo(t) {
 }
 const FAM_ORDER = ["Core Ultra 9", "Core Ultra 7", "Core Ultra 5", "Core i9", "Core i7", "Core i5", "Core i3", "Intel Processor", "Pentium", "Celeron", "Core 2", "Intel Xeon",
   "Ryzen 9", "Ryzen 7", "Ryzen 5", "Ryzen 3", "Ryzen Threadripper", "Ryzen Threadripper PRO", "Athlon", "AMD A sērija", "AMD FX", "AMD EPYC"];
-const SEG_ORDER = ["Galddatoram", "Klēpjdatoram", "Darbstacijai", "Serverim"];
+const SEG_ORDER = ["Stacionāram datoram", "Klēpjdatoram", "Darbstacijai", "Serverim"];
 const bySort = (order) => (a, b) => order.indexOf(a[0]) - order.indexOf(b[0]);
 // operatīvās atmiņas parametri no nosaukuma: kopējais apjoms, moduļu skaits, frekvence, CL, kam paredzēta
 function ramInfo(t) {
@@ -251,7 +251,7 @@ function ramInfo(t) {
   if (mhz && (mhz < 1000 || mhz > 12000)) mhz = null;
   const cl = +((/\bCL\s*-?\s*(\d{2})\b/i.exec(t) || [])[1] || (gsk ? gsk[3] : 0)) || null;
   const seg = /so-?dimm|notebook|laptop|klēpjdator|portatīv/i.test(t) ? "Klēpjdatoram"
-    : /rdimm|registered|\breg\b|server|servera|\bECC\b(?! No)/i.test(t) && !/ECC No/i.test(t) ? "Serverim" : "Galddatoram";
+    : /rdimm|registered|\breg\b|server|servera|\bECC\b(?! No)/i.test(t) && !/ECC No/i.test(t) ? "Serverim" : "Stacionāram datoram";
   const mem = gsk ? `DDR${gsk[1]}` : null;
   return { gb, kit, mhz, cl, seg, mem };
 }
@@ -304,7 +304,7 @@ const FACETS = [
   { id: "shop", label: "Veikals", val: (o) => o.shop, fmt: (v) => shopName(v), sort: alpha },
   { id: "stock", label: "Pieejamība", val: (o) => (o.in_stock ? "y" : null), fmt: () => "Tikai pieejams uzreiz", always: true },
 ];
-const getFilters = (cat) => { try { return JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; } catch { return {}; } };
+const getFilters = (cat) => { try { const f = JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; if (f.seg) f.seg = f.seg.map((v) => (v === "Galddatoram" ? "Stacionāram datoram" : v)); return f; } catch { return {}; } };
 const setFilters = (cat, f) => sessionStorage.setItem(`flt-${cat}`, JSON.stringify(f));
 const priceOk = (o, f) => !f.price || (o.price >= f.price[0] && o.price <= f.price[1]);
 const offerPasses = (o, f, skip) => (skip === "price" || priceOk(o, f)) &&
