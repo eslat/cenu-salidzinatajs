@@ -325,3 +325,9 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 #drawer-nav a{display:block;padding:10px 12px;font-size:17px}
 @media(max-width:700px){.drop-box{grid-template-columns:1fr;padding:14px}.drop-sec{border-right:0;border-bottom:1px solid var(--line);padding:0 0 8px;margin-bottom:8px}#drawer-nav{grid-template-columns:1fr}.menu-btn small{display:none}}
 .menu-btn small{font-size:13px;color:var(--text)}
+/* specifikācijas labajā pusē zem cenu grafika */
+.p-specs{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.p-specs h3{margin:0;font-size:18px}.p-specs .small{margin:2px 0 8px}
+.p-specs .spec{width:100%;font-size:14px}.p-specs .spec th{width:48%;font-weight:500;padding:6px 8px 6px 0}.p-specs .spec td{padding:6px 0;font-weight:600}
+.p-specs .na{color:var(--muted);font-weight:400;font-style:italic;font-size:13px}
+.p-specs .bar{width:70px;display:inline-block;vertical-align:middle}

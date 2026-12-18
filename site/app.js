@@ -178,6 +178,32 @@ function gpuIcon() {
     <path d="M4 8h4v32H4"/><rect x="10" y="9" width="54" height="30" rx="6"/>
     ${fan(25)}${fan(49)}<path d="M18 39v6h5.5v-3h2v3H56v-6"/><path stroke-width=".8" d="${[19.8, 21.6].map((x) => `M${x} 40.5v3`).join("")}${[...Array(17)].map((_, i) => `M${27.4 + i * 1.7} 40.5v3`).join("")}"/></svg>`;
 }
+// specifikācijas labajā pusē: modeļa dati + konkrētās (izvēlētās vai lētākās) kartes dati
+function specPanel(p, s, o, picked) {
+  const d = (o && o.d) || {}, NA = '<span class="na">Nav atrasta informācija</span>';
+  const v = (x, fmt) => (x != null && x !== "" && x !== 0 ? fmt(x) : NA);
+  const ports = ["hdmi", "dp", "dvi", "vga"].some((k) => d[k] != null)
+    ? [["hdmi", "HDMI"], ["dp", "DisplayPort"], ["dvi", "DVI"], ["vga", "VGA"]].filter(([k]) => d[k]).map(([k, l]) => `${d[k]}× ${l}`).join(", ") || NA : NA;
+  const row = (th, td) => `<tr><th>${th}</th><td>${td}</td></tr>`;
+  return `<div class="p-specs"><h3>Specifikācijas</h3>
+    <div class="muted small">${picked ? "izvēlētajai kartei" : "lētākajai kartei – uzspied uz citas kartes sarakstā, lai redzētu tās datus"}</div>
+    <table class="spec">
+    ${row("Ražotājs / arhitektūra", `${esc(s.vendor)} ${esc(s.arch)}`)}
+    ${row("Video atmiņa", `${vramTxt(p, s)} ${esc(s.mem)}`)}
+    ${row("Atmiņas kopne", `${s.bus}-bit`)}
+    ${row(esc(s.cores_label || "Kodoli (CUDA / stream)"), s.cores.toLocaleString("lv-LV"))}
+    ${row("Bāzes frekvence", v(d.clock, (x) => `${x} MHz`))}
+    ${row("Boost frekvence", v(d.boost, (x) => `${x} MHz`))}
+    ${row("Izejas", ports)}
+    ${row("Garums", v(d.length, (x) => `${x} mm`))}
+    ${row("Ventilatori", v(d.fans, (x) => String(x)))}
+    ${row("Aizņem slotus", v(d.slots, (x) => String(x).replace(".", ",")))}
+    ${row("Papildu barošana", v(d.power, (x) => esc(String(x).replace(/\s*kods\b/i, ""))))}
+    ${row("Enerģijas patēriņš", `${d.tdp || s.tdp} W`)}
+    ${row("Ieteicamais barošanas bloks", d.psu ? `${d.psu} W` : s.tdp ? `vismaz ${Math.ceil((s.tdp * 1.5 + 150) / 50) * 50} W` : NA)}
+    ${row("Relatīvā veiktspēja*", `<div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100`)}
+    </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100.</p></div>`;
+}
 function nav(active) {
   // sadaļu josla (kā lielajos veikalos): pagaidām viena sadaļa "Datoru komponentes" ar izkrītošu sarakstu
   const n = (id) => (state.data.categories[id] || []).length;
@@ -1171,6 +1197,7 @@ function viewProduct(cat, key, vram = 0) {
         <div class="panel-head"><h3>Cenu vēsture<div class="muted small">${histLbl}</div></h3>
           <div class="pills" id="range">${[[90, "3M", "3 mēneši"], [180, "6M", "6 mēneši"], [365, "1G", "1 gads"]].map(([v, l, t]) => `<button data-d="${v}" title="${t}" class="${v === 90 ? "on" : ""}">${l}</button>`).join("")}</div></div>
         <button class="spark-btn" id="spark" aria-label="Atvērt lielu cenu grafiku">${sparkHtml(cat, hkey, 90)}</button>
+        ${s ? specPanel(p, s, best, !!pick) : ""}
       </div>
     </div>
     <div class="cat-layout p-layout">
@@ -1181,18 +1208,6 @@ function viewProduct(cat, key, vram = 0) {
         <h2 class="${brandTiles ? "mt" : ""}" id="offers">Visi piedāvājumi – no lētākā <span class="muted small">(${shownOffers.length} no ${p0.offers.length})</span></h2>
         ${filterChips(f)}
         ${shownOffers.length ? `<div class="offers">${shownOffers.map(offerRow).join("")}</div>` : '<p class="empty">Šim modelim nav piedāvājumu ar izvēlētajiem filtriem. <button class="linkbtn" id="fclear2">Notīrīt filtrus</button></p>'}
-        <div class="info-grid">${ex && (ex.pros.length || ex.cons.length) ? `<div class="panel mt"><h2>Kāpēc izvēlēties (un kam pievērst uzmanību)</h2>
-          <ul class="pc">${ex.pros.map((x) => `<li class="pro">${esc(x)}</li>`).join("")}${ex.cons.map((x) => `<li class="con">${esc(x)}</li>`).join("")}</ul>
-          <p class="muted small">Ieteicamais barošanas bloks: vismaz ${ex.psu} W.</p></div>` : ""}
-
-        ${s ? `<div class="panel mt"><h2>Specifikācijas</h2><table class="spec">
-          <tr><th>Ražotājs / arhitektūra</th><td>${esc(s.vendor)} ${esc(s.arch)}</td></tr>
-          <tr><th>Video atmiņa</th><td>${vramTxt(p, s)} ${esc(s.mem)}</td></tr>
-          <tr><th>Atmiņas kopne</th><td>${s.bus}-bit</td></tr>
-          <tr><th>${esc(s.cores_label || "Kodoli (CUDA / stream)")}</th><td>${s.cores.toLocaleString("lv-LV")}</td></tr>
-          <tr><th>Enerģijas patēriņš</th><td>${s.tdp} W</td></tr>
-          <tr><th>Relatīvā veiktspēja*</th><td><div class="bar"><span style="width:${s.perf}%"></span></div> ${s.perf}/100</td></tr>
-          </table><p class="muted small">* Aptuvens spēļu ātrums 1440p, RTX 5090 = 100, pēc publiskiem neatkarīgiem testiem.</p></div>` : ""}</div>
 
       </section>
       ${SHOW_COUPONS ? `<aside><div class="panel sticky"><h2>Atlaižu kodi</h2>${couponHtml}
