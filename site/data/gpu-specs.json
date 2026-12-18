@@ -303,6 +303,296 @@
    "vram_opts": [
     10
    ]
+  },
+  "gt-210": {
+   "vendor": "NVIDIA",
+   "arch": "Tesla",
+   "vram": 1,
+   "mem": "DDR3",
+   "bus": 64,
+   "cores": 16,
+   "tdp": 31,
+   "perf": 1,
+   "year": 2009,
+   "office": true,
+   "vram_opts": [
+    1
+   ]
+  },
+  "gt-240": {
+   "vendor": "NVIDIA",
+   "arch": "Tesla",
+   "vram": 1,
+   "mem": "DDR3/GDDR5",
+   "bus": 128,
+   "cores": 96,
+   "tdp": 69,
+   "perf": 1,
+   "year": 2009,
+   "office": true,
+   "vram_opts": [
+    1
+   ]
+  },
+  "gt-610": {
+   "vendor": "NVIDIA",
+   "arch": "Fermi",
+   "vram": 2,
+   "mem": "DDR3",
+   "bus": 64,
+   "cores": 48,
+   "tdp": 29,
+   "perf": 1,
+   "year": 2012,
+   "office": true,
+   "vram_opts": [
+    1,
+    2
+   ]
+  },
+  "gtx-1050": {
+   "vendor": "NVIDIA",
+   "arch": "Pascal",
+   "vram": 2,
+   "mem": "GDDR5",
+   "bus": 128,
+   "cores": 640,
+   "tdp": 75,
+   "perf": 6,
+   "year": 2016,
+   "vram_opts": [
+    2,
+    3
+   ]
+  },
+  "gtx-1050-ti": {
+   "vendor": "NVIDIA",
+   "arch": "Pascal",
+   "vram": 4,
+   "mem": "GDDR5",
+   "bus": 128,
+   "cores": 768,
+   "tdp": 75,
+   "perf": 7,
+   "year": 2016,
+   "vram_opts": [
+    4
+   ]
+  },
+  "gtx-1650": {
+   "vendor": "NVIDIA",
+   "arch": "Turing",
+   "vram": 4,
+   "mem": "GDDR6",
+   "bus": 128,
+   "cores": 896,
+   "tdp": 75,
+   "perf": 9,
+   "year": 2019,
+   "vram_opts": [
+    4
+   ]
+  },
+  "gtx-1660-super": {
+   "vendor": "NVIDIA",
+   "arch": "Turing",
+   "vram": 6,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 1408,
+   "tdp": 125,
+   "perf": 13,
+   "year": 2019,
+   "vram_opts": [
+    6
+   ]
+  },
+  "gtx-1660-ti": {
+   "vendor": "NVIDIA",
+   "arch": "Turing",
+   "vram": 6,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 1536,
+   "tdp": 120,
+   "perf": 13,
+   "year": 2019,
+   "vram_opts": [
+    6
+   ]
+  },
+  "rtx-2060-super": {
+   "vendor": "NVIDIA",
+   "arch": "Turing",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 2176,
+   "tdp": 175,
+   "perf": 19,
+   "year": 2019,
+   "vram_opts": [
+    8
+   ]
+  },
+  "rtx-3060-ti": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 4864,
+   "tdp": 200,
+   "perf": 26,
+   "year": 2020,
+   "vram_opts": [
+    8
+   ]
+  },
+  "rtx-3090": {
+   "vendor": "NVIDIA",
+   "arch": "Ampere",
+   "vram": 24,
+   "mem": "GDDR6X",
+   "bus": 384,
+   "cores": 10496,
+   "tdp": 350,
+   "perf": 44,
+   "year": 2020,
+   "vram_opts": [
+    24
+   ]
+  },
+  "arc-a310": {
+   "vendor": "Intel",
+   "arch": "Alchemist",
+   "vram": 4,
+   "mem": "GDDR6",
+   "bus": 64,
+   "cores": 768,
+   "tdp": 75,
+   "perf": 5,
+   "year": 2022,
+   "office": true,
+   "vram_opts": [
+    4
+   ]
+  },
+  "arc-a380": {
+   "vendor": "Intel",
+   "arch": "Alchemist",
+   "vram": 6,
+   "mem": "GDDR6",
+   "bus": 96,
+   "cores": 1024,
+   "tdp": 75,
+   "perf": 8,
+   "year": 2022,
+   "vram_opts": [
+    6
+   ]
+  },
+  "arc-a750": {
+   "vendor": "Intel",
+   "arch": "Alchemist",
+   "vram": 8,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 3584,
+   "tdp": 225,
+   "perf": 21,
+   "year": 2022,
+   "vram_opts": [
+    8
+   ]
+  },
+  "rx-550": {
+   "vendor": "AMD",
+   "arch": "Polaris",
+   "vram": 4,
+   "mem": "GDDR5",
+   "bus": 128,
+   "cores": 512,
+   "tdp": 50,
+   "perf": 3,
+   "year": 2017,
+   "office": true,
+   "vram_opts": [
+    2,
+    4
+   ]
+  },
+  "rx-560": {
+   "vendor": "AMD",
+   "arch": "Polaris",
+   "vram": 4,
+   "mem": "GDDR5",
+   "bus": 128,
+   "cores": 1024,
+   "tdp": 80,
+   "perf": 5,
+   "year": 2017,
+   "vram_opts": [
+    2,
+    4
+   ]
+  },
+  "rx-580": {
+   "vendor": "AMD",
+   "arch": "Polaris",
+   "vram": 8,
+   "mem": "GDDR5",
+   "bus": 256,
+   "cores": 2304,
+   "tdp": 185,
+   "perf": 11,
+   "year": 2017,
+   "vram_opts": [
+    4,
+    8
+   ]
+  },
+  "rx-6400": {
+   "vendor": "AMD",
+   "arch": "RDNA 2",
+   "vram": 4,
+   "mem": "GDDR6",
+   "bus": 64,
+   "cores": 768,
+   "tdp": 53,
+   "perf": 7,
+   "year": 2022,
+   "vram_opts": [
+    4
+   ]
+  },
+  "rx-6700-xt": {
+   "vendor": "AMD",
+   "arch": "RDNA 2",
+   "vram": 12,
+   "mem": "GDDR6",
+   "bus": 192,
+   "cores": 2560,
+   "tdp": 230,
+   "perf": 29,
+   "year": 2021,
+   "vram_opts": [
+    12
+   ]
+  },
+  "rx-6800-xt": {
+   "vendor": "AMD",
+   "arch": "RDNA 2",
+   "vram": 16,
+   "mem": "GDDR6",
+   "bus": 256,
+   "cores": 4608,
+   "tdp": 300,
+   "perf": 40,
+   "year": 2020,
+   "vram_opts": [
+    16
+   ]
   }
  }
 }

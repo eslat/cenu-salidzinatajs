@@ -934,8 +934,8 @@ function viewOfferCompare() {
   ];
   const gpuRows = [
     ["Mikroshēma", (it) => esc(v(it.o._chip || it.p.name)), () => false],
-    ["Video atmiņa", (it) => v(it.o.vram ? `${it.o.vram} GB ${it.o._mem || ""}` : null), num((it) => it.o.vram, true)],
-    ["Atmiņas kopne", (it) => v(it.o._bus ? `${it.o._bus}-bit` : null), () => false],
+    ["Video atmiņa", (it) => v(it.o.vram ? `${it.o.vram} GB ${it.o._mem || (sp(it).mem && !sp(it).mem.includes("/") ? sp(it).mem : "")}` : null), num((it) => it.o.vram, true)],
+    ["Atmiņas kopne", (it) => v(it.o._bus || sp(it).bus ? `${it.o._bus || sp(it).bus}-bit` : null), () => false],
     ["Bāzes frekvence", (it) => v(it.o.d?.clock ? `${it.o.d.clock} MHz` : null), num((it) => it.o.d?.clock, true)],
     ["Boost frekvence", (it) => v(it.o.d?.boost ? `${it.o.d.boost} MHz` : null), num((it) => it.o.d?.boost, true)],
     ["HDMI", (it) => v(it.o.d?.hdmi), () => false],
@@ -949,7 +949,10 @@ function viewOfferCompare() {
     ["Enerģijas patēriņš", (it) => v(it.o.d?.tdp || sp(it).tdp ? `${it.o.d?.tdp || sp(it).tdp} W` : null), () => false],
     ["Ieteicamais barošanas bloks", (it) => v(it.o.d?.psu ? `${it.o.d.psu} W` : null), () => false],
   ];
-  const rows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : [["Modelis", (it) => esc(it.p.name), () => false]])];
+  const allRows = [...base, ...(cat === "videokartes" ? gpuRows : cat === "procesori" ? cpuRows : cat === "operativa-atmina" ? ramRows : cat === "ssd" ? ssdRows : [["Modelis", (it) => esc(it.p.name), () => false]])];
+  // rindas, kurās nevienam salīdzināmajam nav datu, nerāda
+  const rows = allRows.filter(([, fn]) => items.some((it) => !/^\s*(–|-|Nav norādīts)?\s*$/.test(String(fn(it)))));
+  const hidden = allRows.length - rows.length;
   const missing = cat === "videokartes" && items.some((it) => !it.o.d);
   $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / ${W[0]} salīdzināšana</div><h1>${W[0]} salīdzināšana</h1>
     <div class="cmp-wrap"><table class="cmp">
@@ -958,7 +961,7 @@ function viewOfferCompare() {
         <button class="linkbtn" data-oremove="${esc(oid(it.cat, it.key, it.o))}">Noņemt ✕</button></td>`).join("")}</tr>
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((it) => `<td class="${isBest(it) ? "win" : ""}">${fn(it)}</td>`).join("")}</tr>`).join("")}
     </table></div>
-    <p class="muted small">Parametri nolasīti no veikalu preču ${cat === "videokartes" ? "lapām" : "nosaukumiem"}${missing ? "; dažām kartēm tie vēl tiek apkopoti un parādīsies pēc nākamās datu atjaunošanas" : ""}. Pirms pirkuma pārbaudi tos veikala lapā. Zaļi iezīmēts labākais rādītājs.</p>`;
+    <p class="muted small">${hidden ? `${hidden} parametri paslēpti, jo veikali tos šīm precēm nenorāda. ` : ""}Parametri nolasīti no veikalu preču ${cat === "videokartes" ? "lapām" : "nosaukumiem"}${missing ? "; dažām kartēm tie vēl tiek apkopoti un parādīsies pēc nākamās datu atjaunošanas" : ""}. Pirms pirkuma pārbaudi tos veikala lapā. Zaļi iezīmēts labākais rādītājs.</p>`;
   $app.querySelectorAll("[data-oremove]").forEach((b) => (b.onclick = () => { toggleOcmp(b.dataset.oremove); viewOfferCompare(); }));
 }
 
@@ -1071,6 +1074,8 @@ function viewCompareGeneric(items) {
     ["Veikali", (i) => esc([...new Set(i.offers.map((o) => shopName(o.shop)))].join(", ")), () => false],
     ["Piedāvājumi", (i) => pl(i.offers.length, "piedāvājums", "piedāvājumi"), () => false],
   ];
+  const allRowsG = rows.splice(0);
+  rows.push(...allRowsG.filter(([, fn]) => items.some((i) => !/^\s*(–|-|Nav norādīts)?\s*$/.test(String(fn(i))))));
   const note = cpu ? "Veiktspēja ir aptuvena, pēc publiskiem testiem (spēlēm: ātrākais Ryzen 7 9850X3D = 100; darbam: ātrākais Ryzen 9 9950X3D2 = 100). "
     : items[0].cat === "ssd" ? "Ātrumi, IOPS un TBW no ražotāja datiem veikalu nosaukumos; ja lasīšanas ātrums nav norādīts, tas ir aptuvens pēc PCIe paaudzes. IOPS = cik mazu failu operāciju sekundē (svarīgi spēļu un programmu ielādei); TBW = cik terabaitu var ierakstīt garantijas laikā. "
     : items[0].cat === "operativa-atmina" ? "Īstais latentums = CL × 2000 / frekvence; jo mazāks, jo ātrāka atmiņa spēlēs. " : "";
