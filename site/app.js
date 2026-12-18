@@ -29,7 +29,7 @@ const pl = (n, one, many) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? one : many
 const safeUrl = (u) => (/^https:\/\//.test(u || "") ? u : "#");
 const shopName = (id) => state.data.shops[id]?.name || id;
 // veikala ikona (veikala paša favicon, saglabāts img/shops), lai veikalu atpazīst bez lasīšanas; nosaukums – uznirstošā tekstā
-const SHOP_ICONS = new Set(["dateks", "balticdata", "m79", "multicore"]);
+const SHOP_ICONS = new Set(["dateks", "balticdata", "m79", "multicore", "eltek"]);
 const shopBadge = (id, big) => {
   const n = shopName(id);
   return SHOP_ICONS.has(id)
