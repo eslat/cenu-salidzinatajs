@@ -51,12 +51,12 @@ const prodImgs = (p) => [p.image, ...(p.offers || []).flatMap((o) => [o.image, o
 window.GPU_ICON = GPU_ICON;
 
 async function load() {
-  const [offers, coupons, history, specs, details] = await Promise.all([
+  const [offers, coupons, history, specs, details, cpuSpecs] = await Promise.all([
     getJSON("data/offers.json", null), getJSON("data/coupons.json", { coupons: [] }),
-    getJSON("data/history.json", {}), getJSON("data/gpu-specs.json", { models: {} }), getJSON("data/details.json", {}),
+    getJSON("data/history.json", {}), getJSON("data/gpu-specs.json", { models: {} }), getJSON("data/details.json", {}), getJSON("data/cpu-specs.json", { models: {} }),
   ]);
   if (!offers) throw new Error("nav cenu datu");
-  Object.assign(state, { data: offers, coupons: coupons.coupons || [], history, specs: specs.models || {} });
+  Object.assign(state, { data: offers, coupons: coupons.coupons || [], history, specs: specs.models || {}, cpu: cpuSpecs.models || {} });
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
   window.addEventListener("hashchange", route);
@@ -148,11 +148,13 @@ function renderCompareBar() {
 function productCard(p) {
   const hasCode = p.offers.some((o) => couponsFor(o.shop).some((c) => c.code));
   const sp = specFor(p);
+  const cs = p.cat === "procesori" && state.cpu[p.key];
   const tr = trend(p.cat, p.hkey || p.key, 30);
   return `<a class="card" href="${pHref(p)}">
     ${imgWell(prodImgs(p), p.name)}
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
+      ${cs ? `<div class="specline">${cs.cores} kodoli / ${cs.threads} pavedieni · ${cs.tdp} W</div>` : ""}
       ${sp ? `<div class="specline">${vramTxt(p, sp)} ${esc(sp.mem)} · ${sp.tdp} W · ${esc(sp.arch)}</div>` : (p.vrams || []).length ? `<div class="specline">${vramTxt(p)}</div>` : ""}
       <div class="price-row"><div><div class="from">sākot no</div><div class="price">${eur(p.min_price)}</div></div>
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
@@ -239,7 +241,7 @@ function annotate(cat, p) {
     o._bus = cat === "videokartes" ? busOf(o.title) || (s && s.bus && (!o.vram || o.vram === s.vram) ? s.bus : null) : null;
     if (cat === "procesori") {
       const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
-      o._fam = a.fam; o._seg = a.seg; o._sock = a.sock; o._cores = a.cores; o._pack = a.pack;
+      o._fam = a.fam; o._seg = a.seg; o._sock = a.sock; o._cores = a.cores || state.cpu[p.key]?.cores || null; o._pack = a.pack;
     }
     o._ann = true;
   }
@@ -399,7 +401,13 @@ function viewCategory(cat, sort) {
   };
   sorters.vram = (a, b) => gpuVram(b) - gpuVram(a) || a.min_price - b.min_price;
   let ps = all.map((p) => applyFilters(p, f)).filter(Boolean);
-  const sortOk = ["price", "price-desc", "name"].includes(sort) || cat === "videokartes";
+  const cpuOf = (p) => state.cpu[p.key] || {};
+  Object.assign(sorters, {
+    "cpu-game": (a, b) => (cpuOf(b).game || 0) - (cpuOf(a).game || 0) || a.min_price - b.min_price,
+    "cpu-multi": (a, b) => (cpuOf(b).multi || 0) - (cpuOf(a).multi || 0) || a.min_price - b.min_price,
+    "cpu-value": (a, b) => (cpuOf(b).game / b.min_price || 0) - (cpuOf(a).game / a.min_price || 0),
+  });
+  const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !sort.startsWith("cpu-") : cat === "procesori" && sort.startsWith("cpu-"));
   if (!sortOk) sort = "price";
   ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
@@ -417,6 +425,7 @@ function viewCategory(cat, sort) {
             <option value="price-desc">Dārgākās vispirms</option>
             ${cat === "videokartes" ? '<option value="perf">Jaudīgākās vispirms</option><option value="value">Labākā cena/veiktspēja</option>' : ""}
             ${cat === "videokartes" ? '<option value="vram">Vairāk atmiņas vispirms</option>' : ""}
+            ${cat === "procesori" ? '<option value="cpu-game">Jaudīgākie spēlēm</option><option value="cpu-multi">Jaudīgākie darbam (daudz kodolu)</option><option value="cpu-value">Labākā cena/veiktspēja spēlēm</option>' : ""}
             <option value="name">Pēc nosaukuma</option>
           </select></div>
         ${filterChips(f)}
@@ -781,6 +790,10 @@ function viewCompareGeneric(items) {
       ["Sērija", (i) => esc(first(i, "_fam") || "–"), () => false],
       ["Paredzēts", (i) => esc(first(i, "_seg") || "–"), () => false],
       ["Ligzda (socket)", (i) => esc(first(i, "_sock") || "–"), () => false],
+      ["Veiktspēja spēlēs", (i) => (state.cpu[i.key] ? `<div class="bar"><span style="width:${Math.min(100, state.cpu[i.key].game)}%"></span></div> ${state.cpu[i.key].game}/100` : "–"), (i) => state.cpu[i.key] && state.cpu[i.key].game === Math.max(...items.map((x) => state.cpu[x.key]?.game || 0))],
+      ["Veiktspēja darbā (daudz kodolu)", (i) => (state.cpu[i.key] ? `<div class="bar"><span style="width:${Math.min(100, state.cpu[i.key].multi)}%"></span></div> ${state.cpu[i.key].multi}/100` : "–"), (i) => state.cpu[i.key] && state.cpu[i.key].multi === Math.max(...items.map((x) => state.cpu[x.key]?.multi || 0))],
+      ["Pavedieni", (i) => state.cpu[i.key]?.threads || "–", () => false],
+      ["Enerģijas patēriņš (TDP)", (i) => (state.cpu[i.key] ? `${state.cpu[i.key].tdp} W` : "–"), () => false],
       ["Kodolu skaits", (i) => first(i, "_cores") || "–", (i) => first(i, "_cores") && first(i, "_cores") === Math.max(...items.map((x) => first(x, "_cores") || 0))],
       ["Iepakojums", (i) => esc([...new Set(i.offers.map((o) => o._pack).filter(Boolean))].join(", ") || "–"), () => false],
     ] : []),
@@ -794,7 +807,7 @@ function viewCompareGeneric(items) {
       ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
       <tr><th></th>${items.map((i) => `<td><a class="btn" href="#/p/${i.cat}/${i.key}">Skatīt cenas →</a></td>`).join("")}</tr>
     </table></div>
-    <p class="muted small">Parametri nolasīti no veikalu preču nosaukumiem. Zaļi iezīmēts labākais rādītājs.</p>`;
+    <p class="muted small">Parametri nolasīti no veikalu preču nosaukumiem. Veiktspēja ir aptuvena, pēc publiskiem testiem (spēlēm: Ryzen 7 9800X3D = 100; darbam: Ryzen 9 9950X ≈ 100). Zaļi iezīmēts labākais rādītājs.</p>`;
   $app.querySelectorAll("[data-remove]").forEach((b) => (b.onclick = () => { toggleCompare(b.dataset.remove); viewCompare(); }));
 }
 
