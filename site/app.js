@@ -819,7 +819,9 @@ function annotate(cat, p) {
   }
   const s = state.specs[p.key];
   const vend = /^GeForce|^Quadro/.test(p.name) ? "NVIDIA " : /^Radeon/.test(p.name) ? "AMD " : "";
-  const chip = /^(mpn|pro)-/.test(p.key) ? (cat === "videokartes" ? chipGroup(p.name) : null) : vend + p.name;
+  // īsts modeļa nosaukums (piem. "GeForce RTX 5060 Ti") – citādi (pilns veikala nosaukums) grupa PRO / serveri / citas
+  const isModel = !/^(mpn|pro)-/.test(p.key) && /^(GeForce|Quadro|Radeon|Intel Arc)\b/.test(p.name) && !/\d\s?GB|\(|[™®]/.test(p.name);
+  const chip = isModel ? vend + p.name : cat === "videokartes" ? chipGroup(p.name) : null;
   for (const o of p.offers) {
     o._chip = cat === "videokartes" ? chip : null;
     o._mem = memOf(o.title) || (s && s.mem && !s.mem.includes("/") ? s.mem : null);
@@ -1405,11 +1407,13 @@ function viewProduct(cat, key, vram = 0) {
   const pick0 = state.pick && state.pick.k === `${cat}/${key}` && shownOffers.find((o) => o.url === state.pick.url);
   const histOf = pick0 ? [pick0] : filtersActive(f) && shownOffers.length ? shownOffers : null;
   const selH = histOf ? offersHistory(histOf) : null;
-  // ja izvēlētajai kartei vēsture vēl tikai sākusi krāties (<2 dienas), rāda visa modeļa grafiku
+  // grafiks vienmēr seko izvēlētajai kartei (vai filtriem); ja tai ir tikai šodienas cena, zīmē plakanu līniju ar šo cenu
+  const selNew = !!selH && Object.keys(selH).length === 1;
+  if (selNew) { const [d, v] = Object.entries(selH)[0]; selH[new Date(+new Date(d + "T12:00:00") - 864e5).toISOString().slice(0, 10)] = v; }
   const selOk = !!selH && Object.keys(selH).length >= 2;
   if (selOk) state.history[`${cat}/__sel`] = selH;
   const hkey = selOk ? "__sel" : p.hkey;
-  const histLbl = selOk ? (pick0 ? "izvēlētajai kartei" : "ar izvēlētajiem filtriem") : histOf ? "visam modelim (šai izvēlei vēsture vēl krājas)" : "zemākā cena dienā";
+  const histLbl = selOk ? `${pick0 ? "izvēlētajai kartei" : "ar izvēlētajiem filtriem"}${selNew ? " (vēsture krājas no šodienas)" : ""}` : "zemākā cena dienā";
   const meta = CATEGORIES.find((c) => c.id === cat);
   const s = specFor(p);
   const ex = explain(p);
