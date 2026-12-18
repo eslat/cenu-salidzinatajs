@@ -228,6 +228,33 @@ const FAM_ORDER = ["Core Ultra 9", "Core Ultra 7", "Core Ultra 5", "Core i9", "C
   "Ryzen 9", "Ryzen 7", "Ryzen 5", "Ryzen 3", "Ryzen Threadripper", "Ryzen Threadripper PRO", "Athlon", "AMD A sērija", "AMD FX", "AMD EPYC"];
 const SEG_ORDER = ["Galddatoram", "Klēpjdatoram", "Darbstacijai", "Serverim"];
 const bySort = (order) => (a, b) => order.indexOf(a[0]) - order.indexOf(b[0]);
+// operatīvās atmiņas parametri no nosaukuma: kopējais apjoms, moduļu skaits, frekvence, CL, kam paredzēta
+function ramInfo(t) {
+  const gsk = /\bF([345])-(\d{4})[A-Z](\d{2})\d{2}[A-Z]?(\d{1,3})GX(\d)/i.exec(t); // G.Skill kods, piem. F5-6000J3636F16GX2
+  let kit = gsk ? +gsk[5] : null;
+  for (const rx of [/kit of (\d)/i, /\b(\d)\s*x\s*\d{1,3}\s*GB/i, /\d{1,3}\s*GB\s*x\s*(\d)\b/i, /\/K(\d)\b/, /\bK(\d)\b/, /\b(\d)\s*moduļ/i]) {
+    const k = !kit && rx.exec(t);
+    if (k) kit = +k[1];
+  }
+  if (!kit && /single\s*stick|\b1\s*x\s*\d|viena\b/i.test(t)) kit = 1;
+  let gb = gsk ? +gsk[4] * +gsk[5] : null;
+  if (!gb) {
+    const m = /(\d{1,3})\s*GB\b/i.exec(t), m2 = /(\d)\s*x\s*(\d{1,3})\s*GB/i.exec(t), m3 = /\/\s?(\d{1,3})(?:G\b|\s|$)/.exec(t);
+    gb = m && m2 && m.index === m2.index + m2[0].indexOf(m2[2]) ? +m2[1] * +m2[2] : m ? +m[1] : m3 ? +m3[1] : null;
+  }
+  if (gb && ![1, 2, 4, 6, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192, 256].includes(gb)) gb = null;
+  let mhz = gsk ? +gsk[2] : null;
+  if (!mhz) {
+    const m = /(\d{4})\s*(?:MT\/s|MHz|mhz)|DDR[345]L?-(\d{4})|PC[345]?-?(\d{5})|,\s*(\d{4})\s*(?:,|CL|$)|\b(\d{4})\s*CL/i.exec(t);
+    if (m) mhz = m[3] ? Math.round(+m[3] / 8 / 100) * 100 : +(m[1] || m[2] || m[4] || m[5]);
+  }
+  if (mhz && (mhz < 1000 || mhz > 12000)) mhz = null;
+  const cl = +((/\bCL\s*-?\s*(\d{2})\b/i.exec(t) || [])[1] || (gsk ? gsk[3] : 0)) || null;
+  const seg = /so-?dimm|notebook|laptop|klēpjdator|portatīv/i.test(t) ? "Klēpjdatoram"
+    : /rdimm|registered|\breg\b|server|servera|\bECC\b(?! No)/i.test(t) && !/ECC No/i.test(t) ? "Serverim" : "Galddatoram";
+  const mem = gsk ? `DDR${gsk[1]}` : null;
+  return { gb, kit, mhz, cl, seg, mem };
+}
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
@@ -239,6 +266,11 @@ function annotate(cat, p) {
     o._mem = memOf(o.title) || (s && s.mem && !s.mem.includes("/") ? s.mem : null);
     if (cat === "videokartes" && o._mem && !o._mem.startsWith("G")) o._mem = null;
     o._bus = cat === "videokartes" ? busOf(o.title) || (s && s.bus && (!o.vram || o.vram === s.vram) ? s.bus : null) : null;
+    if (cat === "operativa-atmina") {
+      const r = ramInfo(o.title);
+      o._gb = r.gb; o._kit = r.kit; o._mhz = r.mhz; o._cl = r.cl; o._seg = r.seg;
+      if (!o._mem && r.mem) o._mem = r.mem;
+    }
     if (cat === "procesori") {
       const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
       o._fam = a.fam; o._seg = a.seg; o._sock = a.sock; o._cores = a.cores || state.cpu[p.key]?.cores || null; o._pack = a.pack;
@@ -253,6 +285,10 @@ const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => o.brand || "Cits", fmt: (v) => v, sort: alpha },
   { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort(SEG_ORDER) },
+  { id: "gb", label: "Kopējais apjoms", val: (o) => o._gb, fmt: (v) => `${v} GB`, num: true },
+  { id: "kit", label: "Moduļu skaits", val: (o) => o._kit, fmt: (v) => (+v === 1 ? "1 modulis" : `${v} moduļi (komplekts)`), num: true },
+  { id: "mhz", label: "Frekvence", val: (o) => o._mhz, fmt: (v) => `${v} MHz`, num: true },
+  { id: "cl", label: "Latentums (CL)", val: (o) => o._cl, fmt: (v) => `CL${v}`, num: true },
   { id: "fam", label: "Sērija", val: (o) => o._fam, fmt: (v) => v, sort: bySort(FAM_ORDER) },
   { id: "sock", label: "Ligzda (socket)", val: (o) => o._sock, fmt: (v) => v, sort: alpha },
   { id: "cores", label: "Kodolu skaits", val: (o) => o._cores, fmt: (v) => `${v} kodoli`, num: true },
