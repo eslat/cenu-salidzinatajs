@@ -1922,9 +1922,11 @@ async function viewAdmin() {
   nav(null);
   const key = localStorage.getItem("adminKey") || "";
   $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Ziņas</div><h1>Saņemtās ziņas</h1>
-    <form id="akey" class="akey"><input type="password" name="k" placeholder="Administratora atslēga" value="${esc(key)}" autocomplete="current-password"><button class="btn" type="submit">Atvērt</button>
+    <form id="akey" class="akey"><span class="pw"><input type="password" name="k" placeholder="Administratora atslēga" value="${esc(key)}" autocomplete="current-password"><button type="button" class="eye" id="aeye" aria-label="Rādīt atslēgu" title="Rādīt atslēgu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M4 4l16 16"/></svg></button></span><button class="btn" type="submit">Atvērt</button>
     ${key ? '<button type="button" class="linkbtn" id="alogout">Iziet</button>' : ""}</form><div id="alist"></div>`;
   document.getElementById("akey").onsubmit = (e) => { e.preventDefault(); localStorage.setItem("adminKey", e.target.k.value.trim()); viewAdmin(); };
+  const eye = document.getElementById("aeye"), kin = document.querySelector("#akey [name=k]");
+  eye.onclick = () => { const show = kin.type === "password"; kin.type = show ? "text" : "password"; eye.classList.toggle("on", show); eye.title = eye.ariaLabel = show ? "Slēpt atslēgu" : "Rādīt atslēgu"; };
   const lo = document.getElementById("alogout"); if (lo) lo.onclick = () => { localStorage.removeItem("adminKey"); viewAdmin(); };
   if (!key) return;
   const box = document.getElementById("alist");

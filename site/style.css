@@ -388,3 +388,6 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 /* poga uz visiem piedāvājumiem: skaidra bultiņa, bez pasvītrojuma */
 .to-offers{display:inline-flex;align-items:center;gap:8px;margin-top:8px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 14px;color:var(--text);font:inherit;font-size:16px;font-weight:600;cursor:pointer;text-decoration:none}
 .to-offers svg{color:var(--accent);flex:none}.to-offers:hover{border-color:var(--accent);color:var(--accent)}
+.pw{position:relative;display:inline-flex}.pw input{padding-right:46px!important}
+.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--muted);cursor:pointer;padding:4px;display:flex}
+.eye:hover{color:var(--accent)}.eye.on{color:var(--accent)}.eye .slash{display:none}.eye.on .slash{display:inline}
