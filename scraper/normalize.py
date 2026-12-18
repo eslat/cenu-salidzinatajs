@@ -142,6 +142,10 @@ _DENY_RE = {"videokartes": re.compile(
         r"platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate"
         r"|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b",
         re.I),
+    # rūpnieciskie / telekomunikāciju (DIN sliedes, 12/24/48 V) bloki, lādētāji u.c. nav datora barošanas bloki
+    "barosanas-bloki": re.compile(r"\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d", re.I),
+    # klēpjdatoru somas, maciņi u.c.
+    "korpusi": re.compile(r"maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop", re.I),
 }
 
 
