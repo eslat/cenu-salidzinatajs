@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:09:01+00:00",
+ "updated_at": "2026-12-18T23:34:24+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -11247,6 +11247,18 @@
       "brand": "ASUS"
      },
      {
+      "title": "Graphics Card|PALIT|NVIDIA GeForce RTX 5090|32 GB|GDDR7|512 bit|PCIE 5.0 16x|Triple slot Fansink|1xHDMI|3xDisplayPort|NE75090S19R5-GB2020G",
+      "price": 11323.77,
+      "url": "https://multicore.lv/product/ne75090s19r5-gb2020g_graphics-card-palit-nvidia-ne75090s19r5-gb2020g",
+      "shop_sku": "ne75090s19r5-gb2020g_graphics-card-palit-nvidia-ne75090s19r5-gb2020g",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/254807353/42e9d8ee-489c-4d10-bf87-ddaa7521628d.Jpeg",
+      "mpn": "NE75090S19R5-GB2020G",
+      "shop": "multicore",
+      "vram": 32,
+      "brand": "Palit"
+     },
+     {
       "title": "ASUS GeForce RTX 5090, 32GB GDDR7, ROG Astral OC White (DLSS 4)",
       "price": 11326.61,
       "url": "https://www.dateks.lv/cenas/videokartes/1255458-asus-geforce-rtx-5090-32gb-gddr7-rog-astral-oc-white-dlss-4-",
@@ -11257,18 +11269,6 @@
       "shop": "dateks",
       "vram": 32,
       "brand": "ASUS"
-     },
-     {
-      "title": "Graphics Card|PALIT|NVIDIA GeForce RTX 5090|32 GB|GDDR7|512 bit|PCIE 5.0 16x|Triple slot Fansink|1xHDMI|3xDisplayPort|NE75090S19R5-GB2020G",
-      "price": 11331.18,
-      "url": "https://multicore.lv/product/ne75090s19r5-gb2020g_graphics-card-palit-nvidia-ne75090s19r5-gb2020g",
-      "shop_sku": "ne75090s19r5-gb2020g_graphics-card-palit-nvidia-ne75090s19r5-gb2020g",
-      "in_stock": true,
-      "image": "https://multicore.lv/image/254668927/42e9d8ee-489c-4d10-bf87-ddaa7521628d.Jpeg",
-      "mpn": "NE75090S19R5-GB2020G",
-      "shop": "multicore",
-      "vram": 32,
-      "brand": "Palit"
      },
      {
       "title": "ASUS GeForce RTX 5090, 32GB GDDR7, ROG Astral LC OC (DLSS 4)",
@@ -14347,7 +14347,7 @@
       "url": "https://multicore.lv/product/vcnrtxpro6000mq-sb_graphics-card-pny-96-gb-gddr7",
       "shop_sku": "vcnrtxpro6000mq-sb_graphics-card-pny-96-gb-gddr7",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254668958/b3af3dcb-ba58-4c8f-87c1-42b98465d1b7.Jpeg",
+      "image": "https://multicore.lv/image/254807384/b3af3dcb-ba58-4c8f-87c1-42b98465d1b7.Jpeg",
       "mpn": "VCNRTXPRO6000MQ-SB",
       "shop": "multicore",
       "brand": "PNY",
@@ -16038,7 +16038,7 @@
      },
      {
       "title": "XFX Video Card AMD Radeon Swift RX 9060 XT OC 16GB GDDR6 128-bit HDMI 2x DP",
-      "price": 818.99,
+      "price": 818.46,
       "url": "https://www.eltek.lv/xfx-video-card-amd-radeon-swift-rx-9060-xt-oc-16gb-gddr6-128-bit-hdmi-2x-dp.4528143.p",
       "shop_sku": "4528143",
       "in_stock": true,
@@ -16663,7 +16663,7 @@
      },
      {
       "title": "SAPPHIRE Video Card AMD Radeon NITRO+ RX 9060 XT GAMING OC 16GB DUAL HDMI / DP",
-      "price": 1044.5,
+      "price": 1043.83,
       "url": "https://www.eltek.lv/sapphire-video-card-amd-radeon-nitro-rx-9060-xt-gaming-oc-16gb-dual-hdmi-dp.4528796.p",
       "shop_sku": "4528796",
       "in_stock": true,
@@ -19206,7 +19206,7 @@
     "offers": [
      {
       "title": "AMD CPU Desktop Ryzen 5 6C/12T 5500F (4.4GHz,19MB,65W,AM4) MPK",
-      "price": 107.84,
+      "price": 107.78,
       "url": "https://www.eltek.lv/amd-cpu-desktop-ryzen-5-6c-12t-5500f-4-4ghz-19mb-65w-am4-mpk.5011765.p",
       "shop_sku": "5011765",
       "in_stock": true,
@@ -19216,7 +19216,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 107.84,
+    "min_price": 107.78,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/amd-cpu-desktop-ryzen-5-6c-12t-5500f-4-4ghz-19mb-65w-am4-mpk.spm.7867813-m1V.jpeg"
    },
@@ -27998,7 +27998,7 @@
     "offers": [
      {
       "title": "INTEL CPU Desktop Intel Ultra 5 225 (20M Cache, up to 4.90 GHz, FCLGA18W) box",
-      "price": 195.95,
+      "price": 195.82,
       "url": "https://www.eltek.lv/intel-cpu-desktop-intel-ultra-5-225-20m-cache-up-to-4-90-ghz-fclga18w-box.4289363.p",
       "shop_sku": "4289363",
       "in_stock": true,
@@ -28008,7 +28008,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 195.95,
+    "min_price": 195.82,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/cpu-desktop-intel-ultra-5-225-20m-cache-up-to-4-90-ghz-fclga18w-box.spm.6413414-m1Z.jpeg"
    },
@@ -28018,7 +28018,7 @@
     "offers": [
      {
       "title": "INTEL CPU Desktop Intel Ultra 5 225 (20M Cache, up to 4.90 GHz, FCLGA18W) tray",
-      "price": 183.85,
+      "price": 183.73,
       "url": "https://www.eltek.lv/intel-cpu-desktop-intel-ultra-5-225-20m-cache-up-to-4-90-ghz-fclga18w-tray.4650487.p",
       "shop_sku": "4650487",
       "in_stock": true,
@@ -28028,7 +28028,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 183.85,
+    "min_price": 183.73,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/cpu-desktop-intel-ultra-5-225-20m-cache-up-to-4-90-ghz-fclga18w-tray.spm.7842406-m1f.jpeg"
    },
@@ -28038,7 +28038,7 @@
     "offers": [
      {
       "title": "INTEL Intel CPU Desktop Pentium G7400 (3.7GHz, 6MB, LGA1700) box",
-      "price": 98.85,
+      "price": 98.79,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-pentium-g7400-3-7ghz-6mb-lga1700-box.4773449.p",
       "shop_sku": "4773449",
       "in_stock": true,
@@ -28048,7 +28048,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 98.85,
+    "min_price": 98.79,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/procesor-intel-pentium-g7400-3-7-ghz-6-mb-box-bx80715g7400.spm.7834473-m1B.jpeg"
    },
@@ -30218,7 +30218,7 @@
      },
      {
       "title": "INTEL Intel CPU Desktop Core i3-14100F (up to 4.70 GHz, 12M Cache, LGA1700) tray",
-      "price": 93.46,
+      "price": 93.4,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i3-14100f-up-to-4-70-ghz-12m-cache-lga1700-tray.4819114.p",
       "shop_sku": "4819114",
       "in_stock": true,
@@ -30522,7 +30522,7 @@
      },
      {
       "title": "INTEL Intel CPU Desktop Core i5-12400 (2.5GHz, 18MB, LGA1700) tray",
-      "price": 175.38,
+      "price": 175.26,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i5-12400-2-5ghz-18mb-lga1700-tray.4667638.p",
       "shop_sku": "4667638",
       "in_stock": true,
@@ -30712,7 +30712,7 @@
      },
      {
       "title": "INTEL Intel CPU Desktop Core i5-12400F (2.5GHz, 18MB, LGA1700) tray",
-      "price": 147.54,
+      "price": 147.44,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i5-12400f-2-5ghz-18mb-lga1700-tray.5050903.p",
       "shop_sku": "5050903",
       "in_stock": true,
@@ -31452,7 +31452,7 @@
      },
      {
       "title": "INTEL Intel CPU Desktop Core i5-14400 (up to 4.70 GHz, 20M Cache, LGA1700) tray",
-      "price": 183.85,
+      "price": 183.73,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i5-14400-up-to-4-70-ghz-20m-cache-lga1700-tray.4366683.p",
       "shop_sku": "4366683",
       "in_stock": true,
@@ -31706,23 +31706,23 @@
       "brand": "Intel"
      },
      {
+      "title": "INTEL Intel CPU Desktop Core i5-14400F (up to 4.70 GHz, 20M Cache, LGA1700) box",
+      "price": 163.18,
+      "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i5-14400f-up-to-4-70-ghz-20m-cache-lga1700-box.4550716.p",
+      "shop_sku": "4550716",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/intel-cpu-desktop-core-i5-14400f-up-to-4-70-ghz-20m-cache-lga1700-box.spm.7736454-m1B.jpeg",
+      "brand_hint": "INTEL",
+      "shop": "eltek",
+      "brand": "Intel"
+     },
+     {
       "title": "Intel Core i5-14400F, 2.5 GHz, 20 MB, OEM (CM8071505093011)",
       "price": 163.29,
       "url": "https://www.eltek.lv/procesor-intel-core-i5-14400f-2-5-ghz-20-mb-oem-cm8071505093011.3945889.p",
       "shop_sku": "3945889",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/procesor-intel-core-i5-14400f-2-5-ghz-20-mb-oem-cm8071505093011.spm.5802030-m1B.jpeg",
-      "brand_hint": "INTEL",
-      "shop": "eltek",
-      "brand": "Intel"
-     },
-     {
-      "title": "INTEL Intel CPU Desktop Core i5-14400F (up to 4.70 GHz, 20M Cache, LGA1700) box",
-      "price": 163.29,
-      "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i5-14400f-up-to-4-70-ghz-20m-cache-lga1700-box.4550716.p",
-      "shop_sku": "4550716",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/intel-cpu-desktop-core-i5-14400f-up-to-4-70-ghz-20m-cache-lga1700-box.spm.7736454-m1B.jpeg",
       "brand_hint": "INTEL",
       "shop": "eltek",
       "brand": "Intel"
@@ -32136,7 +32136,7 @@
      },
      {
       "title": "INTEL Intel CPU Desktop Core i5-14600KF (up to 5.30 GHz, 24MB, LGA1700) tray",
-      "price": 249.18,
+      "price": 249.01,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i5-14600kf-up-to-5-30-ghz-24mb-lga1700-tray.4743038.p",
       "shop_sku": "4743038",
       "in_stock": true,
@@ -32158,7 +32158,7 @@
      },
      {
       "title": "INTEL Intel CPU Desktop Core i5-14600KF (up to 5.30 GHz, 24MB, LGA1700) box",
-      "price": 258.75,
+      "price": 258.58,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i5-14600kf-up-to-5-30-ghz-24mb-lga1700-box.3898832.p",
       "shop_sku": "3898832",
       "in_stock": true,
@@ -33076,7 +33076,7 @@
     "offers": [
      {
       "title": "INTEL Intel CPU Desktop Core i7-14700F (up to 5.40 GHz, 33M Cache, LGA1700) box",
-      "price": 333.53,
+      "price": 333.32,
       "url": "https://www.eltek.lv/intel-intel-cpu-desktop-core-i7-14700f-up-to-5-40-ghz-33m-cache-lga1700-box.3926964.p",
       "shop_sku": "3926964",
       "in_stock": true,
@@ -33176,7 +33176,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 333.53,
+    "min_price": 333.32,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/.spm.7052420-m1c.jpeg"
    },
@@ -39148,7 +39148,7 @@
     "offers": [
      {
       "title": "CRUCIAL Crucial Pro 32GB DDR5-5600 UDIMM CL46 (16Gbit)",
-      "price": 583.16,
+      "price": 645.82,
       "url": "https://www.eltek.lv/crucial-crucial-pro-32gb-ddr5-5600-udimm-cl46-16gbit.3898082.p",
       "shop_sku": "3898082",
       "in_stock": true,
@@ -39158,7 +39158,7 @@
       "brand": "Crucial"
      }
     ],
-    "min_price": 583.16,
+    "min_price": 645.82,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/crucial-pro-32gb-ddr5-5600-udimm-cl46-16gbit.spm.8107597-m1Z.jpeg"
    },
@@ -56425,7 +56425,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston 16GB 5600MT/s DDR5 Non-ECC CL46 DIMM 1Rx8",
-      "price": 311.27,
+      "price": 352.3,
       "url": "https://www.eltek.lv/kingston-kingston-16gb-5600mt-s-ddr5-non-ecc-cl46-dimm-1rx8.4014259.p",
       "shop_sku": "4014259",
       "in_stock": true,
@@ -56435,7 +56435,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 311.27,
+    "min_price": 352.3,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7981356-m1O.jpeg"
    },
@@ -56445,7 +56445,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston 16GB 6800MT/s DDR5 CL34 DIMM FURY Beast Black EXPO",
-      "price": 360.82,
+      "price": 415.16,
       "url": "https://www.eltek.lv/kingston-kingston-16gb-6800mt-s-ddr5-cl34-dimm-fury-beast-black-expo.3979413.p",
       "shop_sku": "3979413",
       "in_stock": true,
@@ -56455,7 +56455,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 360.82,
+    "min_price": 415.16,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/kingston-16gb-6800mt-s-ddr5-cl34-dimm-fury-beast-black-expo.spm.7336707-m1N.jpeg"
    },
@@ -56465,7 +56465,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston 16GB 6800MT/s DDR5 CL34 DIMM FURY Beast RGB EXPO",
-      "price": 367.17,
+      "price": 422.28,
       "url": "https://www.eltek.lv/kingston-kingston-16gb-6800mt-s-ddr5-cl34-dimm-fury-beast-rgb-expo.4138766.p",
       "shop_sku": "4138766",
       "in_stock": true,
@@ -56475,7 +56475,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 367.17,
+    "min_price": 422.28,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/kingston-16gb-6800mt-s-ddr5-cl34-dimm-fury-beast-rgb-expo.spm.7336706-m1U.jpeg"
    },
@@ -56485,7 +56485,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston 32GB 6000MT/s DDR5 CL30 DIMM (Kit of 2) FURY Beast Black EXPO",
-      "price": 722.91,
+      "price": 813.7,
       "url": "https://www.eltek.lv/kingston-kingston-32gb-6000mt-s-ddr5-cl30-dimm-kit-of-2-fury-beast-black-expo.3952265.p",
       "shop_sku": "3952265",
       "in_stock": true,
@@ -56495,7 +56495,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 722.91,
+    "min_price": 813.7,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/kingston-technology-fury-beast-32gb-6000mt-s-ddr5-cl30-dimm-kit-of-2-black-expo.spm.6292991-m1Z.jpeg"
    },
@@ -56505,7 +56505,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston 32GB 6000MT/s DDR5 CL30 DIMM FURY Beast Black EXPO",
-      "price": 741.83,
+      "price": 741.35,
       "url": "https://www.eltek.lv/kingston-kingston-32gb-6000mt-s-ddr5-cl30-dimm-fury-beast-black-expo.3979490.p",
       "shop_sku": "3979490",
       "in_stock": true,
@@ -56515,7 +56515,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 741.83,
+    "min_price": 741.35,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/kingston-technology-fury-beast-32gb-6000mt-s-ddr5-cl30-dimm-black-expo.spm.6969704-m1c.jpeg"
    },
@@ -56525,7 +56525,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston 32GB 6400MT/s DDR5 CL32 DIMM (Kit of 2) FURY Beast RGB EXPO",
-      "price": 748.32,
+      "price": 829.13,
       "url": "https://www.eltek.lv/kingston-kingston-32gb-6400mt-s-ddr5-cl32-dimm-kit-of-2-fury-beast-rgb-expo.3954345.p",
       "shop_sku": "3954345",
       "in_stock": true,
@@ -56535,7 +56535,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 748.32,
+    "min_price": 829.13,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7055027-m1f.jpeg"
    },
@@ -56545,7 +56545,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston 32GB 6800MT/s DDR5 CL34 DIMM (Kit of 2) FURY Beast Black EXPO",
-      "price": 748.32,
+      "price": 829.13,
       "url": "https://www.eltek.lv/kingston-kingston-32gb-6800mt-s-ddr5-cl34-dimm-kit-of-2-fury-beast-black-expo.3964493.p",
       "shop_sku": "3964493",
       "in_stock": true,
@@ -56555,7 +56555,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 748.32,
+    "min_price": 829.13,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-32-gb-6800mhz-cl34-kf568c34bbek2-32.spm.5819968-m1P.jpeg"
    },
@@ -56565,7 +56565,7 @@
     "offers": [
      {
       "title": "KINGSTON Kingston DRAM 16GB 5600MT/s DDR5 CL36 DIMM FURY Beast Black EXPO",
-      "price": 323.98,
+      "price": 354.66,
       "url": "https://www.eltek.lv/kingston-kingston-dram-16gb-5600mt-s-ddr5-cl36-dimm-fury-beast-black-expo.3639617.p",
       "shop_sku": "3639617",
       "in_stock": true,
@@ -56575,7 +56575,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 323.98,
+    "min_price": 354.66,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-16-gb-5600mhz-cl36-kf556c36bbe-16.spm.4900908-m1C.jpeg"
    },
@@ -142529,8 +142529,8 @@
       "url": "https://www.m79.lv/p/products/401004289/Matesplates/MSI/PRO+B850M-A+WIFI+PZ",
       "shop_sku": "401004289",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_PRO_B850M-A_WIFI_PZ_15656579_0_15656579_2_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_PRO_B850M-A_WIFI_PZ_15656579_0_15656579_2_f.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_MSI_7E78-001R_573004_0_276f8b3900102b6763813a3726ab7aeece197852.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_MSI_7E78-001R_573004_0_276f8b3900102b6763813a3726ab7aeece197852.webp",
       "mpn": "PRO B850M-A WIFI PZ",
       "shop": "m79",
       "brand": "MSI"
@@ -142571,7 +142571,7 @@
     ],
     "min_price": 184.0,
     "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_PRO_B850M-A_WIFI_PZ_15656579_0_15656579_2_f.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_MSI_7E78-001R_573004_0_276f8b3900102b6763813a3726ab7aeece197852.webp"
    },
    {
     "key": "mb-msi-prob850mpwifi",
@@ -165084,7 +165084,7 @@
     "offers": [
      {
       "title": "INTER-TECH PSU HiPower SP-650, 650W BULK",
-      "price": 37.96,
+      "price": 37.93,
       "url": "https://www.eltek.lv/inter-tech-psu-hipower-sp-650-650w-bulk.3448754.p",
       "shop_sku": "3448754",
       "in_stock": true,
@@ -165094,7 +165094,7 @@
       "brand": "Inter-Tech"
      }
     ],
-    "min_price": 37.96,
+    "min_price": 37.93,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/zasilacz-inter-tech-hipower-sp-650-650w-88882111.spm.4119519-m1C.jpeg"
    },
@@ -212954,6 +212954,26 @@
     "image": "https://www.dateks.lv/images/pic/400/400/206/2257.jpg"
    },
    {
+    "key": "mpn-gc570",
+    "name": "Redragon Pagos 1 melns",
+    "offers": [
+     {
+      "title": "Redragon Pagos 1 melns",
+      "price": 119.0,
+      "url": "https://www.m79.lv/p/products/1048918/Datoru+korpusi/Redragon/GC-570",
+      "shop_sku": "1048918",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Redragon_GC-570_13135705_0_13135705_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Redragon_GC-570_13135705_0_13135705_0_f.webp",
+      "mpn": "GC-570",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 119.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Redragon_GC-570_13135705_0_13135705_0_f.webp"
+   },
+   {
     "key": "mpn-gc627",
     "name": "Redragon Ventra Air, Tempered Glass, Black",
     "offers": [
@@ -215267,6 +215287,26 @@
     "min_price": 48.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolSPLITABK_2862290.webp"
+   },
+   {
+    "key": "mpn-bpa1",
+    "name": "Spēļu korpuss Bandit BPA1 USB 3.0 ARGB b. Strāv",
+    "offers": [
+     {
+      "title": "Spēļu korpuss Bandit BPA1 USB 3.0 ARGB b. Strāv",
+      "price": 66.0,
+      "url": "https://www.m79.lv/p/products/980847/Datoru+korpusi/Bandit/BPA1",
+      "shop_sku": "980847",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Bandit_BPA1_12615215_0_12615215_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Bandit_BPA1_12615215_0_12615215_0_f.webp",
+      "mpn": "BPA1",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 66.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Bandit_BPA1_12615215_0_12615215_0_f.webp"
    },
    {
     "key": "m-startech-thunderbolt3pcieexpansion",
@@ -269721,7 +269761,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -305843,7 +305883,7 @@
       "price": 4.8,
       "url": "https://www.m79.lv/p/products/154048/Termopasta+datoram/Gembird/TG-G3.0-01",
       "shop_sku": "154048",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GembirdTG-G30-01_1540480.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GembirdTG-G30-01_1540480.webp",
       "mpn": "TG-G3.0-01",
@@ -309429,7 +309469,7 @@
       "price": 7.7,
       "url": "https://www.m79.lv/p/products/401190322/Termopasta+datoram/Thermal+Grizzly/TG-MP8-120-20-10-2R",
       "shop_sku": "401190322",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Thermal_Grizzly_TG-MP8-120-20-10-2R_ZUWA-142_0_ZUWA-142_4e18cc42adec4e319a936f6d79781a78d45c4ac8.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Thermal_Grizzly_TG-MP8-120-20-10-2R_ZUWA-142_0_ZUWA-142_4e18cc42adec4e319a936f6d79781a78d45c4ac8.webp",
       "mpn": "TG-MP8-120-20-10-2R",
