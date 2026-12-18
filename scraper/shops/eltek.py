@@ -9,6 +9,12 @@ _TITLE = re.compile(r'<a class="-title\s*"\s+href="([^"]+)">([^<]+)</a>')
 _MANU = re.compile(r'<a class="-manufacturer"[^>]*>([^<]+)</a>')
 _IMG = re.compile(r'<div class="-thumb">.*?<img[^>]*\ssrc="([^"]+)"', re.S)
 _STOCK = re.compile(r'title="Atlikums">\s*([^<]*)<')
+# Daļa nosaukumu nāk ar poļu kategorijas priedēkli ("Karta graficzna", "Zasilacz" …) vai lieku "O ".
+_PREFIX = re.compile(
+    r"^(?:Karta graficzna|Procesor|Pamięć(?: RAM)?|Dysk SSD|Dysk|Zasilacz(?: komputerowy)?|Obudowa(?: komputerowa)?|"
+    r"Płyta główna|Chłodzenie|Wentylator|Pasta termoprzewodząca|Karta dźwiękowa|Napęd(?: optyczny)?|O)\s+",
+    re.I,
+)
 _PRICE = re.compile(r'<div class="-price">\s*([\d\s.,]+)\s*€')
 
 
@@ -63,7 +69,7 @@ class Eltek(Shop):
             manu = _MANU.search(blk)
             sku = re.search(r"\.(\d+)\.p$", t.group(1))
             out.append({
-                "title": htmlmod.unescape(t.group(2)).strip(),
+                "title": _PREFIX.sub("", htmlmod.unescape(t.group(2)).strip(), count=1),
                 "price": price,
                 "url": url,
                 "shop_sku": sku.group(1) if sku else url,
