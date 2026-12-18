@@ -6,10 +6,7 @@ jobs:
     steps:
       - run: |
           UA="LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
-          for h in eltek.lv aio.lv 707.lv capital.lv; do
-            echo "=================== $h"
-            curl -s -A "$UA" -L -o /tmp/r.txt -w "robots %{http_code} %{url_effective}\n" "https://www.$h/robots.txt"; head -c 1500 /tmp/r.txt; echo
-            curl -s -A "$UA" -L -o /tmp/h.html -w "home %{http_code} %{url_effective} %{size_download}\n" "https://www.$h/"
-            grep -oiE 'href="[^"]*(videokart|graphic|gpu|vga|komponent|procesor)[^"]*"' /tmp/h.html | sort -u | head -15
-            head -c 300 /tmp/h.html | tr '\n' ' '; echo
-          done
+          curl -s -A "$UA" -D - -o /tmp/a.html -c /tmp/c.txt "https://www.eltek.lv/" | head -20; cat /tmp/a.html; echo; cat /tmp/c.txt
+          curl -s -A "$UA" -b /tmp/c.txt -c /tmp/c.txt -o /tmp/b.html -w "second %{http_code} %{size_download}\n" "https://www.eltek.lv/"
+          head -c 400 /tmp/b.html; echo
+          curl -s -A "$UA" -b /tmp/c.txt -o /tmp/r.txt -w "robots %{http_code}\n" "https://www.eltek.lv/robots.txt"; head -c 1200 /tmp/r.txt
