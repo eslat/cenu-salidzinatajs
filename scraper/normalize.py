@@ -126,7 +126,12 @@ _MUST_RE = {
 _DENY_RE = {"videokartes": re.compile(
     r"\bxeon\b|\bepyc\b|threadripper|stiprinājum|turētāj|holder|\bmount|vertikāl|korpusa detaļ|universāl"
     r"|sinhronizācij|\bsync\b|adapter|\bkvm\b|extender|\bhid\b|\bstatīv|\bsupport\b|\bcooler\b|waterblock|ūdens bloks",
-    re.I)}
+    re.I),
+    # dzesētāji, ventilatori, planšetu vāciņi u.c., kas iemaldās procesoru sarakstos (bet "TRAY + Cooler" ir procesors)
+    "procesori": re.compile(
+        r"radiatora ventilator|ventilatora komplekt|termisk\w* ventilator|heatsink|\bfan\b(?! ?less)|\bdeqster\b|vāciņ|\bcase\b|\bcover\b",
+        re.I),
+}
 
 
 def is_junk(title: str, category: str | None = None) -> bool:

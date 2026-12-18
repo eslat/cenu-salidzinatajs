@@ -92,10 +92,26 @@ const ckey = (cat, key) => `${cat}/${key}`;
 function toggleCompare(id) {
   const i = state.compare.indexOf(id);
   if (i >= 0) state.compare.splice(i, 1);
-  else { if (state.compare.length >= MAX_COMPARE) state.compare.shift(); state.compare.push(id); }
+  else {
+    // salīdzina tikai vienas kategorijas preces (videokarti ar procesoru salīdzināt nav jēgas)
+    const cat = id.split("/")[0];
+    if (state.compare.some((x) => x.split("/")[0] !== cat)) {
+      state.compare = [];
+      toast("Salīdzināt var tikai vienas kategorijas preces, tāpēc iepriekšējā izvēle notīrīta.");
+    }
+    if (state.compare.length >= MAX_COMPARE) state.compare.shift();
+    state.compare.push(id);
+  }
   localStorage.setItem("compare", JSON.stringify(state.compare));
+  document.querySelectorAll("[data-compare]").forEach((b) => setCompareBtn(b));
   document.querySelectorAll(`[data-compare="${CSS.escape(id)}"]`).forEach((b) => setCompareBtn(b));
   renderCompareBar();
+}
+function toast(msg) {
+  let t = document.getElementById("toast");
+  if (!t) { t = document.createElement("div"); t.id = "toast"; document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 3500);
 }
 function setCompareBtn(b) {
   const on = state.compare.includes(b.dataset.compare);
@@ -172,6 +188,44 @@ const chipGroup = (n) =>
   /server edition|\bH\d{3}\b|\bL40|Instinct|\bAI PRO\b|AI TOP/i.test(n) ? CHIP_GROUPS[0]
   : /\bPRO\b|Quadro|\bAda\b|\bRTX\s?A\d|\b[AT]\d{3,4}E?\b|\bWX\b/i.test(n) ? CHIP_GROUPS[1] : CHIP_GROUPS[2];
 const chipSort = (a, b) => CHIP_GROUPS.indexOf(a[0]) - CHIP_GROUPS.indexOf(b[0]) || a[0].localeCompare(b[0], "lv", { sensitivity: "base" });
+// procesoru parametri no nosaukuma: sērija, paredzētais lietojums, ligzda, kodoli, iepakojums
+function cpuInfo(t) {
+  const fam =
+    /threadripper\s*pro|ryzpro\s*\d{4}wx|\b\d{4}wx\b/i.test(t) ? "Ryzen Threadripper PRO"
+    : /threadripper|ryz\s*\d{4}x\b.*sp6|\bsTR|\bTR\s?\d{4}/i.test(t) ? "Ryzen Threadripper"
+    : /epyc/i.test(t) ? "AMD EPYC"
+    : /xeon|\bCLX\s?\d{4}/i.test(t) ? "Intel Xeon"
+    : /ultra\s*(?:core\s*)?([579])\b/i.test(t) ? `Core Ultra ${RegExp.$1}`
+    : /\bi([3579])[- ]?\d{3,5}/i.test(t) || /core\s*i([3579])\b/i.test(t) ? `Core i${RegExp.$1}`
+    : /ryz(?:en)?\W{0,2}([3579])\b/i.test(t) || /ryzen\s*(?:pro\s*)?([3579])/i.test(t) || /\bR([3579])-\d{4}/.test(t) ? `Ryzen ${RegExp.$1}`
+    : /core\s*2\s*(duo|quad)/i.test(t) ? "Core 2"
+    : /athl/i.test(t) ? "Athlon" : /pentium/i.test(t) ? "Pentium" : /celeron/i.test(t) ? "Celeron"
+    : /intel\s*processor\s*\d{3}|procesors intel \d{3}|\bINTEL procesors \d{3}/i.test(t) ? "Intel Processor"
+    : /\bA\d{1,2}[- ]\d{4}/i.test(t) ? "AMD A sērija" : /\bfx-?\d/i.test(t) ? "AMD FX" : null;
+  const seg =
+    /epyc|xeon|serwer|servera|\bCLX\s?\d{4}/i.test(t) ? "Serverim"
+    : /threadripper|\d{4}wx\b|sp6/i.test(t) ? "Darbstacijai"
+    : /mobile|laptop|notebook|klēpjdator|\b(?:i[3579]-\d{4,5}|ryzen\s*\d\s*\d{4})(?:hx|hs|h|u)\b/i.test(t) ? "Klēpjdatoram"
+    : fam ? "Galddatoram" : null;
+  let sock = (/\bS?(AM[45]|AM3\+?|FM2\+?|sTR5|sTRX4|SP[356])\b/i.exec(t) || [])[1];
+  const lga = /(?:FC)?LGA\s?-?(\d{4})|\bS(\d{4})\b|socket\s*(\d{4})/i.exec(t);
+  if (!sock && lga) sock = `LGA${lga[1] || lga[2] || lga[3]}`;
+  if (!sock) {
+    const r = /ryz(?:en)?\s*(?:[3579]\s*)?(?:pro\s*)?(\d)\d{3}/i.exec(t), ic = /\bi[3579][- ]?(\d{4,5})/i.exec(t), u = /ultra\s*(?:core\s*)?[579]\s*(\d)\d{2}/i.exec(t);
+    if (r && seg === "Galddatoram") sock = +r[1] >= 7 ? "AM5" : "AM4";
+    else if (u && seg === "Galddatoram") sock = u[1] === "2" ? "LGA1851" : null;
+    else if (ic && seg === "Galddatoram") { const g = ic[1].length === 5 ? +ic[1].slice(0, 2) : +ic[1][0]; sock = g >= 12 ? "LGA1700" : g >= 10 ? "LGA1200" : g >= 6 ? "LGA1151" : null; }
+  }
+  if (sock) sock = sock.toUpperCase().replace("STR", "sTR");
+  const c = /\b(\d{1,3})\s*C\s*\/\s*\d+\s*T\b|\b(\d{1,3})\s*\/\s*\d{1,3}\s*T\b|\b(\d{1,3})\s*(?:kodol|core\b|cores)|\b(\d{1,3})x\s*\d[.,]\d/i.exec(t);
+  const cores = c ? +(c[1] || c[2] || c[3] || c[4]) : null;
+  const pack = /\bbox\b|kaste/i.test(t) ? "BOX (ar kasti)" : /tray|paplāte|\boem\b|\bmpk\b/i.test(t) ? "Tray (bez kastes)" : null;
+  return { fam, seg, sock, cores: cores && cores <= 256 ? cores : null, pack };
+}
+const FAM_ORDER = ["Core Ultra 9", "Core Ultra 7", "Core Ultra 5", "Core i9", "Core i7", "Core i5", "Core i3", "Intel Processor", "Pentium", "Celeron", "Core 2", "Intel Xeon",
+  "Ryzen 9", "Ryzen 7", "Ryzen 5", "Ryzen 3", "Ryzen Threadripper", "Ryzen Threadripper PRO", "Athlon", "AMD A sērija", "AMD FX", "AMD EPYC"];
+const SEG_ORDER = ["Galddatoram", "Klēpjdatoram", "Darbstacijai", "Serverim"];
+const bySort = (order) => (a, b) => order.indexOf(a[0]) - order.indexOf(b[0]);
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 function annotate(cat, p) {
   if (p._ann || p.offers[0]?._ann) return;
@@ -183,6 +237,10 @@ function annotate(cat, p) {
     o._mem = memOf(o.title) || (s && s.mem && !s.mem.includes("/") ? s.mem : null);
     if (cat === "videokartes" && o._mem && !o._mem.startsWith("G")) o._mem = null;
     o._bus = cat === "videokartes" ? busOf(o.title) || (s && s.bus && (!o.vram || o.vram === s.vram) ? s.bus : null) : null;
+    if (cat === "procesori") {
+      const a = cpuInfo(`${o.title} | ${p.key.startsWith("mpn-") ? "" : p.name}`);
+      o._fam = a.fam; o._seg = a.seg; o._sock = a.sock; o._cores = a.cores; o._pack = a.pack;
+    }
     o._ann = true;
   }
   p._ann = true;
@@ -192,6 +250,11 @@ const port = (k) => (o) => (o.d && o.d[k] != null ? o.d[k] : null);
 const portFmt = (v) => (+v ? String(v) : "Nav");
 const FACETS = [
   { id: "brand", label: "Ražotājs", val: (o) => o.brand || "Cits", fmt: (v) => v, sort: alpha },
+  { id: "seg", label: "Paredzēts", val: (o) => o._seg, fmt: (v) => v, sort: bySort(SEG_ORDER) },
+  { id: "fam", label: "Sērija", val: (o) => o._fam, fmt: (v) => v, sort: bySort(FAM_ORDER) },
+  { id: "sock", label: "Ligzda (socket)", val: (o) => o._sock, fmt: (v) => v, sort: alpha },
+  { id: "cores", label: "Kodolu skaits", val: (o) => o._cores, fmt: (v) => `${v} kodoli`, num: true },
+  { id: "pack", label: "Iepakojums", val: (o) => o._pack, fmt: (v) => v, sort: alpha },
   { id: "chip", label: "Mikroshēmu tips", val: (o) => o._chip, fmt: (v) => v, sort: chipSort, search: true },
   { id: "vram", label: "Atmiņas apjoms", val: (o) => o.vram || null, fmt: (v) => `${v} GB`, num: true },
   { id: "mem", label: "Atmiņas veids", val: (o) => o._mem, fmt: (v) => v, sort: alpha },
@@ -336,6 +399,8 @@ function viewCategory(cat, sort) {
   };
   sorters.vram = (a, b) => gpuVram(b) - gpuVram(a) || a.min_price - b.min_price;
   let ps = all.map((p) => applyFilters(p, f)).filter(Boolean);
+  const sortOk = ["price", "price-desc", "name"].includes(sort) || cat === "videokartes";
+  if (!sortOk) sort = "price";
   ps.sort(sorters[sort] || sorters.price);
   const nOffers = ps.reduce((n, p) => n + p.offers.length, 0);
   const sb = filterSidebar(all.flatMap((p) => p.offers), f);
@@ -359,7 +424,7 @@ function viewCategory(cat, sort) {
       </div>
     </div>`;
   const sel = document.getElementById("sort");
-  sel.value = sorters[sort] ? sort : "price";
+  sel.value = sel.querySelector(`option[value="${sort}"]`) ? sort : "price";
   sel.onchange = () => { sessionStorage.setItem("sort", sel.value); viewCategory(cat, sel.value); };
   bindSidebar(cat, f, () => viewCategory(cat, sel.value), sb);
   const qf = document.getElementById("qf");
@@ -655,9 +720,10 @@ function viewCompare() {
   nav(null);
   const items = state.compare.map((id) => { const [c, k] = id.split("/"); const p = findProduct(c, k); return p && { cat: c, ...p, s: state.specs[k], ex: explain({ cat: c, ...p }) }; }).filter(Boolean);
   if (items.length < 2) {
-    $app.innerHTML = `<h1>Salīdzināšana</h1><p class="empty">Izvēlies vismaz 2 videokartes, spiežot “+ Salīdzināt” pie produkta. <a href="#/k/videokartes">Uz videokartēm →</a></p>`;
+    $app.innerHTML = `<h1>Salīdzināšana</h1><p class="empty">Izvēlies vismaz 2 preces no vienas kategorijas, spiežot “+ Salīdzināt” pie produkta. <a href="#/k/videokartes">Uz videokartēm →</a></p>`;
     return;
   }
+  if (items[0].cat !== "videokartes") { viewCompareGeneric(items); return; }
   const withS = items.filter((i) => i.s);
   const bestBy = (fn, higher = true) => { const v = withS.map(fn); const b = higher ? Math.max(...v) : Math.min(...v); return (i) => i.s && fn(i) === b && withS.length > 1; };
   const rows = [
@@ -701,6 +767,34 @@ function viewCompare() {
       <tr><th></th>${items.map((i) => `<td><a class="btn" href="#/p/${i.cat}/${i.key}">Skatīt cenas →</a></td>`).join("")}</tr>
     </table></div>
     <p class="muted small">Zaļi iezīmēts labākais rādītājs katrā rindā. Veiktspēja ir aptuvena, pēc publiskiem testiem 1440p izšķirtspējā.</p>`;
+  $app.querySelectorAll("[data-remove]").forEach((b) => (b.onclick = () => { toggleCompare(b.dataset.remove); viewCompare(); }));
+}
+
+// procesoriem un citām kategorijām: parametri no nosaukuma (bez videokaršu veiktspējas rindām)
+function viewCompareGeneric(items) {
+  items.forEach((i) => annotate(i.cat, i));
+  const first = (i, k) => (i.offers.find((o) => o[k] != null) || {})[k];
+  const cpu = items[0].cat === "procesori";
+  const rows = [
+    ["Lētākā cena", (i) => eur(i.min_price), (i) => i.min_price === Math.min(...items.map((x) => x.min_price))],
+    ...(cpu ? [
+      ["Sērija", (i) => esc(first(i, "_fam") || "–"), () => false],
+      ["Paredzēts", (i) => esc(first(i, "_seg") || "–"), () => false],
+      ["Ligzda (socket)", (i) => esc(first(i, "_sock") || "–"), () => false],
+      ["Kodolu skaits", (i) => first(i, "_cores") || "–", (i) => first(i, "_cores") && first(i, "_cores") === Math.max(...items.map((x) => first(x, "_cores") || 0))],
+      ["Iepakojums", (i) => esc([...new Set(i.offers.map((o) => o._pack).filter(Boolean))].join(", ") || "–"), () => false],
+    ] : []),
+    ["Veikali", (i) => esc([...new Set(i.offers.map((o) => shopName(o.shop)))].join(", ")), () => false],
+    ["Piedāvājumi", (i) => pl(i.offers.length, "piedāvājums", "piedāvājumi"), () => false],
+  ];
+  $app.innerHTML = `<div class="crumbs"><a href="#/">Sākums</a> / Salīdzināšana</div><h1>Salīdzināšana</h1>
+    <div class="cmp-wrap"><table class="cmp">
+      <tr><th></th>${items.map((i) => `<td class="cmp-head"><a href="#/p/${i.cat}/${i.key}">${imgWell(prodImgs(i), i.name)}<div class="name">${esc(i.name)}</div></a>
+        <button class="linkbtn" data-remove="${ckey(i.cat, i.key)}">Noņemt ✕</button></td>`).join("")}</tr>
+      ${rows.map(([label, fn, isBest]) => `<tr><th>${label}</th>${items.map((i) => `<td class="${isBest(i) ? "win" : ""}">${fn(i)}</td>`).join("")}</tr>`).join("")}
+      <tr><th></th>${items.map((i) => `<td><a class="btn" href="#/p/${i.cat}/${i.key}">Skatīt cenas →</a></td>`).join("")}</tr>
+    </table></div>
+    <p class="muted small">Parametri nolasīti no veikalu preču nosaukumiem. Zaļi iezīmēts labākais rādītājs.</p>`;
   $app.querySelectorAll("[data-remove]").forEach((b) => (b.onclick = () => { toggleCompare(b.dataset.remove); viewCompare(); }));
 }
 

@@ -228,3 +228,13 @@ def test_is_junk_gpu_accessories():
               "Graphics Card|BIOSTAR|NVIDIA GeForce 210|1 GB|DDR3", "Nvidia H200 NVL-Passive PCIe 141G AI Ent",
               "Palit GeForce RTX 5070 GamingPro-S NVIDIA 16GB", "Intel Arc Pro B50, 16GB GDDR6"]:
         assert not is_junk(t, "videokartes"), t
+
+
+def test_is_junk_cpu_accessories():
+    from scraper.normalize import is_junk
+    for t in ["CPU radiatora ventilators priekš Lenovo", "CPU termiskā ventilatora komplekts", "DEQSTER 40-2000112 procesors"]:
+        assert is_junk(t, "procesori"), t
+    for t in ["AMD Ryzen 5 5500F (6C/12T, 3.00 GHz, 16MB Cache, 65W), TRAY + Cooler",
+              "AMD CPU Desktop Ryzen 5 6/12T 9600 (5.2GHz,38MB,65W,AM5) box, with Wraith Stealth Cooler",
+              "Procesors bez dzesētāja AMD Ryzen 7 7700, AM5,", "Intel Core i3-10105 procesors 3,7 GHz 6 MB viedā kešatmiņas kaste"]:
+        assert not is_junk(t, "procesori"), t
