@@ -770,7 +770,7 @@ function coolerInfo(t) {
   const tdp = /\b(\d{2,3})\s?W\b/.exec(t);
   return { _ctype: type, _rad: rad, _fsize: fs, _fpack: pk ? `${pk[1] || 3} gab. komplekts` : null, _tdp: cpu && tdp ? +tdp[1] : null, _rgb: RGB_RX.test(t) ? "Ar apgaismojumu (RGB)" : null, _color: colorOf(t) };
 }
-const HDD_USES = ["Mājām un birojam", "Video novērošanai", "NAS (tīkla glabātuvei)", "Serverim"];
+const HDD_USES = ["Mājām un darbam (birojam)", "Video novērošanai", "NAS (tīkla glabātuvei)", "Serverim"];
 function hddInfo(t) {
   const tb = /(\d+(?:[.,]\d+)?)\s?TB/i.exec(t), gb = /\b(\d{3,5})\s?GB\b/i.exec(t);
   const cap = tb ? Math.round(parseFloat(tb[1].replace(",", ".")) * 1000) : gb && +gb[1] >= 80 ? +gb[1] : null;
@@ -951,7 +951,7 @@ const FACETS = [
   { id: "ctype", label: "Veids", val: (o) => o._ctype, fmt: (v) => v, sort: bySort(COOL_TYPES) },
   { id: "rad", label: "Radiatora izmērs", val: (o) => o._rad, fmt: (v) => `${v} mm`, num: true },
   { id: "fsize", label: "Ventilatora izmērs", val: (o) => o._fsize, fmt: (v) => `${v} mm`, num: true },
-  { id: "huse", label: "Paredzēts", val: (o) => o._huse, fmt: (v) => v, sort: bySort(HDD_USES) },
+  { id: "huse", label: "Kam paredzēts", val: (o) => o._huse, fmt: (v) => v, sort: bySort(HDD_USES) },
   { id: "hform", label: "Izmērs", val: (o) => o._hform, fmt: (v) => v, sort: alpha },
   { id: "rpm", label: "Apgriezieni", val: (o) => o._rpm, fmt: (v) => `${v} apgr./min`, num: true },
   { id: "stype", label: "Pieslēgums", val: (o) => o._stype, fmt: (v) => v, sort: alpha },
