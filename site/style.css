@@ -336,3 +336,5 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .fpop{font-size:13px;color:var(--muted);margin:2px 0 4px;text-transform:uppercase;letter-spacing:.04em}
 .fmore{margin-top:6px}.fmore>summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:15px;padding:6px 0;list-style:none}
 .fmore>summary::before{content:"▸ ";}.fmore[open]>summary::before{content:"▾ ";}.fmore>summary::-webkit-details-marker{display:none}
+.fvend{margin:2px 0}.fvend>summary{color:var(--text);font-size:16px}.fvend .fcount{color:var(--muted);font-weight:400}
+.fvend[open]>summary{color:var(--accent)}.fvend .fopt{padding-left:14px}

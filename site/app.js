@@ -823,6 +823,19 @@ function filterSidebar(offers, f, skip = []) {
     "Seasonic", "be quiet!", "DeepCool", "Cooler Master", "Thermaltake", "FSP", "Chieftec", "NZXT", "Lian Li", "Fractal Design", "Phanteks", "Montech", "HYTE", "Jonsbo"]);
   // ražotāji: populārākie (visvairāk preču) redzami uzreiz, pārējie sakļauti zem "Citi ražotāji"
   const optsHtml = (fc, vals, sel) => {
+    if (fc.id === "chip" && vals.length > 10) {
+      // mikroshēmas sagrupētas pa ražotājiem; grupa atveras ar klikšķi (vai pati, ja tajā kas izvēlēts)
+      const groups = [["NVIDIA", /^NVIDIA /], ["AMD", /^AMD /], ["Intel", /^Intel /]];
+      const used = new Set();
+      const html = groups.map(([g, rx]) => {
+        const items = vals.filter(([v]) => rx.test(v)); items.forEach(([v]) => used.add(v));
+        if (!items.length) return "";
+        const n = items.reduce((a, [, c]) => a + c, 0), open = items.some(([v]) => sel.includes(v));
+        const o2 = (x) => opt({ ...fc, fmt: (v) => v.replace(rx, "").replace(/^GeForce /, "") }, sel)(x);
+        return `<details class="fmore fvend" ${open ? "open" : ""}><summary>${g} <span class="fcount">(${n})</span></summary>${items.map(o2).join("")}</details>`;
+      }).join("");
+      return html + vals.filter(([v]) => !used.has(v)).map(opt(fc, sel)).join("");
+    }
     if (fc.id !== "brand" || vals.length <= 10) return vals.map(opt(fc, sel)).join("");
     const top = new Set(vals.filter(([v]) => POP_BRANDS.has(v)).map(([v]) => v));
     const main = vals.filter(([v]) => top.has(v)), rest = vals.filter(([v]) => !top.has(v)).sort((a, b) => (a[0] === "Cits") - (b[0] === "Cits"));
