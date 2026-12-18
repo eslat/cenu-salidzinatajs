@@ -20,12 +20,13 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const pl = (n, one, many) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? one : many}`;
 const safeUrl = (u) => (/^https:\/\//.test(u || "") ? u : "#");
 const shopName = (id) => state.data.shops[id]?.name || id;
-// veikala logo (paša veikala ikona) + nosaukums krāsainā zīmītē, lai veikalu atpazīst bez lasīšanas
-const SHOP_COLORS = { dateks: "#e3262f", balticdata: "#1f6fd1", m79: "#f28c00", multicore: "#18a558", rdveikals: "#8e44ad" };
+// veikala ikona (veikala paša favicon, saglabāts img/shops), lai veikalu atpazīst bez lasīšanas; nosaukums – uznirstošā tekstā
+const SHOP_ICONS = new Set(["dateks", "balticdata", "m79", "multicore"]);
 const shopBadge = (id, big) => {
-  const sh = state.data.shops[id] || {}, c = SHOP_COLORS[id] || "#5b6b8c";
-  const ini = (sh.name || id).replace(/\.lv$/i, "").slice(0, 2).toUpperCase();
-  return `<span class="shop-badge${big ? " big" : ""}" style="--sc:${c}"><span class="sb-ic"><b>${esc(ini)}</b>${sh.url ? `<img src="${esc(sh.url)}/favicon.ico" alt="" loading="lazy" onerror="this.remove()">` : ""}</span><span class="sb-n">${esc(sh.name || id)}</span></span>`;
+  const n = shopName(id);
+  return SHOP_ICONS.has(id)
+    ? `<img class="shop-ic${big ? " big" : ""}" src="img/shops/${esc(id)}.png" alt="${esc(n)}" title="${esc(n)}">`
+    : `<span class="shop-ic txt${big ? " big" : ""}" title="${esc(n)}">${esc(n.replace(/\.lv$/i, "").slice(0, 2).toUpperCase())}</span>`;
 };
 const couponsFor = (shopId) => state.coupons.filter((c) => c.shop === shopId);
 const getJSON = (u, fb) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : fb)).catch(() => fb);
