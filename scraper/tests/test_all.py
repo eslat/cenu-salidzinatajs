@@ -244,3 +244,10 @@ def test_is_junk_ram_phones():
     from scraper.normalize import is_junk
     assert is_junk("Armor 12 5G 128GB Gray/Black", "operativa-atmina")
     assert not is_junk("Kingston FURY Beast, DDR5, 32GB, 6000MT/s, CL30, Kit of 2", "operativa-atmina")
+
+
+def test_is_junk_ssd():
+    from scraper.normalize import is_junk
+    assert is_junk("Natec - Rhino M.2 NVME Lite USB-C External, Gen 2 Steel Navy", "ssd")
+    assert is_junk("ThinkSystem 2,5 collu 600 GB 10 000 datu nesējs", "ssd")
+    assert not is_junk("Samsung 990 PRO, 2TB, M.2 Gen4 x4, With Heatsink", "ssd")
