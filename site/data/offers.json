@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:49:37+00:00",
+ "updated_at": "2026-12-19T01:15:02+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -4274,7 +4274,7 @@
       "url": "https://multicore.lv/product/gv-n5060aero-oc-8gd_graphics-card-gigabyte-nvidia-gv-n5060aero-oc-8gd",
       "shop_sku": "gv-n5060aero-oc-8gd_graphics-card-gigabyte-nvidia-gv-n5060aero-oc-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254627066/original.png",
+      "image": "https://multicore.lv/image/254826406/original.png",
       "mpn": "GV-N5060AERO-OC-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -5290,7 +5290,7 @@
       "url": "https://multicore.lv/product/gv-n506twf2max-oc-8gd_gigabyte-geforce-rtx-5060-ti-gv-n506twf2max-oc-8gd",
       "shop_sku": "gv-n506twf2max-oc-8gd_gigabyte-geforce-rtx-5060-ti-gv-n506twf2max-oc-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254624195/original.png",
+      "image": "https://multicore.lv/image/254823708/original.png",
       "mpn": "GV-N506TWF2MAX-OC-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -5314,7 +5314,7 @@
       "url": "https://multicore.lv/product/gv-n506teagle-oc-8gd_graphics-card-gigabyte-nvidia-gv-n506teagle-oc-8gd",
       "shop_sku": "gv-n506teagle-oc-8gd_graphics-card-gigabyte-nvidia-gv-n506teagle-oc-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254621762/original.png",
+      "image": "https://multicore.lv/image/254821522/original.png",
       "mpn": "GV-N506TEAGLE-OC-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -6425,7 +6425,7 @@
       "url": "https://multicore.lv/product/gv-n506teagle-oc-16gd_gigabyte-geforce-rtx5060ti-3",
       "shop_sku": "gv-n506teagle-oc-16gd_gigabyte-geforce-rtx5060ti-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254624865/original.png",
+      "image": "https://multicore.lv/image/254824325/original.png",
       "mpn": "GV-N506TEAGLE-OC-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -7629,7 +7629,7 @@
       "url": "https://multicore.lv/product/90yv0m17-m0na00_asus-dual-geforce-rtx-5070-1",
       "shop_sku": "90yv0m17-m0na00_asus-dual-geforce-rtx-5070-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254625391/original.jpg",
+      "image": "https://multicore.lv/image/254824798/original.jpg",
       "mpn": "90YV0M17-M0NA00",
       "shop": "multicore",
       "vram": 12,
@@ -7943,7 +7943,7 @@
       "url": "https://multicore.lv/product/90yv0m19-m0na00_asus-prime-geforce-rtx-5070-2",
       "shop_sku": "90yv0m19-m0na00_asus-prime-geforce-rtx-5070-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254625384/original.jpg",
+      "image": "https://multicore.lv/image/254824791/original.jpg",
       "mpn": "90YV0M19-M0NA00",
       "shop": "multicore",
       "vram": 12,
@@ -11168,7 +11168,7 @@
       "url": "https://multicore.lv/product/gv-n5090aorusst-ice-32gd_gigabyte-aorus-geforce-rtx-gv-n5090aorusst-ice-32gd-2",
       "shop_sku": "gv-n5090aorusst-ice-32gd_gigabyte-aorus-geforce-rtx-gv-n5090aorusst-ice-32gd-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254621751/original.png",
+      "image": "https://multicore.lv/image/254821512/original.png",
       "mpn": "GV-N5090AORUSST-ICE-32GD",
       "shop": "multicore",
       "vram": 32,
@@ -16607,7 +16607,7 @@
       "url": "https://multicore.lv/product/gv-r906xgamingocice-16gd_gigabyte-radeon-rx-9060-xt-5",
       "shop_sku": "gv-r906xgamingocice-16gd_gigabyte-radeon-rx-9060-xt-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254624843/original.png",
+      "image": "https://multicore.lv/image/254824304/original.png",
       "mpn": "GV-R906XGAMINGOCICE-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -22682,7 +22682,7 @@
      },
      {
       "title": "AMD Ryzen 5 PRO 8600G procesors 4,3 GHz 16 MB L3",
-      "price": 245.0,
+      "price": 243.0,
       "url": "https://www.m79.lv/p/products/402110244/Procesori/AMD/100-100001239MPK",
       "shop_sku": "402110244",
       "in_stock": false,
@@ -25439,7 +25439,7 @@
       "url": "https://multicore.lv/product/100-100000719wof_cpu-amd-desktop-ryzen-9-4",
       "shop_sku": "100-100000719wof_cpu-amd-desktop-ryzen-9-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254621372/original.jpg",
+      "image": "https://multicore.lv/image/254821160/original.jpg",
       "mpn": "100-100000719WOF",
       "shop": "multicore",
       "brand": "AMD"
@@ -34984,7 +34984,7 @@
     "offers": [
      {
       "title": "Intel Xeon 6745P procesors 3,1 GHz 336 MB Paplāte",
-      "price": 12636.0,
+      "price": 12542.0,
       "url": "https://www.m79.lv/p/products/403164837/Procesori/Intel/PK8072006455200",
       "shop_sku": "403164837",
       "in_stock": false,
@@ -34995,7 +34995,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 12636.0,
+    "min_price": 12542.0,
     "shop_count": 1,
     "image": null
    },
@@ -35302,7 +35302,7 @@
      },
      {
       "title": "Intel Xeon W-2235 servera procesors, 3,8 GHz, 8",
-      "price": 465.0,
+      "price": 467.0,
       "url": "https://www.m79.lv/p/products/401171834/Procesori/Intel/CD8069504439102",
       "shop_sku": "401171834",
       "in_stock": false,
@@ -35494,7 +35494,7 @@
     "offers": [
      {
       "title": "Intel procesora serviss Intel CPU Xeon Gold 634",
-      "price": 3205.0,
+      "price": 3192.0,
       "url": "https://www.m79.lv/p/products/402739947/Procesori/Intel/CD8068904657701",
       "shop_sku": "402739947",
       "in_stock": false,
@@ -35505,7 +35505,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 3205.0,
+    "min_price": 3192.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Intel_CD8068904657701_13112488_0_13112488_0_f.webp"
    },
@@ -51794,7 +51794,7 @@
       "price": 74.0,
       "url": "https://www.m79.lv/p/products/124319/Operativa+atmina+(RAM)/G.Skill/F4-3200C22S-8GRS",
       "shop_sku": "124319",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C22S-8GRS_1243190.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C22S-8GRS_1243190.webp",
       "mpn": "F4-3200C22S-8GRS",
@@ -93693,7 +93693,7 @@
       "url": "https://multicore.lv/product/lnq780x001t-rnnng_lexar-lnq780-m-2-2280-pcie",
       "shop_sku": "lnq780x001t-rnnng_lexar-lnq780-m-2-2280-pcie",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254628696/original.jpg",
+      "image": "https://multicore.lv/image/254827943/original.jpg",
       "mpn": "LNQ780X001T-RNNNG",
       "shop": "multicore",
       "brand": "Lexar"
@@ -94920,7 +94920,7 @@
       "url": "https://multicore.lv/product/lnq790x512g-rnnng_ssd-lexar-600xtbw-rating-mtbf",
       "shop_sku": "lnq790x512g-rnnng_ssd-lexar-600xtbw-rating-mtbf",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254624402/original.jpeg",
+      "image": "https://multicore.lv/image/254823905/original.jpeg",
       "mpn": "LNQ790X512G-RNNNG",
       "shop": "multicore",
       "brand": "Lexar"
@@ -101579,7 +101579,7 @@
       "url": "https://multicore.lv/product/mz-77e8t0b-eu_ssd-samsung-870-evo-8000-gb",
       "shop_sku": "mz-77e8t0b-eu_ssd-samsung-870-evo-8000-gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631019/original.png",
+      "image": "https://multicore.lv/image/254830101/original.png",
       "mpn": "MZ-77E8T0B-EU",
       "shop": "multicore",
       "brand": "Samsung"
@@ -138694,7 +138694,7 @@
      },
      {
       "title": "Z890 AORUS PRO ICE",
-      "price": 295.0,
+      "price": 296.0,
       "url": "https://www.m79.lv/p/products/152723/Matesplates/GIGABYTE/Z890+AORUS+PRO+ICE",
       "shop_sku": "152723",
       "in_stock": false,
@@ -155750,7 +155750,7 @@
       "url": "https://multicore.lv/product/cp-9020300-eu_corsair-2025-rmx-shift-srs",
       "shop_sku": "cp-9020300-eu_corsair-2025-rmx-shift-srs",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631308/original.jpg",
+      "image": "https://multicore.lv/image/254830377/original.jpg",
       "mpn": "CP-9020300-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -155846,7 +155846,7 @@
       "url": "https://multicore.lv/product/cp-9020302-eu_corsair-rme-series-rm650e-650",
       "shop_sku": "cp-9020302-eu_corsair-rme-series-rm650e-650",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631316/original.jpeg",
+      "image": "https://multicore.lv/image/254830384/original.jpeg",
       "mpn": "CP-9020302-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -155877,7 +155877,7 @@
     ],
     "min_price": 93.91,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254631316/original.jpeg"
+    "image": "https://multicore.lv/image/254830384/original.jpeg"
    },
    {
     "key": "psu-corsair-rm750e",
@@ -155987,7 +155987,7 @@
       "url": "https://multicore.lv/product/cp-9020298-eu_corsair-2025-rmx-shift-series-2",
       "shop_sku": "cp-9020298-eu_corsair-2025-rmx-shift-series-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631294/original.jpg",
+      "image": "https://multicore.lv/image/254830363/original.jpg",
       "mpn": "CP-9020298-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -156162,7 +156162,7 @@
       "url": "https://multicore.lv/product/cp-9020299-eu_corsair-2025-rmx-shift-series",
       "shop_sku": "cp-9020299-eu_corsair-2025-rmx-shift-series",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254631301/original.jpg",
+      "image": "https://multicore.lv/image/254830370/original.jpg",
       "mpn": "CP-9020299-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -157899,11 +157899,11 @@
      },
      {
       "title": "Deepcool 80 PLUS Gold PSU - PQA00G - 1000 W - Black",
-      "price": 142.15,
+      "price": 142.14,
       "url": "https://multicore.lv/product/r-pqa00g-fd1b-jgeu-v1_deepcool-r-pqa00g-fd1b-jgeu-v1-1",
       "shop_sku": "r-pqa00g-fd1b-jgeu-v1_deepcool-r-pqa00g-fd1b-jgeu-v1-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254625172/original.jpg",
+      "image": "https://multicore.lv/image/254824590/original.jpg",
       "mpn": "R-PQA00G-FD1B-JGEU-V1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -158305,7 +158305,7 @@
       "url": "https://multicore.lv/product/r-ps850p-fe0b-jgeu_deepcool-80-plus-gold-psu-2",
       "shop_sku": "r-ps850p-fe0b-jgeu_deepcool-80-plus-gold-psu-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254635254/original.png",
+      "image": "https://multicore.lv/image/254834082/original.png",
       "mpn": "R-PS850P-FE0B-JGEU",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -161590,7 +161590,7 @@
       "url": "https://multicore.lv/product/rgb-1050g_gamemax-psu-rgb-1050g-1050-w-1",
       "shop_sku": "rgb-1050g_gamemax-psu-rgb-1050g-1050-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629216/original.png",
+      "image": "https://multicore.lv/image/254828418/original.png",
       "mpn": "RGB-1050G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161622,7 +161622,7 @@
       "url": "https://multicore.lv/product/rgb-750g_gamemax-psu-rgb-750g-750-w-1",
       "shop_sku": "rgb-750g_gamemax-psu-rgb-750g-750-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629228/original.png",
+      "image": "https://multicore.lv/image/254828430/original.png",
       "mpn": "RGB-750G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161653,7 +161653,7 @@
       "url": "https://multicore.lv/product/rgb-850g_gamemax-psu-rgb-850g-850-w-1",
       "shop_sku": "rgb-850g_gamemax-psu-rgb-850g-850-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629222/original.png",
+      "image": "https://multicore.lv/image/254828424/original.png",
       "mpn": "RGB-850G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161672,7 +161672,7 @@
     ],
     "min_price": 97.86,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629222/original.png"
+    "image": "https://multicore.lv/image/254828424/original.png"
    },
    {
     "key": "psu-gamemax-core1200p",
@@ -161684,7 +161684,7 @@
       "url": "https://multicore.lv/product/lion-core-1200p_gamemax-psu-lion-core-1200p-1",
       "shop_sku": "lion-core-1200p_gamemax-psu-lion-core-1200p-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629121/original.png",
+      "image": "https://multicore.lv/image/254828330/original.png",
       "mpn": "LION-CORE-1200P",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161692,7 +161692,7 @@
     ],
     "min_price": 189.55,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254629121/original.png"
+    "image": "https://multicore.lv/image/254828330/original.png"
    },
    {
     "key": "psu-gamemax-gp550b",
@@ -161704,7 +161704,7 @@
       "url": "https://multicore.lv/product/gp-550b_gamemax-psu-gp-550b-550-w-1",
       "shop_sku": "gp-550b_gamemax-psu-gp-550b-550-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629330/original.png",
+      "image": "https://multicore.lv/image/254828525/original.png",
       "mpn": "GP-550B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161723,7 +161723,7 @@
     ],
     "min_price": 53.69,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629330/original.png"
+    "image": "https://multicore.lv/image/254828525/original.png"
    },
    {
     "key": "psu-gamemax-gp750b",
@@ -161735,7 +161735,7 @@
       "url": "https://multicore.lv/product/gp-750b_gamemax-psu-gp-750b-750-w-1",
       "shop_sku": "gp-750b_gamemax-psu-gp-750b-750-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629311/original.png",
+      "image": "https://multicore.lv/image/254828507/original.png",
       "mpn": "GP-750B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161754,7 +161754,7 @@
     ],
     "min_price": 67.16,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629311/original.png"
+    "image": "https://multicore.lv/image/254828507/original.png"
    },
    {
     "key": "psu-gamemax-gs650g",
@@ -161788,7 +161788,7 @@
       "url": "https://multicore.lv/product/gs-650g_gamemax-psu-gs-650g-650-w-sfx-1",
       "shop_sku": "gs-650g_gamemax-psu-gs-650g-650-w-sfx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629141/original.png",
+      "image": "https://multicore.lv/image/254828349/original.png",
       "mpn": "GS-650G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161799,7 +161799,7 @@
       "url": "https://multicore.lv/product/gs-650g-wh_gamemax-psu-gs-650g-wh-650-w-1",
       "shop_sku": "gs-650g-wh_gamemax-psu-gs-650g-wh-650-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629163/original.png",
+      "image": "https://multicore.lv/image/254828370/original.png",
       "mpn": "GS-650G-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161841,7 +161841,7 @@
       "url": "https://multicore.lv/product/gs-750g_gamemax-psu-gs-750g-750-w-sfx-1",
       "shop_sku": "gs-750g_gamemax-psu-gs-750g-750-w-sfx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629133/original.png",
+      "image": "https://multicore.lv/image/254828342/original.png",
       "mpn": "GS-750G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161852,7 +161852,7 @@
       "url": "https://multicore.lv/product/gs-750g-wh_gamemax-psu-gs-750g-wh-750-w-1",
       "shop_sku": "gs-750g-wh_gamemax-psu-gs-750g-wh-750-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629156/original.png",
+      "image": "https://multicore.lv/image/254828363/original.png",
       "mpn": "GS-750G-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161894,7 +161894,7 @@
       "url": "https://multicore.lv/product/gs-850g_gamemax-psu-gs-850g-850-w-sfx-1",
       "shop_sku": "gs-850g_gamemax-psu-gs-850g-850-w-sfx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629126/original.png",
+      "image": "https://multicore.lv/image/254828335/original.png",
       "mpn": "GS-850G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161905,7 +161905,7 @@
       "url": "https://multicore.lv/product/gs-850g-wh_gamemax-psu-gs-850g-wh-850-w-1",
       "shop_sku": "gs-850g-wh_gamemax-psu-gs-850g-wh-850-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629149/original.png",
+      "image": "https://multicore.lv/image/254828356/original.png",
       "mpn": "GS-850G-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161925,7 +161925,7 @@
       "url": "https://multicore.lv/product/gx-650gf_gamemax-psu-gx-650gf-650-w-1",
       "shop_sku": "gx-650gf_gamemax-psu-gx-650gf-650-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629291/original.png",
+      "image": "https://multicore.lv/image/254828488/original.png",
       "mpn": "GX-650GF",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161944,7 +161944,7 @@
     ],
     "min_price": 62.19,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629291/original.png"
+    "image": "https://multicore.lv/image/254828488/original.png"
    },
    {
     "key": "psu-gamemax-gx700g",
@@ -161956,7 +161956,7 @@
       "url": "https://multicore.lv/product/gx-700g_gamemax-psu-gx-700g-700-w-1",
       "shop_sku": "gx-700g_gamemax-psu-gx-700g-700-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629301/original.png",
+      "image": "https://multicore.lv/image/254828498/original.png",
       "mpn": "GX-700G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -161975,7 +161975,7 @@
     ],
     "min_price": 59.14,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629301/original.png"
+    "image": "https://multicore.lv/image/254828498/original.png"
    },
    {
     "key": "psu-gamemax-gx750gf",
@@ -161987,7 +161987,7 @@
       "url": "https://multicore.lv/product/gx-750gf_gamemax-psu-gx-750gf-750-w-1",
       "shop_sku": "gx-750gf_gamemax-psu-gx-750gf-750-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629283/original.png",
+      "image": "https://multicore.lv/image/254828481/original.png",
       "mpn": "GX-750GF",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162006,7 +162006,7 @@
     ],
     "min_price": 85.63,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629283/original.png"
+    "image": "https://multicore.lv/image/254828481/original.png"
    },
    {
     "key": "psu-gamemax-gx850gf",
@@ -162018,7 +162018,7 @@
       "url": "https://multicore.lv/product/gx-850gf_gamemax-psu-gx-850gf-850-w-1",
       "shop_sku": "gx-850gf_gamemax-psu-gx-850gf-850-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629275/original.png",
+      "image": "https://multicore.lv/image/254828474/original.png",
       "mpn": "GX-850GF",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162037,7 +162037,7 @@
     ],
     "min_price": 75.92,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629275/original.png"
+    "image": "https://multicore.lv/image/254828474/original.png"
    },
    {
     "key": "psu-gamemax-gz1000g",
@@ -162060,7 +162060,7 @@
       "url": "https://multicore.lv/product/gz-1000g_gamemax-psu-gz-1000g-1000-w-1",
       "shop_sku": "gz-1000g_gamemax-psu-gz-1000g-1000-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629177/original.png",
+      "image": "https://multicore.lv/image/254828383/original.png",
       "mpn": "GZ-1000G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162080,7 +162080,7 @@
       "url": "https://multicore.lv/product/gz-750g_gamemax-psu-gz-750g-750-w-1",
       "shop_sku": "gz-750g_gamemax-psu-gz-750g-750-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629189/original.png",
+      "image": "https://multicore.lv/image/254828394/original.png",
       "mpn": "GZ-750G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162099,7 +162099,7 @@
     ],
     "min_price": 97.86,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629189/original.png"
+    "image": "https://multicore.lv/image/254828394/original.png"
    },
    {
     "key": "psu-gamemax-p550b",
@@ -162111,7 +162111,7 @@
       "url": "https://multicore.lv/product/max-p550b_gamemax-psu-max-p550b-550-w",
       "shop_sku": "max-p550b_gamemax-psu-max-p550b-550-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633023/original.png",
+      "image": "https://multicore.lv/image/254831996/original.png",
       "mpn": "MAX-P550B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162130,7 +162130,7 @@
     ],
     "min_price": 42.58,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633023/original.png"
+    "image": "https://multicore.lv/image/254831996/original.png"
    },
    {
     "key": "psu-gamemax-p650b",
@@ -162142,7 +162142,7 @@
       "url": "https://multicore.lv/product/max-p650b_gamemax-psu-max-p650b-650-w",
       "shop_sku": "max-p650b_gamemax-psu-max-p650b-650-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633040/original.png",
+      "image": "https://multicore.lv/image/254832012/original.png",
       "mpn": "MAX-P650B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162161,7 +162161,7 @@
     ],
     "min_price": 56.14,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633040/original.png"
+    "image": "https://multicore.lv/image/254832012/original.png"
    },
    {
     "key": "psu-gamemax-p750b",
@@ -162173,7 +162173,7 @@
       "url": "https://multicore.lv/product/max-p750b_gamemax-psu-max-p750b-750-w",
       "shop_sku": "max-p750b_gamemax-psu-max-p750b-750-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633047/original.png",
+      "image": "https://multicore.lv/image/254832019/original.png",
       "mpn": "MAX-P750B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162192,7 +162192,7 @@
     ],
     "min_price": 51.52,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633047/original.png"
+    "image": "https://multicore.lv/image/254832019/original.png"
    },
    {
     "key": "psu-gamemax-p850b",
@@ -162204,7 +162204,7 @@
       "url": "https://multicore.lv/product/max-p850b_gamemax-psu-max-p850b-850-w",
       "shop_sku": "max-p850b_gamemax-psu-max-p850b-850-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633055/original.png",
+      "image": "https://multicore.lv/image/254832026/original.png",
       "mpn": "MAX-P850B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162223,7 +162223,7 @@
     ],
     "min_price": 55.19,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633055/original.png"
+    "image": "https://multicore.lv/image/254832026/original.png"
    },
    {
     "key": "psu-gamemax-pro1050g",
@@ -162257,7 +162257,7 @@
       "url": "https://multicore.lv/product/gx-pro-1050g_gamemax-psu-gx-pro-1050g-1050-1",
       "shop_sku": "gx-pro-1050g_gamemax-psu-gx-pro-1050g-1050-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629259/original.png",
+      "image": "https://multicore.lv/image/254828459/original.png",
       "mpn": "GX-PRO-1050G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162268,7 +162268,7 @@
       "url": "https://multicore.lv/product/gx-pro-1050g-wh_gamemax-psu-gx-pro-1050g-wh-1",
       "shop_sku": "gx-pro-1050g-wh_gamemax-psu-gx-pro-1050g-wh-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629270/original.png",
+      "image": "https://multicore.lv/image/254828469/original.png",
       "mpn": "GX-PRO-1050G-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162310,7 +162310,7 @@
       "url": "https://multicore.lv/product/gx-pro-1250g_gamemax-psu-gx-pro-1250g-1250-1",
       "shop_sku": "gx-pro-1250g_gamemax-psu-gx-pro-1250g-1250-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629254/original.png",
+      "image": "https://multicore.lv/image/254828454/original.png",
       "mpn": "GX-PRO-1250G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162321,7 +162321,7 @@
       "url": "https://multicore.lv/product/gx-pro-1250g-wh_gamemax-psu-gx-pro-1250g-wh-1",
       "shop_sku": "gx-pro-1250g-wh_gamemax-psu-gx-pro-1250g-wh-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629264/original.png",
+      "image": "https://multicore.lv/image/254828464/original.png",
       "mpn": "GX-PRO-1250G-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162352,7 +162352,7 @@
       "url": "https://multicore.lv/product/rgb-pro-750g_gamemax-psu-rgb-pro-750g-750-1",
       "shop_sku": "rgb-pro-750g_gamemax-psu-rgb-pro-750g-750-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254630048/original.png",
+      "image": "https://multicore.lv/image/254829210/original.png",
       "mpn": "RGB-PRO-750G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162449,7 +162449,7 @@
       "url": "https://multicore.lv/product/rgb-pro-850g_gamemax-psu-rgb-pro-850g-850-1",
       "shop_sku": "rgb-pro-850g_gamemax-psu-rgb-pro-850g-850-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254630041/original.png",
+      "image": "https://multicore.lv/image/254829204/original.png",
       "mpn": "RGB-PRO-850G",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162469,7 +162469,7 @@
       "url": "https://multicore.lv/product/vp-700s_gamemax-psu-vp-700s-700-w-1",
       "shop_sku": "vp-700s_gamemax-psu-vp-700s-700-w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629345/original.png",
+      "image": "https://multicore.lv/image/254828540/original.png",
       "mpn": "VP-700S",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -162488,7 +162488,7 @@
     ],
     "min_price": 57.37,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629345/original.png"
+    "image": "https://multicore.lv/image/254828540/original.png"
    },
    {
     "key": "psu-genesis-nihon650nm",
@@ -192543,7 +192543,7 @@
       "url": "https://multicore.lv/product/cc-9011334-ww_corsair-pc-case-3200d-rs-1",
       "shop_sku": "cc-9011334-ww_corsair-pc-case-3200d-rs-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631340/original.png",
+      "image": "https://multicore.lv/image/254830406/original.png",
       "mpn": "CC-9011334-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -192565,7 +192565,7 @@
       "url": "https://multicore.lv/product/cc-9011335-ww_corsair-pc-case-3200d-rs-2",
       "shop_sku": "cc-9011335-ww_corsair-pc-case-3200d-rs-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631349/original.png",
+      "image": "https://multicore.lv/image/254830415/original.png",
       "mpn": "CC-9011335-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -192587,7 +192587,7 @@
       "url": "https://multicore.lv/product/cc-9011336-ww_corsair-pc-case-3200d-rs-3",
       "shop_sku": "cc-9011336-ww_corsair-pc-case-3200d-rs-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631357/original.png",
+      "image": "https://multicore.lv/image/254830423/original.png",
       "mpn": "CC-9011336-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -192609,7 +192609,7 @@
       "url": "https://multicore.lv/product/cc-9011344-ww_corsair-pc-case-3200d-rs",
       "shop_sku": "cc-9011344-ww_corsair-pc-case-3200d-rs",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631330/original.jpg",
+      "image": "https://multicore.lv/image/254830397/original.jpg",
       "mpn": "CC-9011344-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -192631,7 +192631,7 @@
       "url": "https://multicore.lv/product/cc-9011345-ww_corsair-pc-case-3200d-rs-argb",
       "shop_sku": "cc-9011345-ww_corsair-pc-case-3200d-rs-argb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254631367/original.jpg",
+      "image": "https://multicore.lv/image/254830432/original.jpg",
       "mpn": "CC-9011345-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -192661,7 +192661,7 @@
     ],
     "min_price": 60.67,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254631340/original.png"
+    "image": "https://multicore.lv/image/254830406/original.png"
    },
    {
     "key": "m-corsair-3500xtornis",
@@ -194544,7 +194544,7 @@
       "url": "https://multicore.lv/product/r-cg330-whngm3-g_deepcool-case-cg330-3f-wh",
       "shop_sku": "r-cg330-whngm3-g_deepcool-case-cg330-3f-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254628033/original.jpg",
+      "image": "https://multicore.lv/image/254827326/original.jpg",
       "mpn": "R-CG330-WHNGM3-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -194797,7 +194797,7 @@
       "url": "https://multicore.lv/product/r-cg530u-bkaga4-g_deepcool-case-cg530u-4f-black",
       "shop_sku": "r-cg530u-bkaga4-g_deepcool-case-cg530u-4f-black",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254635199/original.jpg",
+      "image": "https://multicore.lv/image/254834032/original.jpg",
       "mpn": "R-CG530U-BKAGA4-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -194819,7 +194819,7 @@
       "url": "https://multicore.lv/product/r-cg530u-whaga4-g_deepcool-case-cg530u-4f-wh",
       "shop_sku": "r-cg530u-whaga4-g_deepcool-case-cg530u-4f-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254636857/original.jpg",
+      "image": "https://multicore.lv/image/254835585/original.jpg",
       "mpn": "R-CG530U-WHAGA4-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -199955,7 +199955,7 @@
       "url": "https://multicore.lv/product/fd-c-pov2a-01_fractal-design-case-pop-2",
       "shop_sku": "fd-c-pov2a-01_fractal-design-case-pop-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254627822/original.jpg",
+      "image": "https://multicore.lv/image/254827127/original.jpg",
       "mpn": "FD-C-POV2A-01",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -199977,7 +199977,7 @@
       "url": "https://multicore.lv/product/fd-c-pov2a-02_fractal-design-case-pop-2-1",
       "shop_sku": "fd-c-pov2a-02_fractal-design-case-pop-2-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254627835/original.jpg",
+      "image": "https://multicore.lv/image/254827139/original.jpg",
       "mpn": "FD-C-POV2A-02",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -199988,7 +199988,7 @@
       "url": "https://multicore.lv/product/fd-c-pov2a-03_fractal-design-case-pop-2-2",
       "shop_sku": "fd-c-pov2a-03_fractal-design-case-pop-2-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254627847/original.jpg",
+      "image": "https://multicore.lv/image/254827151/original.jpg",
       "mpn": "FD-C-POV2A-03",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -199996,7 +199996,7 @@
     ],
     "min_price": 100.83,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254627822/original.jpg"
+    "image": "https://multicore.lv/image/254827127/original.jpg"
    },
    {
     "key": "m-fractal-design-popair",
@@ -200569,7 +200569,7 @@
       "url": "https://multicore.lv/product/claw-360-bk_gamemax-case-claw-360-bk-m-atx-1",
       "shop_sku": "claw-360-bk_gamemax-case-claw-360-bk-m-atx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629823/original.png",
+      "image": "https://multicore.lv/image/254828996/original.png",
       "mpn": "CLAW-360-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200588,7 +200588,7 @@
     ],
     "min_price": 61.17,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629823/original.png"
+    "image": "https://multicore.lv/image/254828996/original.png"
    },
    {
     "key": "m-gamemax-claw360wh",
@@ -200600,7 +200600,7 @@
       "url": "https://multicore.lv/product/claw-360-wh_gamemax-case-claw-360-wh-m-atx-1",
       "shop_sku": "claw-360-wh_gamemax-case-claw-360-wh-m-atx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629830/original.png",
+      "image": "https://multicore.lv/image/254829003/original.png",
       "mpn": "CLAW-360-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200619,7 +200619,7 @@
     ],
     "min_price": 61.17,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629830/original.png"
+    "image": "https://multicore.lv/image/254829003/original.png"
    },
    {
     "key": "m-gamemax-claw460wh",
@@ -200631,7 +200631,7 @@
       "url": "https://multicore.lv/product/claw-460-wh_gamemax-case-claw-460-wh-atx-1",
       "shop_sku": "claw-460-wh_gamemax-case-claw-460-wh-atx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629090/original.png",
+      "image": "https://multicore.lv/image/254828300/original.png",
       "mpn": "CLAW-460-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200650,7 +200650,7 @@
     ],
     "min_price": 85.63,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629090/original.png"
+    "image": "https://multicore.lv/image/254828300/original.png"
    },
    {
     "key": "m-gamemax-hypembk",
@@ -200662,7 +200662,7 @@
       "url": "https://multicore.lv/product/hype-m-bk_gamemax-case-hype-m-bk-atx-1",
       "shop_sku": "hype-m-bk_gamemax-case-hype-m-bk-atx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629029/original.png",
+      "image": "https://multicore.lv/image/254828243/original.png",
       "mpn": "HYPE-M-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200681,7 +200681,7 @@
     ],
     "min_price": 51.16,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629029/original.png"
+    "image": "https://multicore.lv/image/254828243/original.png"
    },
    {
     "key": "m-gamemax-infinityminibk",
@@ -200693,7 +200693,7 @@
       "url": "https://multicore.lv/product/infinity-mini-bk_gamemax-case-infinity-mini-bk-1",
       "shop_sku": "infinity-mini-bk_gamemax-case-infinity-mini-bk-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629787/original.png",
+      "image": "https://multicore.lv/image/254828961/original.png",
       "mpn": "INFINITY-MINI-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200712,7 +200712,7 @@
     ],
     "min_price": 27.19,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629787/original.png"
+    "image": "https://multicore.lv/image/254828961/original.png"
    },
    {
     "key": "m-gamemax-nexc31wh",
@@ -200724,7 +200724,7 @@
       "url": "https://multicore.lv/product/nex-c31-wh_gamemax-case-nex-c31-wh-matx",
       "shop_sku": "nex-c31-wh_gamemax-case-nex-c31-wh-matx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633014/original.jpg",
+      "image": "https://multicore.lv/image/254831987/original.jpg",
       "mpn": "NEX-C31-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200743,7 +200743,7 @@
     ],
     "min_price": 61.17,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633014/original.jpg"
+    "image": "https://multicore.lv/image/254831987/original.jpg"
    },
    {
     "key": "m-gamemax-nexc33wh",
@@ -200755,7 +200755,7 @@
       "url": "https://multicore.lv/product/nex-c33-wh_gamemax-case-nex-c33-wh-matx",
       "shop_sku": "nex-c33-wh_gamemax-case-nex-c33-wh-matx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254632996/original.jpg",
+      "image": "https://multicore.lv/image/254831970/original.jpg",
       "mpn": "NEX-C33-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200774,7 +200774,7 @@
     ],
     "min_price": 68.38,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254632996/original.jpg"
+    "image": "https://multicore.lv/image/254831970/original.jpg"
    },
    {
     "key": "m-gamemax-nexc51bk",
@@ -200806,7 +200806,7 @@
       "url": "https://multicore.lv/product/nex-c53-bk_gamemax-case-nex-c53-bk-atx",
       "shop_sku": "nex-c53-bk_gamemax-case-nex-c53-bk-atx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254632948/original.jpg",
+      "image": "https://multicore.lv/image/254831925/original.jpg",
       "mpn": "NEX-C53-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200825,7 +200825,7 @@
     ],
     "min_price": 49.6,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254632948/original.jpg"
+    "image": "https://multicore.lv/image/254831925/original.jpg"
    },
    {
     "key": "m-gamemax-t20bk",
@@ -200837,7 +200837,7 @@
       "url": "https://multicore.lv/product/t20-bk_gamemax-case-t20-bk-m-atx-1",
       "shop_sku": "t20-bk_gamemax-case-t20-bk-m-atx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629040/original.png",
+      "image": "https://multicore.lv/image/254828254/original.png",
       "mpn": "T20-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200856,7 +200856,7 @@
     ],
     "min_price": 46.48,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629040/original.png"
+    "image": "https://multicore.lv/image/254828254/original.png"
    },
    {
     "key": "m-gamemax-t20wh",
@@ -200868,7 +200868,7 @@
       "url": "https://multicore.lv/product/t20-wh_gamemax-case-t20-wh-m-atx-1",
       "shop_sku": "t20-wh_gamemax-case-t20-wh-m-atx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629047/original.png",
+      "image": "https://multicore.lv/image/254828260/original.png",
       "mpn": "T20-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200887,7 +200887,7 @@
     ],
     "min_price": 46.48,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629047/original.png"
+    "image": "https://multicore.lv/image/254828260/original.png"
    },
    {
     "key": "m-gamemax-vista2ab",
@@ -200899,7 +200899,7 @@
       "url": "https://multicore.lv/product/vista-2-ab_gamemax-case-vista-2-ab-atx-1",
       "shop_sku": "vista-2-ab_gamemax-case-vista-2-ab-atx-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254628979/original.png",
+      "image": "https://multicore.lv/image/254828196/original.png",
       "mpn": "VISTA-2-AB",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -200918,7 +200918,7 @@
     ],
     "min_price": 57.62,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254628979/original.png"
+    "image": "https://multicore.lv/image/254828196/original.png"
    },
    {
     "key": "m-gembird-fornax160",
@@ -205479,7 +205479,7 @@
       "url": "https://multicore.lv/product/nfo-2401_fury-pc-case-shobo-sh8f-black",
       "shop_sku": "nfo-2401_fury-pc-case-shobo-sh8f-black",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254639377/original.png",
+      "image": "https://multicore.lv/image/254837973/original.png",
       "mpn": "NFO-2401",
       "shop": "multicore",
       "brand": "Kingston"
@@ -205490,7 +205490,7 @@
       "url": "https://multicore.lv/product/nfo-2402_fury-pc-case-shobo-sh8f-argb",
       "shop_sku": "nfo-2402_fury-pc-case-shobo-sh8f-argb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254639360/original.png",
+      "image": "https://multicore.lv/image/254837957/original.png",
       "mpn": "NFO-2402",
       "shop": "multicore",
       "brand": "Kingston"
@@ -205509,7 +205509,7 @@
     ],
     "min_price": 50.31,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254639377/original.png"
+    "image": "https://multicore.lv/image/254837973/original.png"
    },
    {
     "key": "m-kingston-furyshobosh4",
@@ -209040,7 +209040,7 @@
       "url": "https://multicore.lv/product/mag-pano-130r-pz-white_case-msi-atx-micro-atx-mini-1",
       "shop_sku": "mag-pano-130r-pz-white_case-msi-atx-micro-atx-mini-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254630522/original.jpg",
+      "image": "https://multicore.lv/image/254829636/original.jpg",
       "mpn": "MAG-PANO-130R-PZ-WHITE",
       "shop": "multicore",
       "brand": "MSI"
@@ -239167,7 +239167,7 @@
       "url": "https://multicore.lv/product/r-ag400-bknpmg2-g_deepcool-cpu-cooler-ag400-g2",
       "shop_sku": "r-ag400-bknpmg2-g_deepcool-cpu-cooler-ag400-g2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254636847/original.jpg",
+      "image": "https://multicore.lv/image/254835576/original.jpg",
       "mpn": "R-AG400-BKNPMG2-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -239372,11 +239372,11 @@
      },
      {
       "title": "Deepcool CPU Cooler - AG620 G2 - Black - Intel, AMD",
-      "price": 50.83,
+      "price": 50.77,
       "url": "https://multicore.lv/product/r-ag620-bknpmg2-g_deepcool-cpu-cooler-ag620-g2-1",
       "shop_sku": "r-ag620-bknpmg2-g_deepcool-cpu-cooler-ag620-g2-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254635191/original.jpg",
+      "image": "https://multicore.lv/image/254834024/original.jpg",
       "mpn": "R-AG620-BKNPMG2-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -240849,7 +240849,7 @@
       "url": "https://multicore.lv/product/r-fd12v2-bknpn1-g_deepcool-cooling-fan-fd12-v2",
       "shop_sku": "r-fd12v2-bknpn1-g_deepcool-cooling-fan-fd12-v2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254635220/original.jpg",
+      "image": "https://multicore.lv/image/254834052/original.jpg",
       "mpn": "R-FD12V2-BKNPN1-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -240860,7 +240860,7 @@
       "url": "https://multicore.lv/product/r-fd12v2-whnpn1-g_deepcool-cooling-fan-fd12-wh",
       "shop_sku": "r-fd12v2-whnpn1-g_deepcool-cooling-fan-fd12-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254635233/original.jpg",
+      "image": "https://multicore.lv/image/254834064/original.jpg",
       "mpn": "R-FD12V2-WHNPN1-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -245914,7 +245914,7 @@
       "url": "https://multicore.lv/product/ice-force-wh_gamemax-cpu-air-cooler-ice-1",
       "shop_sku": "ice-force-wh_gamemax-cpu-air-cooler-ice-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629563/original.png",
+      "image": "https://multicore.lv/image/254828748/original.png",
       "mpn": "ICE-FORCE-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -245936,7 +245936,7 @@
       "url": "https://multicore.lv/product/sigma520-digital-wh_gamemax-cpu-air-cooler-sigma-4",
       "shop_sku": "sigma520-digital-wh_gamemax-cpu-air-cooler-sigma-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629525/original.png",
+      "image": "https://multicore.lv/image/254828711/original.png",
       "mpn": "SIGMA520-DIGITAL-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -245947,7 +245947,7 @@
       "url": "https://multicore.lv/product/sigma550-infinity-wh_gamemax-cpu-air-cooler-sigma-sigma550-infinity-wh-2",
       "shop_sku": "sigma550-infinity-wh_gamemax-cpu-air-cooler-sigma-sigma550-infinity-wh-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629543/original.png",
+      "image": "https://multicore.lv/image/254828729/original.png",
       "mpn": "SIGMA550-INFINITY-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -245991,7 +245991,7 @@
       "url": "https://multicore.lv/product/sigma540-argb-wh_gamemax-cpu-air-cooler-sigma-sigma540-argb-wh",
       "shop_sku": "sigma540-argb-wh_gamemax-cpu-air-cooler-sigma-sigma540-argb-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629964/original.png",
+      "image": "https://multicore.lv/image/254829132/original.png",
       "mpn": "SIGMA540-ARGB-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246024,7 +246024,7 @@
       "url": "https://multicore.lv/product/sigma-620-lcd-bk_gamemax-cpu-air-cooler-sigma-1",
       "shop_sku": "sigma-620-lcd-bk_gamemax-cpu-air-cooler-sigma-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629505/original.png",
+      "image": "https://multicore.lv/image/254828692/original.png",
       "mpn": "SIGMA-620-LCD-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246035,7 +246035,7 @@
       "url": "https://multicore.lv/product/sigma-620-lcd-wh_gamemax-cpu-air-cooler-sigma-2",
       "shop_sku": "sigma-620-lcd-wh_gamemax-cpu-air-cooler-sigma-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629510/original.png",
+      "image": "https://multicore.lv/image/254828697/original.png",
       "mpn": "SIGMA-620-LCD-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246065,7 +246065,7 @@
     ],
     "min_price": 27.3,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629563/original.png"
+    "image": "https://multicore.lv/image/254828748/original.png"
    },
    {
     "key": "m-gamemax-dualringinfinitywh",
@@ -246077,7 +246077,7 @@
       "url": "https://multicore.lv/product/dual-ring-infinity-wh_gamemax-case-fan-dual-ring-1",
       "shop_sku": "dual-ring-infinity-wh_gamemax-case-fan-dual-ring-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629666/original.png",
+      "image": "https://multicore.lv/image/254828846/original.png",
       "mpn": "DUAL-RING-INFINITY-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246096,7 +246096,7 @@
     ],
     "min_price": 8.41,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629666/original.png"
+    "image": "https://multicore.lv/image/254828846/original.png"
    },
    {
     "key": "m-gamemax-fn12an2wl3gab",
@@ -246108,7 +246108,7 @@
       "url": "https://multicore.lv/product/fn12a-n2-wl_gamemax-fn12a-n2-wl-case-fan",
       "shop_sku": "fn12a-n2-wl_gamemax-fn12a-n2-wl-case-fan",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633061/original.png",
+      "image": "https://multicore.lv/image/254832032/original.png",
       "mpn": "FN12A-N2-WL",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246127,7 +246127,7 @@
     ],
     "min_price": 20.38,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633061/original.png"
+    "image": "https://multicore.lv/image/254832032/original.png"
    },
    {
     "key": "m-gamemax-fn12an2wlrw3gab",
@@ -246139,7 +246139,7 @@
       "url": "https://multicore.lv/product/fn12a-n2-wl-rw_gamemax-fn12a-n2-wl-rw-case",
       "shop_sku": "fn12a-n2-wl-rw_gamemax-fn12a-n2-wl-rw-case",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633086/original.png",
+      "image": "https://multicore.lv/image/254832056/original.png",
       "mpn": "FN12A-N2-WL-RW",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246158,7 +246158,7 @@
     ],
     "min_price": 20.38,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633086/original.png"
+    "image": "https://multicore.lv/image/254832056/original.png"
    },
    {
     "key": "m-gamemax-fn12an2wlw3gab",
@@ -246170,7 +246170,7 @@
       "url": "https://multicore.lv/product/fn12a-n2-wl-w_gamemax-fn12a-n2-wl-w-case",
       "shop_sku": "fn12a-n2-wl-w_gamemax-fn12a-n2-wl-w-case",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254633070/original.png",
+      "image": "https://multicore.lv/image/254832040/original.png",
       "mpn": "FN12A-N2-WL-W",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246189,7 +246189,7 @@
     ],
     "min_price": 20.38,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254633070/original.png"
+    "image": "https://multicore.lv/image/254832040/original.png"
    },
    {
     "key": "m-gamemax-fn12as8iw",
@@ -246201,7 +246201,7 @@
       "url": "https://multicore.lv/product/fn12a-s8i-w_gamemax-case-fan-fn12a-s8i-w",
       "shop_sku": "fn12a-s8i-w_gamemax-case-fan-fn12a-s8i-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629644/original.png",
+      "image": "https://multicore.lv/image/254828825/original.png",
       "mpn": "FN12A-S8I-W",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246220,7 +246220,7 @@
     ],
     "min_price": 8.41,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629644/original.png"
+    "image": "https://multicore.lv/image/254828825/original.png"
    },
    {
     "key": "m-gamemax-fn14as5",
@@ -246232,7 +246232,7 @@
       "url": "https://multicore.lv/product/fn14a-s5_gamemax-case-fan-fn14a-s5",
       "shop_sku": "fn14a-s5_gamemax-case-fan-fn14a-s5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629677/original.png",
+      "image": "https://multicore.lv/image/254828857/original.png",
       "mpn": "FN14A-S5",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246251,7 +246251,7 @@
     ],
     "min_price": 7.42,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629677/original.png"
+    "image": "https://multicore.lv/image/254828857/original.png"
    },
    {
     "key": "m-gamemax-gamma90digitalwh",
@@ -246283,7 +246283,7 @@
       "url": "https://multicore.lv/product/kf300-wh_gamemax-case-fan-kf300-wh",
       "shop_sku": "kf300-wh_gamemax-case-fan-kf300-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629606/original.png",
+      "image": "https://multicore.lv/image/254828790/original.png",
       "mpn": "KF300-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246291,7 +246291,7 @@
     ],
     "min_price": 24.25,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254629606/original.png"
+    "image": "https://multicore.lv/image/254828790/original.png"
    },
    {
     "key": "m-gamemax-kf300wh3gab",
@@ -246323,7 +246323,7 @@
       "url": "https://multicore.lv/product/iceburg-120-bk_gamemax-cpu-liquid-cooler-iceburg-120-bk",
       "shop_sku": "iceburg-120-bk_gamemax-cpu-liquid-cooler-iceburg-120-bk",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629482/original.png",
+      "image": "https://multicore.lv/image/254828670/original.png",
       "mpn": "ICEBURG-120-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246334,7 +246334,7 @@
       "url": "https://multicore.lv/product/iceburg-120-wt_gamemax-cpu-liquid-cooler-iceburg-120-wt-2",
       "shop_sku": "iceburg-120-wt_gamemax-cpu-liquid-cooler-iceburg-120-wt-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629494/original.png",
+      "image": "https://multicore.lv/image/254828682/original.png",
       "mpn": "ICEBURG-120-WT",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246367,7 +246367,7 @@
       "url": "https://multicore.lv/product/iceburg-240-digital-bk_gamemax-cpu-liquid-cooler-iceburg-240-digital-bk",
       "shop_sku": "iceburg-240-digital-bk_gamemax-cpu-liquid-cooler-iceburg-240-digital-bk",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629441/original.png",
+      "image": "https://multicore.lv/image/254828631/original.png",
       "mpn": "ICEBURG-240-DIGITAL-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246378,7 +246378,7 @@
       "url": "https://multicore.lv/product/iceburg-240-digital-wh_gamemax-cpu-liquid-cooler-iceburg-240-digital-wh-2",
       "shop_sku": "iceburg-240-digital-wh_gamemax-cpu-liquid-cooler-iceburg-240-digital-wh-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629450/original.png",
+      "image": "https://multicore.lv/image/254828640/original.png",
       "mpn": "ICEBURG-240-DIGITAL-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246411,7 +246411,7 @@
       "url": "https://multicore.lv/product/iceburg-360-infinity-bk_gamemax-cpu-liquid-cooler-iceburg-360-infinity-bk",
       "shop_sku": "iceburg-360-infinity-bk_gamemax-cpu-liquid-cooler-iceburg-360-infinity-bk",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629459/original.png",
+      "image": "https://multicore.lv/image/254828649/original.png",
       "mpn": "ICEBURG-360-INFINITY-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246422,7 +246422,7 @@
       "url": "https://multicore.lv/product/iceburg-360-infinity-wh_gamemax-cpu-liquid-cooler-iceburg-360-infinity-wh-2",
       "shop_sku": "iceburg-360-infinity-wh_gamemax-cpu-liquid-cooler-iceburg-360-infinity-wh-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629472/original.png",
+      "image": "https://multicore.lv/image/254828661/original.png",
       "mpn": "ICEBURG-360-INFINITY-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246466,7 +246466,7 @@
       "url": "https://multicore.lv/product/iceburg-360-digital-bk_gamemax-cpu-liquid-cooler-iceburg-360-digital-bk",
       "shop_sku": "iceburg-360-digital-bk_gamemax-cpu-liquid-cooler-iceburg-360-digital-bk",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629422/original.png",
+      "image": "https://multicore.lv/image/254828613/original.png",
       "mpn": "ICEBURG-360-DIGITAL-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246510,7 +246510,7 @@
       "url": "https://multicore.lv/product/iceburg-360-digital-wh_gamemax-cpu-liquid-cooler-iceburg-360-digital-wh-2",
       "shop_sku": "iceburg-360-digital-wh_gamemax-cpu-liquid-cooler-iceburg-360-digital-wh-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629431/original.png",
+      "image": "https://multicore.lv/image/254828622/original.png",
       "mpn": "ICEBURG-360-DIGITAL-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246543,7 +246543,7 @@
       "url": "https://multicore.lv/product/hailstorm-360-lcd-bk_gamemax-cpu-liquid-cooler-4",
       "shop_sku": "hailstorm-360-lcd-bk_gamemax-cpu-liquid-cooler-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629397/original.png",
+      "image": "https://multicore.lv/image/254828589/original.png",
       "mpn": "HAILSTORM-360-LCD-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246554,7 +246554,7 @@
       "url": "https://multicore.lv/product/hailstorm-360-lcd-wh_gamemax-cpu-liquid-cooler-5",
       "shop_sku": "hailstorm-360-lcd-wh_gamemax-cpu-liquid-cooler-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629410/original.png",
+      "image": "https://multicore.lv/image/254828601/original.png",
       "mpn": "HAILSTORM-360-LCD-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246587,7 +246587,7 @@
       "url": "https://multicore.lv/product/glacier-240-lcd-bk_gamemax-cpu-liquid-cooler-2",
       "shop_sku": "glacier-240-lcd-bk_gamemax-cpu-liquid-cooler-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629373/original.png",
+      "image": "https://multicore.lv/image/254828566/original.png",
       "mpn": "GLACIER-240-LCD-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246598,7 +246598,7 @@
       "url": "https://multicore.lv/product/glacier-240-lcd-wh_gamemax-cpu-liquid-cooler-3",
       "shop_sku": "glacier-240-lcd-wh_gamemax-cpu-liquid-cooler-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629384/original.png",
+      "image": "https://multicore.lv/image/254828577/original.png",
       "mpn": "GLACIER-240-LCD-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246631,7 +246631,7 @@
       "url": "https://multicore.lv/product/glacier-360-lcd-bk_gamemax-cpu-liquid-cooler",
       "shop_sku": "glacier-360-lcd-bk_gamemax-cpu-liquid-cooler",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629355/original.png",
+      "image": "https://multicore.lv/image/254828549/original.png",
       "mpn": "GLACIER-360-LCD-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246642,7 +246642,7 @@
       "url": "https://multicore.lv/product/glacier-360-lcd-wh_gamemax-cpu-liquid-cooler-1",
       "shop_sku": "glacier-360-lcd-wh_gamemax-cpu-liquid-cooler-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629364/original.png",
+      "image": "https://multicore.lv/image/254828558/original.png",
       "mpn": "GLACIER-360-LCD-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246650,7 +246650,7 @@
     ],
     "min_price": 50.03,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629482/original.png"
+    "image": "https://multicore.lv/image/254828670/original.png"
    },
    {
     "key": "m-gamemax-tornadot12argbrw",
@@ -246662,7 +246662,7 @@
       "url": "https://multicore.lv/product/tornado-t12-argb-rw_gamemax-case-fan-tornado-t12-1",
       "shop_sku": "tornado-t12-argb-rw_gamemax-case-fan-tornado-t12-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629594/original.png",
+      "image": "https://multicore.lv/image/254828778/original.png",
       "mpn": "TORNADO-T12-ARGB-RW",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246670,7 +246670,7 @@
     ],
     "min_price": 10.89,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254629594/original.png"
+    "image": "https://multicore.lv/image/254828778/original.png"
    },
    {
     "key": "m-gamemax-tornadot14argbr",
@@ -246682,7 +246682,7 @@
       "url": "https://multicore.lv/product/tornado-t14-argb-r_gamemax-case-fan-tornado-t14",
       "shop_sku": "tornado-t14-argb-r_gamemax-case-fan-tornado-t14",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254629572/original.png",
+      "image": "https://multicore.lv/image/254828757/original.png",
       "mpn": "TORNADO-T14-ARGB-R",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -246701,7 +246701,7 @@
     ],
     "min_price": 10.89,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254629572/original.png"
+    "image": "https://multicore.lv/image/254828757/original.png"
    },
    {
     "key": "m-gamemax-gaisadzest",
@@ -250812,7 +250812,7 @@
       "url": "https://multicore.lv/product/ngf-2410_fury-fan-sai-s12-argb-pwm",
       "shop_sku": "ngf-2410_fury-fan-sai-s12-argb-pwm",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254641132/original.png",
+      "image": "https://multicore.lv/image/254839629/original.png",
       "mpn": "NGF-2410",
       "shop": "multicore",
       "brand": "Kingston"
@@ -250820,7 +250820,7 @@
     ],
     "min_price": 12.18,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254641132/original.png"
+    "image": "https://multicore.lv/image/254839629/original.png"
    },
    {
     "key": "m-kingston-furysais12pwm3pack3gab",
@@ -250863,7 +250863,7 @@
       "url": "https://multicore.lv/product/ngf-2411_fury-fan-sai-s12-argb-pwm-2",
       "shop_sku": "ngf-2411_fury-fan-sai-s12-argb-pwm-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254641143/original.png",
+      "image": "https://multicore.lv/image/254839640/original.png",
       "mpn": "NGF-2411",
       "shop": "multicore",
       "brand": "Kingston"
@@ -250871,7 +250871,7 @@
     ],
     "min_price": 12.18,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254641143/original.png"
+    "image": "https://multicore.lv/image/254839640/original.png"
    },
    {
     "key": "m-kingston-furysais12pwm3gab",
@@ -250883,7 +250883,7 @@
       "url": "https://multicore.lv/product/ngf-2412_fury-fan-sai-s12-argb-pwm-1",
       "shop_sku": "ngf-2412_fury-fan-sai-s12-argb-pwm-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254641137/original.png",
+      "image": "https://multicore.lv/image/254839634/original.png",
       "mpn": "NGF-2412",
       "shop": "multicore",
       "brand": "Kingston"
@@ -250891,7 +250891,7 @@
     ],
     "min_price": 23.91,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254641137/original.png"
+    "image": "https://multicore.lv/image/254839634/original.png"
    },
    {
     "key": "m-kolink-umbra120",
@@ -272595,7 +272595,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -291317,17 +291317,6 @@
     "name": "Seagate Exos X24 20 TB",
     "offers": [
      {
-      "title": "Seagate Exos X24 20TB 7200RPM SAS 3.5-Inch HDD",
-      "price": 1109.35,
-      "url": "https://multicore.lv/product/st20000nm007h-p_seagate-exos-x24-20tb-7200rpm",
-      "shop_sku": "st20000nm007h-p_seagate-exos-x24-20tb-7200rpm",
-      "in_stock": true,
-      "image": "https://multicore.lv/images/comingsoon-square.png",
-      "mpn": "ST20000NM007H-P",
-      "shop": "multicore",
-      "brand": "Seagate"
-     },
-     {
       "title": "Cietais disks Seagate Exos X24 20TB",
       "price": 1123.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/cietie-diski-hdd/cietais-disks-seagate-exos-x24-20tb-st20000nm002h",
@@ -291372,9 +291361,9 @@
       "brand": "Seagate"
      }
     ],
-    "min_price": 1109.35,
-    "shop_count": 3,
-    "image": "https://multicore.lv/images/comingsoon-square.png"
+    "min_price": 1123.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_123957_1.jpg"
    },
    {
     "key": "st-seagate-exosx24-24000",
@@ -292095,7 +292084,7 @@
      },
      {
       "title": "SEAGATE HDD Ironwolf pro NAS (3.5''/20TB/SATA/rmp 7200)",
-      "price": 1081.76,
+      "price": 1146.23,
       "url": "https://multicore.lv/product/st20000nt001_hdd-seagate-ironwolf-pro-20tb",
       "shop_sku": "st20000nt001_hdd-seagate-ironwolf-pro-20tb",
       "in_stock": true,
@@ -292302,7 +292291,7 @@
      },
      {
       "title": "SEAGATE HDD Ironwolf pro NAS (3.5''/4TB/SATA/rmp 7200)",
-      "price": 281.88,
+      "price": 324.45,
       "url": "https://multicore.lv/product/st4000nt001_hdd-seagate-ironwolf-pro-4tb",
       "shop_sku": "st4000nt001_hdd-seagate-ironwolf-pro-4tb",
       "in_stock": true,
@@ -304369,7 +304358,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/114778/Diskdzini+(Blu-Ray,+CD,+DVD)/Hitachi-LG/GP60NS60.AUAE12S",
       "shop_sku": "114778",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Hitachi-LGGP60NS60AUAE12S_1147780.webp",
       "mpn": "GP60NS60.AUAE12S",
@@ -307532,7 +307521,7 @@
       "price": 25.0,
       "url": "https://www.m79.lv/p/products/713349/Termopasta+datoram/Thermal+Grizzly/TG-CE-001-R",
       "shop_sku": "713349",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "mpn": "TG-CE-001-R",
@@ -311703,7 +311692,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
@@ -312303,7 +312292,7 @@
       "price": 7.7,
       "url": "https://www.m79.lv/p/products/401190322/Termopasta+datoram/Thermal+Grizzly/TG-MP8-120-20-10-2R",
       "shop_sku": "401190322",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Thermal_Grizzly_TG-MP8-120-20-10-2R_ZUWA-142_0_ZUWA-142_4e18cc42adec4e319a936f6d79781a78d45c4ac8.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Thermal_Grizzly_TG-MP8-120-20-10-2R_ZUWA-142_0_ZUWA-142_4e18cc42adec4e319a936f6d79781a78d45c4ac8.webp",
       "mpn": "TG-MP8-120-20-10-2R",
