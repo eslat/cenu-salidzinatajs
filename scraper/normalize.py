@@ -234,6 +234,10 @@ def is_accessory(title: str) -> bool:
     return bool(_DENY_RE["konsoles"].search(title or "")) and bool(_MUST_RE["konsolu-aksesuari"].search(title or ""))
 
 
+_COOL_POS = re.compile(r"fan|ventil|wentyl|l[uü]fter|cool|dzes|aio\b|liquid|šķidr|freezer|radiator|\b\d{2,3}\s?mm\b|\b\d{2,3}\s?x\s?\d{2,3}|\bpwm\b|argb|\brgb\b|heatsink|tower|\bNF-|\bNH-|\bNL-|alpine|\bP\d{1,2}\b|pure (?:wings|rock|loop)|silent wings|dark rock|shadow rock|light wings|eisbaer|galahad|kraken|hyper|castle|assassin|peerless|phantom spirit|frozen|gammaxx|\bA[GKSW]?\d{3}\b|\bL[ESTQ]\d{3}|\bAW-\d|\bXF\d{3}|XPF\d|SL-INF|uni fan|\bLC\d{3}|\bCL-F|\bST\d{2,3}\b|\bRS-?\d|\bAF\d{2,3}|\bSP\d{2,3}|\bQL\d|\bLL\d|\bML\d|\bF\d{2,3}\b|pera|stella|fortis|grandis|spartan|polaris|wraith|\bL-\d{4,5}|\bA-\d{2}\b|ryujin|ryuo|\bice|kühler|chłodz|^cpu\b|alpenf|noiseblocker|rampage|redragon|titan|cryorig|silentware|sudokoo|tryx|tcomas|mystique", re.I)
+_COOL_ACC = re.compile(r"\brumba\b|^(?!.*\b(?:pack|fans?|ventilator\w*)\b).*\bhub\b|\bfan hub\b(?!.*pack)|kontrolieris|vibrācij|atvienošan|anti-?vibr|metāla|grill|\breste\b|^montāž|montāžas kom|pagarinātāj|\bCL-O\d|\bCL-W\d{3}-\w+-A\s+(?:datora dzesēšanas|computer cool)|^Thermaltake CL-W\d{3}-[\w-]+$|\bpacific\b|G\s?1/4|PETG|\btube\b(?! fan)|caurules|concentrate|\b\d(?:[.,]\d)?\s?g\b|seagate|CLR-M2|ZM-MH10", re.I)
+
+
 def is_junk(title: str, category: str | None = None) -> bool:
     """True, ja nosaukums nav komponente, ir atjaunota prece vai tikai zīmola nosaukums (piem. "AMD")."""
     t = (title or "").strip()
@@ -252,6 +256,9 @@ def is_junk(title: str, category: str | None = None) -> bool:
         return True
     # dzesētāji: veikalu sarakstos iejukušas citas preces (bērnu auto, sastatnes, instrumentu koferi u.c.)
     if category == "dzesetaji" and re.search(r"akumulator|lamborghini|sastatn|scaffold|rusztowan|ride-?on|bērnu|\bauto\b|\bcars?\b|4x4|pinokio|\bmāja\b|videoreģistr|dashcam|teleskop|stipr[iī]nājum|\bskava\b|eiskoffer|koferis|\bcase\b.*tool|instrument", t, re.I):
+        return True
+    # dzesētāji: jābūt skaidri redzamam, ka tas ir ventilators/dzesētājs (vārds, izmērs vai zināms ražotājs), un tas nav piederums (rumba, reste, stiprinājums, savienojums)
+    if category == "dzesetaji" and (_COOL_ACC.search(t) or not (_COOL_POS.search(t) or brand_of(t))):
         return True
     # baltais saraksts: datora barošanas blokam jābūt zināmam ražotājam vai skaidrai jaudai (piem. 500W)
     if category == "barosanas-bloki" and not brand_of(t) and not re.search(r"\b\d{3,4}\s?(?:W|Watt|vat)", t, re.I):
