@@ -282,13 +282,15 @@ async function load() {
     const groups = new Map(), rest = [];
     for (const p of offers.categories.konsoles) {
       const c = consoleInfo(`${p.name} | ${p.offers[0]?.title || ""}`);
-      if (!c._cmodel || c._game) { rest.push(p); continue; }
+      // komplekti ar spēli un ierobežotie izdevumi – tajā pašā kartītē, ja modelis un atmiņa (GB) sakrīt
+      // portatīvās (MSI Claw 7/8, Legion Go/Go S) – daudz atšķirīgu modeļu, tās neapvieno
+      if (!c._cmodel || c._plat === CON_PLAT[3]) { rest.push(p); continue; }
       const base = `${FULL[c._cmodel]}${c._cdisc === "Bez diskdziņa (digitālā)" && !/Series S|PS5 Pro/.test(c._cmodel) ? " Digital" : ""}`;
       const nm = `${base}${c._cap ? ` ${capFmt(c._cap)}` : ""}`;
       const k = `con-${nm.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
       const g = groups.get(k);
-      if (!g) { groups.set(k, { ...p, key: k, name: nm, _base: base, _hasCap: !!c._cap, offers: [...p.offers] }); continue; }
-      g.offers.push(...p.offers); if (!c._bundle) g.image = p.image || g.image;
+      if (!g) { groups.set(k, { ...p, key: k, name: nm, _base: base, _hasCap: !!c._cap, _plainImg: !c._bundle, offers: [...p.offers] }); continue; }
+      g.offers.push(...p.offers); if (!c._bundle && (!g._plainImg || !g.image) && p.image) { g.image = p.image; g._plainImg = true; }
     }
     // ja veikals nav norādījis atmiņu ("PS5 Slim Digital"), pievieno tai pašai konsolei ar atmiņu (biežākajai)
     for (const [k, g] of [...groups]) {
@@ -960,7 +962,7 @@ const EXTRA = {
     line: (o) => [o._plat !== CON_PLAT[4] ? o._plat : "", o._color],
     rows: [["Konsolei", (o) => (o._plat !== CON_PLAT[4] ? o._plat : null)], ["Krāsa", (o) => o._color]] },
   konsoles: { info: consoleInfo, fill: ["_plat", "_cmodel", "_cap", "_gbx", "_cdisc"],
-    line: (o) => [o._cmodel || o._plat, o._cap ? capFmt(o._cap) : "", o._cdisc, o._bundle ? o._bundle.toLowerCase() : ""],
+    line: (o) => [o._cmodel || o._plat, o._cap ? capFmt(o._cap) : "", o._cdisc],
     rows: [["Konsole", (o) => o._plat], ["Modelis", (o) => o._cmodel], ["Atmiņa (vieta spēlēm)", (o) => (o._cap ? capFmt(o._cap) : null)], ["Disku lasītājs", (o) => o._cdisc], ["Komplektā", (o) => o._bundle], ["Krāsa", (o) => o._color]] },
 };
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
@@ -1604,7 +1606,7 @@ function viewProduct(cat, key, vram = 0) {
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
         <div class="o-meta">
         <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
-        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${lowPrice(o) ? lowWarn : ""}</div>
+        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${o._bundle ? `<span class="chip">${esc(o._bundle)}</span>` : ""}${lowPrice(o) ? lowWarn : ""}</div>
         ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
       <div class="o-shop">${shopBadge(o.shop, true)}</div>
       <div class="pr">${eur(o.price)}</div>
