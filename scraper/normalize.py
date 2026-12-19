@@ -250,7 +250,7 @@ def is_accessory(title: str) -> bool:
 
 
 _COOL_POS = re.compile(r"fan|ventil|wentyl|l[uü]fter|cool|dzes|aio\b|liquid|šķidr|freezer|radiator|\b\d{2,3}\s?mm\b|\b\d{2,3}\s?x\s?\d{2,3}|\bpwm\b|argb|\brgb\b|heatsink|tower|\bNF-|\bNH-|\bNL-|alpine|\bP\d{1,2}\b|pure (?:wings|rock|loop)|silent wings|dark rock|shadow rock|light wings|eisbaer|galahad|kraken|hyper|castle|assassin|peerless|phantom spirit|frozen|gammaxx|\bA[GKSW]?\d{3}\b|\bL[ESTQ]\d{3}|\bAW-\d|\bXF\d{3}|XPF\d|SL-INF|uni fan|\bLC\d{3}|\bCL-F|\bST\d{2,3}\b|\bRS-?\d|\bAF\d{2,3}|\bSP\d{2,3}|\bQL\d|\bLL\d|\bML\d|\bF\d{2,3}\b|pera|stella|fortis|grandis|spartan|polaris|wraith|\bL-\d{4,5}|\bA-\d{2}\b|ryujin|ryuo|\bice|kühler|chłodz|^cpu\b|alpenf|noiseblocker|rampage|redragon|titan|cryorig|silentware|sudokoo|tryx|tcomas|mystique", re.I)
-_COOL_ACC = re.compile(r"\brumba\b|^(?!.*\b(?:pack|fans?|ventilator\w*)\b).*\bhub\b|\bfan hub\b(?!.*pack)|kontrolieris|vibrācij|atvienošan|anti-?vibr|metāla|grill|\breste\b|^montāž|montāžas kom|pagarinātāj|\bCL-O\d|\bCL-W\d{3}-\w+-A\s+(?:datora dzesēšanas|computer cool)|^Thermaltake CL-W\d{3}-[\w-]+$|\bpacific\b|G\s?1/4|PETG|\btube\b(?! fan)|caurules|concentrate|\b\d(?:[.,]\d)?\s?g\b|seagate|CLR-M2|ZM-MH10", re.I)
+_COOL_ACC = re.compile(r"\bNM-[A-Z]|\bNA-(?!FK)[A-Z]|antywibr|kołk|kolki|anti-?vibration|\brumba\b|^(?!.*\b(?:pack|fans?|ventilator\w*)\b).*\bhub\b|\bfan hub\b(?!.*pack)|kontrolieris|vibrācij|atvienošan|anti-?vibr|metāla|grill|\breste\b|^montāž|montāžas kom|pagarinātāj|\bCL-O\d|\bCL-W\d{3}-\w+-A\s+(?:datora dzesēšanas|computer cool)|^Thermaltake CL-W\d{3}-[\w-]+$|\bpacific\b|G\s?1/4|PETG|\btube\b(?! fan)|caurules|concentrate|\b\d(?:[.,]\d)?\s?g\b|seagate|CLR-M2|ZM-MH10", re.I)
 
 
 def is_junk(title: str, category: str | None = None) -> bool:
