@@ -227,7 +227,7 @@ _DENY_RE = {"videokartes": re.compile(
     "konsoles": re.compile(
         r"\bvr2?\b|virtuālās realitātes|brilles|\bdo (?:nintendo|ps[45]|xbox|konsol)|\bfor (?:nintendo|ps[45]|playstation|xbox)|priekš (?:nintendo|ps|xbox)|\(switch 2\)|\bmAh\b|glass|\bglas|8bitdo|\bmouse\b|\bpele\b|keyboard|tastatūr|guitar|ģitār|\bdrums?\b|bungas|aizsargstikl|maciņ|etui|hartowan|dokując|pokrowiec|ładowar|podstawk|folia|nakładk|szkło|torba|futerał|uchwyt|osłon|remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock"
         r"|joy-?con|mouse|pele|cooler|\bfan\b|\bstand\b|statīv|\bcase\b|soma|maciņ|\bbag\b|cable|kabel|skin|uzlīm|aizsarg|protector|stiklu|grip|headset|austiņ"
-        r"|\bkarta\b|memory card|atmiņas kart|\bdock\b|steering|stūre|game\b.*(?:edition|deluxe)|\bspēle\b",
+        r"|\bkarta\b|memory card|atmiņas kart|\bdock\b|steering|stūre|thrustmaster|hotas|t\.flight|shifter|pedals?\b|game\b.*(?:edition|deluxe)|\bspēle\b",
         re.I),
     # klēpjdatoru somas, maciņi u.c.
     "korpusi": re.compile(r"maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ|zewnętrzn|pioneer|darbvirsma", re.I),

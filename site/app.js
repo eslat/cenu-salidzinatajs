@@ -255,7 +255,7 @@ async function load() {
   for (const cat of ["spelu-austinas", "spelu-klaviaturas", "spelu-peles", "pelu-paliktni", "spelu-kresli", "vr-brilles", "spelu-pultis"]) for (const p of offers.categories[cat] || []) p.name = p.name.replace(GPRE, "").replace(/^\w/, (c) => c.toUpperCase());
   // vienādas konsoles (modelis + atmiņa + ar/bez diskdziņa) no dažādiem veikaliem/krāsām – viena prece
   // konsoļu sarakstā iejukuši aksesuāri (maciņi, stikli, pultis, peles) – uz "Konsoļu aksesuāri" (tas pats ir skrāpētājā)
-  const ACC_RX = /\bvr2?\b|virtuālās realitātes|brilles|\bdo (?:nintendo|ps[45]|xbox|konsol)|\bfor (?:nintendo|ps[45]|playstation|xbox)|priekš (?:nintendo|ps|xbox)|\(switch 2\)|\bmAh\b|glass|\bglas|8bitdo|\bmouse\b|\bpele\b|keyboard|tastatūr|guitar|ģitār|\bdrums?\b|bungas|aizsargstikl|maciņ|etui|hartowan|dokując|pokrowiec|ładowar|podstawk|folia|nakładk|szkło|torba|futerał|uchwyt|osłon|remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock|joy-?con|cooler|\bfan\b|\bstand\b|statīv|\bcase\b|soma|\bbag\b|cable|kabel|skin|uzlīm|protector|stiklu|grip|headset|austiņ|\bdock\b|steering|stūre|pouch/i;
+  const ACC_RX = /\bvr2?\b|virtuālās realitātes|brilles|\bdo (?:nintendo|ps[45]|xbox|konsol)|\bfor (?:nintendo|ps[45]|playstation|xbox)|priekš (?:nintendo|ps|xbox)|\(switch 2\)|\bmAh\b|glass|\bglas|8bitdo|\bmouse\b|\bpele\b|keyboard|tastatūr|guitar|ģitār|\bdrums?\b|bungas|aizsargstikl|maciņ|etui|hartowan|dokując|pokrowiec|ładowar|podstawk|folia|nakładk|szkło|torba|futerał|uchwyt|osłon|remote|pults|tālvad|charging|lādē|(?<!play)station|expansion card|storage|amiibo|splatoon|figūr|nakład|\bpad\b|controller|kontrolier|pad[óo]w|\btrust\b|dualsense|dualshock|joy-?con|cooler|\bfan\b|\bstand\b|statīv|\bcase\b|soma|\bbag\b|cable|kabel|skin|uzlīm|protector|stiklu|grip|headset|austiņ|\bdock\b|steering|stūre|pouch|thrustmaster|hotas|t\.flight|shifter|pedals?\b/i;
   if (offers.categories.konsoles) {
     const isAcc = (o) => ACC_RX.test(o.title) || (o.price < 90 && /switch|ps5|playstation 5|xbox series/i.test(o.title));
     const acc = offers.categories.konsoles.filter((p) => p.offers.every(isAcc));
@@ -266,7 +266,7 @@ async function load() {
   }
   // pultis un stūres no aksesuāriem – atsevišķā kategorijā (tas pats ir skrāpētājā)
   if (offers.categories["konsolu-aksesuari"]) {
-    const PAD = /controller|kontrolier|gamepad|dualsense|dualshock|joy-?con|\bpults\b|stūre|racing wheel|\bwheel\b|joystick|fight ?stick|arcade stick|hotas/i;
+    const PAD = /controller|kontrolier|gamepad|dualsense|dualshock|joy-?con|\bpults\b|stūre|racing wheel|\bwheel\b|joystick|fight ?stick|arcade stick|hotas|shifter|pedals?\b|pedāļ/i;
     const NOTPAD = /lādē|charg|stacij|station|dock|etui|\bcase\b|maciņ|soma|uzlīm|skin|thumb|\bgrips?\b|kabelis|cable|turētāj|holder|stand\b|statīv|cover|vāciņ|baterij|battery|\bmAh\b|mount|aizsarg|protect|aksesuār|accessor/i;
     const pads = offers.categories["konsolu-aksesuari"].filter((p) => p.offers.every((o) => PAD.test(o.title) && !NOTPAD.test(o.title)));
     if (pads.length) {
@@ -298,6 +298,9 @@ async function load() {
     }
     for (const g of groups.values()) { g.offers.sort((a, b) => a.price - b.price); g.min_price = g.offers[0].price; g.shop_count = new Set(g.offers.map((o) => o.shop)).size; }
     offers.categories.konsoles = [...groups.values(), ...rest];
+    // ražotāja kodi "(CFI-2116)", "Game console" priekšvārds – ārā no nosaukumiem
+    const unCode = (x) => x.replace(/^Game console\s+/i, "").replace(/\s*\((?:CFI-[\w-]+|[A-Z0-9]{2,}[-\w]*\d[-\w]*)\)/g, "").replace(/\s*\/\s*[A-Z][\w-]*\d[\w-]*$/, "").trim();
+    for (const p of offers.categories.konsoles) { p.name = unCode(p.name); for (const o of p.offers) o.title = unCode(o.title); }
   }
   for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
@@ -901,12 +904,14 @@ function consoleInfo(t) {
   const tb = /(\d+(?:[.,]\d+)?)\s?TB/i.exec(t), gb = /\b(\d{3,4})\s?GB\b/i.exec(t);
   let cap = tb ? Math.round(parseFloat(tb[1].replace(",", ".")) * 1000) : gb && +gb[1] >= 64 ? +gb[1] : null;
   // PS5 Slim bez norādītas atmiņas: "D Chassis" (CFI-20xx) = 1 TB, "E Chassis" (CFI-21xx) digitālā = 825 GB, ar diskdziņu 1 TB
-  if (!cap && model === "PS5 Slim") cap = /digital/i.test(t) && /\bE[- ]?chassis|CFI-21/i.test(t) ? 825 : /\b[DE][- ]?chassis|CFI-2[01]|blu-?ray/i.test(t) || !/digital/i.test(t) ? 1000 : null;
+  // E Chassis (CFI-21xx) Eiropā ir digitālā 825 GB versija (bez diskdziņa)
+  const eDig = model === "PS5 Slim" && /\bE[- ]?chassis|CFI-21/i.test(t) && !/blu-?ray|disc\b|diskdzi/i.test(t);
+  if (!cap && model === "PS5 Slim") cap = eDig || (/digital/i.test(t) && /\bE[- ]?chassis|CFI-21/i.test(t)) ? 825 : /\b[DE][- ]?chassis|CFI-2[01]|blu-?ray/i.test(t) || !/digital/i.test(t) ? 1000 : null;
   if (!cap && model === "PS5 Pro") cap = 2000;
   // PS5 Pro pārdod bez diskdziņa (to var dokupīt atsevišķi)
-  const disc = !/^PS5|^Xbox Series/.test(model || "") ? null : model === "PS5 Pro" || /digital|series s|bez diskdzi/i.test(t) ? "Bez diskdziņa (digitālā)" : "Ar diskdziņu";
+  const disc = !/^PS5|^Xbox Series/.test(model || "") ? null : model === "PS5 Pro" || eDig || /digital|series s|bez diskdzi/i.test(t) ? "Bez diskdziņa (digitālā)" : "Ar diskdziņu";
   // spēle komplektā ir cita prece; ierobežotais izdevums (cits krāsojums) ir tā pati konsole
-  const bundle = /\s\+\s|bundle|komplekt|ar spēl|\bwith\b(?! disc)|\bgame\b/i.test(t) ? "Ar spēli komplektā" : null;
+  const bundle = /\s\+\s|bundle|komplekt|ar spēl|\bwith\b(?! disc)|\bgame\b(?!\s?console)/i.test(t) ? "Ar spēli komplektā" : null;
   const limited = !bundle && /limited|(?<!digital |disc |standard )edition|wolverine|anniversary|30th|special/i.test(t) ? "Ierobežotais izdevums" : null;
   return { _plat: plat, _cmodel: model, _cap: cap, _gbx: cap, _cdisc: disc, _bundle: bundle || limited, _game: bundle, _color: colorOf(t) };
 }
