@@ -1,0 +1,40 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r scraper/requirements.txt
+      - run: |
+          python - <<'PY'
+          import re
+          from urllib.parse import urljoin
+          from bs4 import BeautifulSoup
+          from scraper.shops.registry import SHOPS
+          shops = {c().id: c() for c in SHOPS}
+          pages = {
+            "dateks": ["https://www.dateks.lv/", "https://www.dateks.lv/cenas/spelu-konsoles"],
+            "balticdata": ["https://www.balticdata.lv/lv/spelu-zona", "https://www.balticdata.lv/lv/"],
+            "multicore": ["https://multicore.lv/", "https://multicore.lv/catalog/Gaming_Accessories"],
+            "eltek": ["https://www.eltek.lv/", "https://www.eltek.lv/spelu-konsoles-arkades-konsoles.533.g"],
+            "m79": ["https://www.m79.lv/", "https://www.m79.lv/c/category/Datoru+dzesetaji"],
+          }
+          rx = re.compile(r"sp[eē]l|game|gaming|austi|headset|head|klaviat|keyboard|pele|peles|mouse|mice|paliktn|pad|st[uū]r|wheel|vr|virtu|kr[eē]sl|chair|joystick|kontrolier|controller|gamepad|pult|konsol|console|skaļrun|speaker|mikrofon|stream", re.I)
+          for sid, urls in pages.items():
+              s = shops[sid]; seen = set()
+              for u in urls:
+                  try:
+                      h = s.fetch(u)
+                  except Exception as e:
+                      print(sid, "ERR", u, e); continue
+                  if not h: print(sid, "NOHTML", u); continue
+                  soup = BeautifulSoup(h, "html.parser")
+                  for a in soup.find_all("a", href=True):
+                      href = urljoin(u, a["href"]); txt = a.get_text(" ", strip=True)[:60]
+                      if href in seen or "/product" in href or "/p/" in href: continue
+                      if rx.search(href) or rx.search(txt):
+                          seen.add(href); print(sid, "|", txt, "|", href)
+          PY
