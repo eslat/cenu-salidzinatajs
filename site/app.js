@@ -1200,7 +1200,8 @@ function viewCategory(cat, sort) {
   if (!all.length) { $app.innerHTML = `<h1>${esc(meta?.name || cat)}</h1><p class="empty">Šī kategorija tiks pievienota drīzumā.</p>`; return; }
   all.forEach((p) => annotate(cat, p));
   const f = getFilters(cat);
-  sort = sort || sessionStorage.getItem("sort") || "price";
+  // konsolēm pēc noklusējuma vispirms populārās (PS5, Xbox Series, Switch), retro un nezināmās beigās
+  sort = sort || (cat === "konsoles" ? "con-pop" : sessionStorage.getItem("sort") || "price");
   const perfOf = (p) => state.specs[p.key]?.perf || 0;
   const sorters = {
     price: (a, b) => a.min_price - b.min_price,
@@ -1255,7 +1256,10 @@ function viewCategory(cat, sort) {
     "hdd-pertb": (a, b) => a.min_price / (hddOf(a) || 1e-6) - b.min_price / (hddOf(b) || 1e-6),
     "tp-perg": (a, b) => a.min_price / (gOf(a) || 1e-6) - b.min_price / (gOf(b) || 1e-6),
   });
-  const pre = { hdd: "hdd-", termopasta: "tp-", procesori: "cpu-", "barosanas-bloki": "psu-", "operativa-atmina": "ram-", ssd: "ssd-", matesplates: "mb-" }[cat];
+  const POP_CON = ["PS5 Slim", "PS5 Pro", "PS5", "Xbox Series X", "Xbox Series S", "Switch 2", "Switch OLED", "Switch", "Switch Lite", "Steam Deck", "ROG Ally", "Legion Go", "MSI Claw", "PlayStation Portal", "PS4"];
+  const conRank = (p) => Math.min(...p.offers.map((o) => { const i = POP_CON.indexOf(o._cmodel); return i < 0 ? 99 : i; }));
+  sorters["con-pop"] = (a, b) => conRank(a) - conRank(b) || a.min_price - b.min_price;
+  const pre = { hdd: "hdd-", termopasta: "tp-", procesori: "cpu-", "barosanas-bloki": "psu-", "operativa-atmina": "ram-", ssd: "ssd-", matesplates: "mb-", konsoles: "con-" }[cat];
   const sortOk = ["price", "price-desc", "name"].includes(sort) || (cat === "videokartes" ? !/^(cpu|ram|ssd|mb|psu|hdd|tp)-/.test(sort) : !!pre && sort.startsWith(pre));
   if (!sortOk) sort = "price";
   ps.sort(sorters[sort] || sorters.price);
@@ -1270,6 +1274,7 @@ function viewCategory(cat, sort) {
         <div class="toolbar"><span class="muted">${ps.length} ${cat === "videokartes" || cat === "procesori" ? "modeļi" : "preces"} · ${pl(nOffers, "piedāvājums", "piedāvājumi")}</span>
           <input id="qf" class="qf" type="search" placeholder="Meklēt šajā kategorijā…">
           <select id="sort">
+            ${cat === "konsoles" ? '<option value="con-pop">Populārākās vispirms</option>' : ""}
             <option value="price">Lētākās vispirms</option>
             <option value="price-desc">Dārgākās vispirms</option>
             ${cat === "videokartes" ? '<option value="perf">Jaudīgākās vispirms</option><option value="value">Labākā cena/veiktspēja</option>' : ""}
