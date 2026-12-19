@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:59:04+00:00",
+ "updated_at": "2026-12-19T00:24:23+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -2662,7 +2662,7 @@
      },
      {
       "title": "Gigabyte GeForce RTX 3060 12GB WindForce OC",
-      "price": 563.95,
+      "price": 564.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-geforce-rtx-3060-12gb-windforce-oc",
       "shop_sku": "96408",
       "in_stock": false,
@@ -3858,6 +3858,18 @@
       "brand": "Gigabyte"
      },
      {
+      "title": "ASUS PRIME GeForce RTX 5060 8GB GDDR7 OC Edition",
+      "price": 672.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-asus-prime-geforce-rtx-5060-8gb-gddr7-oc-edition",
+      "shop_sku": "126109",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_126109_1.png",
+      "mpn": "PRIME-RTX5060-O8G",
+      "shop": "balticdata",
+      "vram": 8,
+      "brand": "ASUS"
+     },
+     {
       "title": "Gainward GeForce RTX 5060, 8GB GDRR7, Ghost OC (DLSS 4)",
       "price": 672.99,
       "url": "https://www.dateks.lv/cenas/videokartes/1228562-gainward-geforce-rtx-5060-8gb-gdrr7-ghost-oc-dlss-4-",
@@ -4279,18 +4291,6 @@
       "shop": "multicore",
       "vram": 8,
       "brand": "Gigabyte"
-     },
-     {
-      "title": "ASUS PRIME GeForce RTX 5060 8GB GDDR7 OC Edition",
-      "price": 807.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-asus-prime-geforce-rtx-5060-8gb-gddr7-oc-edition",
-      "shop_sku": "126109",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_126109_1.png",
-      "mpn": "PRIME-RTX5060-O8G",
-      "shop": "balticdata",
-      "vram": 8,
-      "brand": "ASUS"
      },
      {
       "title": "ASUS GeForce RTX 5060, 8GB GDDR7, Prime OC (DLSS 4)",
@@ -9501,6 +9501,18 @@
       "shop": "eltek",
       "vram": 16,
       "brand": "Zotac"
+     },
+     {
+      "title": "MSI GeForce RTX 5080 Gaming Trio OC",
+      "price": 2438.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-msi-geforce-rtx-5080-gaming-trio-oc",
+      "shop_sku": "124011",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124011_1.png",
+      "mpn": "GEFORCE RTX 5080 16G GAMING TRIO OC",
+      "shop": "balticdata",
+      "brand": "MSI",
+      "vram": 16
      },
      {
       "title": "ASUS GeForce RTX 5080, 16GB GDDR7, Prime (DLSS 4)",
@@ -16309,7 +16321,7 @@
      },
      {
       "title": "Sapphire Radeon RX 9060 XT PURE 16GB",
-      "price": 911.95,
+      "price": 912.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-sapphire-radeon-rx-9060-xt-pure-16gb",
       "shop_sku": "126118",
       "in_stock": false,
@@ -18380,7 +18392,7 @@
      },
      {
       "title": "Asus Radeon RX 9070 XT 16GB Prime OC White Edition",
-      "price": 1325.95,
+      "price": 1326.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-asus-radeon-rx-9070-xt-16gb-prime-oc-white-edition",
       "shop_sku": "128105",
       "in_stock": false,
@@ -47474,17 +47486,6 @@
       "brand": "G.Skill"
      },
      {
-      "title": "G.Skill 16GB F3-12800CL10D-16GBXL",
-      "price": 92.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-16gb-f3-12800cl10d-16gbxl",
-      "shop_sku": "26105",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_26105_1.jpg",
-      "mpn": "F3-12800CL10D-16GBXL",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     },
-     {
       "title": "G.SKILL Ripjaws X, DDR3, 16GB, 1600MHz, CL10, Kit of 2",
       "price": 104.05,
       "url": "https://www.dateks.lv/cenas/atmina-ram/150015-g-skill-ripjaws-x-ddr3-16gb-1600mhz-cl10-kit-of-2",
@@ -47497,7 +47498,7 @@
      }
     ],
     "min_price": 90.0,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-12800CL10D-16GBXL_2817490.webp"
    },
    {
@@ -51805,7 +51806,7 @@
       "price": 74.0,
       "url": "https://www.m79.lv/p/products/124319/Operativa+atmina+(RAM)/G.Skill/F4-3200C22S-8GRS",
       "shop_sku": "124319",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C22S-8GRS_1243190.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C22S-8GRS_1243190.webp",
       "mpn": "F4-3200C22S-8GRS",
@@ -57331,7 +57332,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast 32GB Black",
-      "price": 373.95,
+      "price": 374.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-32gb-black-kf432c16bb12ak2-32",
       "shop_sku": "111764",
       "in_stock": false,
@@ -57363,7 +57364,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 373.95,
+    "min_price": 374.95,
     "shop_count": 3,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_111764_1.jpg"
    },
@@ -57386,7 +57387,7 @@
      },
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast RGB 32GB Black",
-      "price": 377.95,
+      "price": 378.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-rgb-32gb-black-kf432c16bb2ak2-32",
       "shop_sku": "110401",
       "in_stock": false,
@@ -58854,7 +58855,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast 32GB Black",
-      "price": 761.95,
+      "price": 762.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-32gb-black-kf560c36bbe-32",
       "shop_sku": "99625",
       "in_stock": false,
@@ -58875,7 +58876,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 761.95,
+    "min_price": 762.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_99625_1.png"
    },
@@ -58951,7 +58952,7 @@
      },
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast EXPO 16GB Black",
-      "price": 397.95,
+      "price": 398.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-expo-16gb-black-kf556c36bbek2-16",
       "shop_sku": "103209",
       "in_stock": false,
@@ -58982,7 +58983,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast 16GB Black",
-      "price": 338.95,
+      "price": 339.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-16gb-black-kf556c36bbe-16",
       "shop_sku": "99721",
       "in_stock": false,
@@ -59025,7 +59026,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 338.95,
+    "min_price": 339.95,
     "shop_count": 4,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_99721_1.jpg"
    },
@@ -59256,7 +59257,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast 32GB DDR5",
-      "price": 691.95,
+      "price": 692.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-32gb-ddr5",
       "shop_sku": "128755",
       "in_stock": false,
@@ -59277,7 +59278,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 691.95,
+    "min_price": 692.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_128755_1.webp"
    },
@@ -59886,7 +59887,7 @@
     "offers": [
      {
       "title": "Kingston Fury Beast 2 x 16 GB Black",
-      "price": 708.95,
+      "price": 709.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-2-x-16-gb-black-kf556c40bbk2-32",
       "shop_sku": "87126",
       "in_stock": false,
@@ -59918,7 +59919,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 708.95,
+    "min_price": 709.95,
     "shop_count": 3,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_87126_1.jpg"
    },
@@ -59951,17 +59952,6 @@
       "brand": "Kingston"
      },
      {
-      "title": "Operatīvā atmiņa Kingston Fury Beast 32GB Black",
-      "price": 683.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-32gb-black",
-      "shop_sku": "95939",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_95939_1.jpg",
-      "mpn": "KF556C40BB-32",
-      "shop": "balticdata",
-      "brand": "Kingston"
-     },
-     {
       "title": "Kingston FURY Beast Black, DDR5, 32GB, 5600MT/s, CL40, Single stick",
       "price": 695.14,
       "url": "https://www.dateks.lv/cenas/atmina-ram/819713-kingston-fury-beast-black-ddr5-32gb-5600mt-s-cl40-single-stick",
@@ -59970,6 +59960,17 @@
       "image": "https://www.dateks.lv/images/pic/400/400/472/1157.jpg",
       "mpn": "KF556C40BB-32",
       "shop": "dateks",
+      "brand": "Kingston"
+     },
+     {
+      "title": "Operatīvā atmiņa Kingston Fury Beast 32GB Black",
+      "price": 707.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-32gb-black",
+      "shop_sku": "95939",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_95939_1.jpg",
+      "mpn": "KF556C40BB-32",
+      "shop": "balticdata",
       "brand": "Kingston"
      }
     ],
@@ -60162,7 +60163,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast 16GB Black",
-      "price": 366.95,
+      "price": 367.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-16gb-black",
       "shop_sku": "99098",
       "in_stock": false,
@@ -60183,7 +60184,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 366.95,
+    "min_price": 367.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_99098_1.jpeg"
    },
@@ -60688,7 +60689,7 @@
     "offers": [
      {
       "title": "Kingston Fury Beast RGB 16GB Black",
-      "price": 326.95,
+      "price": 327.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-rgb-16gb-black-kf556c40bba-16",
       "shop_sku": "92928",
       "in_stock": false,
@@ -60720,7 +60721,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 326.95,
+    "min_price": 327.95,
     "shop_count": 3,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_92928_1.jpg"
    },
@@ -60805,7 +60806,7 @@
     "offers": [
      {
       "title": "Kingston Fury Beast RGB 2 x 16GB Black",
-      "price": 643.95,
+      "price": 644.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-rgb-2-x-16gb-black-kf556c40bbak2-32",
       "shop_sku": "94900",
       "in_stock": false,
@@ -60826,7 +60827,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 643.95,
+    "min_price": 644.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_94900_1.jpg"
    },
@@ -61106,7 +61107,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston 32GB KF436C18BB2AK2/ 32",
-      "price": 394.95,
+      "price": 395.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-32gb-kf436c18bb2ak2-32-kf436c18bb2ak2-32",
       "shop_sku": "112520",
       "in_stock": false,
@@ -61138,7 +61139,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 394.95,
+    "min_price": 395.95,
     "shop_count": 3,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_112520_1.jpg"
    },
@@ -61199,7 +61200,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast 32GB White",
-      "price": 661.95,
+      "price": 662.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-32gb-white-kf556c36bwek2-32",
       "shop_sku": "107379",
       "in_stock": false,
@@ -61220,7 +61221,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 661.95,
+    "min_price": 662.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_107379_1.jpg"
    },
@@ -62532,7 +62533,7 @@
     "offers": [
      {
       "title": "Kingston Fury Impact 8GB Black",
-      "price": 110.95,
+      "price": 111.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-impact-8gb-black",
       "shop_sku": "77717",
       "in_stock": false,
@@ -62542,7 +62543,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 110.95,
+    "min_price": 111.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_77717_1.jpg"
    },
@@ -69135,7 +69136,7 @@
      },
      {
       "title": "Operatīvā atmiņa G.skill Trident Z5 CK 48GB",
-      "price": 1993.95,
+      "price": 1996.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-trident-z5-ck-48gb-f5-8800c4255h24gx2-tz5ck",
       "shop_sku": "125067",
       "in_stock": false,
@@ -69637,7 +69638,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston FURY Beast Black RGB 64GB Black",
-      "price": 1512.95,
+      "price": 1514.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-black-rgb-64gb-black",
       "shop_sku": "99719",
       "in_stock": false,
@@ -69658,7 +69659,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 1512.95,
+    "min_price": 1514.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_99719_1.jpg"
    },
@@ -69708,7 +69709,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Beast RGB 32GB Black",
-      "price": 721.95,
+      "price": 722.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-rgb-32gb",
       "shop_sku": "127137",
       "in_stock": false,
@@ -69718,7 +69719,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 721.95,
+    "min_price": 722.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_127137_1.jpeg"
    },
@@ -69859,7 +69860,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston Fury Renegade RGB 96GB",
-      "price": 2457.95,
+      "price": 2435.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-renegade-rgb-96gb-kf560c32rsak2-96",
       "shop_sku": "113560",
       "in_stock": false,
@@ -69880,7 +69881,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 2457.95,
+    "min_price": 2435.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_113560_1.png"
    },
@@ -104084,7 +104085,7 @@
     "offers": [
      {
       "title": "SSD disks Sandisk WD Blue SN5100 2TB M.2",
-      "price": 325.95,
+      "price": 326.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-sandisk-wd-blue-sn5100-2tb-m2",
       "shop_sku": "128103",
       "in_stock": false,
@@ -104094,7 +104095,7 @@
       "brand": "SanDisk"
      }
     ],
-    "min_price": 325.95,
+    "min_price": 326.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_128103_1.jpg"
    },
@@ -113540,7 +113541,7 @@
      },
      {
       "title": "Asrock B550M-HDV",
-      "price": 78.95,
+      "price": 84.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/asrock-b550m-hdv",
       "shop_sku": "65218",
       "in_stock": false,
@@ -114189,7 +114190,7 @@
      },
      {
       "title": "Pamatplate Asrock B760M-H2/ M.2",
-      "price": 81.95,
+      "price": 82.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-asrock-b760m-h2-m-2-b760m-h2-m-2",
       "shop_sku": "112880",
       "in_stock": false,
@@ -115281,7 +115282,7 @@
      },
      {
       "title": "Pamatplate ASRock B860 Lightning WiFi",
-      "price": 228.95,
+      "price": 229.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-asrock-b860-lightning-wifi",
       "shop_sku": "123805",
       "in_stock": false,
@@ -115519,7 +115520,7 @@
      },
      {
       "title": "Pamatplate ASRock B860 Pro-A",
-      "price": 150.95,
+      "price": 144.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-asrock-b860-pro-a",
       "shop_sku": "124004",
       "in_stock": false,
@@ -124125,7 +124126,7 @@
      },
      {
       "title": "Pamatplate Asus ROG STRIX B550-F GAMING WIFI II",
-      "price": 179.95,
+      "price": 178.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-asus-rog-strix-b550-f-gaming-wifi-ii",
       "shop_sku": "102258",
       "in_stock": false,
@@ -126294,7 +126295,7 @@
      },
      {
       "title": "Pamatplate Asus TUF GAMING B650-PLUS WIFI",
-      "price": 155.95,
+      "price": 156.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-asus-tuf-gaming-b650-plus-wifi",
       "shop_sku": "105891",
       "in_stock": false,
@@ -127164,7 +127165,7 @@
      },
      {
       "title": "Pamatplate ASUS TUF GAMING B850M-PLUS II",
-      "price": 232.95,
+      "price": 233.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-asus-tuf-gaming-b850m-plus-ii",
       "shop_sku": "130607",
       "in_stock": false,
@@ -148066,7 +148067,7 @@
     "offers": [
      {
       "title": "Barošanas bloks ASUS PRIME-750B 750W Bronze",
-      "price": 74.95,
+      "price": 64.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/barosanas-bloks-asus-prime-750b-750w-bronze",
       "shop_sku": "129579",
       "in_stock": false,
@@ -148076,7 +148077,7 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 74.95,
+    "min_price": 64.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_129579_1.jpg"
    },
@@ -180699,7 +180700,7 @@
     "offers": [
      {
       "title": "Barošanas bloks Be quiet! Dark Power Pro 13 BN331 1300W",
-      "price": 346.95,
+      "price": 347.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/barosanas-bloks-be-quiet-dark-power-pro-13-bn331-1300w",
       "shop_sku": "126511",
       "in_stock": false,
@@ -180731,7 +180732,7 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 346.95,
+    "min_price": 347.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_126511_1.jpg"
    },
@@ -183758,6 +183759,17 @@
     "offers": [
      {
       "title": "Datora korpuss Asus ProArt PA602 Wood Edition",
+      "price": 225.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-asus-proart-pa602-wood-edition",
+      "shop_sku": "127561",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_127561_1.png",
+      "mpn": "PROART PA602 WOOD METAL PWM BLACK",
+      "shop": "balticdata",
+      "brand": "ASUS"
+     },
+     {
+      "title": "Datora korpuss Asus ProArt PA602 Wood Edition",
       "price": 260.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-asus-proart-pa602-wood-editionblack",
       "shop_sku": "127563",
@@ -183766,22 +183778,11 @@
       "mpn": "PROART PA602 WOOD TG PWM BLACK",
       "shop": "balticdata",
       "brand": "ASUS"
-     },
-     {
-      "title": "Datora korpuss Asus ProArt PA602 Wood Edition",
-      "price": 262.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-asus-proart-pa602-wood-edition",
-      "shop_sku": "127561",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_127561_1.png",
-      "mpn": "PROART PA602 WOOD METAL PWM BLACK",
-      "shop": "balticdata",
-      "brand": "ASUS"
      }
     ],
-    "min_price": 260.95,
+    "min_price": 225.95,
     "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_127563_1.png"
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_127561_1.png"
    },
    {
     "key": "m-asus-roghyperiongr701",
@@ -197398,7 +197399,7 @@
     "offers": [
      {
       "title": "Korpuss Endorfy Signum 300 ARGB",
-      "price": 70.95,
+      "price": 71.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/korpuss-endorfy-signum-300-argb",
       "shop_sku": "103852",
       "in_stock": false,
@@ -197419,7 +197420,7 @@
       "brand": "Endorfy"
      }
     ],
-    "min_price": 70.95,
+    "min_price": 71.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_103852_1.jpg"
    },
@@ -201682,7 +201683,7 @@
      },
      {
       "title": "Datora korpuss Genesis IRID 505 ARGB White",
-      "price": 78.95,
+      "price": 79.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-genesis-irid-505-argb-white",
       "shop_sku": "120418",
       "in_stock": false,
@@ -219392,7 +219393,7 @@
     "offers": [
      {
       "title": "Thermaltake Core V1 Snow Edition",
-      "price": 77.95,
+      "price": 68.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-core-v1-snow-edition",
       "shop_sku": "74397",
       "in_stock": false,
@@ -219424,7 +219425,7 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 77.95,
+    "min_price": 68.95,
     "shop_count": 3,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_74397_1.jpg"
    },
@@ -219485,7 +219486,7 @@
     "offers": [
      {
       "title": "Thermaltake Core W200 Full-Tower Black",
-      "price": 523.95,
+      "price": 521.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-core-w200-full-tower-black",
       "shop_sku": "78260",
       "in_stock": false,
@@ -219495,7 +219496,7 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 523.95,
+    "min_price": 521.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_78260_1.jpg"
    },
@@ -221068,7 +221069,7 @@
      },
      {
       "title": "Thermaltake View 31 ARGB Black",
-      "price": 149.95,
+      "price": 150.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-view-31-argb-black-ca-1h8-00m1wn-02",
       "shop_sku": "63133",
       "in_stock": false,
@@ -221222,7 +221223,7 @@
     "offers": [
      {
       "title": "Thermaltake View 51 ARGB Edition Black",
-      "price": 198.95,
+      "price": 199.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-view-51-argb-edition-black",
       "shop_sku": "78476",
       "in_stock": false,
@@ -221232,7 +221233,7 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 198.95,
+    "min_price": 199.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_78476_1.jpg"
    },
@@ -272608,7 +272609,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -292778,7 +292779,7 @@
     "offers": [
      {
       "title": "Cietais disks Seagate SkyHawk 8TB",
-      "price": 368.95,
+      "price": 385.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/cietie-diski-hdd/cietais-disks-seagate-skyhawk-8tb-st8000vx010",
       "shop_sku": "104837",
       "in_stock": false,
@@ -292799,7 +292800,7 @@
       "brand": "Seagate"
      }
     ],
-    "min_price": 368.95,
+    "min_price": 385.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_104837_1.jpg"
    },
@@ -292809,7 +292810,7 @@
     "offers": [
      {
       "title": "Seagate SkyHawk AI 10 TB ST10000VE001",
-      "price": 491.95,
+      "price": 492.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/cietie-diski-hdd/seagate-skyhawk-ai-10-tb-st10000ve001",
       "shop_sku": "83793",
       "in_stock": false,
@@ -292830,7 +292831,7 @@
       "brand": "Seagate"
      }
     ],
-    "min_price": 491.95,
+    "min_price": 492.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83793_1.jpeg"
    },
@@ -303268,7 +303269,7 @@
       "url": "https://multicore.lv/product/dvd-usb-031_gembird-external-usb-dvd-3",
       "shop_sku": "dvd-usb-031_gembird-external-usb-dvd-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254607918/original.jpg",
+      "image": "https://multicore.lv/image/254808670/original.jpg",
       "mpn": "DVD-USB-031",
       "shop": "multicore",
       "brand": "Gembird"
@@ -311716,7 +311717,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
@@ -319723,7 +319724,7 @@
       "url": "https://multicore.lv/product/force-gc200_gamepad-wired-force-gc200",
       "shop_sku": "force-gc200_gamepad-wired-force-gc200",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254610704/original.png",
+      "image": "https://multicore.lv/image/254811253/original.png",
       "mpn": "FORCE-GC200",
       "shop": "multicore",
       "brand": "MSI"
@@ -319742,7 +319743,7 @@
     ],
     "min_price": 34.61,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254610704/original.png"
+    "image": "https://multicore.lv/image/254811253/original.png"
    },
    {
     "key": "mpn-forcegc200white",
@@ -319754,7 +319755,7 @@
       "url": "https://multicore.lv/product/force-gc200-white_gamepad-wired-force-white",
       "shop_sku": "force-gc200-white_gamepad-wired-force-white",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254610711/original.png",
+      "image": "https://multicore.lv/image/254811259/original.png",
       "mpn": "FORCE-GC200-WHITE",
       "shop": "multicore",
       "brand": "MSI"
@@ -319773,7 +319774,7 @@
     ],
     "min_price": 34.61,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254610711/original.png"
+    "image": "https://multicore.lv/image/254811259/original.png"
    },
    {
     "key": "mpn-forcegc300w",
