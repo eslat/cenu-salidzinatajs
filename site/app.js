@@ -1671,6 +1671,8 @@ function viewOfferCompare() {
     const vals = items.map(fn).filter((x) => typeof x === "number");
     if (vals.length < 2 || Math.max(...vals) === Math.min(...vals)) return () => false;
     const b = higher ? Math.max(...vals) : Math.min(...vals);
+    // zaļš tikai tad, ja labākais ir viens (vienādas vērtības neiezīmē)
+    if (vals.filter((x) => x === b).length > 1) return () => false;
     return (it) => fn(it) === b;
   };
   const sp = (it) => state.specs[it.key] || {};
