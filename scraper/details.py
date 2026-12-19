@@ -216,10 +216,95 @@ def extract_cooler_specs(html: str) -> dict:
     return out
 
 
-EXTRACTORS = {"videokartes": extract_specs, "dzesetaji": extract_cooler_specs}
+# --- spēļu peles: DPI, atjaunošanas biežums (Hz), svars; klaviatūras: mehāniskā vai nē, slēdži ---
+def _dpi(v):
+    x = _maxnum(v.replace(" ", "").replace("\u00a0", ""), 400, 60000)
+    return int(x) if x else None
 
 
-def update_details(data: dict, shops: dict, category=("videokartes", "dzesetaji"),
+def _hz(v):
+    if re.search(r"\b8\s?k\b", v, re.I):
+        return 8000
+    x = _maxnum(v.replace(" ", "").replace("\u00a0", ""), 100, 8000)
+    return int(x) if x and re.search(r"hz|\d{3,4}", v, re.I) else None
+
+
+def _grams(v):
+    m = re.search(_NUM + r"\s*g\b", v, re.I)
+    x = _f(m.group(1)) if m else None
+    return round(x) if x and 20 <= x <= 250 else None
+
+
+def _kmech(v):
+    v = v.lower()
+    if re.search(r"magn[eē]t|hall", v):
+        return "Magnētiskā (Hall effect)"
+    if re.search(r"optisk|optical|optycz", v):
+        return "Optiskā"
+    if re.search(r"mehānisk|mechani|mechaniczn", v):
+        return "Mehāniskā"
+    if re.search(r"membr|scissor|šķēr", v):
+        return "Membrānas"
+    return None
+
+
+def _switch(v):
+    v = v.strip()
+    return v[:40] if 2 < len(v) <= 40 and not re.match(r"^(nav|nē|no|yes|jā)$", v, re.I) else None
+
+
+MOUSE_FIELDS = [
+    ("dpi", r"\bdpi\b|\bcpi\b|izšķirtspēj|jutīb|sensitivity|resolution|rozdzielczo", _dpi),
+    ("hz", r"polling|report ?rate|ziņošanas|atjaunošanas|aptaujas|odpytywania|abfrage", _hz),
+    ("weight", r"svars|weight|waga|gewicht", _grams),
+]
+KEYB_FIELDS = [
+    ("kmech", r"taustiņu tips|klaviatūras tips|keyboard type|key ?type|typ klawiatury|tastatur-?typ|mehānisms|mechanism|tehnoloģ", _kmech),
+    ("switch", r"slēdž|switch", _switch),
+]
+
+
+def _extract_by(fields, html, fallback=()):
+    soup = BeautifulSoup(html, "html.parser")
+    for t in soup(["script", "style", "noscript", "header", "footer", "nav"]):
+        t.decompose()
+    lines = [ln.strip() for ln in soup.get_text("\n").splitlines() if ln.strip()]
+    rx = [(k, re.compile(r, re.I), fn) for k, r, fn in fields]
+    out: dict = {}
+    for key, val in _pairs(lines):
+        k = key.lower().rstrip(" :")
+        if len(k) > 60:
+            continue
+        for field, r, fn in rx:
+            if field in out or not r.search(k):
+                continue
+            v = fn(val)
+            if v is not None:
+                out[field] = v
+            break
+    text = "\n".join(lines)
+    for field, r, fn in fallback:
+        if field not in out:
+            m = re.search(r, text, re.I)
+            if m:
+                v = fn(m.group(1))
+                if v is not None:
+                    out[field] = v
+    return out
+
+
+def extract_mouse_specs(html: str) -> dict:
+    return _extract_by(MOUSE_FIELDS, html, (("dpi", r"(\d[\d\s]{2,6})\s*DPI\b", _dpi), ("hz", r"(\d{3,4})\s*Hz\b", _hz)))
+
+
+def extract_keyboard_specs(html: str) -> dict:
+    return _extract_by(KEYB_FIELDS, html, (("kmech", r"(mehānisk\w*|mechanical|membrān\w*|membrane|optical|magnetic|hall effect)", _kmech),))
+
+
+EXTRACTORS = {"videokartes": extract_specs, "dzesetaji": extract_cooler_specs, "spelu-peles": extract_mouse_specs, "spelu-klaviaturas": extract_keyboard_specs}
+
+
+def update_details(data: dict, shops: dict, category=("videokartes", "dzesetaji", "spelu-peles", "spelu-klaviaturas"),
                    path: Path = DETAILS, limit: int = PER_SHOP_LIMIT) -> dict:
     cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     today = date.today()

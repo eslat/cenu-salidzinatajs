@@ -541,11 +541,6 @@ function viewHome() {
   $app.innerHTML = `
     <section class="hero"><h1>Atrodi lētāko cenu Latvijā</h1>
       <p>Izvēlies kategoriju un uzreiz redzi, kurš veikals piedāvā lētāk, kā cena mainījusies un vai ir atlaižu kods.</p></section>
-    ${SECTIONS.map((sec) => `<h2 class="home-sec">${sec.name}</h2><div class="cat-grid">${CATEGORIES.filter((c) => c.sec === sec.id).map((c) => {
-      const n = (state.data.categories[c.id] || []).length;
-      return `<a class="cat-tile ${n ? "" : "soon"}" href="#/k/${c.id}"><div class="ct-ico">${catIcon(c.id)}</div><div class="name">${c.name}</div>
-        <div class="shops">${n ? `${n} modeļi` : "Drīzumā"}</div></a>`;
-    }).join("")}</div>`).join("")}
     <h2>Populārākās videokartes</h2>
     <div class="grid">${popular.map(productCard).join("")}</div>`;
   bindCompareButtons();
@@ -847,6 +842,26 @@ function coolerInfo(t, d = {}) {
     _cfm: cfm && cfm <= 300 ? cfm : null, _press: press && press <= 15 ? press : null, _rpmx: rpm && rpm >= 300 && rpm <= 6000 ? Math.round(rpm) : null, _pipes: d.pipes || null, _cscore: sc };
 }
 const fmt1 = (x) => String(x).replace(".", ",");
+// spēļu peles: DPI, atjaunošanas biežums (Hz), svars, savienojums (no nosaukuma vai preces lapas)
+const numIn = (rx, t, lo, hi) => { const xs = [...t.matchAll(rx)].map((m) => +m[1].replace(/[\s.,]/g, "")).filter((x) => x >= lo && x <= hi); return xs.length ? Math.max(...xs) : null; };
+function mouseInfo(t, d = {}) {
+  const dpi = d.dpi || numIn(/(\d[\d\s.,]{2,6})\s?(?:DPI|CPI)\b/gi, t, 400, 60000);
+  const hz = d.hz || (/\b8\s?K\b(?=.*(?:hz|polling))/i.test(t) ? 8000 : numIn(/(\d{3,4})\s?Hz\b/gi, t, 125, 8000));
+  const wl = /wireless|bezvadu|bezprzewod|lightspeed|hyperspeed|bluetooth|\b2[.,]4\s?G/i.test(t) ? "Bezvadu" : /wired|ar vadu|przewodow|\busb\b/i.test(t) ? "Ar vadu" : null;
+  return { _dpi: dpi, _hz: hz, _mgram: d.weight || null, _conn: wl, _rgb: /\brgb\b|argb|lightsync|chroma/i.test(t) ? "Ir" : null };
+}
+// spēļu klaviatūras: mehāniskā / membrānas / optiskā / magnētiskā, slēdži, izmērs, savienojums
+const KB_TYPES = ["Mehāniskā", "Magnētiskā (Hall effect)", "Optiskā", "Membrānas"];
+function keyboardInfo(t, d = {}) {
+  const sw = /\b(?:cherry|gateron|outemu|kailh|akko|ttc|jwk|huano|genx|hyperx|razer|logitech gx|gx|romer-g|omron|optical|speed|silent)?\s?(red|brown|blue|yellow|silver|black|green|orange|purple|white|banana|jade|linear|tactile|clicky)(?:\s(?:linear|tactile|clicky))?\s?(?:switch(?:es)?|slēdž\w*)?\b/i;
+  const swm = /(?:switch|slēdž|gateron|outemu|kailh|cherry|genx|hyperx|razer|gx|tactile|linear|clicky)/i.test(t) ? sw.exec(t) : null;
+  const kmech = /magn[eē]t|hall effect|\bHE\b|rapid trigger/i.test(t) ? KB_TYPES[1] : /optical|optisk|optycz/i.test(t) && !/membr/i.test(t) ? KB_TYPES[2]
+    : /mehānisk|mechani|mechaniczn|switch|slēdž|gateron|outemu|kailh|cherry mx|\bgx\b|hot-?swap/i.test(t) ? KB_TYPES[0]
+    : /membr|scissor|šķēr|chiclet/i.test(t) ? KB_TYPES[3] : d.kmech || null;
+  const size = /\b60\s?%/.test(t) ? "60% (mazā)" : /\b65\s?%/.test(t) ? "65%" : /\b75\s?%/.test(t) ? "75%" : /\bTKL\b|tenkeyless|80\s?%/i.test(t) ? "TKL (bez ciparu bloka)" : /\b(?:96|98)\s?%/.test(t) ? "96% (kompakta)" : /full|100\s?%/i.test(t) ? "Pilna izmēra" : null;
+  const conn = /wireless|bezvadu|bezprzewod|lightspeed|hyperspeed|bluetooth|\b2[.,]4\s?G/i.test(t) ? "Bezvadu" : /wired|ar vadu|przewodow/i.test(t) ? "Ar vadu" : null;
+  return { _kmech: kmech, _kswitch: swm ? swm[0].trim().replace(/\s+/g, " ") : d.switch || null, _ksize: size, _conn: conn, _rgb: /\brgb\b|argb|lightsync|chroma|apgaismojum/i.test(t) ? "Ir" : null };
+}
 function coolerBase(t) {
   const aio = /\baio\b|liquid|ūdens dzes|šķidrum|coreliquid|liquicool|kraken|nautilus|galahad|liqurizer|\bLQ\d{3}\b|\bL[ST]\d{3}\b|\bAIO\b|water ?cool(?:er|ing) (?:120|240|280|360|420)/i.test(t);
   const parts = !aio && /waterblock|water block|ūdens bloks|ūdens bloka|\beisblock|eiszapfen|terminālis|\bfittings?\b|pacific|fitting|reservoir|rezervuār|pump\b|sūkn|G ?1\/4|radiator\b/i.test(t);
@@ -958,6 +973,15 @@ const EXTRA = {
   "konsolu-aksesuari": { info: accInfo, fill: ["_atype", "_plat"],
     line: (o) => [o._atype, o._plat !== CON_PLAT[4] ? o._plat : "", o._color],
     rows: [["Veids", (o) => o._atype], ["Konsolei", (o) => (o._plat !== CON_PLAT[4] ? o._plat : null)], ["Krāsa", (o) => o._color]] },
+  "spelu-peles": { info: mouseInfo, fill: ["_dpi", "_hz", "_mgram", "_conn"],
+    line: (o) => [o._dpi ? `${o._dpi.toLocaleString("lv-LV")} DPI` : "", o._hz ? `${o._hz} Hz` : "", o._conn],
+    rows: [["Jutība (DPI)", (o) => (o._dpi ? `līdz ${o._dpi.toLocaleString("lv-LV")} DPI` : null), (o) => o._dpi, true],
+      ["Atjaunošanas biežums", (o) => (o._hz ? `${o._hz} Hz (${o._hz} reizes sekundē)` : null), (o) => o._hz, true],
+      ["Svars", (o) => (o._mgram ? `${o._mgram} g` : null), (o) => o._mgram, false],
+      ["Savienojums", (o) => o._conn], ["Apgaismojums (RGB)", (o) => o._rgb]] },
+  "spelu-klaviaturas": { info: keyboardInfo, fill: ["_kmech", "_kswitch", "_ksize", "_conn"],
+    line: (o) => [o._kmech, o._ksize, o._conn],
+    rows: [["Tips", (o) => o._kmech], ["Slēdži", (o) => o._kswitch], ["Izmērs", (o) => o._ksize], ["Savienojums", (o) => o._conn], ["Apgaismojums (RGB)", (o) => o._rgb]] },
   "spelu-pultis": { info: (t) => ({ _plat: consoleInfo(t)._plat, _color: colorOf(t) }), fill: ["_plat"],
     line: (o) => [o._plat !== CON_PLAT[4] ? o._plat : "", o._color],
     rows: [["Konsolei", (o) => (o._plat !== CON_PLAT[4] ? o._plat : null)], ["Krāsa", (o) => o._color]] },
@@ -1057,6 +1081,10 @@ const FACETS = [
   { id: "cmodel", label: "Modelis", val: (o) => o._cmodel, fmt: (v) => v, sort: bySort(CON_MODELS) },
   { id: "cdisc", label: "Disku lasītājs", val: (o) => o._cdisc, fmt: (v) => v, sort: alpha },
   { id: "bundle", label: "Komplektā", val: (o) => o._bundle, fmt: (v) => v, always: true },
+  { id: "kmech", label: "Klaviatūras tips", val: (o) => o._kmech, fmt: (v) => v, sort: bySort(KB_TYPES) },
+  { id: "ksize", label: "Izmērs", val: (o) => o._ksize, fmt: (v) => v, sort: bySort(["Pilna izmēra", "96% (kompakta)", "TKL (bez ciparu bloka)", "75%", "65%", "60% (mazā)"]) },
+  { id: "conn", label: "Savienojums", val: (o) => o._conn, fmt: (v) => v, sort: alpha },
+  { id: "hz", label: "Atjaunošanas biežums", val: (o) => o._hz, fmt: (v) => `${v} Hz`, num: true },
   { id: "ctype", label: "Veids", val: (o) => o._ctype, fmt: (v) => v, sort: bySort(COOL_TYPES) },
   { id: "rad", label: "Radiatora izmērs", val: (o) => o._rad, fmt: (v) => `${v} mm`, num: true },
   { id: "fsize", label: "Ventilatora izmērs", val: (o) => o._fsize, fmt: (v) => `${v} mm`, num: true },
@@ -1611,7 +1639,7 @@ function viewProduct(cat, key, vram = 0) {
       <div class="o-shop">${shopBadge(o.shop, true)}</div>
       <div class="pr">${eur(o.price)}</div>
       <div class="o-act"><a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
-        <button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button></div>
+        ${cat === "konsolu-aksesuari" ? "" : `<button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button>`}</div>
     </div>`;
   };
   const couponHtml = shops.map((sh) => {
