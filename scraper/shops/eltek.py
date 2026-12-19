@@ -56,7 +56,7 @@ class Eltek(Shop):
         "diskdzini": "https://www.eltek.lv/diskdzini-arejie-diskdzini.478.g",
         "termopasta": "https://www.eltek.lv/piederumi-dzesetajiem-termopasta-ramji-u-c.485.g",
         "konsoles": "https://www.eltek.lv/spelu-konsoles-arkades-konsoles.533.g",
-        "speles": "https://www.eltek.lv/microsoft-xbox-one-speles.538.g",
+        "speles": ["https://www.eltek.lv/microsoft-xbox-one-speles.538.g", "https://www.eltek.lv/sony-playstation-5-speles.89566.g", "https://www.eltek.lv/sony-playstation-4-speles.536.g", "https://www.eltek.lv/nintendo-switch-speles.77820.g"],
         "spelu-klaviaturas": "https://www.eltek.lv/klaviaturas-bluetooth-klaviaturas.388.g",
         "spelu-peles": "https://www.eltek.lv/peles.385.g",
     }
