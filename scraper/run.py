@@ -7,7 +7,7 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .normalize import _GPU_VRAM, MAX_PRICE, MODEL_FNS, brand_of, is_accessory, is_junk, mpn_model
+from .normalize import _GPU_VRAM, MAX_PRICE, MIN_PRICE, MODEL_FNS, brand_of, is_accessory, is_junk, mpn_model
 from .details import update_details
 from .shops.registry import SHOPS
 
@@ -197,7 +197,7 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
         fn = MODEL_FNS.get(cat)
         products = {}
         for o in offers:
-            if is_junk(o["title"], cat) or not 0 < o["price"] <= MAX_PRICE.get(cat, float("inf")):
+            if is_junk(o["title"], cat) or not MIN_PRICE.get(cat, 0) < o["price"] <= MAX_PRICE.get(cat, float("inf")):
                 continue
             model = (fn(re.sub(r"[™®]", "", o.pop("model_hint", None) or o["title"])) if fn else None) or mpn_model(o["title"], o.get("mpn"))
             if not model:

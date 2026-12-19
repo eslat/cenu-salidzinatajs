@@ -247,12 +247,17 @@ async function load() {
   JUNK["spelu-pultis"] = /adapteris|quick release|lādē|charg|stacij|dock|etui|maciņ|uzlīm|thumb ?grip|kabelis|turētāj|statīv|baterij|battery|\bmAh\b/i;
   JUNK["spelu-kresli"] = /floor pad|\bpad\b|grīdas|paklāj|\bmat\b|ritentiņ|\bwheels?\b|footrest|cushion|spilven|pārvalk/i;
   JUNK.korpusi = /maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ|zewnętrzn|pioneer|darbvirsma/i;
+  JUNK["portativie-datori"] = /klēpjdatoram|\b\d{2,3}\s?W,|schutzhülle|track ?cap|atomic mass|star wars|\bEHS\b|warranty|garantij|\bNV\d{3}|taurus|\(GB\d{3}\)|replikator|replicator|\bdock/i;
+  JUNK.ruteri = /\bcrs\d|\bcss\d|access reader|\bdoor\b|keystone|patch|\bq?sfp|\bdac\b|\bnvr\b|cloudkey|display cast|poweramp|starter kit|vision|tray|rack|\bstand\b|montāžas|^Ubiquiti (?:Wave|Z Ubiquiti|UniFi Protect|G\d)|xgs-pon|netfiber|netpower|powerbox/i;
+  JUNK["spelu-datori"] = /hyperion|\bGR701\b|btf edition/i;
+  JUNK.monitori = /neomounts|monitory|uchwyt/i;
+  const MIN_PRICE = { "portativie-datori": 150, "spelu-datori": 350, monitori: 50 };
   // acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
   const MAX_PRICE = { korpusi: 3000, "barosanas-bloki": 3000, matesplates: 5000, "operativa-atmina": 30000, ssd: 40000, procesori: 30000, videokartes: 100000 };
   for (const [cat, ps] of Object.entries(offers.categories)) {
     const rx = JUNK[cat], max = MAX_PRICE[cat] || Infinity;
     offers.categories[cat] = ps.filter((p) => {
-      const os = p.offers.filter((o) => !(rx && rx.test(o.title)) && !(cat === "dzesetaji" && (COOL_ACC.test(o.title) || !(COOL_POS.test(o.title) || o.brand))) && o.price > 0 && o.price <= max);
+      const os = p.offers.filter((o) => !(rx && rx.test(o.title)) && !(cat === "dzesetaji" && (COOL_ACC.test(o.title) || !(COOL_POS.test(o.title) || o.brand))) && o.price > (MIN_PRICE[cat] || 0) && o.price <= max);
       if (os.length === p.offers.length) return true;
       if (!os.length) return false;
       p.offers = os; p.min_price = Math.min(...os.map((o) => o.price)); p.shop_count = new Set(os.map((o) => o.shop)).size;
