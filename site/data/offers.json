@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T02:58:55+00:00",
+ "updated_at": "2026-12-19T03:24:39+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -6264,7 +6264,7 @@
       "price": 1016.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -26948,26 +26948,6 @@
     "image": "https://www.eltek.lv/i/procesor-amd-ryzen-threadripper-pro-9965wx-4-2-ghz-128-mb-oem-100-000000724.spm.7221399-m1N.jpeg"
    },
    {
-    "key": "amd-ryzen-threadripper-pro-9975wx-4-0-ghz-128-mb-oem-100-000000723",
-    "name": "AMD Ryzen Threadripper Pro 9975WX, 4.0 GHz, 128 MB, OEM (100-000000723)",
-    "offers": [
-     {
-      "title": "AMD Ryzen Threadripper Pro 9975WX, 4.0 GHz, 128 MB, OEM (100-000000723)",
-      "price": 5006.84,
-      "url": "https://www.eltek.lv/procesor-amd-ryzen-threadripper-pro-9975wx-4-0-ghz-128-mb-oem-100-000000723.4670220.p",
-      "shop_sku": "4670220",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/procesor-amd-ryzen-threadripper-pro-9975wx-4-0-ghz-128-mb-oem-100-000000723.spm.7810684-m1d.jpeg",
-      "brand_hint": "AMD",
-      "shop": "eltek",
-      "brand": "AMD"
-     }
-    ],
-    "min_price": 5006.84,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/procesor-amd-ryzen-threadripper-pro-9975wx-4-0-ghz-128-mb-oem-100-000000723.spm.7810684-m1d.jpeg"
-   },
-   {
     "key": "amd-ryzen-threadripper-pro-9985wx-3-2-ghz-256-mb-oem-100-000000722",
     "name": "AMD Ryzen Threadripper Pro 9985WX, 3.2 GHz, 256 MB, OEM (100-000000722)",
     "offers": [
@@ -28930,17 +28910,6 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_126829_1.jpg",
       "mpn": "BX80768245KF",
       "shop": "balticdata",
-      "brand": "Intel"
-     },
-     {
-      "title": "Intel Core Ultra 5 245KF, 3.6 GHz, 24 MB, BOX (BX80768245KF)",
-      "price": 188.25,
-      "url": "https://www.eltek.lv/procesor-intel-core-ultra-5-245kf-3-6-ghz-24-mb-box-bx80768245kf.4233402.p",
-      "shop_sku": "4233402",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/procesor-intel-core-ultra-5-245kf-3-6-ghz-24-mb-box-bx80768245kf.spm.6300565-m1U.jpeg",
-      "brand_hint": "INTEL",
-      "shop": "eltek",
       "brand": "Intel"
      },
      {
@@ -31290,17 +31259,6 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_133086_1.webp?v=905fe512add20c47274f1bf1",
       "mpn": "CM8071505093004",
       "shop": "balticdata",
-      "brand": "Intel"
-     },
-     {
-      "title": "Intel Core i5-13400, 2.5 GHz, 20 MB, BOX (BX8071513400)",
-      "price": 303.26,
-      "url": "https://www.eltek.lv/procesor-intel-core-i5-13400-2-5-ghz-20-mb-box-bx8071513400.3719371.p",
-      "shop_sku": "3719371",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/procesor-intel-core-i5-13400-2-5-ghz-20-mb-box-bx8071513400.spm.5178930-m1U.jpeg",
-      "brand_hint": "INTEL",
-      "shop": "eltek",
       "brand": "Intel"
      },
      {
@@ -33869,17 +33827,6 @@
       "image": "https://www.dateks.lv/images/pic/400/400/225/1574.jpg",
       "mpn": "BX8071514900",
       "shop": "dateks",
-      "brand": "Intel"
-     },
-     {
-      "title": "Intel Core i9-14900, 2.0 GHz, 36 MB, BOX (BX8071514900)",
-      "price": 714.86,
-      "url": "https://www.eltek.lv/procesor-intel-core-i9-14900-2-0-ghz-36-mb-box-bx8071514900.3927006.p",
-      "shop_sku": "3927006",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/procesor-intel-core-i9-14900-2-0-ghz-36-mb-box-bx8071514900.spm.5719875-m1C.jpeg",
-      "brand_hint": "INTEL",
-      "shop": "eltek",
       "brand": "Intel"
      },
      {
@@ -45255,6 +45202,26 @@
     "image": "https://www.eltek.lv/i/g-skill-16gb-pc3-12800-kit-memory-module-ddr3-1600-mhz.spm.2884864-m1c.jpeg"
    },
    {
+    "key": "g-skill-ddr3-16gb-2x8gb-ripjawsx-2400mhz-cl11-xmp",
+    "name": "G.SKILL DDR3 16GB (2x8GB) RipjawsX 2400MHz CL11 XMP",
+    "offers": [
+     {
+      "title": "G.SKILL DDR3 16GB (2x8GB) RipjawsX 2400MHz CL11 XMP",
+      "price": 106.87,
+      "url": "https://www.eltek.lv/g-skill-ddr3-16gb-2x8gb-ripjawsx-2400mhz-cl11-xmp.29327.p",
+      "shop_sku": "29327",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/ddr3-16gb-2x8gb-ripjawsx-2400mhz-cl11-xmp.spm.2104911-m1c.jpeg",
+      "brand_hint": "G.SKILL",
+      "shop": "eltek",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 106.87,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/ddr3-16gb-2x8gb-ripjawsx-2400mhz-cl11-xmp.spm.2104911-m1c.jpeg"
+   },
+   {
     "key": "g-skill-ddr3-2gb-dimm-cl9-ir-uz-vietas-1333mhz-f3-10600cl9s-2gbns",
     "name": "G.SKILL DDR3 2GB DIMM CL9 *IR UZ VIETAS!* 1333MHz F3-10600CL9S-2GBNS",
     "offers": [
@@ -45825,6 +45792,26 @@
     "image": "https://www.eltek.lv/i/memory-ddr4-16gb-2x8gb-tridentz-rgb-for-amd-3200mhz-cl16-xmp2.spm.1255539-m1d.jpeg"
    },
    {
+    "key": "g-skill-memory-ddr4-32gb-2x16gb-aegis-2666mhz-cl19-xmp2",
+    "name": "G.SKILL Memory DDR4 32GB (2x16GB) Aegis 2666MHz CL19 XMP2",
+    "offers": [
+     {
+      "title": "G.SKILL Memory DDR4 32GB (2x16GB) Aegis 2666MHz CL19 XMP2",
+      "price": 263.61,
+      "url": "https://www.eltek.lv/g-skill-memory-ddr4-32gb-2x16gb-aegis-2666mhz-cl19-xmp2.1905130.p",
+      "shop_sku": "1905130",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/memory-ddr4-32gb-2x16gb-aegis-2666mhz-cl19-xmp2.spm.1905130-m1O.jpeg",
+      "brand_hint": "G.SKILL",
+      "shop": "eltek",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 263.61,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/memory-ddr4-32gb-2x16gb-aegis-2666mhz-cl19-xmp2.spm.1905130-m1O.jpeg"
+   },
+   {
     "key": "g-skill-memory-ddr4-32gb-2x16gb-tridentz-3200mhz-cl16-xmp2",
     "name": "G.SKILL Memory DDR4 32GB (2x16GB) TridentZ 3200MHz CL16 XMP2",
     "offers": [
@@ -45883,6 +45870,26 @@
     "min_price": 70.3,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7043493-m1f.jpeg"
+   },
+   {
+    "key": "g-skill-pc-memory-ddr3-16gb-2x8gb-aegis-1333mhz-cl9",
+    "name": "G.SKILL PC Memory DDR3 16GB (2x8GB) Aegis 1333MHz CL9",
+    "offers": [
+     {
+      "title": "G.SKILL PC Memory DDR3 16GB (2x8GB) Aegis 1333MHz CL9",
+      "price": 79.34,
+      "url": "https://www.eltek.lv/g-skill-pc-memory-ddr3-16gb-2x8gb-aegis-1333mhz-cl9.3640063.p",
+      "shop_sku": "3640063",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pc-memory-ddr3-16gb-2x8gb-aegis-1333mhz-cl9.spm.2247681-m1X.jpeg",
+      "brand_hint": "G.SKILL",
+      "shop": "eltek",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 79.34,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/pc-memory-ddr3-16gb-2x8gb-aegis-1333mhz-cl9.spm.2247681-m1X.jpeg"
    },
    {
     "key": "g-skill-pc-memory-tridentz-rgb-for-amd-ddr4-2x8gb-3600mhz-cl18-xmp2",
@@ -73083,17 +73090,6 @@
     "name": "Patriot Viper Steel, 64GB, DDR4, 3600MHz, CL18, Kit of 2",
     "offers": [
      {
-      "title": "PATRIOT DDR4 Viper Steel 64GB (2x32GB) 3600Mhz CL18 PVS464G360C8K Grey",
-      "price": 638.96,
-      "url": "https://www.eltek.lv/patriot-ddr4-viper-steel-64gb-2x32gb-3600mhz-cl18-pvs464g360c8k-grey.2802054.p",
-      "shop_sku": "2802054",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/patriot-ddr4-viper-steel-64gb-2x32gb-3600mhz-cl18-pvs464g360c8k-grey.spm.4909799-m1O.jpeg",
-      "brand_hint": "PATRIOT",
-      "shop": "eltek",
-      "brand": "Patriot"
-     },
-     {
       "title": "Patriot Viper Steel, 64GB, DDR4, 3600MHz, CL18, Kit of 2",
       "price": 714.62,
       "url": "https://www.dateks.lv/cenas/atmina-ram/596692-patriot-viper-steel-64gb-ddr4-3600mhz-cl18-kit-of-2",
@@ -73105,9 +73101,9 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 638.96,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/patriot-ddr4-viper-steel-64gb-2x32gb-3600mhz-cl18-pvs464g360c8k-grey.spm.4909799-m1O.jpeg"
+    "min_price": 714.62,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/408/702.jpg"
    },
    {
     "key": "mpn-pvs48g320c6",
@@ -75645,26 +75641,6 @@
     "min_price": 711.28,
     "shop_count": 2,
     "image": "https://www.dateks.lv/images/pic/400/400/127/1228.jpg"
-   },
-   {
-    "key": "teamgroup-elite-ddr4-16-gb-3200mhz-cl22-ted416g3200c2201",
-    "name": "TeamGroup Elite, DDR4, 16 GB, 3200MHz, CL22 (TED416G3200C2201)",
-    "offers": [
-     {
-      "title": "TeamGroup Elite, DDR4, 16 GB, 3200MHz, CL22 (TED416G3200C2201)",
-      "price": 152.28,
-      "url": "https://www.eltek.lv/pamiec-teamgroup-elite-ddr4-16-gb-3200mhz-cl22-ted416g3200c2201.3636818.p",
-      "shop_sku": "3636818",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pamiec-teamgroup-elite-ddr4-16-gb-3200mhz-cl22-ted416g3200c2201.spm.2906317-m1B.jpeg",
-      "brand_hint": "TEAMGROUP",
-      "shop": "eltek",
-      "brand": "TeamGroup"
-     }
-    ],
-    "min_price": 152.28,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pamiec-teamgroup-elite-ddr4-16-gb-3200mhz-cl22-ted416g3200c2201.spm.2906317-m1B.jpeg"
    },
    {
     "key": "mpn-ctced532g6000hc30dc01",
@@ -79995,26 +79971,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ADATASLEG-900-1TCS_2667820.webp"
    },
    {
-    "key": "st-adata-legend900-2000",
-    "name": "ADATA Legend 900 2 TB",
-    "offers": [
-     {
-      "title": "Adata Legend 900 2TB M.2 2280 PCI-E x4 Gen4 NVMe (SLEG-900-2TCS)",
-      "price": 417.85,
-      "url": "https://www.eltek.lv/dysk-ssd-adata-legend-900-2tb-m-2-2280-pci-e-x4-gen4-nvme-sleg-900-2tcs.3845368.p",
-      "shop_sku": "3845368",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/ssd-drive-legend-900-2tb-pcie-4x4-7-5-4-gb-s-m2.spm.5477742-m1c.jpeg",
-      "brand_hint": "ADATA",
-      "shop": "eltek",
-      "brand": "ADATA"
-     }
-    ],
-    "min_price": 417.85,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/ssd-drive-legend-900-2tb-pcie-4x4-7-5-4-gb-s-m2.spm.5477742-m1c.jpeg"
-   },
-   {
     "key": "st-adata-legend900-512",
     "name": "ADATA Legend 900 512 GB",
     "offers": [
@@ -81865,6 +81821,26 @@
     "image": "https://www.eltek.lv/i/ssd-legend-860-500g-pcie-4x4-5000-3000-mb-s-m-2.spm.6370606-m1c.jpeg"
    },
    {
+    "key": "st-afox-510mb-128",
+    "name": "Afox 510 MB 128 GB",
+    "offers": [
+     {
+      "title": "AFOX SSD 128GB TLC 510 MB/S",
+      "price": 23.86,
+      "url": "https://www.eltek.lv/afox-ssd-128gb-tlc-510-mb-s.3807144.p",
+      "shop_sku": "3807144",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/ssd-drive-128gb-intel-tlc-510-mb-s.spm.7002848-m1Z.jpeg",
+      "brand_hint": "AFOX",
+      "shop": "eltek",
+      "brand": "Afox"
+     }
+    ],
+    "min_price": 23.86,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/ssd-drive-128gb-intel-tlc-510-mb-s.spm.7002848-m1Z.jpeg"
+   },
+   {
     "key": "st-afox-555-256",
     "name": "Afox 555 256 GB",
     "offers": [
@@ -81903,26 +81879,6 @@
     "min_price": 113.86,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/ssd-drive-1tb-qlc-560-mb-s.spm.7247463-m1N.jpeg"
-   },
-   {
-    "key": "st-afox-intel-128",
-    "name": "Afox Intel 128 GB",
-    "offers": [
-     {
-      "title": "AFOX SSD drive 128GB Intel TLC 510 MB/s",
-      "price": 23.9,
-      "url": "https://www.eltek.lv/afox-ssd-drive-128gb-intel-tlc-510-mb-s.3807144.p",
-      "shop_sku": "3807144",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/ssd-drive-128gb-intel-tlc-510-mb-s.spm.7002848-m1Z.jpeg",
-      "brand_hint": "AFOX",
-      "shop": "eltek",
-      "brand": "Afox"
-     }
-    ],
-    "min_price": 23.9,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/ssd-drive-128gb-intel-tlc-510-mb-s.spm.7002848-m1Z.jpeg"
    },
    {
     "key": "st-afox-intel-256",
@@ -82576,26 +82532,6 @@
     "min_price": 151.17,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/dysk-ssd-apacer-as2280q4x-1tb-m-2-2280-pci-e-x4-gen4-nvme-ap1tbas2280q4x-1.spm.7414617-m1b.jpeg"
-   },
-   {
-    "key": "st-apacer-as2290p4-1000",
-    "name": "Apacer AS2290P4 1 TB",
-    "offers": [
-     {
-      "title": "Apacer AS2290P4 1TB M.2 2280 PCI-E x4 Gen3 NVMe (AP1TBAS2280P4-1)",
-      "price": 144.89,
-      "url": "https://www.eltek.lv/dysk-ssd-apacer-as2290p4-1tb-m-2-2280-pci-e-x4-gen3-nvme-ap1tbas2280p4-1.2876396.p",
-      "shop_sku": "2876396",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/dysk-ssd-apacer-as2290p4-1tb-m-2-2280-pci-e-x4-gen3-nvme-ap1tbas2280p4-1.spm.2876396-m1U.jpeg",
-      "brand_hint": "APACER",
-      "shop": "eltek",
-      "brand": "Apacer"
-     }
-    ],
-    "min_price": 144.89,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/dysk-ssd-apacer-as2290p4-1tb-m-2-2280-pci-e-x4-gen3-nvme-ap1tbas2280p4-1.spm.2876396-m1U.jpeg"
    },
    {
     "key": "st-apacer-as350panther-480",
@@ -85231,26 +85167,6 @@
     "min_price": 3421.53,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/dysk-serwerowy-dell-1-92tb-2-5-sata-iii-6-gb-s-345-bdsg.spm.6084927-m1b.jpeg"
-   },
-   {
-    "key": "st-dell-iii-480",
-    "name": "Dell III 480 GB",
-    "offers": [
-     {
-      "title": "Dell 480GB 2.5'' SATA III (6 Gb/s) (345-BGVP) (serverim)",
-      "price": 1439.36,
-      "url": "https://www.eltek.lv/dysk-serwerowy-dell-480gb-2-5-sata-iii-6-gb-s-345-bgvp.4230858.p",
-      "shop_sku": "4230858",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/dysk-serwerowy-dell-480gb-2-5-sata-iii-6-gb-s-345-bgvp.spm.6297221-m1X.jpeg",
-      "brand_hint": "DELL",
-      "shop": "eltek",
-      "brand": "Dell"
-     }
-    ],
-    "min_price": 1439.36,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/dysk-serwerowy-dell-480gb-2-5-sata-iii-6-gb-s-345-bgvp.spm.6297221-m1X.jpeg"
    },
    {
     "key": "st-dell-iii-960",
@@ -89598,6 +89514,17 @@
     "name": "Innovation IT Superior Q 512 GB",
     "offers": [
      {
+      "title": "Innovation IT SuperiorQ 512GB 2.5\" SATA III (00-512888)",
+      "price": 77.05,
+      "url": "https://www.eltek.lv/dysk-ssd-innovation-it-superiorq-512gb-2-5-sata-iii-00-512888.5133617.p",
+      "shop_sku": "5133617",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-innovation-it-superiorq-512gb-2-5-sata-iii-00-512888.spm.8075783-m1B.jpeg",
+      "brand_hint": "Innovation IT",
+      "shop": "eltek",
+      "brand": "Innovation IT"
+     },
+     {
       "title": "Innovation IT Superior Q, 512GB, Bulk",
       "price": 84.02,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1002042-innovation-it-superior-q-512gb-bulk",
@@ -89609,9 +89536,9 @@
       "brand": "Innovation IT"
      }
     ],
-    "min_price": 84.02,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/455/1808.jpg"
+    "min_price": 77.05,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/dysk-ssd-innovation-it-superiorq-512gb-2-5-sata-iii-00-512888.spm.8075783-m1B.jpeg"
    },
    {
     "key": "st-intenso-2-960",
@@ -90819,17 +90746,6 @@
       "brand": "Kingston"
      },
      {
-      "title": "Kingston DC2000B 960GB PCI-E x4 Gen 4 NVMe (SEDC2000BM8/960G) (serverim)",
-      "price": 872.16,
-      "url": "https://www.eltek.lv/dysk-serwerowy-kingston-dc2000b-960gb-pci-e-x4-gen-4-nvme-sedc2000bm8-960g.4036212.p",
-      "shop_sku": "4036212",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/ssd-dc2000b-960gb-pcie-4-0-nvme-m-2.spm.7451092-m1M.jpeg",
-      "brand_hint": "KINGSTON",
-      "shop": "eltek",
-      "brand": "Kingston"
-     },
-     {
       "title": "Kingston DC2000B, 960GB, M.2 Gen4 x4",
       "price": 893.31,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1131356-kingston-dc2000b-960gb-m-2-gen4-x4",
@@ -90842,7 +90758,7 @@
      }
     ],
     "min_price": 814.0,
-    "shop_count": 4,
+    "shop_count": 3,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Kingston_TechnologySEDC2000BM8_960G_1554490.webp"
    },
    {
@@ -105051,71 +104967,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_123695_1.jpg"
    },
    {
-    "key": "st-sandisk-redsa500-2000",
-    "name": "SanDisk Red SA500 2 TB",
-    "offers": [
-     {
-      "title": "SanDisk Red SA500 2TB M.2 2280 SATA III (WDS200T1R0B)",
-      "price": 429.63,
-      "url": "https://www.eltek.lv/dysk-ssd-sandisk-red-sa500-2tb-m-2-2280-sata-iii-wds200t1r0b.2469522.p",
-      "shop_sku": "2469522",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-red-sa500-2tb-m-2-2280-sata-iii-wds200t1r0b.spm.2469522-m1d.jpeg",
-      "brand_hint": "SANDISK",
-      "shop": "eltek",
-      "brand": "SanDisk"
-     },
-     {
-      "title": "Western Digital Red SA500 2 TB 2.5\" Serial ATA",
-      "price": 561.0,
-      "url": "https://www.m79.lv/p/products/169296/SSD+diski/Western+Digital/WDS200T2R0A-68CKB0",
-      "shop_sku": "169296",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Western_Digital_WDS200T2R0A_M718037903613_0_western_digital_wds200t2r0a_internal_solid_state_drive_2.5_2.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Western_Digital_WDS200T2R0A_M718037903613_0_western_digital_wds200t2r0a_internal_solid_state_drive_2.5_2.webp",
-      "mpn": "WDS200T2R0A-68CKB0",
-      "shop": "m79",
-      "brand": "Western Digital"
-     },
-     {
-      "title": "SanDisk Red SA500 2TB 2.5\" SATA III (WDS200T2R0A)",
-      "price": 612.33,
-      "url": "https://www.eltek.lv/dysk-ssd-sandisk-red-sa500-2tb-2-5-sata-iii-wds200t2r0a.3938595.p",
-      "shop_sku": "3938595",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-red-sa500-2tb-2-5-sata-iii-wds200t2r0a.spm.5813003-m1B.jpeg",
-      "brand_hint": "SANDISK",
-      "shop": "eltek",
-      "brand": "SanDisk"
-     },
-     {
-      "title": "SSD disks Sandisk WD Red SA500 2TB NAS M.2",
-      "price": 693.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-sandisk-wd-red-sa500-2tb-nas-m2",
-      "shop_sku": "73150",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_73150_1.webp",
-      "mpn": "WDS200T1R0B",
-      "shop": "balticdata",
-      "brand": "SanDisk"
-     },
-     {
-      "title": "Western Digital Red SA500, 2TB, M.2 Sata",
-      "price": 696.76,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/375276-western-digital-red-sa500-2tb-m-2-sata",
-      "shop_sku": "375276",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/397/553.jpg",
-      "mpn": "WDS200T1R0B",
-      "shop": "dateks",
-      "brand": "Western Digital"
-     }
-    ],
-    "min_price": 429.63,
-    "shop_count": 4,
-    "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-red-sa500-2tb-m-2-2280-sata-iii-wds200t1r0b.spm.2469522-m1d.jpeg"
-   },
-   {
     "key": "st-sandisk-redsa500-500",
     "name": "SanDisk Red SA500 500 GB",
     "offers": [
@@ -111750,6 +111601,71 @@
     "image": "https://www.eltek.lv/i/dysk-zewnetrzny-ssd-wd-p40-game-drive-2tb-czarny-wdbawy0020bbk-wesn.spm.6878158-m1b.jpeg"
    },
    {
+    "key": "st-western-digital-redsa500-2000",
+    "name": "Western Digital Red SA500 2 TB",
+    "offers": [
+     {
+      "title": "SanDisk Red SA500 2TB M.2 2280 SATA III (WDS200T1R0B)",
+      "price": 429.63,
+      "url": "https://www.eltek.lv/dysk-ssd-sandisk-red-sa500-2tb-m-2-2280-sata-iii-wds200t1r0b.2469522.p",
+      "shop_sku": "2469522",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-red-sa500-2tb-m-2-2280-sata-iii-wds200t1r0b.spm.2469522-m1d.jpeg",
+      "brand_hint": "SANDISK",
+      "shop": "eltek",
+      "brand": "SanDisk"
+     },
+     {
+      "title": "Western Digital Red SA500 2 TB 2.5\" Serial ATA",
+      "price": 561.0,
+      "url": "https://www.m79.lv/p/products/169296/SSD+diski/Western+Digital/WDS200T2R0A-68CKB0",
+      "shop_sku": "169296",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Western_Digital_WDS200T2R0A_M718037903613_0_western_digital_wds200t2r0a_internal_solid_state_drive_2.5_2.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Western_Digital_WDS200T2R0A_M718037903613_0_western_digital_wds200t2r0a_internal_solid_state_drive_2.5_2.webp",
+      "mpn": "WDS200T2R0A-68CKB0",
+      "shop": "m79",
+      "brand": "Western Digital"
+     },
+     {
+      "title": "WD Red SA500 2TB 2.5\" SATA III (WDS200T2R0A)",
+      "price": 612.33,
+      "url": "https://www.eltek.lv/dysk-ssd-wd-red-sa500-2tb-2-5-sata-iii-wds200t2r0a.3938595.p",
+      "shop_sku": "3938595",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-wd-red-sa500-2tb-2-5-sata-iii-wds200t2r0a.spm.5813003-m1B.jpeg",
+      "brand_hint": "WD",
+      "shop": "eltek",
+      "brand": "Western Digital"
+     },
+     {
+      "title": "SSD disks Sandisk WD Red SA500 2TB NAS M.2",
+      "price": 693.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-sandisk-wd-red-sa500-2tb-nas-m2",
+      "shop_sku": "73150",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_73150_1.webp",
+      "mpn": "WDS200T1R0B",
+      "shop": "balticdata",
+      "brand": "SanDisk"
+     },
+     {
+      "title": "Western Digital Red SA500, 2TB, M.2 Sata",
+      "price": 696.76,
+      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/375276-western-digital-red-sa500-2tb-m-2-sata",
+      "shop_sku": "375276",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/397/553.jpg",
+      "mpn": "WDS200T1R0B",
+      "shop": "dateks",
+      "brand": "Western Digital"
+     }
+    ],
+    "min_price": 429.63,
+    "shop_count": 4,
+    "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-red-sa500-2tb-m-2-2280-sata-iii-wds200t1r0b.spm.2469522-m1d.jpeg"
+   },
+   {
     "key": "st-western-digital-redsn700-4000",
     "name": "Western Digital Red SN700 4 TB",
     "offers": [
@@ -111885,26 +111801,6 @@
     "min_price": 254.0,
     "shop_count": 5,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Western_Digital_WDS100T1XHM-00CMT0_M619659220914_0_western_digital_black_wd_blacktm_sn8100_nvmetm_ssd_powered_b.webp"
-   },
-   {
-    "key": "st-western-digital-sn8100-2000",
-    "name": "Western Digital SN8100 2 TB",
-    "offers": [
-     {
-      "title": "WD SN8100 2TB M.2 2280 PCI-E x4 Gen5 NVMe (WDS200T1XHM)",
-      "price": 530.13,
-      "url": "https://www.eltek.lv/dysk-ssd-wd-sn8100-2tb-m-2-2280-pci-e-x4-gen5-nvme-wds200t1xhm.4699542.p",
-      "shop_sku": "4699542",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/nofoto.m.jpeg",
-      "brand_hint": "WD",
-      "shop": "eltek",
-      "brand": "Western Digital"
-     }
-    ],
-    "min_price": 530.13,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/nofoto.m.jpeg"
    },
    {
     "key": "st-western-digital-sn8100-4000",
@@ -117951,21 +117847,10 @@
       "mpn": "90-MXBP60-A0UAYZ",
       "shop": "m79",
       "brand": "ASRock"
-     },
-     {
-      "title": "ASRock Z890 PRO-A WIFI",
-      "price": 209.26,
-      "url": "https://www.eltek.lv/asrock-z890-pro-a-wifi.4224942.p",
-      "shop_sku": "4224942",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/asrock-z890-pro-a-wifi-intel-z890-lga-1851-socket-v1-atx.spm.6794281-m1O.jpeg",
-      "brand_hint": "ASROCK",
-      "shop": "eltek",
-      "brand": "ASRock"
      }
     ],
     "min_price": 208.0,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ASROCK_90-MXBP60-A0UAYZ_M4710483947544_0_asrock_z890_pro-a_wifi_intel_z890_lga_1851_socket_v1_atx_4.webp"
    },
    {
@@ -118208,9 +118093,9 @@
       "brand": "ASRock"
      },
      {
-      "title": "ASRock Z890M RIPTIDE WIFI",
-      "price": 254.94,
-      "url": "https://www.eltek.lv/asrock-z890m-riptide-wifi.4219538.p",
+      "title": "ASRock Z890M Riptide WiFi Motherboard",
+      "price": 254.43,
+      "url": "https://www.eltek.lv/asrock-z890m-riptide-wifi-motherboard.4219538.p",
       "shop_sku": "4219538",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/asrock-z890m-riptide-wifi-motherboard.spm.6794277-m1f.jpeg",
@@ -121591,6 +121476,26 @@
     "image": "https://www.eltek.lv/i/plyta-glowna-asus-prime-h610m-k-d4-argb.spm.5767920-m1f.jpeg"
    },
    {
+    "key": "mb-asus-primeh610mrd4",
+    "name": "ASUS PRIME H610M-R D4",
+    "offers": [
+     {
+      "title": "Asus PRIME H610M-R D4",
+      "price": 78.1,
+      "url": "https://www.eltek.lv/asus-prime-h610m-r-d4.3437315.p",
+      "shop_sku": "3437315",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7048131-m1B.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     }
+    ],
+    "min_price": 78.1,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/.spm.7048131-m1B.jpeg"
+   },
+   {
     "key": "mb-asus-primeh610mroem",
     "name": "ASUS PRIME H610M-R OEM",
     "offers": [
@@ -122910,21 +122815,10 @@
       "mpn": "90MB1KEP-M0EAYC",
       "shop": "m79",
       "brand": "ASUS"
-     },
-     {
-      "title": "Asus PRO Q870M-C-CSM",
-      "price": 264.53,
-      "url": "https://www.eltek.lv/asus-pro-q870m-c-csm.4555206.p",
-      "shop_sku": "4555206",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/plyta-glowna-asus-pro-q870m-c-csm.spm.6834106-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
      }
     ],
     "min_price": 260.0,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90MB1KEP-M0EAYC_13034540.webp"
    },
    {
@@ -136721,7 +136615,7 @@
       "price": 247.0,
       "url": "https://www.m79.lv/p/products/119636/Matesplates/GIGABYTE/X870+A+ELITE+WF7+ICE",
       "shop_sku": "119636",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEX870_A_ELITE_WF7_ICE_1196360.webp",
       "mpn": "X870 A ELITE WF7 ICE",
@@ -138388,26 +138282,6 @@
     "image": "https://www.eltek.lv/i/motherboard-z890-aorus-elite-duo-x-s1851-4ddr5-atx.spm.7935642-m1U.jpeg"
    },
    {
-    "key": "mb-gigabyte-z890aoruselitewifi7",
-    "name": "Gigabyte Z890 AORUS ELITE WIFI7",
-    "offers": [
-     {
-      "title": "Gigabyte Z890 AORUS ELITE WIFI7",
-      "price": 272.77,
-      "url": "https://www.eltek.lv/gigabyte-z890-aorus-elite-wifi7.4211840.p",
-      "shop_sku": "4211840",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/plyta-glowna-gigabyte-z890-aorus-elite-wifi7.spm.6258606-m1M.jpeg",
-      "brand_hint": "GIGABYTE",
-      "shop": "eltek",
-      "brand": "Gigabyte"
-     }
-    ],
-    "min_price": 272.77,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/plyta-glowna-gigabyte-z890-aorus-elite-wifi7.spm.6258606-m1M.jpeg"
-   },
-   {
     "key": "mb-gigabyte-z890aoruselitewifi7ice",
     "name": "Gigabyte Z890 AORUS ELITE WIFI7 ICE",
     "offers": [
@@ -139629,7 +139503,7 @@
       "url": "https://www.eltek.lv/msi-b650e-gaming-wifi.5117100.p",
       "shop_sku": "5117100",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/plyta-glowna-msi-b650e-gaming-wifi.spm.8052335-m1C.jpeg",
+      "image": "https://www.eltek.lv/i/plyta-glowna-msi-b650e-gaming-wifi.spm.8052335-m1f.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
       "brand": "MSI"
@@ -139648,7 +139522,7 @@
     ],
     "min_price": 194.76,
     "shop_count": 2,
-    "image": "https://www.eltek.lv/i/plyta-glowna-msi-b650e-gaming-wifi.spm.8052335-m1C.jpeg"
+    "image": "https://www.eltek.lv/i/plyta-glowna-msi-b650e-gaming-wifi.spm.8052335-m1f.jpeg"
    },
    {
     "key": "mb-msi-b650mwifi",
@@ -140475,7 +140349,7 @@
       "url": "https://www.eltek.lv/msi-mag-b850-gaming-plus-max-wifi-s.5132920.p",
       "shop_sku": "5132920",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/plyta-glowna-msi-mag-b850-gaming-plus-max-wifi-s.spm.8077200-m1e.jpeg",
+      "image": "https://www.eltek.lv/i/nofoto.m.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
       "brand": "MSI"
@@ -140494,7 +140368,7 @@
     ],
     "min_price": 280.63,
     "shop_count": 2,
-    "image": "https://www.eltek.lv/i/plyta-glowna-msi-mag-b850-gaming-plus-max-wifi-s.spm.8077200-m1e.jpeg"
+    "image": "https://www.eltek.lv/i/nofoto.m.jpeg"
    },
    {
     "key": "mb-msi-magb850tomahawkmaxwifi",
@@ -140797,7 +140671,7 @@
       "url": "https://www.eltek.lv/msi-mag-x870e-gaming-plus-max-wifi-s.5137160.p",
       "shop_sku": "5137160",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/plyta-glowna-msi-mag-x870e-gaming-plus-max-wifi-s.spm.8083364-m1V.jpeg",
+      "image": "https://www.eltek.lv/i/plyta-glowna-msi-mag-x870e-gaming-plus-max-wifi-s.spm.8083364-m1M.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
       "brand": "MSI"
@@ -140816,7 +140690,7 @@
     ],
     "min_price": 372.16,
     "shop_count": 2,
-    "image": "https://www.eltek.lv/i/plyta-glowna-msi-mag-x870e-gaming-plus-max-wifi-s.spm.8083364-m1V.jpeg"
+    "image": "https://www.eltek.lv/i/plyta-glowna-msi-mag-x870e-gaming-plus-max-wifi-s.spm.8083364-m1M.jpeg"
    },
    {
     "key": "mb-msi-magx870etomahawkmaxwifi",
@@ -141363,7 +141237,7 @@
       "url": "https://www.eltek.lv/msi-mpg-x870e-carbon-max-wifi.5133411.p",
       "shop_sku": "5133411",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/plyta-glowna-msi-mpg-x870e-carbon-max-wifi.spm.8076850-m1P.jpeg",
+      "image": "https://www.eltek.lv/i/plyta-glowna-msi-mpg-x870e-carbon-max-wifi.spm.8076850-m1b.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
       "brand": "MSI"
@@ -141382,7 +141256,7 @@
     ],
     "min_price": 689.66,
     "shop_count": 2,
-    "image": "https://www.eltek.lv/i/plyta-glowna-msi-mpg-x870e-carbon-max-wifi.spm.8076850-m1P.jpeg"
+    "image": "https://www.eltek.lv/i/plyta-glowna-msi-mpg-x870e-carbon-max-wifi.spm.8076850-m1b.jpeg"
    },
    {
     "key": "mb-msi-mpgx870ecarbonwifi",
@@ -143044,7 +142918,7 @@
       "url": "https://www.eltek.lv/msi-pro-h810m-e.5132855.p",
       "shop_sku": "5132855",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/plyta-glowna-msi-pro-h810m-e.spm.8077244-m1d.jpeg",
+      "image": "https://www.eltek.lv/i/plyta-glowna-msi-pro-h810m-e.spm.8077244-m1B.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
       "brand": "MSI"
@@ -143063,7 +142937,7 @@
     ],
     "min_price": 106.85,
     "shop_count": 2,
-    "image": "https://www.eltek.lv/i/plyta-glowna-msi-pro-h810m-e.spm.8077244-m1d.jpeg"
+    "image": "https://www.eltek.lv/i/plyta-glowna-msi-pro-h810m-e.spm.8077244-m1B.jpeg"
    },
    {
     "key": "mb-msi-prox870esevowifi",
@@ -147377,9 +147251,9 @@
     "name": "ASRock PG-1300G",
     "offers": [
      {
-      "title": "ASRock Phantom Gaming 1300W (PG-1300G)",
-      "price": 184.24,
-      "url": "https://www.eltek.lv/zasilacz-asrock-phantom-gaming-1300w-pg-1300g.4248364.p",
+      "title": "Asrock Phantom Gaming PG-1300G power supply unit 1300 W 20+4 pin ATX ATX Black",
+      "price": 183.93,
+      "url": "https://www.eltek.lv/asrock-phantom-gaming-pg-1300g-power-supply-unit-1300-w-20-4-pin-atx-atx-black.4248364.p",
       "shop_sku": "4248364",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/zasilacz-asrock-phantom-gaming-1300w-pg-1300g.spm.6361552-m1Z.jpeg",
@@ -147388,7 +147262,7 @@
       "brand": "ASRock"
      }
     ],
-    "min_price": 184.24,
+    "min_price": 183.93,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/zasilacz-asrock-phantom-gaming-1300w-pg-1300g.spm.6361552-m1Z.jpeg"
    },
@@ -169780,6 +169654,25 @@
     "image": "https://www.eltek.lv/i/sbox-psu-400-atx-400w.spm.3289367-m1e.jpeg"
    },
    {
+    "key": "psu-psu4002",
+    "name": "PSU-400-2",
+    "offers": [
+     {
+      "title": "Sbox PSU-400-2 / ATX-400W",
+      "price": 23.4,
+      "url": "https://www.eltek.lv/sbox-psu-400-2-atx-400w.4673709.p",
+      "shop_sku": "4673709",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/sbox-psu-400-2-atx-400w.spm.7062110-m1V.jpeg",
+      "brand_hint": "SBOX",
+      "shop": "eltek"
+     }
+    ],
+    "min_price": 23.4,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/sbox-psu-400-2-atx-400w.spm.7062110-m1V.jpeg"
+   },
+   {
     "key": "psu-px1600",
     "name": "PX-1600",
     "offers": [
@@ -174154,6 +174047,26 @@
     "image": "https://www.dateks.lv/images/pic/400/400/092/1875.jpg"
    },
    {
+    "key": "psu-thermaltake-computer-litepower-750",
+    "name": "Thermaltake Computer Litepower 750W",
+    "offers": [
+     {
+      "title": "Computer power supply THERMALTAKE LITEPOWER RGB 750W, 24-pin",
+      "price": 50.37,
+      "url": "https://www.eltek.lv/computer-power-supply-thermaltake-litepower-rgb-750w-24-pin.3936552.p",
+      "shop_sku": "3936552",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/computer-power-supply-thermaltake-litepower-rgb-750w-24-pin.spm.8075475-m1b.jpeg",
+      "brand_hint": "THERMALTAKE",
+      "shop": "eltek",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 50.37,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/computer-power-supply-thermaltake-litepower-rgb-750w-24-pin.spm.8075475-m1b.jpeg"
+   },
+   {
     "key": "psu-thermaltake-dockpower-fi-1000",
     "name": "Thermaltake Dockpower Fi 1000W",
     "offers": [
@@ -174519,26 +174432,6 @@
     "min_price": 57.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_74405_1.jpg"
-   },
-   {
-    "key": "psu-thermaltake-litepower-i-750",
-    "name": "Thermaltake Litepower I 750W",
-    "offers": [
-     {
-      "title": "Thermaltake Litepower I I RGB 750W",
-      "price": 50.44,
-      "url": "https://www.eltek.lv/thermaltake-litepower-i-i-rgb-750w.3936552.p",
-      "shop_sku": "3936552",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/computer-power-supply-thermaltake-litepower-rgb-750w-24-pin.spm.8075475-m1b.jpeg",
-      "brand_hint": "THERMALTAKE",
-      "shop": "eltek",
-      "brand": "Thermaltake"
-     }
-    ],
-    "min_price": 50.44,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/computer-power-supply-thermaltake-litepower-rgb-750w-24-pin.spm.8075475-m1b.jpeg"
    },
    {
     "key": "psu-thermaltake-psltp0650nhsane1",
@@ -175117,6 +175010,26 @@
     "image": "https://www.eltek.lv/i/zasilacz-thermaltake-toughpower-irgb-plus-titanium-1250w-ps-tpi-1250f3fdte-1.spm.5588308-m1U.jpeg"
    },
    {
+    "key": "psu-thermaltake-pstpt1200fnfage3",
+    "name": "Thermaltake PS-TPT-1200FNFAGE-3",
+    "offers": [
+     {
+      "title": "Thermaltake Toughpower GT 1200W (PS-TPT-1200FNFAGE-3)",
+      "price": 147.51,
+      "url": "https://www.eltek.lv/zasilacz-thermaltake-toughpower-gt-1200w-ps-tpt-1200fnfage-3.4354962.p",
+      "shop_sku": "4354962",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/power-supply-toughpower-gt-1200w-gold-modular-atx3-1.spm.6967494-m1e.jpeg",
+      "brand_hint": "THERMALTAKE",
+      "shop": "eltek",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 147.51,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/power-supply-toughpower-gt-1200w-gold-modular-atx3-1.spm.6967494-m1e.jpeg"
+   },
+   {
     "key": "psu-thermaltake-pwer-litepower-650",
     "name": "Thermaltake Pwer Litepower 650W",
     "offers": [
@@ -175203,17 +175116,6 @@
     "name": "Thermaltake Smart 700W",
     "offers": [
      {
-      "title": "Thermaltake Smart 700W RGB (80+ 230V EU, 2xPEG, 120mm, Single Rail)",
-      "price": 70.39,
-      "url": "https://www.eltek.lv/thermaltake-smart-700w-rgb-80-230v-eu-2xpeg-120mm-single-rail.875126.p",
-      "shop_sku": "875126",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/smart-700w-rgb-80-230v-eu-2xpeg-120mm-single-rail.spm.961700-m1O.jpeg",
-      "brand_hint": "THERMALTAKE",
-      "shop": "eltek",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake Smart RGB 700W",
       "price": 79.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/thermaltake-smart-rgb-700w",
@@ -175236,9 +175138,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 70.39,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/smart-700w-rgb-80-230v-eu-2xpeg-120mm-single-rail.spm.961700-m1O.jpeg"
+    "min_price": 79.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_66185_1.jpg"
    },
    {
     "key": "thermaltake-smart-bm3-8-50w",
@@ -175949,6 +175851,26 @@
     "min_price": 60.79,
     "shop_count": 3,
     "image": "https://www.eltek.lv/i/power-supply-smart-se2-700w-modular-spr-87-single-rail.spm.2458265-m1Z.jpeg"
+   },
+   {
+    "key": "psu-thermaltake-smart-w-20-700",
+    "name": "Thermaltake Smart W 20 700W",
+    "offers": [
+     {
+      "title": "Thermaltake Smart RGB power supply unit 700 W 20+4 pin ATX ATX Black",
+      "price": 70.28,
+      "url": "https://www.eltek.lv/thermaltake-smart-rgb-power-supply-unit-700-w-20-4-pin-atx-atx-black.875126.p",
+      "shop_sku": "875126",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/smart-700w-rgb-80-230v-eu-2xpeg-120mm-single-rail.spm.961700-m1O.jpeg",
+      "brand_hint": "THERMALTAKE",
+      "shop": "eltek",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 70.28,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/smart-700w-rgb-80-230v-eu-2xpeg-120mm-single-rail.spm.961700-m1O.jpeg"
    },
    {
     "key": "psu-thermaltake-smart-w3-500",
@@ -176781,17 +176703,6 @@
     "name": "Thermaltake Toughpower Gt 1200W",
     "offers": [
      {
-      "title": "Thermaltake Power supply - ToughPower GT 1200W Gold modular ATX3.1",
-      "price": 147.79,
-      "url": "https://www.eltek.lv/thermaltake-power-supply-toughpower-gt-1200w-gold-modular-atx3-1.4354962.p",
-      "shop_sku": "4354962",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/power-supply-toughpower-gt-1200w-gold-modular-atx3-1.spm.6967494-m1e.jpeg",
-      "brand_hint": "THERMALTAKE",
-      "shop": "eltek",
-      "brand": "Thermaltake"
-     },
-     {
       "title": "Thermaltake Toughpower GT Snow 1200W, datora ba",
       "price": 151.0,
       "url": "https://www.m79.lv/p/products/1564950/Barosanas+bloki+(PSU)/Thermaltake/PS-TPT-1200FNFAGE-W",
@@ -176815,9 +176726,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 147.79,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/power-supply-toughpower-gt-1200w-gold-modular-atx3-1.spm.6967494-m1e.jpeg"
+    "min_price": 151.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Thermaltake_PS-TPT-1200FNFAGE-W_7781033_0_19439389.webp"
    },
    {
     "key": "psu-thermaltake-toughpower-gt-750",
@@ -195627,6 +195538,17 @@
     "name": "DeepCool CH510",
     "offers": [
      {
+      "title": "Deepcool CH510 (R-CH510-BKNNE1-G-1)",
+      "price": 56.67,
+      "url": "https://www.eltek.lv/o-deepcool-ch510-r-ch510-bknne1-g-1.3643415.p",
+      "shop_sku": "3643415",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7048205-m1B.jpeg",
+      "brand_hint": "DEEPCOOL",
+      "shop": "eltek",
+      "brand": "DeepCool"
+     },
+     {
       "title": "Deepcool CH510 (R-CH510-WHNNE1-G-1)",
       "price": 60.53,
       "url": "https://www.eltek.lv/o-deepcool-ch510-r-ch510-whnne1-g-1.4410533.p",
@@ -195638,9 +195560,9 @@
       "brand": "DeepCool"
      }
     ],
-    "min_price": 60.53,
+    "min_price": 56.67,
     "shop_count": 1,
-    "image": "https://www.eltek.lv/i/.spm.7048206-m1M.jpeg"
+    "image": "https://www.eltek.lv/i/.spm.7048205-m1B.jpeg"
    },
    {
     "key": "m-deepcool-ch560",
@@ -199310,6 +199232,26 @@
     "image": "https://multicore.lv/image/254778819/original.jpg"
    },
    {
+    "key": "m-fractal-design-meshify3ambienceproclear",
+    "name": "Fractal Design Meshify 3 Ambience Pro Clear",
+    "offers": [
+     {
+      "title": "Fractal Design Meshify 3 Ambience Pro ARGB Clear Tint (FD-C-MES3A-05)",
+      "price": 285.27,
+      "url": "https://www.eltek.lv/o-fractal-design-meshify-3-ambience-pro-argb-clear-tint-fd-c-mes3a-05.4437797.p",
+      "shop_sku": "4437797",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg",
+      "brand_hint": "FRACTAL DESIGN",
+      "shop": "eltek",
+      "brand": "Fractal Design"
+     }
+    ],
+    "min_price": 285.27,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg"
+   },
+   {
     "key": "m-fractal-design-meshify3solid",
     "name": "Fractal Design Meshify 3 Solid",
     "offers": [
@@ -201261,17 +201203,6 @@
     "name": "Gembird Fornax K300",
     "offers": [
      {
-      "title": "Gembird Fornax K300 (CCC-FC-K300)",
-      "price": 16.36,
-      "url": "https://www.eltek.lv/o-gembird-fornax-k300-ccc-fc-k300.3714965.p",
-      "shop_sku": "3714965",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/gembird-mini-tower-computer-case-fornax-k300-micro-atx-2x-usb-3-0-2x-usb-2-0-black.spm.6534946-m1f.jpeg",
-      "brand_hint": "GEMBIRD",
-      "shop": "eltek",
-      "brand": "Gembird"
-     },
-     {
       "title": "Datora korpuss Gembird Fornax 300 Black",
       "price": 18.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-gembird-fornax-300-black",
@@ -201294,9 +201225,9 @@
       "brand": "Gembird"
      }
     ],
-    "min_price": 16.36,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/gembird-mini-tower-computer-case-fornax-k300-micro-atx-2x-usb-3-0-2x-usb-2-0-black.spm.6534946-m1f.jpeg"
+    "min_price": 18.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_101712_1.png"
    },
    {
     "key": "m-gembird-fornaxm100b",
@@ -213025,7 +212956,7 @@
       "price": 37.0,
       "url": "https://www.m79.lv/p/products/661358/Datoru+korpusi/NATEC/NPC-2038",
       "shop_sku": "661358",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2038_6613580.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/NATECNPC-2038_6613580.webp",
       "mpn": "NPC-2038",
@@ -221809,6 +221740,26 @@
     "image": "https://www.dateks.lv/images/pic/400/400/420/1226.jpg"
    },
    {
+    "key": "m-xilence-xilentbeam",
+    "name": "Xilence Xilent Beam",
+    "offers": [
+     {
+      "title": "Xilence Xilent Beam (X218.ARGB)",
+      "price": 80.37,
+      "url": "https://www.eltek.lv/o-xilence-xilent-beam-x218-argb.4436130.p",
+      "shop_sku": "4436130",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/obudowa-xilence-xilent-beam-czarna-x218-argb.spm.6750570-m1c.jpeg",
+      "brand_hint": "XILENCE",
+      "shop": "eltek",
+      "brand": "Xilence"
+     }
+    ],
+    "min_price": 80.37,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/obudowa-xilence-xilent-beam-czarna-x218-argb.spm.6750570-m1c.jpeg"
+   },
+   {
     "key": "m-xilence-xilentblastx505argb",
     "name": "Xilence Xilent Blast X505.ARGB",
     "offers": [
@@ -224529,6 +224480,17 @@
     "name": "be quiet! Pure Base 501DX",
     "offers": [
      {
+      "title": "be quiet! Pure Base 501DX (BGW76)",
+      "price": 92.51,
+      "url": "https://www.eltek.lv/o-be-quiet-pure-base-501dx-bgw76.4298140.p",
+      "shop_sku": "4298140",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pc-case-pure-base-501-dx-black.spm.6513688-m1C.jpeg",
+      "brand_hint": "BE QUIET!",
+      "shop": "eltek",
+      "brand": "be quiet!"
+     },
+     {
       "title": "be quiet! Pure Base 501DX (BGW77)",
       "price": 94.01,
       "url": "https://www.eltek.lv/o-be-quiet-pure-base-501dx-bgw77.4298141.p",
@@ -224538,22 +224500,11 @@
       "brand_hint": "BE QUIET!",
       "shop": "eltek",
       "brand": "be quiet!"
-     },
-     {
-      "title": "be quiet! Pure Base 501DX (BGW76)",
-      "price": 112.46,
-      "url": "https://www.eltek.lv/o-be-quiet-pure-base-501dx-bgw76.4298140.p",
-      "shop_sku": "4298140",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pc-case-pure-base-501-dx-black.spm.6513688-m1C.jpeg",
-      "brand_hint": "BE QUIET",
-      "shop": "eltek",
-      "brand": "be quiet!"
      }
     ],
-    "min_price": 94.01,
+    "min_price": 92.51,
     "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pc-case-pure-base-501-dx-white.spm.7410150-m1e.jpeg"
+    "image": "https://www.eltek.lv/i/pc-case-pure-base-501-dx-black.spm.6513688-m1C.jpeg"
    },
    {
     "key": "m-be-quiet-purebase600",
@@ -272412,7 +272363,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/402944343/Datoru+dzesetaji/Thermalright/Assassin+X+120+Refined+SE",
       "shop_sku": "402944343",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "mpn": "Assassin X 120 Refined SE",
@@ -302591,7 +302542,7 @@
       "price": 27.0,
       "url": "https://www.m79.lv/p/products/401470536/Diskdzini+(Blu-Ray,+CD,+DVD)/Gembird/DVD-SATA-01",
       "shop_sku": "401470536",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "mpn": "DVD-SATA-01",
