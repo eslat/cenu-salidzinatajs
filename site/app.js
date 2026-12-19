@@ -1674,6 +1674,8 @@ function viewOfferCompare() {
     return (it) => fn(it) === b;
   };
   const sp = (it) => state.specs[it.key] || {};
+  const MEM_RANK = ["DDR2", "DDR3", "GDDR3", "DDR4", "GDDR5", "GDDR5X", "GDDR6", "GDDR6X", "GDDR7"];
+  const memType = (it) => it.o._mem || (sp(it).mem && !sp(it).mem.includes("/") ? sp(it).mem : "");
   const base = [
     ["Cena", (it) => eur(it.o.price), num((it) => it.o.price, false)],
     ["Veikals", (it) => esc(shopName(it.o.shop)), () => false],
@@ -1741,8 +1743,9 @@ function viewOfferCompare() {
     ["Cena par 1 TB", (it) => v(it.o._gbx ? eur((it.o.price / it.o._gbx) * 1000) : null), num((it) => (it.o._gbx ? it.o.price / it.o._gbx : null), false)],
   ];
   const gpuRows = [
-    ["Mikroshēma", (it) => esc(v(it.o._chip || it.p.name)), () => false],
-    ["Video atmiņa", (it) => v(it.o.vram ? `${it.o.vram} GB ${it.o._mem || (sp(it).mem && !sp(it).mem.includes("/") ? sp(it).mem : "")}` : null), num((it) => it.o.vram, true)],
+    ["Mikroshēma", (it) => esc(v(/^pro-/.test(it.key) && CHIP_GROUPS.includes(it.o._chip) ? `${/^Radeon/.test(it.p.name) ? "AMD " : ""}${it.p.name}` : it.o._chip || it.p.name)), () => false],
+    // vienāds apjoms: uzvar jaunāks atmiņas veids (GDDR6 > GDDR5 > DDR3)
+    ["Video atmiņa", (it) => v(it.o.vram ? `${it.o.vram} GB ${memType(it)}` : null), num((it) => (it.o.vram ? it.o.vram * 100 + MEM_RANK.indexOf(memType(it).replace(/\s.*/, "").toUpperCase()) : null), true)],
     ["Atmiņas kopne", (it) => v(it.o._bus || sp(it).bus ? `${it.o._bus || sp(it).bus}-bit` : null), () => false],
     ["Bāzes frekvence", (it) => v(it.o.d?.clock ? `${it.o.d.clock} MHz` : null), num((it) => it.o.d?.clock, true)],
     ["Boost frekvence", (it) => v(it.o.d?.boost ? `${it.o.d.boost} MHz` : null), num((it) => it.o.d?.boost, true)],
