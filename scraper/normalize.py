@@ -173,6 +173,16 @@ _MUST_RE = {
     "spelu-peles": re.compile(r"(?:gaming|gamer|spēļu|spelu|\bgame\b|esport|\bG\s?PRO\b|\bG\d{3}\b|hyperx|steelseries|razer|corsair|roccat|turtle ?beach|\bastro\b|\bepos\b|\brog\b|\btuf\b|\bgxt|genesis|redragon|marvo|endorfy|\bfury\b|white shark|krux|mad ?catz|glorious|zowie|cooler master|\bmsi\b|legion|alienware|arctis|kraken|quantum|inzone|pulse 3d|deathadder|viper|basilisk|naga|blackwidow|huntsman|\bapex\b|\brival\b|aerox|pulsefire|alloy|lamzu|pulsar|wooting|ducky|keychron|varmilo|akko|mehānisk|mechanical|\brgb\b)", re.I),
     "vr-brilles": re.compile(r"\bvr\b|virtu|quest|vive|pico|index|meta|reality|realitāt|brilles", re.I),
     "spelu-pultis": re.compile(r"controller|kontrolier|gamepad|pults|pultis|\bpad\b|joy-?con|dualsense|dualshock|joystick|stūre|wheel|\bpedāļ|pedal|arcade|fight ?stick|flight|hotas|throttle|racing", re.I),
+    # datori un perifērija
+    "monitori": re.compile(r"monitor|\b\d{2}(?:[.,]\d)?\s?(?:\"|”|''|collu|coll|inch|in\b)|\b\d{2,3}\s?hz\b|\bips\b|\bva\b|oled|\bfhd\b|\bqhd\b|uhd|wqhd|\b4k\b|1920\s?x|2560\s?x|3440\s?x|3840\s?x|displej|display|ekrān", re.I),
+    "portativie-datori": re.compile(r"laptop|notebook|portatīv|klēpjdator|macbook|thinkpad|ideapad|yoga|legion|vivobook|zenbook|\brog\b|\btuf\b|expertbook|probook|elitebook|zbook|pavilion|omen|victus|envy|spectre|latitude|vostro|inspiron|xps|precision|aspire|swift|nitro|predator|travelmate|\bkatana\b|\bcyborg\b|\bthin\b|modern \d|prestige|stealth|raider|titan|vector|\bcrosshair\b|galaxy book|surface laptop|chromebook|matebook|magicbook|\bloq\b|thinkbook|v1[45]|dynabook", re.I),
+    "spelu-datori": re.compile(r"gaming|spēļu|spelu|\brtx|radeon rx|\bgtx|geforce|\brx\s?\d{4}|\barc b|\bomen\b|legion|\brog\b|predator|aurora|alienware", re.I),
+    "ruteri": re.compile(r"router|rūter|ruteri|maršrut|marsrut|\bmesh\b|wi-?fi|wireless|bezvadu|\blte\b|\b5g\b|\b4g\b|archer|\bdeco\b|keenetic|mikrotik|\bax\d{3,5}\b|\bbe\d{3,5}\b|\bac\d{3,4}\b|tp-?link|asus|netgear|zyxel|tenda|ubiquiti|unifi|huawei|zte|\bhap\b", re.I),
+    "arejie-diski": re.compile(r"ssd|hdd|disk|drive|\d+\s?[GT]B\b|my passport|elements|expansion|one touch|t[579]\b|extreme|portable|ārēj|external", re.I),
+    "usb-zibatmina": re.compile(r"usb|flash|zibatm|zibatmiņ|pendrive|stick|datatraveler|ultra|cruzer|\b\d+\s?GB\b", re.I),
+    "web-kameras": re.compile(r"web|kamera|camera|\bcam\b|brio|\bc9\d{2}\b|\bc[2-9]\d{2}\b|streamcam|kiyo|facecam", re.I),
+    "mikrofoni": re.compile(r"mikrofon|microphone|\bmic\b|yeti|quadcast|seiren|wave:?\s?\d|\bsm7|\bat20\d{2}|rode|podmic|nt-?usb|solocast|\bfifine\b", re.I),
+    "kabeli-adapteri": re.compile(r"hdmi|displayport|\bdp\b|usb-?c|type-?c|thunderbolt|\bdvi\b|\bvga\b|mini ?dp", re.I),
     # termopasta un termopaliktņi
     "termopasta": re.compile(
         r"past|grease|compound|termo|thermal ?pad|špakt|spilv|plāksn|metāl|cryofuze|paliktn|\bpads?\b|putty|phasesheet|kryosheet|\bsheet\b|heat absorber|siltuma izkliedētāja"
@@ -212,6 +222,15 @@ _DENY_RE = {"videokartes": re.compile(
         r"|m\.2\b|\bssd\b|nvme|logotip|\blogo\b|tīrīš|\bipa\b|isopropy|clean|rotaļ|plīš|plush|leantoys|dinozaur|fidget|riepu|mērītāj|skrūv|griezēj|termopudel|thermos|\bfiltr|dust filter|spilventiņ|ptm7950|mounting kit|montāžas komplekt|mocowa|thinkcentre|\btoy\b"
         r"|dzesēšanas sistēmas de|cooling system part|ūdens bloks|\bwater ?block\b|\bWB\b|\bEK-FC|EK-Quantum Torque|sūknis|\bpump\b|terminālis|\bterminal\b|adapter|šķidrums|coolant|kristāli|\bradiators\b|radiatora bloks|fitting|eiszapfen|eisfluegel|eisdecke|vairāku barošanas|do wentylatorów|splitter|sadalītāj|^[A-Za-z][\w!.-]*(?:\s[A-Za-z][\w!.-]*)?\s[\d-]{5,}\s*$",
         re.I),
+    "monitori": re.compile(r"stiprinājum|kronšte|turētāj|holder|\bmount|\barm\b|\barms\b|statīv|\bstand\b(?!.*monitor)|kabelis|cable|privacy|privātum|filtr|tīrīš|clean|light ?bar|apgaismojum|lamp|soundbar|skaļrun|speaker|aizsarg|protector|adapter|\bdock|kvm|switch\b|projektor|projector|\btv\b|televiz|planšet|tablet|interaktīv|interactive|touch kiosk|signage", re.I),
+    "portativie-datori": re.compile(r"\bsoma\b|\bbag\b|backpack|mugursom|sleeve|maciņ|\bcase\b|lādētāj|charger|adapter|\bpsu\b|barošanas|baterij|battery|akumul|\bdock|stacij|\bstand\b|statīv|paliktn|cooling pad|dzesēšanas paliktn|klaviat|keyboard|\bpele\b|\bmouse\b|aizsarg|protector|plēve|film\b|skin|uzlīm|vāciņ|\bcover\b|lock\b|slēdzen|ekrāna matrica|\blcd\b|displejs|matrica|atmiņ|\bram\b|\bssd\b|cietais|kabelis|cable|replicator|rezerves|spare", re.I),
+    "spelu-datori": re.compile(r"monitor|laptop|notebook|portatīv|klēpjdator|klaviat|keyboard|\bpele\b|\bmouse\b|austiņ|headset|korpuss\b|\bcase\b(?!.*(?:rtx|ryzen|core))|videokarte$|\bkrēsl|chair", re.I),
+    "ruteri": re.compile(r"antena|antenna|kabelis|cable|stiprinājum|\bmount|barošanas|power supply|adapter(?!.*(?:router|rūter))|\bpoe\b injector|injektor|\bsfp\b|switch\b|komutator|\bcard\b|karte|usb wi-?fi|usb adapter|pcie|access point|piekļuves punkt|\bcpe\b|\bltu\b|powerline|range extender|pastiprinātāj|repeater", re.I),
+    "arejie-diski": re.compile(r"enclosure|korpus|\bcase\b|maciņ|soma|kabelis|cable|\bdock|stacij|adapter|reader|lasītāj|\bnas\b|bez diska|without (?:hdd|disk)|\bmicro ?sd|\bsd card|atmiņas kart|zibatm|flash drive|pendrive", re.I),
+    "usb-zibatmina": re.compile(r"micro ?sd|\bsd\b|\bsdxc\b|\bsdhc\b|memory card|atmiņas kart|lasītāj|reader|\bhub\b|centrmezgl|adapter|kabelis|cable|\bssd\b|\bhdd\b|lādētāj|charger|ventilator|\bfan\b|lamp|gaism|\blight\b|\bled\b|klaviat|\bpele\b|mouse|skaļrun|speaker|\bkey\b|yubi|security key|\bbluetooth\b|wi-?fi|dongle|ethernet|lan\b", re.I),
+    "web-kameras": re.compile(r"statīv|tripod|\bstand\b|stiprinājum|\bmount|vāciņ|\bcover\b|privacy|ring ?light|gaismas gredz|lamp|\blight\b|kabelis|cable|adapter|drošības kamera|ip kamera|\bip cam|novērošan|surveillance|dashcam|videoreģistr|action cam|sporta kamera|gopro|insta360|dron", re.I),
+    "mikrofoni": re.compile(r"statīv|\bstand\b|\barm\b|boom|pop ?filt|filtr|shock ?mount|stiprinājum|\bmount|kabelis|cable|adapter|foam|windscreen|vēja|sūklis|\bxlr\b(?!.*mikrofon)|austiņ|headset|skaļrun|speaker|karaoke|kaklasait|lavalier|lapel|ierakstītāj|recorder|interfeis|interface|mixer|mikser", re.I),
+    "kabeli-adapteri": re.compile(r"lādētāj|charger|barošanas|power ?(?:supply|adapter)|\bhub\b|centrmezgl|\bdock|stacij|stiprinājum|\bmount|kronšte|\btv\b|televiz|splitter(?!.*hdmi)|extender|pagarinātāj(?!.*(?:hdmi|usb))|kvm|capture|uztveršan|grabber|matrix|switch\b|pārslēgs|monitor\b|\bssd\b|enclosure|korpus|\bcase\b|maciņ", re.I),
     "spelu-peles": re.compile(r"paliktn|mouse ?pad|mousepad|bungee|grip tape|skates|kājiņ|\bfeet\b|komplekt|\bset\b|\bcombo\b|klaviat|keyboard", re.I),
     "spelu-klaviaturas": re.compile(r"keycap|taustiņu vāciņ|wrist|plaukstas|ipad|planšet|tablet|\bfolio\b|\bcase\b|maciņ|kabelis|cable|switch(?:es)? (?:set|pack)|slēdži", re.I),
     "spelu-austinas": re.compile(r"ausu spilven|ear ?pads?|\bstand\b|statīv|turētāj|kabelis|cable|adapter|mikrofon(?!s?\b.*austiņ)", re.I),
@@ -241,7 +260,9 @@ _PSU_SMALL = re.compile(r"zasila|netzteil|klēpjdator|laptop|notebook|\busb\b|us
 MAX_PRICE = {"korpusi": 3000, "barosanas-bloki": 3000, "matesplates": 5000, "operativa-atmina": 30000,
              "ssd": 40000, "procesori": 30000, "videokartes": 100000,
              "dzesetaji": 2000, "hdd": 10000, "skanas-kartes": 3000, "diskdzini": 1000, "termopasta": 300, "konsoles": 3000, "konsolu-aksesuari": 1000,
-             "speles": 200, "spelu-pultis": 2500, "spelu-austinas": 1000, "spelu-klaviaturas": 800, "spelu-peles": 500, "pelu-paliktni": 300, "spelu-kresli": 2000, "vr-brilles": 3000}
+             "speles": 200, "spelu-pultis": 2500, "spelu-austinas": 1000, "spelu-klaviaturas": 800, "spelu-peles": 500, "pelu-paliktni": 300, "spelu-kresli": 2000, "vr-brilles": 3000,
+             "monitori": 5000, "portativie-datori": 8000, "spelu-datori": 10000, "ruteri": 1500, "arejie-diski": 3000,
+             "usb-zibatmina": 500, "web-kameras": 500, "mikrofoni": 1500, "kabeli-adapteri": 200}
 
 
 def is_accessory(title: str) -> bool:
@@ -253,6 +274,11 @@ _COOL_POS = re.compile(r"fan|ventil|wentyl|l[uü]fter|cool|dzes|aio\b|liquid|š�
 _COOL_ACC = re.compile(r"\bNM-[A-Z]|\bNA-(?!FK)[A-Z]|antywibr|kołk|kolki|anti-?vibration|\brumba\b|^(?!.*\b(?:pack|fans?|ventilator\w*)\b).*\bhub\b|\bfan hub\b(?!.*pack)|kontrolieris|vibrācij|atvienošan|anti-?vibr|metāla|grill|\breste\b|^montāž|montāžas kom|pagarinātāj|\bCL-O\d|\bCL-W\d{3}-\w+-A\s+(?:datora dzesēšanas|computer cool)|^Thermaltake CL-W\d{3}-[\w-]+$|\bpacific\b|G\s?1/4|PETG|\btube\b(?! fan)|caurules|concentrate|\b\d(?:[.,]\d)?\s?g\b|seagate|CLR-M2|ZM-MH10", re.I)
 
 
+def _core_brand(t: str) -> str | None:
+    b = brand_of(t)
+    return None if b in _PERIPH_NAMES else b
+
+
 def is_junk(title: str, category: str | None = None) -> bool:
     """True, ja nosaukums nav komponente, ir atjaunota prece vai tikai zīmola nosaukums (piem. "AMD")."""
     t = (title or "").strip()
@@ -261,7 +287,9 @@ def is_junk(title: str, category: str | None = None) -> bool:
     j = _JUNK_RE.search(t)
     # termopastas kategorijā pati termopasta nav lieka; konsoļu komplektos mēdz būt "charging" u.c.
     if j and not (category == "termopasta" and re.search(r"paste|termopast", j.group(0), re.I)) \
-            and not (category == "konsolu-aksesuari" and re.search(r"charging|dock|kabelis|cable", j.group(0), re.I)):
+            and not (category == "konsolu-aksesuari" and re.search(r"charging|dock|kabelis|cable", j.group(0), re.I)) \
+            and not (category == "kabeli-adapteri" and re.search(r"cable|kabelis|riser", j.group(0), re.I)) \
+            and not (category in ("portativie-datori", "monitori", "spelu-datori", "web-kameras", "ruteri") and re.search(r"charging|dock|\bcable-", j.group(0), re.I)):
         return True
     must = _MUST_RE.get(category or "")
     if must and not must.search(t):
@@ -273,10 +301,10 @@ def is_junk(title: str, category: str | None = None) -> bool:
     if category == "dzesetaji" and re.search(r"akumulator|lamborghini|sastatn|scaffold|rusztowan|ride-?on|bērnu|\bauto\b|\bcars?\b|4x4|pinokio|\bmāja\b|videoreģistr|dashcam|teleskop|stipr[iī]nājum|\bskava\b|eiskoffer|koferis|\bcase\b.*tool|instrument", t, re.I):
         return True
     # dzesētāji: jābūt skaidri redzamam, ka tas ir ventilators/dzesētājs (vārds, izmērs vai zināms ražotājs), un tas nav piederums (rumba, reste, stiprinājums, savienojums)
-    if category == "dzesetaji" and (_COOL_ACC.search(t) or not (_COOL_POS.search(t) or brand_of(t))):
+    if category == "dzesetaji" and (_COOL_ACC.search(t) or not (_COOL_POS.search(t) or _core_brand(t))):
         return True
     # baltais saraksts: datora barošanas blokam jābūt zināmam ražotājam vai skaidrai jaudai (piem. 500W)
-    if category == "barosanas-bloki" and not brand_of(t) and not re.search(r"\b\d{3,4}\s?(?:W|Watt|vat)", t, re.I):
+    if category == "barosanas-bloki" and not _core_brand(t) and not re.search(r"\b\d{3,4}\s?(?:W|Watt|vat)", t, re.I):
         return True
     deny = _DENY_RE.get(category or "")
     return bool(deny and deny.search(t))
@@ -445,7 +473,7 @@ def storage_model(title: str) -> dict | None:
 
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model,
              "korpusi": generic_model, "dzesetaji": generic_model, "skanas-kartes": generic_model,
-             "ssd": storage_model, "hdd": storage_model}
+             "ssd": storage_model, "hdd": storage_model, "arejie-diski": storage_model, "usb-zibatmina": storage_model}
 
 
 # ---------- ražotājs (zīmols) ----------
@@ -493,6 +521,20 @@ _BRANDS = [
     ("Sony", r"\bsony\b|playstation"), ("Nintendo", r"nintendo"), ("Microsoft", r"microsoft|xbox"),
     ("Valve", r"\bvalve\b|steam deck"), ("RoGer", r"\broger\b"), ("Anbernic", r"anbernic"),
 ]
+# datoru un perifērijas zīmoli (monitori, rūteri, kameras...) - tie neder kā "datora detaļas" pazīme dzesētājiem / barošanas blokiem
+_PERIPH_BRANDS = [
+    ("AOC", r"\baoc\b"), ("BenQ", r"\bbenq\b|\bzowie\b"), ("Philips", r"philips"), ("iiyama", r"iiyama"), ("ViewSonic", r"viewsonic"),
+    ("Eizo", r"\beizo\b"), ("Apple", r"\bapple\b|macbook|\bimac\b"), ("TP-Link", r"tp-?link"), ("Mercusys", r"mercusys"),
+    ("Huawei", r"huawei"), ("ZTE", r"\bzte\b"), ("Xiaomi", r"xiaomi"), ("Netgear", r"netgear"), ("Zyxel", r"zyxel"), ("Tenda", r"\btenda\b"),
+    ("MikroTik", r"mikrotik"), ("Ubiquiti", r"ubiquiti|unifi"), ("Keenetic", r"keenetic"), ("Cudy", r"\bcudy\b"), ("D-Link", r"d-?link"),
+    ("Linksys", r"linksys"), ("Teltonika", r"teltonika"), ("GL.iNet", r"gl\.?inet"), ("Logitech", r"logitech|\blogi\b"),
+    ("Razer", r"\brazer\b"), ("HyperX", r"hyperx"), ("SteelSeries", r"steelseries"), ("Elgato", r"elgato"), ("Trust", r"\btrust\b"),
+    ("Shure", r"\bshure\b"), ("Rode", r"\br[oø]de\b"), ("Fifine", r"fifine"), ("Maono", r"maono"), ("Thronmax", r"thronmax"),
+    ("Medion", r"medion"), ("Dynabook", r"dynabook"), ("Alienware", r"alienware"), ("Prestigio", r"prestigio"),
+    ("Hama", r"\bhama\b"), ("Vention", r"vention"), ("Club3D", r"club\s?3d"), ("Insta360", r"insta360"),
+]
+_PERIPH_NAMES = {n for n, _ in _PERIPH_BRANDS}
+_BRANDS += _PERIPH_BRANDS
 # mikroshēmu ražotāji - tikai ja nav atrasts neviens cits (piem. videokartei "NVIDIA" nav kartes ražotājs)
 _CHIP_BRANDS = [("AMD", r"\bamd\b|ryzen|radeon|epyc|athlon"), ("Intel", r"intel|\bcore\s?i\d|xeon|pentium|celeron"),
                 ("NVIDIA", r"nvidia|geforce|quadro")]

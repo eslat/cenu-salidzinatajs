@@ -395,3 +395,10 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .p-chart{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.p-chart .panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.p-chart h3{margin:0;font-size:15px}.p-chart{margin-top:12px}.p-chart .spark-btn{margin-bottom:0}
 @media(min-width:761px){.p-head{align-items:stretch}.p-head>.img-well.lg{aspect-ratio:auto;min-height:225px}.p-head>.p-spark{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 16px 12px}.p-head>.p-spark>*:first-child{border-top:0;margin-top:0}}
 .p-head>.p-spark:not(:has(*)){display:none}
+/* "Datori un perifērija" ikona: uzvedot peli, ekrānā pa vienai "ieslēdzas" rindiņas */
+.sec-btn .lap-ic{width:48px;height:34px}
+.lap-ic .ln{stroke-dasharray:30;stroke-dashoffset:0}
+.sec:hover .lap-ic .ln,.sec.open .lap-ic .ln,#drawer-secs button:hover .lap-ic .ln{animation:lntype 1.6s ease-out 1}
+.lap-ic .l2{animation-delay:.2s!important}.lap-ic .l3{animation-delay:.4s!important}
+@keyframes lntype{0%{stroke-dashoffset:30}60%,100%{stroke-dashoffset:0}}
+.sec.open .lap-ic,.sec-btn.on .lap-ic{color:var(--accent)}

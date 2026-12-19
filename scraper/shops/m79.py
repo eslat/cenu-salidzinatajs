@@ -27,6 +27,7 @@ class M79(Shop):
         "hdd": "https://www.m79.lv/c/category/Cietie+diski+(HDD)",
         "diskdzini": "https://www.m79.lv/c/category/Diskdzini+(Blu-Ray,+CD,+DVD)",
         "termopasta": "https://www.m79.lv/c/category/Termopasta+datoram",
+        "portativie-datori": "https://www.m79.lv/c/category/Laptopi=portativie+datori",
     }
 
     def page_url(self, first_url: str, page: int) -> str:

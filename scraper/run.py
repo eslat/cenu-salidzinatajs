@@ -229,6 +229,29 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
     }
 
 
+# lēnās (lielās, retāk mainīgās) kategorijas skrāpē pārmaiņus: vienā palaidienā A grupu, nākamajā B;
+# neskrāpētajām paturam iepriekšējā palaidiena piedāvājumus, lai viss palaidiens nebūtu pārāk garš
+ROTATION = [
+    {"monitori", "portativie-datori", "spelu-datori", "ruteri", "arejie-diski", "spelu-austinas", "spelu-kresli"},
+    {"usb-zibatmina", "web-kameras", "mikrofoni", "kabeli-adapteri", "spelu-klaviaturas", "spelu-peles", "pelu-paliktni", "speles", "vr-brilles"},
+]
+_CARRY_KEYS = ("title", "price", "url", "shop_sku", "in_stock", "image", "image_fb", "mpn", "shop")
+
+
+def previous_offers(path: Path = OUT) -> tuple[int, dict]:
+    """Iepriekšējā offers.json: rotācijas numurs un {(veikals, kategorija): [piedāvājumi]}."""
+    try:
+        prev = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return -1, {}
+    out: dict = {}
+    for cat, products in prev.get("categories", {}).items():
+        for p in products:
+            for o in p["offers"]:
+                out.setdefault((o.get("shop"), cat), []).append({k: o[k] for k in _CARRY_KEYS if k in o})
+    return int(prev.get("rotation", -1)), out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--category", action="append", help="piem. videokartes (noklusēti visas)")
@@ -236,6 +259,9 @@ def main():
 
     raw: dict[str, list[dict]] = {}
     shops_meta, shops = {}, {}
+    prev_rot, prev = previous_offers()
+    rot = (prev_rot + 1) % len(ROTATION)
+    skip = set().union(*(g for i, g in enumerate(ROTATION) if i != rot)) if not args.category else set()
     for cls in SHOPS:
         shop = cls()
         shops[shop.id] = shop
@@ -245,6 +271,10 @@ def main():
     def scrape_shop(shop):
         got, log = {}, []
         for cat in args.category or list(shop.categories):
+            if cat in skip and prev.get((shop.id, cat)):
+                got[cat] = [dict(o) for o in prev[(shop.id, cat)]]
+                log.append(f"[{shop.id}] {cat}: šoreiz izlaists, paturēti {len(got[cat])} iepriekšējie")
+                continue
             log.append(f"[{shop.id}] {cat} ...")
             try:
                 items = shop.scrape_category(cat)
@@ -285,6 +315,7 @@ def main():
         print("Nekas netika savākts - offers.json netiek pārrakstīts.")
         return 1
     data = build(raw, shops_meta)
+    data["rotation"] = rot
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     update_history(data)
     update_offer_history(data)

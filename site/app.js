@@ -22,9 +22,19 @@ const CATEGORIES = [
   { id: "spelu-kresli", name: "Spēļu un datorkrēsli", sec: "games" },
   { id: "vr-brilles", name: "VR brilles", sec: "games" },
   { id: "konsolu-aksesuari", name: "Konsoļu aksesuāri", sec: "games" },
+  { id: "spelu-datori", name: "Spēļu datori", sec: "games" },
+  { id: "portativie-datori", name: "Portatīvie datori", sec: "periph" },
+  { id: "monitori", name: "Monitori", sec: "periph" },
+  { id: "ruteri", name: "Rūteri un WiFi", sec: "periph" },
+  { id: "arejie-diski", name: "Ārējie diski", sec: "periph" },
+  { id: "usb-zibatmina", name: "USB zibatmiņas", sec: "periph" },
+  { id: "web-kameras", name: "Web kameras", sec: "periph" },
+  { id: "mikrofoni", name: "Mikrofoni", sec: "periph" },
+  { id: "kabeli-adapteri", name: "Kabeļi un adapteri (HDMI, DP, USB-C)", sec: "periph" },
 ];
 // galvenās sadaļas augšējā joslā (katrai sava ikona)
-const SECTIONS = [{ id: "pc", name: "Datoru komponentes" }, { id: "games", name: "Spēļu zona" }];
+const SECTIONS = [{ id: "pc", name: "Datoru komponentes" }, { id: "periph", name: "Datori un perifērija" }, { id: "games", name: "Spēļu zona" }];
+const secIcon = (id) => (id === "games" ? padIcon() : id === "periph" ? lapIcon() : gpuIcon());
 const MAX_COMPARE = 3;
 // Atlaižu kodu panelis pagaidām izslēgts; kad būs kodi, ieliec true
 const SHOW_COUPONS = false;
@@ -124,12 +134,31 @@ Object.assign(PH_ICONS, {
   "spelu-kresli": PH(`<path d="M22 4h20c3 0 4 2 4 5l-2 24H20L18 9c0-3 1-5 4-5z" fill="#f2665e"/><path d="M26 8h12l-1 20H27z" fill="#3a3f47" stroke-width="1.4"/>
     <rect x="16" y="32" width="32" height="7" rx="3" fill="#3a3f47"/><path d="M12 26v10h6M52 26v10h-6" fill="none" stroke-width="2.6"/><path d="M32 39v10M20 56l12-7 12 7M32 49v8" fill="none" stroke-width="2.8"/>
     <circle cx="20" cy="57" r="2.4" fill="#1d2330"/><circle cx="44" cy="57" r="2.4" fill="#1d2330"/><circle cx="32" cy="59" r="2.4" fill="#1d2330"/>`),
+  monitori: PH(`<rect x="3" y="6" width="58" height="38" rx="3" fill="#3a3f47"/><rect x="7" y="10" width="50" height="30" rx="1.5" fill="#64b5f6"/><path d="M12 34l12-12 8 8 6-5 12 9z" fill="#2e8b57" stroke-width="1.6"/><circle cx="46" cy="18" r="3.4" fill="#f2c14e" stroke-width="1.4"/>
+    <path d="M28 44v8M36 44v8" fill="none" stroke-width="3"/><rect x="18" y="52" width="28" height="5" rx="2" fill="#3a3f47"/>`),
+  "portativie-datori": PH(`<rect x="10" y="8" width="44" height="32" rx="3" fill="#3a3f47"/><rect x="14" y="12" width="36" height="24" rx="1" fill="#8fd3fe"/><path d="M18 18h18M18 24h24M18 30h14" fill="none" stroke="#fff" stroke-width="2.4"/>
+    <path d="M3 44h58l-4 8H7z" fill="#c9d1db"/><path d="M27 44v2h10v-2" fill="none"/>`),
+  "spelu-datori": PH(`<rect x="18" y="4" width="30" height="54" rx="3" fill="#3a3f47"/><path d="M22 10v42" fill="none" stroke="#f2665e" stroke-width="2.4"/><circle cx="35" cy="20" r="7" fill="none" stroke="#b388ff" stroke-width="2.4"/><circle cx="35" cy="40" r="7" fill="none" stroke="#64b5f6" stroke-width="2.4"/>
+    <path d="M22 58v3h6v-3M38 58v3h6v-3" fill="#1d2330"/>`),
+  ruteri: PH(`<rect x="6" y="36" width="52" height="16" rx="4" fill="#e9edf2"/><path d="M14 36L10 10M50 36l4-26" fill="none" stroke-width="3"/>${[16, 24, 32, 40].map((x, i) => `<circle cx="${x}" cy="44" r="2" fill="${["#7ed957", "#7ed957", "#64b5f6", "#f2c14e"][i]}" stroke-width="1"/>`).join("")}
+    <path d="M24 22a12 12 0 0 1 16 0M28 27a6 6 0 0 1 8 0" fill="none" stroke="#4a7fd4" stroke-width="2.6"/><circle cx="32" cy="31" r="1.8" fill="#4a7fd4"/>`),
+  "arejie-diski": PH(`<rect x="12" y="4" width="40" height="52" rx="6" fill="#4a7fd4"/><rect x="18" y="10" width="28" height="18" rx="2" fill="#8fd3fe" stroke-width="1.4"/><circle cx="32" cy="46" r="2" fill="#7ed957" stroke-width="1.2"/>
+    <path d="M32 56v4h10" fill="none" stroke-width="2.6"/><rect x="42" y="56" width="9" height="7" rx="1.5" fill="#c9d1db"/>`),
+  "usb-zibatmina": PH(`<g transform="rotate(-30 32 32)"><rect x="20" y="14" width="24" height="38" rx="4" fill="#f2665e"/><rect x="24" y="2" width="16" height="13" rx="1" fill="#c9d1db"/><rect x="27" y="6" width="3.5" height="3.5" fill="#3a3f47" stroke="none"/><rect x="33.5" y="6" width="3.5" height="3.5" fill="#3a3f47" stroke="none"/>
+    <circle cx="32" cy="44" r="3" fill="#fff" stroke-width="1.4"/></g>`),
+  "web-kameras": PH(`<rect x="12" y="8" width="40" height="30" rx="14" fill="#3a3f47"/><circle cx="32" cy="23" r="10" fill="#1d2330"/><circle cx="32" cy="23" r="5" fill="#4a7fd4" stroke-width="1.4"/><circle cx="34" cy="21" r="1.4" fill="#fff" stroke="none"/><circle cx="46" cy="14" r="1.6" fill="#7ed957" stroke-width="1"/>
+    <path d="M32 38v10" fill="none" stroke-width="3"/><path d="M16 56l16-8 16 8z" fill="#c9d1db"/>`),
+  mikrofoni: PH(`<rect x="22" y="4" width="20" height="32" rx="10" fill="#c9d1db"/>${[12, 18, 24].map((y) => `<path d="M24 ${y}h16" fill="none" stroke-width="1.4"/>`).join("")}<path d="M16 26a16 16 0 0 0 32 0" fill="none" stroke-width="3"/>
+    <path d="M32 42v12" fill="none" stroke-width="3"/><rect x="20" y="54" width="24" height="5" rx="2" fill="#3a3f47"/>`),
+  "kabeli-adapteri": PH(`<path d="M14 30c0 18 36 18 36 0" fill="none" stroke-width="3.4"/><rect x="8" y="10" width="12" height="20" rx="2" fill="#3a3f47"/><path d="M9 4h10l1 6H8z" fill="#c9d1db"/>
+    <rect x="44" y="10" width="12" height="20" rx="2" fill="#3a3f47"/><path d="M45 4h10v6H45z" fill="#c9d1db"/><path d="M47 6h6" fill="none" stroke-width="1.2"/>`),
   "vr-brilles": PH(`<path d="M8 22h48c3 0 5 2 5 5v14c0 3-2 5-5 5H42l-5-6h-10l-5 6H8c-3 0-5-2-5-5V27c0-3 2-5 5-5z" fill="#e9edf2"/>
     <rect x="9" y="27" width="18" height="11" rx="3" fill="#3a3f47"/><rect x="37" y="27" width="18" height="11" rx="3" fill="#3a3f47"/><path d="M14 22l4-6h28l4 6" fill="#c9d1db"/>`),
 });
 const catIcon = (cat) => PH_ICONS[cat] || CAT_ICONS[cat] || CAT_ICONS.procesori;
 const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss", dzesetaji: "Dzesētājs", hdd: "Cietais disks", "skanas-kartes": "Skaņas karte", diskdzini: "Diskdzinis", termopasta: "Termopasta", konsoles: "Spēļu konsole", "konsolu-aksesuari": "Konsoles aksesuārs",
-  speles: "Spēle", "spelu-pultis": "Spēļu pults", "spelu-austinas": "Austiņas", "spelu-klaviaturas": "Klaviatūra", "spelu-peles": "Pele", "pelu-paliktni": "Peles paliktnis", "spelu-kresli": "Krēsls", "vr-brilles": "VR brilles" };
+  speles: "Spēle", "spelu-pultis": "Spēļu pults", "spelu-austinas": "Austiņas", "spelu-klaviaturas": "Klaviatūra", "spelu-peles": "Pele", "pelu-paliktni": "Peles paliktnis", "spelu-kresli": "Krēsls", "vr-brilles": "VR brilles",
+  monitori: "Monitors", "portativie-datori": "Portatīvais dators", "spelu-datori": "Spēļu dators", ruteri: "Rūteris", "arejie-diski": "Ārējais disks", "usb-zibatmina": "USB zibatmiņa", "web-kameras": "Web kamera", mikrofoni: "Mikrofons", "kabeli-adapteri": "Kabelis / adapteris" };
 // liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
 const placeholder = (cat) => `<span class="ph"><span class="ph-ic">${catIcon(cat)}</span><span class="ph-t">${esc(CAT_NAMES[cat] || "Prece")}</span><span class="ph-s">Bilde nav pieejama</span></span>`;
 // src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda kategorijas ikonu
@@ -339,6 +368,12 @@ function gpuIcon() {
     ${fan(25)}${fan(49)}<path d="M18 39v6h5.5v-3h2v3H56v-6"/><path stroke-width=".8" d="${[19.8, 21.6].map((x) => `M${x} 40.5v3`).join("")}${[...Array(17)].map((_, i) => `M${27.4 + i * 1.7} 40.5v3`).join("")}"/></svg>`;
 }
 // spēļu pults ikona (pašu zīmēta): uzvedot peli, pogas "nospiežas" un pults nedaudz sašūpojas ~2 sekundes
+// "Datori un perifērija": portatīvais dators; uzvedot peli, ekrānā "ieslēdzas" rindiņas
+function lapIcon() {
+  return `<svg class="lap-ic" viewBox="0 0 68 48" width="68" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="12" y="5" width="44" height="30" rx="3"/><path d="M3 39h62l-3 5H6z"/><path d="M29 39v1.5h10V39"/>
+    <path class="ln l1" d="M18 13h18"/><path class="ln l2" d="M18 19h28"/><path class="ln l3" d="M18 25h22"/></svg>`;
+}
 function padIcon() {
   return `<svg class="pad-ic" viewBox="0 0 68 48" width="68" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><g class="pad">
     <path d="M20 10h28c8 0 12 5 14 13l3 12c1 5-2 9-6 9-3 0-5-2-7-5l-3-4H19l-3 4c-2 3-4 5-7 5-4 0-7-4-6-9l3-12c2-8 6-13 14-13z"/>
@@ -374,11 +409,11 @@ function nav(active) {
   const link = (c) => `<a href="#/k/${c.id}" class="${c.id === active ? "on" : ""} ${n(c.id) ? "" : "soon"}">${c.name}${c.abbr ? ` (${c.abbr})` : ""} <span class="muted">(${n(c.id)})</span></a>`;
   const curSec = CATEGORIES.find((c) => c.id === active)?.sec;
   document.getElementById("cat-nav").innerHTML = SECTIONS.map((sec) => `<div class="sec" data-sec="${sec.id}"><button type="button" class="sec-btn ${curSec === sec.id ? "on" : ""}" aria-haspopup="true" aria-expanded="false">
-    ${sec.id === "games" ? padIcon() : gpuIcon()}
+    ${secIcon(sec.id)}
     <span>${sec.name}</span></button><div class="mega">${CATEGORIES.filter((c) => c.sec === sec.id).map(link).join("")}</div></div>`).join("");
   // ☰ izvēlne: kreisajā pusē sadaļas, labajā izvēlētās sadaļas kategorijas
   const pick = state.drawerSec || curSec || "pc";
-  document.getElementById("drawer-secs").innerHTML = SECTIONS.map((sec) => `<button type="button" data-dsec="${sec.id}" class="${sec.id === pick ? "on" : ""}">${sec.id === "games" ? padIcon() : gpuIcon()}<span>${sec.name}</span></button>`).join("");
+  document.getElementById("drawer-secs").innerHTML = SECTIONS.map((sec) => `<button type="button" data-dsec="${sec.id}" class="${sec.id === pick ? "on" : ""}">${secIcon(sec.id)}<span>${sec.name}</span></button>`).join("");
   document.getElementById("drawer-nav").innerHTML = CATEGORIES.filter((c) => c.sec === pick).map(link).join("");
   updCmpCount();
 }
@@ -945,6 +980,95 @@ function accInfo(t) {
     : /headset|austiņ|słuchawk/i.test(t) ? ACC_TYPES[6] : "Cits";
   return { _atype: ty, _plat: consoleInfo(t)._plat, _color: colorOf(t) };
 }
+// ---------- datori un perifērija ----------
+const inchOf = (t, lo, hi) => {
+  const m = /(\d{2}(?:[.,]\d{1,2})?)\s?(?:"|”|″|''|’’|-?collu|coll\b|-?inch|in\b|col\b)/i.exec(t);
+  let v = m ? +m[1].replace(",", ".") : null;
+  if (!v) { const c = /\b(\d{2,3}(?:[.,]\d)?)\s?cm\b/i.exec(t); if (c) v = Math.round((+c[1].replace(",", ".") / 2.54) * 10) / 10; }
+  return v && v >= lo && v <= hi ? v : null;
+};
+const RES_ORDER = ["8K", "5K un vairāk", "4K UHD (3840×2160)", "Ultraplats 3440×1440", "QHD 2K (2560×1440)", "Ultraplats 2560×1080", "Full HD (1920×1080)", "HD (1280×720)", "Zemāka"];
+function resOf(t) {
+  const m = /\b(\d{3,4})\s?[x×*]\s?(\d{3,4})\b/.exec(t);
+  const w = m ? +m[1] : 0, h = m ? +m[2] : 0;
+  if (w >= 7680 || /\b8k\b/i.test(t)) return RES_ORDER[0];
+  if (w >= 5120 || /\b[56]k\b/i.test(t)) return RES_ORDER[1];
+  if (w === 3840 || h === 2160 || /\b4k\b|\buhd\b|2160p/i.test(t)) return RES_ORDER[2];
+  if (w === 3440 || /uwqhd|wqhd\+/i.test(t)) return RES_ORDER[3];
+  if (w === 2560 && h === 1440 || /\bw?qhd\b|\b2k\b|1440p/i.test(t)) return RES_ORDER[4];
+  if (w === 2560 && h === 1080 || /\bwfhd\b|uwfhd/i.test(t)) return RES_ORDER[5];
+  if (w === 1920 || h === 1080 || /\bfhd\b|full ?hd|1080p/i.test(t)) return RES_ORDER[6];
+  if (h === 720 || w === 1280 || /\b720p\b|\bhd ready\b/i.test(t)) return RES_ORDER[7];
+  return m ? RES_ORDER[8] : null;
+}
+const resRank = (v) => (v ? RES_ORDER.length - RES_ORDER.indexOf(v) : null);
+const PANELS = ["OLED", "IPS", "VA", "TN"];
+function monitorInfo(t) {
+  const hz = numIn(/(\d{2,3})\s?Hz\b/gi, t, 50, 600);
+  const ms = /(\d(?:[.,]\d{1,2})?)\s?ms\b/i.exec(t);
+  const panel = /oled/i.test(t) ? "OLED" : /\bips\b|ahva|\bpls\b|nano ?ips|fast ?ips|rapid ?ips/i.test(t) ? "IPS" : /\bva\b|\bmva\b|\bsva\b/i.test(t) ? "VA" : /\btn\b/i.test(t) ? "TN" : null;
+  return { _inch: inchOf(t, 15, 65), _hz: hz, _res: resOf(t), _panel: panel, _ms: ms ? +ms[1].replace(",", ".") : null,
+    _curved: /curved|izliekt|zakrzywion|\b(?:1000|1500|1800|1900|2300|3800)R\b/i.test(t) ? "Izliekts" : null, _color: colorOf(t) };
+}
+// portatīvie un spēļu datori: procesors, atmiņa, disks, videokarte, operētājsistēma
+function cpuFam(t) {
+  let m;
+  if ((m = /core\s?ultra\s?(\d)/i.exec(t))) return `Intel Core Ultra ${m[1]}`;
+  if ((m = /\bcore\s?(?:™\s?)?(i[3579])\b|\b(i[3579])-\d{4,5}/i.exec(t))) return `Intel Core ${(m[1] || m[2]).toLowerCase()}`;
+  if ((m = /\bcore\s?([3579])\b(?!\s?(?:gb|tb))/i.exec(t))) return `Intel Core ${m[1]}`;
+  if ((m = /ryzen\s?(?:ai\s?)?(\d)\b/i.exec(t))) return `AMD Ryzen ${m[1]}`;
+  if (/macbook|imac|mac mini|apple/i.test(t) && (m = /\b(M[1-5])(?:\s?(pro|max|ultra))?\b/i.exec(t))) return `Apple ${m[1].toUpperCase()}${m[2] ? " " + m[2][0].toUpperCase() + m[2].slice(1).toLowerCase() : ""}`;
+  if (/snapdragon/i.test(t)) return "Snapdragon";
+  if (/celeron|pentium|\bN[12]00\b|\bN\d{3,4}\b|athlon/i.test(t)) return "Intel / AMD pamata (lēnāks)";
+  return null;
+}
+function pcInfo(t) {
+  const tb = /(\d)\s?TB\b/i.exec(t);
+  const ssd = /(\d{3,4})\s?GB\s?(?:SSD|NVMe|M\.2|PCIe|eMMC|UFS)|(?:SSD|NVMe|storage|disks?)\s?:?\s?(\d{3,4})\s?GB/i.exec(t);
+  const gbAll = [...t.matchAll(/\b(\d{1,4})\s?GB\b/gi)].map((m) => +m[1]);
+  const ramM = /\b(\d{1,3})\s?GB\s?(?:RAM|DDR|LPDDR|unified|operatīv)|(?:RAM|atmiņa)\s?:?\s?(\d{1,3})\s?GB/i.exec(t);
+  const ram = ramM ? +(ramM[1] || ramM[2]) : gbAll.find((x) => [4, 8, 12, 16, 18, 24, 32, 36, 48, 64, 96, 128].includes(x)) || null;
+  const disk = tb ? +tb[1] * 1000 : ssd ? +(ssd[1] || ssd[2]) : gbAll.filter((x) => x >= 128 && x !== ram).sort((a, b) => b - a)[0] || null;
+  const g = /\b(RTX|GTX)\s?(?:PRO\s?)?(\d{3,4}\s?(?:Ti|Super)?)|radeon\s?(RX\s?\d{4}\w*)|\barc\s?([AB]\d{3})/i.exec(t);
+  const gpu = g ? (g[1] ? `NVIDIA ${g[1].toUpperCase()} ${g[2].replace(/\s+/g, " ")}` : g[3] ? `AMD Radeon ${g[3].toUpperCase()}` : `Intel Arc ${g[4].toUpperCase()}`) : null;
+  const os = /windows|win\s?1[01]|\bw1[01]\b/i.test(t) ? "Ar Windows" : /macos|macbook|imac|mac mini/i.test(t) ? "macOS (Apple)" : /chrome ?os|chromebook/i.test(t) ? "ChromeOS" : /no ?os|bez os|bez operētāj|freedos|\bdos\b|linux|ubuntu/i.test(t) ? "Bez Windows" : null;
+  return { _lscr: inchOf(t, 10, 19), _lcpu: cpuFam(t), _lram: ram && ram <= 256 ? ram : null, _ldisk: disk && disk <= 16000 ? disk : null,
+    _lgpu: gpu || (/rtx|gtx|radeon rx/i.test(t) ? "Atsevišķa videokarte" : null), _gpuk: gpu ? "Ar atsevišķu videokarti (spēlēm)" : null, _los: os, _res: resOf(t), _hz: numIn(/(\d{2,3})\s?Hz\b/gi, t, 60, 500) };
+}
+// rūteri: WiFi standarts, ātrums, veids
+function routerInfo(t) {
+  const wifi = /wi-?fi\s?7|\bBE\d{3,5}\b|802\.11\s?be/i.test(t) ? "WiFi 7" : /wi-?fi\s?6e|\bAXE\d{3,5}\b|6\s?GHz/i.test(t) ? "WiFi 6E"
+    : /wi-?fi\s?6|\bAX\d{3,5}\b|802\.11\s?ax/i.test(t) ? "WiFi 6" : /wi-?fi\s?5|\bAC\d{3,4}\b|802\.11\s?ac/i.test(t) ? "WiFi 5" : /\bN\d{3}\b|802\.11\s?n|wi-?fi\s?4/i.test(t) ? "WiFi 4" : null;
+  const sp = /\b(?:BE|AXE|AX|AC|N)(\d{3,5})\b/i.exec(t);
+  const type = /\bmesh\b|\bdeco\b|orbi|zenwifi|velop|eero/i.test(t) ? "Mesh (visai mājai)" : /\b[45]g\b|\blte\b|sim/i.test(t) ? "Ar SIM karti (4G / 5G)" : "Parastais rūteris";
+  return { _wifi: wifi, _rspeed: sp ? +sp[1] : null, _rtype: type };
+}
+// ārējie diski un USB zibatmiņas
+function extInfo(t) {
+  const tb = /(\d+(?:[.,]\d+)?)\s?TB/i.exec(t), gb = /\b(\d{1,4})\s?GB\b/i.exec(t);
+  const cap = tb ? Math.round(+tb[1].replace(",", ".") * 1000) : gb ? +gb[1] : null;
+  const ssd = /ssd|nvme|\bT[579]\b|extreme portable|\bX[69]\b|\bX10\b|\bP[35]\d0\b|\bSE ?\d|shield|portable ssd|firecuda gaming ssd/i.test(t);
+  const conn = /thunderbolt/i.test(t) ? "Thunderbolt" : /usb-?c|type-?c|\bc\b ?(?:un|and|\/) ?a\b|dual/i.test(t) ? "USB-C" : /usb\s?3|usb\s?3\.\d|gen\s?\d/i.test(t) ? "USB 3" : /usb\s?2/i.test(t) ? "USB 2.0" : null;
+  return { _cap: cap, _gbx: cap, _xtype: ssd ? "SSD (ātrs)" : /hdd|hard|cietais|passport|elements|expansion|one touch|canvio|basics|\b2[.,]5\b|\b3[.,]5\b/i.test(t) ? "HDD (parastais)" : null, _xconn: conn, _color: colorOf(t) };
+}
+const camRes = (t) => (/\b4k\b|2160p|uhd/i.test(t) ? "4K" : /\b2k\b|1440p|qhd/i.test(t) ? "2K (1440p)" : /1080p?|full ?hd|\bfhd\b|\bc9[23]\d\b|\bc920|brio 100|streamcam/i.test(t) ? "Full HD (1080p)" : /\b720p?\b|\bhd\b/i.test(t) ? "HD (720p)" : null);
+const CAMRES = ["4K", "2K (1440p)", "Full HD (1080p)", "HD (720p)"];
+function micInfo(t) {
+  const usb = /\busb\b|usb-?c/i.test(t), xlr = /\bxlr\b/i.test(t);
+  const conn = usb && xlr ? "USB un XLR" : usb ? "USB" : xlr ? "XLR (studijas)" : /wireless|bezvadu|bluetooth|2[.,]4\s?g/i.test(t) ? "Bezvadu" : /3[.,]5\s?mm|jack|ligzd/i.test(t) ? "3,5 mm" : null;
+  return { _conn: conn, _rgb: /\brgb\b|argb/i.test(t) ? "Ir" : null, _color: colorOf(t) };
+}
+const CABLE_RX = [["HDMI", /mini ?hdmi|micro ?hdmi|hdmi/i], ["DisplayPort", /mini ?dp|mini ?displayport|displayport|\bdp\b/i], ["Thunderbolt", /thunderbolt/i], ["USB-C", /usb-?c|type-?c/i], ["DVI", /\bdvi\b/i], ["VGA", /\bvga\b|d-?sub/i]];
+function cableInfo(t) {
+  const hits = CABLE_RX.map(([n, rx]) => [n, rx.exec(t)?.index]).filter(([, i]) => i != null).sort((a, b) => a[1] - b[1]).map(([n]) => n);
+  const ends = [...new Set(hits)].slice(0, 2);
+  const len = /(\d{1,2}(?:[.,]\d{1,2})?)\s?m\b(?!m)/i.exec(t), cm = /\b(\d{2,3})\s?cm\b/i.exec(t);
+  const m = len ? +len[1].replace(",", ".") : cm ? +cm[1] / 100 : null;
+  const v = /hdmi\s?2\.1|\b8k\b|48\s?gb/i.test(t) ? "HDMI 2.1 (8K / 4K 120 Hz)" : /hdmi\s?2\.0|\b4k\b.*60|18\s?gb/i.test(t) ? "HDMI 2.0 (4K 60 Hz)" : /dp\s?2\.[01]|displayport\s?2/i.test(t) ? "DisplayPort 2.x" : /dp\s?1\.4|displayport\s?1\.4/i.test(t) ? "DisplayPort 1.4" : null;
+  return { _kkind: /adapter|adaptér|pāreja|pārveidotāj|converter|konvert/i.test(t) || (/\b(?:male|female)\b/i.test(t) && !m) ? "Adapteris" : "Kabelis",
+    _kconn: ends.length === 2 ? `${ends[0]} → ${ends[1]}` : ends[0] || null, _klen: m && m > 0 && m <= 30 ? m : null, _kver: v };
+}
+const lenFmt = (v) => `${String(v).replace(".", ",")} m`;
 // katras jaunās kategorijas apraksts: info funkcija, lauki, kartiņas rinda, salīdzināšanas rindas
 const EXTRA = {
   dzesetaji: { info: coolerInfo, fill: ["_ctype", "_rad", "_fsize", "_rgb", "_color", "_noise", "_nlbl", "_cfm", "_press", "_rpmx", "_pipes", "_cscore", "_tdp"],
@@ -988,6 +1112,44 @@ const EXTRA = {
   konsoles: { info: consoleInfo, fill: ["_plat", "_cmodel", "_cap", "_gbx", "_cdisc"],
     line: (o) => [o._cmodel || o._plat, o._cap ? capFmt(o._cap) : "", o._cdisc],
     rows: [["Konsole", (o) => o._plat], ["Modelis", (o) => o._cmodel], ["Atmiņa (vieta spēlēm)", (o) => (o._cap ? capFmt(o._cap) : null)], ["Disku lasītājs", (o) => o._cdisc], ["Komplektā", (o) => o._bundle], ["Krāsa", (o) => o._color]] },
+  monitori: { info: monitorInfo, fill: ["_inch", "_hz", "_res", "_panel", "_ms", "_curved"],
+    line: (o) => [o._inch ? `${fmt1(o._inch)}"` : "", o._res, o._hz ? `${o._hz} Hz` : "", o._panel, o._curved],
+    rows: [["Ekrāna izmērs", (o) => (o._inch ? `${fmt1(o._inch)} collas` : null)],
+      ["Izšķirtspēja (asums)", (o) => o._res, (o) => resRank(o._res), true],
+      ["Atjaunošanas biežums", (o) => (o._hz ? `${o._hz} Hz (${o._hz} kadri sekundē)` : null), (o) => o._hz, true],
+      ["Matrica (panelis)", (o) => o._panel], ["Reakcijas laiks", (o) => (o._ms ? `${fmt1(o._ms)} ms` : null), (o) => o._ms, false],
+      ["Izliekts ekrāns", (o) => o._curved], ["Krāsa", (o) => o._color]] },
+  "portativie-datori": { info: pcInfo, fill: ["_lscr", "_lcpu", "_lram", "_ldisk", "_lgpu", "_gpuk", "_los"],
+    line: (o) => [o._lscr ? `${fmt1(o._lscr)}"` : "", o._lcpu, o._lram ? `${o._lram} GB RAM` : "", o._ldisk ? `${capFmt(o._ldisk)} disks` : "", o._lgpu, o._los],
+    rows: [["Ekrāna izmērs", (o) => (o._lscr ? `${fmt1(o._lscr)} collas` : null)], ["Ekrāna asums", (o) => o._res], ["Ekrāna biežums", (o) => (o._hz ? `${o._hz} Hz` : null), (o) => o._hz, true],
+      ["Procesors", (o) => o._lcpu], ["Operatīvā atmiņa (RAM)", (o) => (o._lram ? `${o._lram} GB` : null), (o) => o._lram, true],
+      ["Disks", (o) => (o._ldisk ? capFmt(o._ldisk) : null), (o) => o._ldisk, true], ["Videokarte", (o) => o._lgpu || "Iebūvētā (ne spēlēm)"], ["Operētājsistēma", (o) => o._los]] },
+  "spelu-datori": { info: pcInfo, fill: ["_lcpu", "_lram", "_ldisk", "_lgpu", "_los"],
+    line: (o) => [o._lcpu, o._lgpu, o._lram ? `${o._lram} GB RAM` : "", o._ldisk ? `${capFmt(o._ldisk)} disks` : "", o._los],
+    rows: [["Procesors", (o) => o._lcpu], ["Videokarte", (o) => o._lgpu], ["Operatīvā atmiņa (RAM)", (o) => (o._lram ? `${o._lram} GB` : null), (o) => o._lram, true],
+      ["Disks", (o) => (o._ldisk ? capFmt(o._ldisk) : null), (o) => o._ldisk, true], ["Operētājsistēma", (o) => o._los]] },
+  ruteri: { info: routerInfo, fill: ["_wifi", "_rspeed", "_rtype"],
+    line: (o) => [o._wifi, o._rtype !== "Parastais rūteris" ? o._rtype : "", o._rspeed ? `līdz ${o._rspeed} Mbit/s` : ""],
+    rows: [["WiFi standarts", (o) => o._wifi, (o) => (o._wifi ? +o._wifi.replace(/\D/g, "") + (/E$/.test(o._wifi) ? 0.5 : 0) : null), true],
+      ["Kopējais ātrums", (o) => (o._rspeed ? `līdz ${o._rspeed.toLocaleString("lv-LV")} Mbit/s` : null), (o) => o._rspeed, true], ["Veids", (o) => o._rtype]] },
+  "arejie-diski": { info: extInfo, fill: ["_cap", "_gbx", "_xtype", "_xconn"],
+    line: (o) => [o._cap ? capFmt(o._cap) : "", o._xtype, o._xconn, o._color],
+    rows: [["Apjoms", (o) => (o._cap ? capFmt(o._cap) : null), (o) => o._cap, true], ["Veids", (o) => o._xtype], ["Savienojums", (o) => o._xconn],
+      ["Cena par 1 TB", (o) => (o._cap ? eur((o.price * 1000) / o._cap) : null), (o) => (o._cap ? o.price / o._cap : null), false], ["Krāsa", (o) => o._color]] },
+  "usb-zibatmina": { info: extInfo, fill: ["_cap", "_gbx", "_xconn"],
+    line: (o) => [o._cap ? capFmt(o._cap) : "", o._xconn],
+    rows: [["Apjoms", (o) => (o._cap ? capFmt(o._cap) : null), (o) => o._cap, true], ["Savienojums", (o) => o._xconn],
+      ["Cena par 1 GB", (o) => (o._cap ? eur(o.price / o._cap) : null), (o) => (o._cap ? o.price / o._cap : null), false], ["Krāsa", (o) => o._color]] },
+  "web-kameras": { info: (t) => ({ _camres: camRes(t), _fps: numIn(/(\d{2,3})\s?(?:fps|kadr)/gi, t, 15, 120), _color: colorOf(t) }), fill: ["_camres", "_fps"],
+    line: (o) => [o._camres, o._fps ? `${o._fps} kadri/s` : ""],
+    rows: [["Izšķirtspēja", (o) => o._camres, (o) => (o._camres ? CAMRES.length - CAMRES.indexOf(o._camres) : null), true],
+      ["Kadri sekundē", (o) => (o._fps ? `${o._fps}` : null), (o) => o._fps, true], ["Krāsa", (o) => o._color]] },
+  mikrofoni: { info: micInfo, fill: ["_conn"],
+    line: (o) => [o._conn, o._rgb ? "RGB" : "", o._color],
+    rows: [["Pieslēgums", (o) => o._conn], ["Apgaismojums (RGB)", (o) => o._rgb], ["Krāsa", (o) => o._color]] },
+  "kabeli-adapteri": { info: cableInfo, fill: ["_kconn", "_kver"],
+    line: (o) => [o._kkind, o._kconn, o._klen ? lenFmt(o._klen) : "", o._kver],
+    rows: [["Veids", (o) => o._kkind], ["Savienojums", (o) => o._kconn], ["Garums", (o) => (o._klen ? lenFmt(o._klen) : null)], ["Versija", (o) => o._kver]] },
 };
 // vienreiz katram piedāvājumam aprēķina mikroshēmu, atmiņas veidu un kopnes platumu (no nosaukuma vai modeļa specifikācijas)
 const BRAND_RX = /\b(ASUS|MSI|Gigabyte|ASRock|Biostar|Sapphire|NZXT|Supermicro|Zotac|Palit|PNY|Inno3D|Gainward|XFX|PowerColor|Sparkle|Corsair|Kingston|Samsung|Crucial|Seasonic|be quiet|Lian Li|Fractal|Montech|Deepcool|Cooler Master|Thermaltake|Innovation IT|Origin Storage|Hynix|Mushkin|Arctic|Golden Tiger|Jonsplus|Savio|1stCool|Tecnoware|Aspower|Antec|Azza|Effitek|EuroCase|Dahua|ProXtend|Integral|Eagle Power|Intel|AMD)\b/i;
@@ -1085,6 +1247,23 @@ const FACETS = [
   { id: "ksize", label: "Izmērs", val: (o) => o._ksize, fmt: (v) => v, sort: bySort(["Pilna izmēra", "96% (kompakta)", "TKL (bez ciparu bloka)", "75%", "65%", "60% (mazā)"]) },
   { id: "conn", label: "Savienojums", val: (o) => o._conn, fmt: (v) => v, sort: alpha },
   { id: "hz", label: "Atjaunošanas biežums", val: (o) => o._hz, fmt: (v) => `${v} Hz`, num: true },
+  { id: "inch", label: "Ekrāna izmērs", val: (o) => o._inch || o._lscr, fmt: (v) => `${fmt1(v)} collas`, num: true },
+  { id: "res", label: "Izšķirtspēja (asums)", val: (o) => o._res || o._camres, fmt: (v) => v, sort: bySort([...RES_ORDER, ...CAMRES]) },
+  { id: "panel", label: "Matrica (panelis)", val: (o) => o._panel, fmt: (v) => v, sort: bySort(PANELS) },
+  { id: "curved", label: "Ekrāna forma", val: (o) => o._curved, fmt: (v) => v, always: true },
+  { id: "lcpu", label: "Procesors", val: (o) => o._lcpu, fmt: (v) => v, sort: alpha },
+  { id: "lram", label: "Operatīvā atmiņa (RAM)", val: (o) => o._lram, fmt: (v) => `${v} GB`, num: true },
+  { id: "ldisk", label: "Diska apjoms", val: (o) => o._ldisk, fmt: capFmt, num: true },
+  { id: "gpuk", label: "Videokarte", val: (o) => o._gpuk, fmt: (v) => v, always: true },
+  { id: "lgpu", label: "Videokartes modelis", val: (o) => o._lgpu, fmt: (v) => v, sort: (a, b) => b[0].localeCompare(a[0], "lv", { numeric: true }), search: true },
+  { id: "los", label: "Operētājsistēma", val: (o) => o._los, fmt: (v) => v, sort: bySort(["Ar Windows", "macOS (Apple)", "ChromeOS", "Bez Windows"]) },
+  { id: "rtype", label: "Rūtera veids", val: (o) => o._rtype, fmt: (v) => v, sort: alpha },
+  { id: "xtype", label: "Diska veids", val: (o) => o._xtype, fmt: (v) => v, sort: alpha },
+  { id: "xconn", label: "Savienojums", val: (o) => o._xconn, fmt: (v) => v, sort: bySort(["Thunderbolt", "USB-C", "USB 3", "USB 2.0"]) },
+  { id: "kkind", label: "Veids", val: (o) => o._kkind, fmt: (v) => v, sort: alpha },
+  { id: "kconn", label: "Savienojums", val: (o) => o._kconn, fmt: (v) => v, sort: alpha },
+  { id: "kver", label: "Versija", val: (o) => o._kver, fmt: (v) => v, sort: alpha },
+  { id: "klen", label: "Garums", val: (o) => o._klen, fmt: lenFmt, num: true, asc: true },
   { id: "ctype", label: "Veids", val: (o) => o._ctype, fmt: (v) => v, sort: bySort(COOL_TYPES) },
   { id: "rad", label: "Radiatora izmērs", val: (o) => o._rad, fmt: (v) => `${v} mm`, num: true },
   { id: "fsize", label: "Ventilatora izmērs", val: (o) => o._fsize, fmt: (v) => `${v} mm`, num: true },
@@ -1129,7 +1308,7 @@ const FACETS = [
   { id: "glass", label: "Stikla sāns", val: (o) => o._glass, fmt: (v) => v, always: true },
   { id: "rgb", label: "Apgaismojums", val: (o) => o._rgb, fmt: (v) => v, always: true },
   { id: "psuinc", label: "Komplektā", val: (o) => o._psuinc, fmt: (v) => v, always: true },
-  { id: "wifi", label: "WiFi", val: (o) => o._wifi, fmt: (v) => v, sort: bySort(["WiFi 7", "WiFi 6E", "WiFi 6", "Ar WiFi", "Bez WiFi"]) },
+  { id: "wifi", label: "WiFi", val: (o) => o._wifi, fmt: (v) => v, sort: bySort(["WiFi 7", "WiFi 6E", "WiFi 6", "WiFi 5", "WiFi 4", "Ar WiFi", "Bez WiFi"]) },
   { id: "bus", label: "Biti", val: (o) => o._bus, fmt: (v) => `${v} Bit`, num: true },
   { id: "hdmi", label: "HDMI", val: port("hdmi"), fmt: portFmt, num: true },
   { id: "dp", label: "DisplayPort", val: port("dp"), fmt: portFmt, num: true },
@@ -1639,7 +1818,7 @@ function viewProduct(cat, key, vram = 0) {
       <div class="o-shop">${shopBadge(o.shop, true)}</div>
       <div class="pr">${eur(o.price)}</div>
       <div class="o-act"><a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
-        ${cat === "konsolu-aksesuari" ? "" : `<button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button>`}</div>
+        ${cat === "konsolu-aksesuari" || cat === "kabeli-adapteri" ? "" : `<button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button>`}</div>
     </div>`;
   };
   const couponHtml = shops.map((sh) => {
@@ -1733,7 +1912,9 @@ const MAX_OCMP = 4;
 const oid = (cat, key, o) => `${cat}|${key}|${o.url}`;
 const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"], "barosanas-bloki": ["Barošanas bloku", "Barošanas bloki", "blokus"], korpusi: ["Korpusu", "Korpusi", "korpusus"], dzesetaji: ["Dzesētāju", "Dzesētāji", "dzesētājus"], hdd: ["Disku", "Diski", "diskus"], "skanas-kartes": ["Skaņas karšu", "Skaņas kartes", "kartes"], diskdzini: ["Diskdziņu", "Diskdziņi", "diskdziņus"], termopasta: ["Termopastu", "Termopastas", "termopastas"], konsoles: ["Konsoļu", "Konsoles", "konsoles"], "konsolu-aksesuari": ["Aksesuāru", "Aksesuāri", "aksesuārus"],
   speles: ["Spēļu", "Spēles", "spēles"], "spelu-pultis": ["Pulšu", "Pultis", "pultis"], "spelu-austinas": ["Austiņu", "Austiņas", "austiņas"], "spelu-klaviaturas": ["Klaviatūru", "Klaviatūras", "klaviatūras"],
-  "spelu-peles": ["Peļu", "Peles", "peles"], "pelu-paliktni": ["Paliktņu", "Paliktņi", "paliktņus"], "spelu-kresli": ["Krēslu", "Krēsli", "krēslus"], "vr-brilles": ["VR briļļu", "VR brilles", "brilles"] };
+  "spelu-peles": ["Peļu", "Peles", "peles"], "pelu-paliktni": ["Paliktņu", "Paliktņi", "paliktņus"], "spelu-kresli": ["Krēslu", "Krēsli", "krēslus"], "vr-brilles": ["VR briļļu", "VR brilles", "brilles"],
+  monitori: ["Monitoru", "Monitori", "monitorus"], "portativie-datori": ["Datoru", "Datori", "datorus"], "spelu-datori": ["Datoru", "Datori", "datorus"], ruteri: ["Rūteru", "Rūteri", "rūterus"],
+  "arejie-diski": ["Disku", "Diski", "diskus"], "usb-zibatmina": ["Zibatmiņu", "Zibatmiņas", "zibatmiņas"], "web-kameras": ["Kameru", "Kameras", "kameras"], mikrofoni: ["Mikrofonu", "Mikrofoni", "mikrofonus"], "kabeli-adapteri": ["Kabeļu", "Kabeļi", "kabeļus"] };
 const ocmpWords = (cat) => OCMP_WORDS[cat] || ["Preču", "Preces", "preces"];
 function findOffer(id) {
   const [cat, key, ...rest] = id.split("|");

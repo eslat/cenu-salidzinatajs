@@ -59,6 +59,12 @@ class Eltek(Shop):
         "speles": ["https://www.eltek.lv/microsoft-xbox-one-speles.538.g", "https://www.eltek.lv/sony-playstation-5-speles.89566.g", "https://www.eltek.lv/sony-playstation-4-speles.536.g", "https://www.eltek.lv/nintendo-switch-speles.77820.g"],
         "spelu-klaviaturas": "https://www.eltek.lv/klaviaturas-bluetooth-klaviaturas.388.g",
         "spelu-peles": "https://www.eltek.lv/peles.385.g",
+        "monitori": "https://www.eltek.lv/led-lcd-monitori.361.g",
+        "portativie-datori": "https://www.eltek.lv/portativie-datori.351.g",
+        "spelu-datori": "https://www.eltek.lv/personalie-datori.360.g",
+        "ruteri": "https://www.eltek.lv/ruteri-ruteri-marsrutetaji-marsrutetaji-ruteri.486.g",
+        "arejie-diski": "https://www.eltek.lv/arejie-cietie-diski.375.g",
+        "usb-zibatmina": "https://www.eltek.lv/usb-atminas-kartes-usb-gadgets.374.g",
     }
 
     def fetch(self, url: str) -> str | None:

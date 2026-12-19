@@ -35,6 +35,10 @@ class BalticData(Shop):
         "pelu-paliktni": "https://www.balticdata.lv/lv/spelu-zona/pelu-paliktni-spelem",
         "spelu-kresli": "https://www.balticdata.lv/lv/spelu-zona/kresli",
         "vr-brilles": "https://www.balticdata.lv/lv/spelu-zona/vr-brilles",
+        "monitori": ["https://www.balticdata.lv/lv/spelu-zona/monitori-spelem", "https://www.balticdata.lv/lv/datortehnika/monitori-un-piederumi"],
+        "portativie-datori": ["https://www.balticdata.lv/lv/spelu-zona/portativie-datori-spelem", "https://www.balticdata.lv/lv/datortehnika/portativie-datori"],
+        "spelu-datori": "https://www.balticdata.lv/lv/spelu-zona/personalie-datori-spelem",
+        "kabeli-adapteri": "https://www.balticdata.lv/lv/kabeli-un-adapteri",
     }
 
     def page_url(self, first_url: str, page: int) -> str:
