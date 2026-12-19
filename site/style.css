@@ -165,7 +165,7 @@ body{padding-bottom:70px}
 .ocmp-btn{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:5px 8px;cursor:pointer;font-size:12px;white-space:nowrap}
 .ocmp-btn:hover{border-color:var(--accent);color:var(--text)}.ocmp-btn.on{border-color:var(--green);color:var(--green);background:rgba(46,204,113,.08)}
 #compare-bar .cb-inner+.cb-inner{margin-top:8px}
-.cmp-head .name.small{font-size:13px;font-weight:600;margin:6px 0}
+.cmp-head .name.small{font-size:13px;font-weight:600;line-height:1.4;margin:8px 0 12px;min-height:calc(3 * 1.4em);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media(max-width:640px){.o-act{grid-column:1/-1}}
 .cmp-head .img-well{max-width:220px;aspect-ratio:4/3;height:auto}
 .warn-chip{background:rgba(245,166,35,.14);color:#f5b041;border-color:rgba(245,166,35,.45)}

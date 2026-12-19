@@ -687,7 +687,7 @@ const MB_CHIPS = [
   [/^(W790|C741)$/, "LGA4677", 8], [/^(C26\d)$/, "LGA1700", 7], [/^(C62\d)$/, "LGA3647", 2],
 ];
 const MB_SEG = ["Stacionāram datoram", "Darbstacijai", "Serverim", "Rezerves daļa (zīmola datoram)"];
-const MB_FORMS = ["E-ATX", "ATX", "Micro-ATX", "Mini-ITX", "ATX (standarta)", "SFX (mazs)", "SFX-L (mazs)", "Flex ATX (mazs)", "TFX (plāns)", "Servera (rack)"];
+const MB_FORMS = ["E-ATX", "ATX", "Micro-ATX", "Mini-ITX", "ATX (standarta)", "SFX (mazs)", "SFX-L (mazs)", "Flex ATX (mazs)", "TFX (plāns)", "Servera (rack)", "Pico (ar ārējo adapteri)"];
 const SOCK_CPUS = {
   AM5: "AMD Ryzen 7000, 8000, 9000", AM4: "AMD Ryzen 1000–5000", LGA1851: "Intel Core Ultra 200S", LGA1700: "Intel Core 12., 13., 14. paaudze",
   LGA1200: "Intel Core 10., 11. paaudze", LGA1151: "Intel Core 8., 9. paaudze", sTR5: "AMD Threadripper 7000/9000", SP5: "AMD EPYC 9004/9005", SP6: "AMD EPYC 8004",
@@ -741,7 +741,7 @@ function psuInfo(t, url = "") {
   const server = !mining && /redundan|hot[\s-]?plug|karst\S* spraud|htplg|\bplg\b|htplg|\bplg\b|\b[12]U\b|crps|\bHPE\b|proliant|nrdnt|server|servera|\bDL\d{3}|\bML\d{3}|aspower r[12]a|cisco|cambium|sistēmas maiņstrāvas/i.test(ts) || /Hewlett\+Packard\+Enterprise|\/IBM\/|Hewlett\+Packard\+Ente/i.test(url);
   const oem = (/\bdell\b|\bHP\b|lenovo|fujitsu|optiplex|thinkcentre|prodesk|elitedesk/i.test(t) || /\/(?:HP|Dell|Lenovo|Fujitsu)\//i.test(url)) && !server;
   const seg = mining ? "Kriptovalūtu ieguvei" : server ? "Serverim" : oem ? "Rezerves daļa (zīmola datoram)" : "Stacionāram datoram";
-  const form = mining ? null : server ? "Servera (rack)" : /sfx-?l\b/i.test(t) ? "SFX-L (mazs)" : /\bsfx\b|\bSF\d{3,4}|\bSF sērij/i.test(t) ? "SFX (mazs)" : /\btfx\b/i.test(t) ? "TFX (plāns)" : /flex/i.test(t) ? "Flex ATX (mazs)" : oem ? null : "ATX (standarta)";
+  const form = mining ? null : server ? "Servera (rack)" : /\bpico|mini-?itx psu|\bITX PSU/i.test(t) ? "Pico (ar ārējo adapteri)" : /sfx-?l\b/i.test(t) ? "SFX-L (mazs)" : /\bsfx\b|\bSF\d{3,4}|\bSF sērij/i.test(t) ? "SFX (mazs)" : /\btfx\b/i.test(t) ? "TFX (plāns)" : /flex/i.test(t) ? "Flex ATX (mazs)" : oem ? null : "ATX (standarta)";
   const atx3 = /atx\s*3(?:\.\d)?|atx3|\bPG5\b|pcie\s*5|pci-?e5|12v-?2x6|12vhpwr/i.test(t) ? "Ir (ATX 3 / PCIe 5)" : null;
   return { watt, band: psuBand(watt), cert, modular, seg, form, atx3 };
 }
