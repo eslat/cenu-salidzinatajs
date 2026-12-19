@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T02:09:07+00:00",
+ "updated_at": "2026-12-19T02:33:57+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -55,7 +55,7 @@
     "offers": [
      {
       "title": "AFOX Graphics card Geforce GT1030 4GB GDDR4 64Bit DVI HDMI LP Fan",
-      "price": 94.42,
+      "price": 94.68,
       "url": "https://www.eltek.lv/afox-graphics-card-geforce-gt1030-4gb-gddr4-64bit-dvi-hdmi-lp-fan.4793880.p",
       "shop_sku": "4793880",
       "in_stock": true,
@@ -187,7 +187,7 @@
      },
      {
       "title": "Asus Graphics card GeForce GT 1030 2GB GDDR5 64BIT HDMI/DP/HDCP",
-      "price": 112.29,
+      "price": 112.22,
       "url": "https://www.eltek.lv/asus-graphics-card-geforce-gt-1030-2gb-gddr5-64bit-hdmi-dp-hdcp.1183679.p",
       "shop_sku": "1183679",
       "in_stock": true,
@@ -465,7 +465,7 @@
       "brand": "Gigabyte"
      }
     ],
-    "min_price": 94.42,
+    "min_price": 94.68,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/karta-graficzna-afox-geforce-gt-1030-4gb-gddr4-af1030-4096d4l5.spm.7378628-m1X.jpeg",
     "vrams": [
@@ -479,7 +479,7 @@
     "offers": [
      {
       "title": "AFOX Graphics card Geforce GT210 1GB DDR2 64Bit DVI HDMI VGA Passive G2",
-      "price": 30.07,
+      "price": 30.15,
       "url": "https://www.eltek.lv/afox-graphics-card-geforce-gt210-1gb-ddr2-64bit-dvi-hdmi-vga-passive-g2.4586282.p",
       "shop_sku": "4586282",
       "in_stock": true,
@@ -563,7 +563,7 @@
       "vram": 1
      }
     ],
-    "min_price": 30.07,
+    "min_price": 30.15,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/graphics-card-geforce-gt210-1gb-ddr2-64bit-dvi-hdmi-vga-passive-g2.spm.7454256-m1a.jpeg",
     "vrams": [
@@ -721,7 +721,7 @@
      },
      {
       "title": "AFOX Geforce GT710 4GB DDR3 64Bit DVI HDMI VGA LP V3",
-      "price": 60.14,
+      "price": 60.3,
       "url": "https://www.eltek.lv/afox-geforce-gt710-4gb-ddr3-64bit-dvi-hdmi-vga-lp-v3.4793881.p",
       "shop_sku": "4793881",
       "in_stock": true,
@@ -3235,7 +3235,7 @@
     "offers": [
      {
       "title": "ZOTAC Graphics card GeForce RTX 5060 AMP CORE 8GB GDDR7 128bit 3DP/HDMP",
-      "price": 563.54,
+      "price": 565.34,
       "url": "https://www.eltek.lv/zotac-graphics-card-geforce-rtx-5060-amp-core-8gb-gddr7-128bit-3dp-hdmp.4976086.p",
       "shop_sku": "4976086",
       "in_stock": true,
@@ -4298,7 +4298,7 @@
       "url": "https://multicore.lv/product/gv-n5060aorus-ari-8gd_graphics-card-gigabyte-nvidia-gv-n5060aorus-ari-8gd",
       "shop_sku": "gv-n5060aorus-ari-8gd_graphics-card-gigabyte-nvidia-gv-n5060aorus-ari-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254668640/original.jpg",
+      "image": "https://multicore.lv/image/254865423/original.jpg",
       "mpn": "GV-N5060AORUS-ARI-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -4426,7 +4426,7 @@
       "brand": "Lenovo"
      }
     ],
-    "min_price": 563.54,
+    "min_price": 565.34,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5060-amp-core-8gb-gddr7-128bit-3dp-hdmp.spm.7969085-m1M.jpeg",
     "vrams": [
@@ -4439,7 +4439,7 @@
     "offers": [
      {
       "title": "ZOTAC Graphics card GeForce RTX 5060 Ti 8GB TWIN EDGE OC GDDR7 128bit 3DP/HDMI",
-      "price": 615.72,
+      "price": 625.65,
       "url": "https://www.eltek.lv/zotac-graphics-card-geforce-rtx-5060-ti-8gb-twin-edge-oc-gddr7-128bit-3dp-hdmi.4393634.p",
       "shop_sku": "4393634",
       "in_stock": true,
@@ -4450,20 +4450,8 @@
       "brand": "Zotac"
      },
      {
-      "title": "Palit Graphics card GeForce RTX 5060 TI DUAL 8GB GDDR7 128bit 3DP/HDMI",
-      "price": 621.53,
-      "url": "https://www.eltek.lv/palit-graphics-card-geforce-rtx-5060-ti-dual-8gb-gddr7-128bit-3dp-hdmi.4400146.p",
-      "shop_sku": "4400146",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5060-ti-dual-8gb-gddr7-128bit-3dp-hdmi.spm.7219554-m1Z.jpeg",
-      "brand_hint": "PALIT",
-      "shop": "eltek",
-      "vram": 8,
-      "brand": "Palit"
-     },
-     {
       "title": "ZOTAC Graphics card GeForce RTX 5060 Ti 8GB TWIN EDGE OC WHITE ED GDDR7 3DP/HDMI",
-      "price": 631.73,
+      "price": 631.31,
       "url": "https://www.eltek.lv/zotac-graphics-card-geforce-rtx-5060-ti-8gb-twin-edge-oc-white-ed-gddr7-3dp-hdmi.4785210.p",
       "shop_sku": "4785210",
       "in_stock": true,
@@ -4526,7 +4514,7 @@
      },
      {
       "title": "ZOTAC Graphics card GeForce RTX 5060 Ti 8GB AMP GDDR7 128bit 3DP/HDMI",
-      "price": 646.53,
+      "price": 646.1,
       "url": "https://www.eltek.lv/zotac-graphics-card-geforce-rtx-5060-ti-8gb-amp-gddr7-128bit-3dp-hdmi.4393638.p",
       "shop_sku": "4393638",
       "in_stock": true,
@@ -4634,6 +4622,18 @@
       "shop": "eltek",
       "vram": 8,
       "brand": "MSI"
+     },
+     {
+      "title": "Palit Graphics card GeForce RTX 5060 TI DUAL 8GB GDDR7 128bit 3DP/HDMI",
+      "price": 662.48,
+      "url": "https://www.eltek.lv/palit-graphics-card-geforce-rtx-5060-ti-dual-8gb-gddr7-128bit-3dp-hdmi.4400146.p",
+      "shop_sku": "4400146",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5060-ti-dual-8gb-gddr7-128bit-3dp-hdmi.spm.7219554-m1Z.jpeg",
+      "brand_hint": "PALIT",
+      "shop": "eltek",
+      "vram": 8,
+      "brand": "Palit"
      },
      {
       "title": "ASUS GeForce RTX 5060 Ti, 8GB GDDR7, Dual OC (DLSS 4)",
@@ -4835,7 +4835,7 @@
      },
      {
       "title": "Palit Graphics card GeForce RTX 5060 TI RiTONA OC 8GB GDDR7 128bit 3DP/HDMI",
-      "price": 691.96,
+      "price": 691.5,
       "url": "https://www.eltek.lv/palit-graphics-card-geforce-rtx-5060-ti-ritona-oc-8gb-gddr7-128bit-3dp-hdmi.5113491.p",
       "shop_sku": "5113491",
       "in_stock": true,
@@ -5515,7 +5515,7 @@
      },
      {
       "title": "Palit Graphics card GeForce RTX 5060 TI INFINITY 3 16GB GDDR7 128bit 3DP/HDMI",
-      "price": 930.27,
+      "price": 929.65,
       "url": "https://www.eltek.lv/palit-graphics-card-geforce-rtx-5060-ti-infinity-3-16gb-gddr7-128bit-3dp-hdmi.4366651.p",
       "shop_sku": "4366651",
       "in_stock": true,
@@ -5539,7 +5539,7 @@
      },
      {
       "title": "Palit Graphics card GeForce RTX 5060 TI INFINITY 3 OC 16GB GDDR7 128bit 3DP/HDMI",
-      "price": 933.35,
+      "price": 932.73,
       "url": "https://www.eltek.lv/palit-graphics-card-geforce-rtx-5060-ti-infinity-3-oc-16gb-gddr7-128bit-3dp-hdmi.4376665.p",
       "shop_sku": "4376665",
       "in_stock": true,
@@ -5575,7 +5575,7 @@
      },
      {
       "title": "PNY Graphics card GeForce RTX 5060 Ti 16GB RGB VCG5060T16TFXXPB1-O",
-      "price": 935.55,
+      "price": 935.56,
       "url": "https://www.eltek.lv/pny-graphics-card-geforce-rtx-5060-ti-16gb-rgb-vcg5060t16tfxxpb1-o.4486559.p",
       "shop_sku": "4486559",
       "in_stock": true,
@@ -5873,6 +5873,18 @@
       "brand": "PNY"
      },
      {
+      "title": "ZOTAC Graphics card GeForce RTX 5060 Ti 16GB TWIN EDGE OC GDDR7 128bit 3DP/HDMI",
+      "price": 970.67,
+      "url": "https://www.eltek.lv/zotac-graphics-card-geforce-rtx-5060-ti-16gb-twin-edge-oc-gddr7-128bit-3dp-hdmi.4393639.p",
+      "shop_sku": "4393639",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5060-ti-16gb-twin-edge-oc-gddr7-128bit-3dp-hdmi.spm.8002003-m1C.jpeg",
+      "brand_hint": "ZOTAC",
+      "shop": "eltek",
+      "vram": 16,
+      "brand": "Zotac"
+     },
+     {
       "title": "PNY RTX 5060 Ti 16GB OC",
       "price": 970.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-pny-rtx-5060-ti-16gb-oc",
@@ -5967,18 +5979,6 @@
       "shop": "eltek",
       "vram": 16,
       "brand": "Gigabyte"
-     },
-     {
-      "title": "ZOTAC Graphics card GeForce RTX 5060 Ti 16GB TWIN EDGE OC GDDR7 128bit 3DP/HDMI",
-      "price": 984.08,
-      "url": "https://www.eltek.lv/zotac-graphics-card-geforce-rtx-5060-ti-16gb-twin-edge-oc-gddr7-128bit-3dp-hdmi.4393639.p",
-      "shop_sku": "4393639",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5060-ti-16gb-twin-edge-oc-gddr7-128bit-3dp-hdmi.spm.8002003-m1C.jpeg",
-      "brand_hint": "ZOTAC",
-      "shop": "eltek",
-      "vram": 16,
-      "brand": "Zotac"
      },
      {
       "title": "Zotac GeForce RTX 5060 Ti Twin Edge OC 16GB (DL",
@@ -6264,7 +6264,7 @@
       "price": 1016.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -6625,6 +6625,17 @@
       "brand": "Zotac"
      },
      {
+      "title": "Gigabyte Graphics card AORUS RTX 5060 Ti AI BOX",
+      "price": 1123.11,
+      "url": "https://www.eltek.lv/gigabyte-graphics-card-aorus-rtx-5060-ti-ai-box.4761265.p",
+      "shop_sku": "4761265",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/graphics-card-aorus-rtx-5060-ti-ai-box.spm.8080489-m1O.jpeg",
+      "brand_hint": "GIGABYTE",
+      "shop": "eltek",
+      "brand": "Gigabyte"
+     },
+     {
       "title": "Graphics Card|GIGABYTE|NVIDIA|GeForce RTX 5060 Ti|2587 MHz|16 GB|GDDR7|128 bit|PCI Express 5.0|Active|N506TWF2MAXOC-16GD",
       "price": 1126.24,
       "url": "https://multicore.lv/product/n506twf2max-oc-16gd_graphics-card-gigabyte-nvidia",
@@ -6755,7 +6766,7 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 615.72,
+    "min_price": 625.65,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5060-ti-8gb-twin-edge-oc-gddr7-128bit-3dp-hdmi.spm.7954491-m1X.jpeg",
     "vrams": [
@@ -6794,7 +6805,7 @@
      },
      {
       "title": "Gainward Graphics card RTX 5070 PYTHON III 12GB GDDR7 192bit",
-      "price": 1049.98,
+      "price": 1049.28,
       "url": "https://www.eltek.lv/gainward-graphics-card-rtx-5070-python-iii-12gb-gddr7-192bit.4338577.p",
       "shop_sku": "4338577",
       "in_stock": true,
@@ -6844,6 +6855,18 @@
       "vram": 12
      },
      {
+      "title": "Gigabyte Graphics card GeForce RTX 5070 EAGLE OC SFF 12G 192BIT GDDR7 3DP/HDMI",
+      "price": 1055.81,
+      "url": "https://www.eltek.lv/gigabyte-graphics-card-geforce-rtx-5070-eagle-oc-sff-12g-192bit-gddr7-3dp-hdmi.4320359.p",
+      "shop_sku": "4320359",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5070-eagle-oc-sff-12g-192bit-gddr7-3dp-hdmi.spm.6582134-m1C.jpeg",
+      "brand_hint": "GIGABYTE",
+      "shop": "eltek",
+      "vram": 12,
+      "brand": "Gigabyte"
+     },
+     {
       "title": "GeForce RTX 5070 Twin X2 OC 12GB GDDR7 192bit",
       "price": 1056.0,
       "url": "https://www.m79.lv/p/products/281841/Videokartes/INNO3D/N50702-12D7X-195064N",
@@ -6855,18 +6878,6 @@
       "shop": "m79",
       "vram": 12,
       "brand": "Inno3D"
-     },
-     {
-      "title": "Gigabyte Graphics card GeForce RTX 5070 EAGLE OC SFF 12G 192BIT GDDR7 3DP/HDMI",
-      "price": 1056.51,
-      "url": "https://www.eltek.lv/gigabyte-graphics-card-geforce-rtx-5070-eagle-oc-sff-12g-192bit-gddr7-3dp-hdmi.4320359.p",
-      "shop_sku": "4320359",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5070-eagle-oc-sff-12g-192bit-gddr7-3dp-hdmi.spm.6582134-m1C.jpeg",
-      "brand_hint": "GIGABYTE",
-      "shop": "eltek",
-      "vram": 12,
-      "brand": "Gigabyte"
      },
      {
       "title": "ZOTAC GeForce RTX 5070 Twin Edge OC, grafikas k",
@@ -6883,7 +6894,7 @@
      },
      {
       "title": "Palit Graphics card GeForce RTX 5070 INFINITY 3 OC 12GB GDDR7 192bit",
-      "price": 1063.84,
+      "price": 1063.13,
       "url": "https://www.eltek.lv/palit-graphics-card-geforce-rtx-5070-infinity-3-oc-12gb-gddr7-192bit.4354784.p",
       "shop_sku": "4354784",
       "in_stock": true,
@@ -7295,7 +7306,7 @@
      },
      {
       "title": "ZOTAC Graphics card GeForce RTX 5070 AMP 12GB GDDR7 192bit 3DP/HDMI white",
-      "price": 1132.04,
+      "price": 1131.28,
       "url": "https://www.eltek.lv/zotac-graphics-card-geforce-rtx-5070-amp-12gb-gddr7-192bit-3dp-hdmi-white.4369543.p",
       "shop_sku": "4369543",
       "in_stock": true,
@@ -8846,7 +8857,7 @@
      },
      {
       "title": "Palit Graphic Card Geforce RTX 5080 INFINITY 3 16GB GDDR7 256bit 3DP/HDMI",
-      "price": 2076.46,
+      "price": 2083.09,
       "url": "https://www.eltek.lv/palit-graphic-card-geforce-rtx-5080-infinity-3-16gb-gddr7-256bit-3dp-hdmi.4948087.p",
       "shop_sku": "4948087",
       "in_stock": true,
@@ -8958,7 +8969,7 @@
      },
      {
       "title": "Palit Graphics card GeForce RTX 5080 INFINITY 3 OC 16GB GDDR7 256bit",
-      "price": 2212.92,
+      "price": 2211.44,
       "url": "https://www.eltek.lv/palit-graphics-card-geforce-rtx-5080-infinity-3-oc-16gb-gddr7-256bit.4987730.p",
       "shop_sku": "4987730",
       "in_stock": true,
@@ -10308,6 +10319,18 @@
       "vram": 32
      },
      {
+      "title": "Gigabyte Graphics card GeForce RTX 5090 AORUS MASTER 32GB 512BIT GDDR7 3DP/HDMI",
+      "price": 8742.71,
+      "url": "https://www.eltek.lv/gigabyte-graphics-card-geforce-rtx-5090-aorus-master-32gb-512bit-gddr7-3dp-hdmi.4306139.p",
+      "shop_sku": "4306139",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5090-aorus-master-32gb-512bit-gddr7-3dp-hdmi.spm.8050696-m1c.jpeg",
+      "brand_hint": "GIGABYTE",
+      "shop": "eltek",
+      "vram": 32,
+      "brand": "Gigabyte"
+     },
+     {
       "title": "GeForce RTX 5090 Aorus Stealth ICE 32GB GDDR7 5",
       "price": 8744.0,
       "url": "https://www.m79.lv/p/products/1645514/Videokartes/GIGABYTE/GV-N5090AORUSST+ICE-32GD++1.0",
@@ -10317,18 +10340,6 @@
       "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEGV-N5090AORUSST_ICE-32GD_16455140.webp",
       "mpn": "GV-N5090AORUSST ICE-32GD  1.0",
       "shop": "m79",
-      "vram": 32,
-      "brand": "Gigabyte"
-     },
-     {
-      "title": "Gigabyte Graphics card GeForce RTX 5090 AORUS MASTER 32GB 512BIT GDDR7 3DP/HDMI",
-      "price": 8748.57,
-      "url": "https://www.eltek.lv/gigabyte-graphics-card-geforce-rtx-5090-aorus-master-32gb-512bit-gddr7-3dp-hdmi.4306139.p",
-      "shop_sku": "4306139",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/graphics-card-geforce-rtx-5090-aorus-master-32gb-512bit-gddr7-3dp-hdmi.spm.8050696-m1c.jpeg",
-      "brand_hint": "GIGABYTE",
-      "shop": "eltek",
       "vram": 32,
       "brand": "Gigabyte"
      },
@@ -10494,7 +10505,7 @@
      },
      {
       "title": "Palit Grapchics card GeForce RTX 5090 GameRock OC 32GB GDDR7 512bit 3DP/HDMI",
-      "price": 8878.92,
+      "price": 8872.98,
       "url": "https://www.eltek.lv/palit-grapchics-card-geforce-rtx-5090-gamerock-oc-32gb-gddr7-512bit-3dp-hdmi.5059316.p",
       "shop_sku": "5059316",
       "in_stock": true,
@@ -10591,7 +10602,7 @@
      },
      {
       "title": "Gigabyte Graphics card GeForce RTX 5090 GAMING OC 32G 512BIT GDDR7 3DP/HDMI",
-      "price": 8988.25,
+      "price": 8982.23,
       "url": "https://www.eltek.lv/gigabyte-graphics-card-geforce-rtx-5090-gaming-oc-32g-512bit-gddr7-3dp-hdmi.4325908.p",
       "shop_sku": "4325908",
       "in_stock": true,
@@ -12406,7 +12417,7 @@
      },
      {
       "title": "PNY Graphics card Quadro RTX 4500 ADA BOX VCNRTX4500ADA-PB",
-      "price": 3071.58,
+      "price": 3071.59,
       "url": "https://www.eltek.lv/pny-graphics-card-quadro-rtx-4500-ada-box-vcnrtx4500ada-pb.3908470.p",
       "shop_sku": "3908470",
       "in_stock": true,
@@ -12491,7 +12502,7 @@
     "offers": [
      {
       "title": "PNY Graphics card Quadro RTX 5000 ADA BOX VCNRTX5000ADA-PB",
-      "price": 4736.54,
+      "price": 4736.55,
       "url": "https://www.eltek.lv/pny-graphics-card-quadro-rtx-5000-ada-box-vcnrtx5000ada-pb.3906523.p",
       "shop_sku": "3906523",
       "in_stock": true,
@@ -12612,7 +12623,7 @@
       "brand": "HP"
      }
     ],
-    "min_price": 4736.54,
+    "min_price": 4736.55,
     "shop_count": 4,
     "image": "https://www.eltek.lv/i/graphics-card-quadro-rtx-5000-ada-box-vcnrtx5000ada-pb.spm.7847097-m1X.jpeg",
     "vrams": [
@@ -15124,7 +15135,7 @@
      },
      {
       "title": "AFOX Graphics card Radeon R5 240 4GB DDR3 128Bit Dual DP LP Single Fan",
-      "price": 71.66,
+      "price": 71.85,
       "url": "https://www.eltek.lv/afox-graphics-card-radeon-r5-240-4gb-ddr3-128bit-dual-dp-lp-single-fan.4931603.p",
       "shop_sku": "4931603",
       "in_stock": true,
@@ -15160,7 +15171,7 @@
     "offers": [
      {
       "title": "AFOX Radeon RX 550 4GB GDDR5",
-      "price": 124.77,
+      "price": 125.11,
       "url": "https://www.eltek.lv/afox-radeon-rx-550-4gb-gddr5.5030353.p",
       "shop_sku": "5030353",
       "in_stock": true,
@@ -15220,7 +15231,7 @@
       "brand": "Arktek"
      }
     ],
-    "min_price": 124.77,
+    "min_price": 125.11,
     "shop_count": 3,
     "image": "https://www.eltek.lv/i/karta-graficzna-afox-radeon-rx-550-4gb-gddr5-afrx550-4096d5h2-v4.spm.7960020-m1Z.jpeg",
     "vrams": [
@@ -15295,7 +15306,7 @@
     "offers": [
      {
       "title": "AFOX Radeon RX 580 8GB",
-      "price": 177.83,
+      "price": 179.81,
       "url": "https://www.eltek.lv/afox-radeon-rx-580-8gb.4931605.p",
       "shop_sku": "4931605",
       "in_stock": true,
@@ -15367,7 +15378,7 @@
       "brand": "XFX"
      }
     ],
-    "min_price": 177.83,
+    "min_price": 179.81,
     "shop_count": 4,
     "image": "https://www.eltek.lv/i/karta-graficzna-afox-radeon-rx-580-8gb-gddr5-afrx580-8192d5h3-v3.spm.7736164-m1B.jpeg",
     "vrams": [
@@ -16247,7 +16258,7 @@
      },
      {
       "title": "Gigabyte Radeon RX 9060 XT GAMING OC 16G",
-      "price": 895.67,
+      "price": 895.07,
       "url": "https://www.eltek.lv/gigabyte-radeon-rx-9060-xt-gaming-oc-16g.4528148.p",
       "shop_sku": "4528148",
       "in_stock": true,
@@ -17913,7 +17924,7 @@
      },
      {
       "title": "Gigabyte Graphics card Radeon RX 9070 XT GAMING OC WHITE 16GB GDDR6 256 BIT",
-      "price": 1236.28,
+      "price": 1235.45,
       "url": "https://www.eltek.lv/gigabyte-graphics-card-radeon-rx-9070-xt-gaming-oc-white-16gb-gddr6-256-bit.4677723.p",
       "shop_sku": "4677723",
       "in_stock": true,
@@ -20609,7 +20620,7 @@
     "offers": [
      {
       "title": "AMD Processor Ryzen 5 3400G SBX AM4 YD3400C5FHSBX",
-      "price": 80.01,
+      "price": 80.27,
       "url": "https://www.eltek.lv/amd-processor-ryzen-5-3400g-sbx-am4-yd3400c5fhsbx.4661328.p",
       "shop_sku": "4661328",
       "in_stock": true,
@@ -20687,7 +20698,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 80.01,
+    "min_price": 80.27,
     "shop_count": 4,
     "image": "https://www.eltek.lv/i/procesor-amd-ryzen-5-3400g-3-7-ghz-4-mb-box-yd3400c5fhsbx.spm.7009331-m1C.jpeg"
    },
@@ -20717,7 +20728,7 @@
     "offers": [
      {
       "title": "AMD Ryzen 5 3600A 3.6GHz 100-000000031A",
-      "price": 69.04,
+      "price": 68.99,
       "url": "https://www.eltek.lv/amd-ryzen-5-3600a-3-6ghz-100-000000031a.4797126.p",
       "shop_sku": "4797126",
       "in_stock": true,
@@ -20727,7 +20738,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 69.04,
+    "min_price": 68.99,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/procesor-amd-ryzen-5-3600-3-6-ghz-32-mb-oem-100-000000031.spm.3065071-m1C.jpeg"
    },
@@ -20737,7 +20748,7 @@
     "offers": [
      {
       "title": "AMD CPU Ryzen 5 4500 100-100000644BOX",
-      "price": 81.41,
+      "price": 81.35,
       "url": "https://www.eltek.lv/amd-cpu-ryzen-5-4500-100-100000644box.3438137.p",
       "shop_sku": "3438137",
       "in_stock": true,
@@ -20883,7 +20894,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 81.41,
+    "min_price": 81.35,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/procesor-amd-ryzen-5-4500-3-6-ghz-8-mb-box-100-100000644box.spm.4210193-m1f.jpeg"
    },
@@ -21585,7 +21596,7 @@
      },
      {
       "title": "AMD Processor Ryzen 5 5600X 3,7GH 100-100000065BOX",
-      "price": 164.18,
+      "price": 164.08,
       "url": "https://www.eltek.lv/amd-processor-ryzen-5-5600x-3-7gh-100-100000065box.3075715.p",
       "shop_sku": "3075715",
       "in_stock": true,
@@ -21662,7 +21673,7 @@
      },
      {
       "title": "AMD Processor Ryzen 5 5600XT 100-100001585BOX",
-      "price": 162.99,
+      "price": 162.88,
       "url": "https://www.eltek.lv/amd-processor-ryzen-5-5600xt-100-100001585box.4210660.p",
       "shop_sku": "4210660",
       "in_stock": true,
@@ -22025,6 +22036,17 @@
       "image_fb": "https://pictures.m79.lv/img/products/original/AMD100-100001015BOX_1001150.webp",
       "mpn": "100-100001015BOX",
       "shop": "m79",
+      "brand": "AMD"
+     },
+     {
+      "title": "AMD Ryzen 5 7600, 3.8 GHz, 32 MB, BOX (100-100001015BOX)",
+      "price": 214.64,
+      "url": "https://www.eltek.lv/procesor-amd-ryzen-5-7600-3-8-ghz-32-mb-box-100-100001015box.3708996.p",
+      "shop_sku": "3708996",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/procesor-amd-ryzen-5-7600-3-8-ghz-32-mb-box-100-100001015box.spm.5136335-m1O.jpeg",
+      "brand_hint": "AMD",
+      "shop": "eltek",
       "brand": "AMD"
      },
      {
@@ -22884,7 +22906,7 @@
      },
      {
       "title": "AMD CPU Ryzen 5 9600X 5,4GH 100-100001405WOF",
-      "price": 186.93,
+      "price": 186.81,
       "url": "https://www.eltek.lv/amd-cpu-ryzen-5-9600x-5-4gh-100-100001405wof.4258220.p",
       "shop_sku": "4258220",
       "in_stock": true,
@@ -23060,7 +23082,7 @@
     "offers": [
      {
       "title": "AMD Ryzen 7 5700G Processor TRAY AM4 100-000000263",
-      "price": 211.56,
+      "price": 215.57,
       "url": "https://www.eltek.lv/amd-ryzen-7-5700g-processor-tray-am4-100-000000263.3482454.p",
       "shop_sku": "3482454",
       "in_stock": true,
@@ -23149,7 +23171,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 211.56,
+    "min_price": 215.57,
     "shop_count": 4,
     "image": "https://www.eltek.lv/i/procesor-amd-ryzen-7-5700g-3-8-ghz-16-mb-oem-100-000000263.spm.3999091-m1c.jpeg"
    },
@@ -24530,7 +24552,7 @@
     "offers": [
      {
       "title": "AMD Processor Ryzen 7 9850X3D 100-100001973WOF",
-      "price": 454.99,
+      "price": 454.68,
       "url": "https://www.eltek.lv/amd-processor-ryzen-7-9850x3d-100-100001973wof.4743835.p",
       "shop_sku": "4743835",
       "in_stock": true,
@@ -24631,7 +24653,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 454.99,
+    "min_price": 454.68,
     "shop_count": 4,
     "image": "https://www.eltek.lv/i/procesor-amd-ryzen-7-9850x3d-4-7-ghz-96-mb-box-100-100001973wof.spm.7236236-m1M.jpeg"
    },
@@ -24716,9 +24738,9 @@
     "name": "AMD Ryzen 9 5950X",
     "offers": [
      {
-      "title": "AMD Ryzen 9 5950X processor 3.4 GHz 64 MB L3",
-      "price": 356.64,
-      "url": "https://www.eltek.lv/amd-ryzen-9-5950x-processor-3-4-ghz-64-mb-l3.3036491.p",
+      "title": "AMD Processor Ryzen 9 5950X 3,4GH 100-100000059WOF",
+      "price": 350.08,
+      "url": "https://www.eltek.lv/amd-processor-ryzen-9-5950x-3-4gh-100-100000059wof.3036491.p",
       "shop_sku": "3036491",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/.spm.7046360-m1N.jpeg",
@@ -24783,7 +24805,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 356.64,
+    "min_price": 350.08,
     "shop_count": 4,
     "image": "https://www.eltek.lv/i/.spm.7046360-m1N.jpeg"
    },
@@ -25164,7 +25186,7 @@
     "offers": [
      {
       "title": "AMD CPU Ryzen 9 9900X3D AM5 5,5GHz 100-100001368WOF",
-      "price": 526.2,
+      "price": 525.84,
       "url": "https://www.eltek.lv/amd-cpu-ryzen-9-9900x3d-am5-5-5ghz-100-100001368wof.4303808.p",
       "shop_sku": "4303808",
       "in_stock": true,
@@ -25263,7 +25285,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 526.2,
+    "min_price": 525.84,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/procesor-amd-ryzen-9-9900x3d-4-4-ghz-128-mb-box-100-100001368wof.spm.6468025-m1B.jpeg"
    },
@@ -25394,7 +25416,7 @@
      },
      {
       "title": "AMD CPU Ryzen 9 9950X3D AM5 5,7GHz 100-100000719WOF",
-      "price": 647.13,
+      "price": 646.7,
       "url": "https://www.eltek.lv/amd-cpu-ryzen-9-9950x3d-am5-5-7ghz-100-100000719wof.4303812.p",
       "shop_sku": "4303812",
       "in_stock": true,
@@ -28135,7 +28157,7 @@
     "offers": [
      {
       "title": "Intel CPU Core Ultra 5 K BOX 4,2GHz LGA1851 250K PLUS",
-      "price": 226.5,
+      "price": 226.35,
       "url": "https://www.eltek.lv/intel-cpu-core-ultra-5-k-box-4-2ghz-lga1851-250k-plus.4822116.p",
       "shop_sku": "4822116",
       "in_stock": true,
@@ -28145,7 +28167,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 226.5,
+    "min_price": 226.35,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/procesor-intel-core-ultra-5-250k-plus-4-2-ghz-30-mb-box-bx80768250k.spm.7442185-m1c.jpeg"
    },
@@ -29806,7 +29828,7 @@
      },
      {
       "title": "Intel Procesor Core i3-12100 BOX 3,3GHz, LGA1700",
-      "price": 139.02,
+      "price": 138.93,
       "url": "https://www.eltek.lv/intel-procesor-core-i3-12100-box-3-3ghz-lga1700.3434555.p",
       "shop_sku": "3434555",
       "in_stock": true,
@@ -30055,7 +30077,7 @@
     "offers": [
      {
       "title": "Intel Processor Core i3-14100 F BOX UP TO 4,7GHz LGA1700",
-      "price": 101.87,
+      "price": 101.8,
       "url": "https://www.eltek.lv/intel-processor-core-i3-14100-f-box-up-to-4-7ghz-lga1700.3927007.p",
       "shop_sku": "3927007",
       "in_stock": true,
@@ -30188,7 +30210,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 101.87,
+    "min_price": 101.8,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/.spm.7052417-m1b.jpeg"
    },
@@ -30434,7 +30456,7 @@
     "offers": [
      {
       "title": "Intel Processor Core i5-12400 F BOX 2,5GHz, LGA1700",
-      "price": 149.8,
+      "price": 149.7,
       "url": "https://www.eltek.lv/intel-processor-core-i5-12400-f-box-2-5ghz-lga1700.3434558.p",
       "shop_sku": "3434558",
       "in_stock": true,
@@ -30489,23 +30511,23 @@
       "brand": "Intel"
      },
      {
+      "title": "Intel Processor Core i5-12400 BOX 2,5GHz, LGA1700",
+      "price": 173.66,
+      "url": "https://www.eltek.lv/intel-processor-core-i5-12400-box-2-5ghz-lga1700.3434557.p",
+      "shop_sku": "3434557",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7047322-m1Z.jpeg",
+      "brand_hint": "INTEL",
+      "shop": "eltek",
+      "brand": "Intel"
+     },
+     {
       "title": "Intel Core i5-12400, 2.5 GHz, 18 MB, BOX (BX8071512400)",
       "price": 173.72,
       "url": "https://www.eltek.lv/procesor-intel-core-i5-12400-2-5-ghz-18-mb-box-bx8071512400.3476544.p",
       "shop_sku": "3476544",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/procesor-intel-core-i5-12400-2-5-ghz-18-mb-box-bx8071512400.spm.3850755-m1b.jpeg",
-      "brand_hint": "INTEL",
-      "shop": "eltek",
-      "brand": "Intel"
-     },
-     {
-      "title": "Intel Processor Core i5-12400 BOX 2,5GHz, LGA1700",
-      "price": 173.77,
-      "url": "https://www.eltek.lv/intel-processor-core-i5-12400-box-2-5ghz-lga1700.3434557.p",
-      "shop_sku": "3434557",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/.spm.7047322-m1Z.jpeg",
       "brand_hint": "INTEL",
       "shop": "eltek",
       "brand": "Intel"
@@ -30624,7 +30646,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 149.8,
+    "min_price": 149.7,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/.spm.7048233-m1N.jpeg"
    },
@@ -31443,7 +31465,7 @@
      },
      {
       "title": "Intel Processor Core i5-14400 TRAY 2.5GHz LGA 1700",
-      "price": 173.77,
+      "price": 173.66,
       "url": "https://www.eltek.lv/intel-processor-core-i5-14400-tray-2-5ghz-lga-1700.3933750.p",
       "shop_sku": "3933750",
       "in_stock": true,
@@ -31665,7 +31687,7 @@
      },
      {
       "title": "Intel Processor Core i5-14400F up to 4,7G Tray",
-      "price": 156.99,
+      "price": 156.89,
       "url": "https://www.eltek.lv/intel-processor-core-i5-14400f-up-to-4-7g-tray.3934013.p",
       "shop_sku": "3934013",
       "in_stock": true,
@@ -31838,7 +31860,7 @@
     "offers": [
      {
       "title": "Intel Processor Core i5-14500 TRY LGA 1700",
-      "price": 224.11,
+      "price": 223.96,
       "url": "https://www.eltek.lv/intel-processor-core-i5-14500-try-lga-1700.3933692.p",
       "shop_sku": "3933692",
       "in_stock": true,
@@ -31939,7 +31961,7 @@
       "brand": "Intel"
      }
     ],
-    "min_price": 224.11,
+    "min_price": 223.96,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/processor-core-i5-14500-try-lga-1700.spm.7971695-m1Z.jpeg"
    },
@@ -38402,7 +38424,7 @@
     "offers": [
      {
       "title": "AFOX Afox SO-DIMM DDR3 8GB 1 333MHz",
-      "price": 21.55,
+      "price": 21.6,
       "url": "https://www.eltek.lv/afox-afox-so-dimm-ddr3-8gb-1-333mhz.2810579.p",
       "shop_sku": "2810579",
       "in_stock": true,
@@ -38412,7 +38434,7 @@
       "brand": "Afox"
      }
     ],
-    "min_price": 21.55,
+    "min_price": 21.6,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/afox-so-dimm-ddr3-8gb-memory-module-1333-mhz.spm.4610700-m1U.jpeg"
    },
@@ -38422,7 +38444,7 @@
     "offers": [
      {
       "title": "AFOX Afox SO-DIMM DDR3 8GB 1 333MHz LV",
-      "price": 23.04,
+      "price": 22.98,
       "url": "https://www.eltek.lv/afox-afox-so-dimm-ddr3-8gb-1-333mhz-lv.3075422.p",
       "shop_sku": "3075422",
       "in_stock": true,
@@ -38432,7 +38454,7 @@
       "brand": "Afox"
      }
     ],
-    "min_price": 23.04,
+    "min_price": 22.98,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/afox-so-dimm-ddr3-8gb-1-333mhz-lv.spm.7977386-m1Z.jpeg"
    },
@@ -38442,7 +38464,7 @@
     "offers": [
      {
       "title": "AFOX Afox SO-DIMM DDR3 8GB 1 600MHz",
-      "price": 21.99,
+      "price": 22.05,
       "url": "https://www.eltek.lv/afox-afox-so-dimm-ddr3-8gb-1-600mhz.2810311.p",
       "shop_sku": "2810311",
       "in_stock": true,
@@ -38452,7 +38474,7 @@
       "brand": "Afox"
      }
     ],
-    "min_price": 21.99,
+    "min_price": 22.05,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-do-laptopa-afox-sodimm-ddr3-8-gb-1600-mhz-afsd38bk1p.spm.2810311-m1b.jpeg"
    },
@@ -38462,7 +38484,7 @@
     "offers": [
      {
       "title": "AFOX PC memory DDR3 8GB 1333Mhz",
-      "price": 21.76,
+      "price": 21.81,
       "url": "https://www.eltek.lv/afox-pc-memory-ddr3-8gb-1333mhz.2765360.p",
       "shop_sku": "2765360",
       "in_stock": true,
@@ -38472,7 +38494,7 @@
       "brand": "Afox"
      }
     ],
-    "min_price": 21.76,
+    "min_price": 21.81,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-afox-ddr3-8-gb-1333mhz-cl9-afld38ak1p.spm.2765360-m1Z.jpeg"
    },
@@ -38502,7 +38524,7 @@
     "offers": [
      {
       "title": "AFOX PC memory DDR3 8GB 1600Mhz LV 1,35V",
-      "price": 23.62,
+      "price": 23.68,
       "url": "https://www.eltek.lv/afox-pc-memory-ddr3-8gb-1600mhz-lv-1-35v.3075418.p",
       "shop_sku": "3075418",
       "in_stock": true,
@@ -38512,7 +38534,7 @@
       "brand": "Afox"
      }
     ],
-    "min_price": 23.62,
+    "min_price": 23.68,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-afox-ddr3l-8-gb-1600mhz-cl11-afld38bk1l.spm.3208475-m1O.jpeg"
    },
@@ -38604,7 +38626,7 @@
     "offers": [
      {
       "title": "Adata Premier DDR4 3200 DIMM 8GB CL22 ST",
-      "price": 79.52,
+      "price": 79.46,
       "url": "https://www.eltek.lv/adata-premier-ddr4-3200-dimm-8gb-cl22-st.3168502.p",
       "shop_sku": "3168502",
       "in_stock": true,
@@ -38614,7 +38636,7 @@
       "brand": "ADATA"
      }
     ],
-    "min_price": 79.52,
+    "min_price": 79.46,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/premier-ddr4-3200-dimm-8gb-cl22-st.spm.7865501-m1f.jpeg"
    },
@@ -44450,17 +44472,6 @@
     "name": "G.SKILL Aegis, DDR3, 16GB, 1600MHz, CL11, Kit of 2",
     "offers": [
      {
-      "title": "G.Skill Aegis F3-1600C11D-16GIS memory module 16 GB 2 x 8 GB DDR3 1600 MHz",
-      "price": 81.41,
-      "url": "https://www.eltek.lv/g-skill-aegis-f3-1600c11d-16gis-memory-module-16-gb-2-x-8-gb-ddr3-1600-mhz.1270748.p",
-      "shop_sku": "1270748",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/g-skill-aegis-f3-1600c11d-16gis-memory-module-16-gb-2-x-8-gb-ddr3-1600-mhz.spm.2885266-m1a.jpeg",
-      "brand_hint": "G.SKILL",
-      "shop": "eltek",
-      "brand": "G.Skill"
-     },
-     {
       "title": "G.Skill Aegis 16GB F3-1600C11D-16GIS",
       "price": 87.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-aegis-16gb-f3-1600c11d-16gis",
@@ -44483,9 +44494,9 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 81.41,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/g-skill-aegis-f3-1600c11d-16gis-memory-module-16-gb-2-x-8-gb-ddr3-1600-mhz.spm.2885266-m1a.jpeg"
+    "min_price": 87.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_73443_1.jpg"
    },
    {
     "key": "mpn-f31600c11s4gis",
@@ -45204,12 +45215,32 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C16S-8GIS_1040390.webp"
    },
    {
+    "key": "g-skill-ddr3-16gb-2x8gb-aegis-1600mhz-xmp2",
+    "name": "G.SKILL DDR3 16GB (2x8GB) Aegis 1600MHz XMP2",
+    "offers": [
+     {
+      "title": "G.SKILL DDR3 16GB (2x8GB) Aegis 1600MHz XMP2",
+      "price": 80.51,
+      "url": "https://www.eltek.lv/g-skill-ddr3-16gb-2x8gb-aegis-1600mhz-xmp2.1270748.p",
+      "shop_sku": "1270748",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/g-skill-aegis-f3-1600c11d-16gis-memory-module-16-gb-2-x-8-gb-ddr3-1600-mhz.spm.2885266-m1a.jpeg",
+      "brand_hint": "G.SKILL",
+      "shop": "eltek",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 80.51,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/g-skill-aegis-f3-1600c11d-16gis-memory-module-16-gb-2-x-8-gb-ddr3-1600-mhz.spm.2885266-m1a.jpeg"
+   },
+   {
     "key": "g-skill-ddr3-16gb-2x8gb-ripjawsx-1600mhz-cl9-xmp",
     "name": "G.SKILL DDR3 16GB (2x8GB) RipjawsX 1600MHz CL9 XMP",
     "offers": [
      {
       "title": "G.SKILL DDR3 16GB (2x8GB) RipjawsX 1600MHz CL9 XMP",
-      "price": 94.43,
+      "price": 94.68,
       "url": "https://www.eltek.lv/g-skill-ddr3-16gb-2x8gb-ripjawsx-1600mhz-cl9-xmp.1297647.p",
       "shop_sku": "1297647",
       "in_stock": true,
@@ -45219,7 +45250,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 94.43,
+    "min_price": 94.68,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-16gb-pc3-12800-kit-memory-module-ddr3-1600-mhz.spm.2884864-m1c.jpeg"
    },
@@ -45249,7 +45280,7 @@
     "offers": [
      {
       "title": "G.SKILL DDR3 32GB (4x8GB) RipjawsX X79 1600MHz CL9 XMP",
-      "price": 190.84,
+      "price": 191.35,
       "url": "https://www.eltek.lv/g-skill-ddr3-32gb-4x8gb-ripjawsx-x79-1600mhz-cl9-xmp.1323764.p",
       "shop_sku": "1323764",
       "in_stock": true,
@@ -45259,7 +45290,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 190.84,
+    "min_price": 191.35,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-32gb-pc3-12800-kit-memory-module-ddr3-1600-mhz.spm.2884492-m1V.jpeg"
    },
@@ -45759,7 +45790,7 @@
     "offers": [
      {
       "title": "G.SKILL Memory DDR4 16GB (2x8GB) Aegis 2666MHz CL19 XMP2",
-      "price": 138.19,
+      "price": 141.6,
       "url": "https://www.eltek.lv/g-skill-memory-ddr4-16gb-2x8gb-aegis-2666mhz-cl19-xmp2.1706939.p",
       "shop_sku": "1706939",
       "in_stock": true,
@@ -45769,7 +45800,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 138.19,
+    "min_price": 141.6,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-aegis-ddr4-memory-module-16-gb-2-x-8-gb-2666-mhz.spm.2887143-m1b.jpeg"
    },
@@ -45799,7 +45830,7 @@
     "offers": [
      {
       "title": "G.SKILL Memory DDR4 32GB (2x16GB) TridentZ 3200MHz CL16 XMP2",
-      "price": 303.52,
+      "price": 300.21,
       "url": "https://www.eltek.lv/g-skill-memory-ddr4-32gb-2x16gb-tridentz-3200mhz-cl16-xmp2.1651211.p",
       "shop_sku": "1651211",
       "in_stock": true,
@@ -45809,7 +45840,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 303.52,
+    "min_price": 300.21,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-32gb-2x16gb-tridentz-3200mhz-cl16-xmp2.spm.1255542-m1d.jpeg"
    },
@@ -45834,32 +45865,12 @@
     "image": "https://www.eltek.lv/i/g-skill-ripjaws-s5-f5-6000j3636f32gx2-rs5k-memory-module-64-gb-2-x-32-gb-ddr5-6000-mhz.spm.5468990-m1C.jpeg"
    },
    {
-    "key": "g-skill-memory-pc-ddr5-64gb-2x32gb-flare-x5-amd-6000mhz-cl30-expo-black",
-    "name": "G.SKILL Memory PC DDR5 64GB (2x32GB) Flare X5 AMD 6000MHz CL30 EXPO black",
-    "offers": [
-     {
-      "title": "G.SKILL Memory PC DDR5 64GB (2x32GB) Flare X5 AMD 6000MHz CL30 EXPO black",
-      "price": 1604.23,
-      "url": "https://www.eltek.lv/g-skill-memory-pc-ddr5-64gb-2x32gb-flare-x5-amd-6000mhz-cl30-expo-black.3887512.p",
-      "shop_sku": "3887512",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/g-skill-flare-x5-f5-6000j3040g32gx2-fx5-memory-module-64-gb-2-x-32-gb-ddr5-288-pin-dimm.spm.8085256-m1a.jpeg",
-      "brand_hint": "G.SKILL",
-      "shop": "eltek",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 1604.23,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/g-skill-flare-x5-f5-6000j3040g32gx2-fx5-memory-module-64-gb-2-x-32-gb-ddr5-288-pin-dimm.spm.8085256-m1a.jpeg"
-   },
-   {
     "key": "g-skill-memory-for-notebook-sodimm-ddr4-8gb-ripjaws-2400mhz-cl16-bulk",
     "name": "G.SKILL Memory for notebook SODIMM DDR4 8GB Ripjaws 2400MHz CL16 Bulk",
     "offers": [
      {
       "title": "G.SKILL Memory for notebook SODIMM DDR4 8GB Ripjaws 2400MHz CL16 Bulk",
-      "price": 70.11,
+      "price": 70.3,
       "url": "https://www.eltek.lv/g-skill-memory-for-notebook-sodimm-ddr4-8gb-ripjaws-2400mhz-cl16-bulk.715931.p",
       "shop_sku": "715931",
       "in_stock": true,
@@ -45869,7 +45880,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 70.11,
+    "min_price": 70.3,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7043493-m1f.jpeg"
    },
@@ -45959,7 +45970,7 @@
     "offers": [
      {
       "title": "G.SKILL PC memory DDR4 16GB (2x8GB) RipjawsV 3600MHz CL16 XMP2 black",
-      "price": 152.53,
+      "price": 152.94,
       "url": "https://www.eltek.lv/g-skill-pc-memory-ddr4-16gb-2x8gb-ripjawsv-3600mhz-cl16-xmp2-black.2476385.p",
       "shop_sku": "2476385",
       "in_stock": true,
@@ -45969,7 +45980,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 152.53,
+    "min_price": 152.94,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7045460-m1C.jpeg"
    },
@@ -45979,7 +45990,7 @@
     "offers": [
      {
       "title": "G.SKILL PC memory DDR4 16GB (2x8GB) RipjawsV 3600MHz CL18 XMP2 black",
-      "price": 148.99,
+      "price": 149.39,
       "url": "https://www.eltek.lv/g-skill-pc-memory-ddr4-16gb-2x8gb-ripjawsv-3600mhz-cl18-xmp2-black.2428688.p",
       "shop_sku": "2428688",
       "in_stock": true,
@@ -45989,7 +46000,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 148.99,
+    "min_price": 149.39,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pc-memory-ddr4-16gb-2x8gb-ripjawsv-3600mhz-cl18-xmp2-black.spm.2428688-m1N.jpeg"
    },
@@ -45999,7 +46010,7 @@
     "offers": [
      {
       "title": "G.SKILL PC memory DDR4 16GB (2x8GB) RipjawsV 4000MHz CL18 XMP2 black",
-      "price": 159.1,
+      "price": 159.88,
       "url": "https://www.eltek.lv/g-skill-pc-memory-ddr4-16gb-2x8gb-ripjawsv-4000mhz-cl18-xmp2-black.2428690.p",
       "shop_sku": "2428690",
       "in_stock": true,
@@ -46009,7 +46020,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 159.1,
+    "min_price": 159.88,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7044925-m1O.jpeg"
    },
@@ -46019,7 +46030,7 @@
     "offers": [
      {
       "title": "G.SKILL PC memory DDR4 16GB (2x8GB) TridentZ RGB 3600MHz CL16 XMP2",
-      "price": 171.64,
+      "price": 169.81,
       "url": "https://www.eltek.lv/g-skill-pc-memory-ddr4-16gb-2x8gb-tridentz-rgb-3600mhz-cl16-xmp2.2428691.p",
       "shop_sku": "2428691",
       "in_stock": true,
@@ -46029,7 +46040,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 171.64,
+    "min_price": 169.81,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-trident-z-rgb-f4-3600c16d-16gtzrc-memory-module-16-gb-2-x-8-gb-ddr4-3600-mhz.spm.2889800-m1B.jpeg"
    },
@@ -46039,7 +46050,7 @@
     "offers": [
      {
       "title": "G.SKILL PC memory DDR4 16GB RipjawsV 3200MHz CL16 XMP2 black",
-      "price": 141.97,
+      "price": 142.36,
       "url": "https://www.eltek.lv/g-skill-pc-memory-ddr4-16gb-ripjawsv-3200mhz-cl16-xmp2-black.1337701.p",
       "shop_sku": "1337701",
       "in_stock": true,
@@ -46049,7 +46060,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 141.97,
+    "min_price": 142.36,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7057153-m1U.jpeg"
    },
@@ -46199,7 +46210,7 @@
     "offers": [
      {
       "title": "G.SKILL Pamięć DDR3 16GB (2x8GB) RipjawsX 1600MHz CL10",
-      "price": 84.53,
+      "price": 84.76,
       "url": "https://www.eltek.lv/g-skill-pamiec-ddr3-16gb-2x8gb-ripjawsx-1600mhz-cl10.1325561.p",
       "shop_sku": "1325561",
       "in_stock": true,
@@ -46209,7 +46220,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 84.53,
+    "min_price": 84.76,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-16gb-ddr3-1600-memory-module-2-x-8-gb-1600-mhz.spm.5233785-m1e.jpeg"
    },
@@ -46774,7 +46785,7 @@
     "offers": [
      {
       "title": "G.SKILL Ripjaws SO-DIMM 16GB 3200MHz",
-      "price": 139.95,
+      "price": 140.32,
       "url": "https://www.eltek.lv/g-skill-ripjaws-so-dimm-16gb-3200mhz.3303614.p",
       "shop_sku": "3303614",
       "in_stock": true,
@@ -46784,7 +46795,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 139.95,
+    "min_price": 140.32,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-ripjaws-so-dimm-16gb-3200mhz.spm.3303614-m1U.jpeg"
    },
@@ -46794,7 +46805,7 @@
     "offers": [
      {
       "title": "G.SKILL Ripjaws SO-DIMM DDR4 8GB 3200MHz",
-      "price": 70.65,
+      "price": 70.84,
       "url": "https://www.eltek.lv/g-skill-ripjaws-so-dimm-ddr4-8gb-3200mhz.3303613.p",
       "shop_sku": "3303613",
       "in_stock": true,
@@ -46804,7 +46815,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 70.65,
+    "min_price": 70.84,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-ripjaws-so-dimm-ddr4-8gb-3200mhz.spm.3303613-m1c.jpeg"
    },
@@ -47708,7 +47719,7 @@
     "offers": [
      {
       "title": "G.SKILL SO-DIMM DDR4 16GB (2x8GB) Ripjaws 2400MHz CL16 1,20V",
-      "price": 141.33,
+      "price": 141.71,
       "url": "https://www.eltek.lv/g-skill-so-dimm-ddr4-16gb-2x8gb-ripjaws-2400mhz-cl16-1-20v.27126.p",
       "shop_sku": "27126",
       "in_stock": true,
@@ -47718,7 +47729,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 141.33,
+    "min_price": 141.71,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7043494-m1d.jpeg"
    },
@@ -47728,7 +47739,7 @@
     "offers": [
      {
       "title": "G.SKILL SODIMM DDR3 8GB 1600MHz CL11 - 1.35V Low Voltage",
-      "price": 42.38,
+      "price": 42.49,
       "url": "https://www.eltek.lv/g-skill-sodimm-ddr3-8gb-1600mhz-cl11-1-35v-low-voltage.30312.p",
       "shop_sku": "30312",
       "in_stock": true,
@@ -47738,7 +47749,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 42.38,
+    "min_price": 42.49,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/g-skill-8gb-ddr3-1600-memory-module-1-x-8-gb-1600-mhz.spm.2885479-m1f.jpeg"
    },
@@ -52242,26 +52253,6 @@
     "image": "https://www.eltek.lv/i/pamiec-g-skill-ripjaws-s5-ddr5-32-gb-5600mhz-cl36-f5-5600j3636c16gx2-rs5w.spm.5632948-m1U.jpeg"
    },
    {
-    "key": "g-skill-ripjaws-s5-ddr5-32-gb-6000mhz-cl28-f5-6000j2836g16gx2-rs5k",
-    "name": "G.Skill Ripjaws S5, DDR5, 32 GB, 6000MHz, CL28 (F5-6000J2836G16GX2-RS5K)",
-    "offers": [
-     {
-      "title": "G.Skill Ripjaws S5, DDR5, 32 GB, 6000MHz, CL28 (F5-6000J2836G16GX2-RS5K)",
-      "price": 1683.58,
-      "url": "https://www.eltek.lv/pamiec-g-skill-ripjaws-s5-ddr5-32-gb-6000mhz-cl28-f5-6000j2836g16gx2-rs5k.4342993.p",
-      "shop_sku": "4342993",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pamiec-g-skill-ripjaws-s5-ddr5-32-gb-6000mhz-cl28-f5-6000j2836g16gx2-rs5k.spm.6555423-m1d.jpeg",
-      "brand_hint": "G.SKILL",
-      "shop": "eltek",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 1683.58,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pamiec-g-skill-ripjaws-s5-ddr5-32-gb-6000mhz-cl28-f5-6000j2836g16gx2-rs5k.spm.6555423-m1d.jpeg"
-   },
-   {
     "key": "g-skill-ripjaws-s5-ddr5-32-gb-6000mhz-cl28-f5-6000j2836g16gx2-rs5w",
     "name": "G.Skill Ripjaws S5, DDR5, 32 GB, 6000MHz, CL28 (F5-6000J2836G16GX2-RS5W)",
     "offers": [
@@ -53358,7 +53349,7 @@
     "offers": [
      {
       "title": "GOODRAM DDR4 SODIMM 8GB/2400 CL 17",
-      "price": 67.51,
+      "price": 67.69,
       "url": "https://www.eltek.lv/goodram-ddr4-sodimm-8gb-2400-cl-17.916425.p",
       "shop_sku": "916425",
       "in_stock": true,
@@ -53368,7 +53359,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 67.51,
+    "min_price": 67.69,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/ddr4-sodimm-8gb-2400-cl-17.spm.916425-m1B.jpeg"
    },
@@ -53398,7 +53389,7 @@
     "offers": [
      {
       "title": "GOODRAM Memory DDR4 8GB/3200 CL22",
-      "price": 61.05,
+      "price": 61.21,
       "url": "https://www.eltek.lv/goodram-memory-ddr4-8gb-3200-cl22.3083681.p",
       "shop_sku": "3083681",
       "in_stock": true,
@@ -53408,7 +53399,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 61.05,
+    "min_price": 61.21,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7605191-m1f.jpeg"
    },
@@ -53418,7 +53409,7 @@
     "offers": [
      {
       "title": "GOODRAM Memory DDR4 IRDM PRO 16/3600 (1*16GB) 18-22-22 black",
-      "price": 131.18,
+      "price": 131.53,
       "url": "https://www.eltek.lv/goodram-memory-ddr4-irdm-pro-16-3600-1*16gb-18-22-22-black.3264328.p",
       "shop_sku": "3264328",
       "in_stock": true,
@@ -53428,7 +53419,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 131.18,
+    "min_price": 131.53,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/goodram-irdm-pro-memory-module-16-gb-1-x-16-gb-ddr4-3600-mhz.spm.7360676-m1a.jpeg"
    },
@@ -53438,7 +53429,7 @@
     "offers": [
      {
       "title": "GOODRAM Memory DDR4 IRDM PRO 32/3600 (2*16GB) 18-22-22 black",
-      "price": 267.92,
+      "price": 268.64,
       "url": "https://www.eltek.lv/goodram-memory-ddr4-irdm-pro-32-3600-2*16gb-18-22-22-black.3264323.p",
       "shop_sku": "3264323",
       "in_stock": true,
@@ -53448,7 +53439,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 267.92,
+    "min_price": 268.64,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/goodram-irdm-pro-memory-module-32-gb-2-x-16-gb-ddr4-3600-mhz.spm.5299454-m1C.jpeg"
    },
@@ -53458,7 +53449,7 @@
     "offers": [
      {
       "title": "GOODRAM Memory DDR4 IRDM X 8GB/3200 16-20-20",
-      "price": 66.07,
+      "price": 66.25,
       "url": "https://www.eltek.lv/goodram-memory-ddr4-irdm-x-8gb-3200-16-20-20.3260363.p",
       "shop_sku": "3260363",
       "in_stock": true,
@@ -53468,7 +53459,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 66.07,
+    "min_price": 66.25,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-irdm-x-8gb-3200-16-20-20.spm.3260363-m1b.jpeg"
    },
@@ -53478,7 +53469,7 @@
     "offers": [
      {
       "title": "GOODRAM Memory DDR4 SODIMM 16GB/3200 CL22",
-      "price": 120.65,
+      "price": 120.97,
       "url": "https://www.eltek.lv/goodram-memory-ddr4-sodimm-16gb-3200-cl22.2845705.p",
       "shop_sku": "2845705",
       "in_stock": true,
@@ -53488,7 +53479,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 120.65,
+    "min_price": 120.97,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-sodimm-16gb-3200-cl22.spm.2845705-m1b.jpeg"
    },
@@ -53498,7 +53489,7 @@
     "offers": [
      {
       "title": "GOODRAM Memory DDR4 SODIMM 8GB/3200 CL22",
-      "price": 66.07,
+      "price": 66.25,
       "url": "https://www.eltek.lv/goodram-memory-ddr4-sodimm-8gb-3200-cl22.2845704.p",
       "shop_sku": "2845704",
       "in_stock": true,
@@ -53508,7 +53499,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 66.07,
+    "min_price": 66.25,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-sodimm-8gb-3200-cl22.spm.2845704-m1c.jpeg"
    },
@@ -53558,7 +53549,7 @@
     "offers": [
      {
       "title": "GOODRAM Notebook memory DDR4 SODIMM 16GB/2666 CL19",
-      "price": 104.85,
+      "price": 105.13,
       "url": "https://www.eltek.lv/goodram-notebook-memory-ddr4-sodimm-16gb-2666-cl19.1244893.p",
       "shop_sku": "1244893",
       "in_stock": true,
@@ -53568,7 +53559,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 104.85,
+    "min_price": 105.13,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/notebook-memory-ddr4-sodimm-16gb-2666-cl19.spm.2083189-m1N.jpeg"
    },
@@ -54187,7 +54178,7 @@
     "offers": [
      {
       "title": "GOODRAM GR2666D464L19S/8G 8GB DDR4 2666MHz Operatīvā atmiņa (RAM)",
-      "price": 67.08,
+      "price": 67.26,
       "url": "https://www.eltek.lv/goodram-gr2666d464l19s-8g-8gb-ddr4-2666mhz-operativa-atmina-ram.1320011.p",
       "shop_sku": "1320011",
       "in_stock": true,
@@ -54221,7 +54212,7 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 67.08,
+    "min_price": 67.26,
     "shop_count": 3,
     "image": "https://www.eltek.lv/i/goodram-gr2666d464l19s-8g-8gb-ddr4-2666mhz-operativa-atmina-ram.spm.3982254-m1d.jpeg"
    },
@@ -57814,7 +57805,7 @@
      },
      {
       "title": "KINGSTON KCP432SS8/8 DDR4 8GB 3200MHz Operatīvā atmiņa (RAM)",
-      "price": 117.91,
+      "price": 117.84,
       "url": "https://www.eltek.lv/kingston-kcp432ss8-8-ddr4-8gb-3200mhz-operativa-atmina-ram.2898301.p",
       "shop_sku": "2898301",
       "in_stock": true,
@@ -58527,7 +58518,7 @@
     "offers": [
      {
       "title": "Kingston Desktop memory 32GB/3200 KCP432ND8/32",
-      "price": 558.29,
+      "price": 557.92,
       "url": "https://www.eltek.lv/kingston-desktop-memory-32gb-3200-kcp432nd8-32.3367143.p",
       "shop_sku": "3367143",
       "in_stock": true,
@@ -58548,7 +58539,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 558.29,
+    "min_price": 557.92,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/desktop-memory-32gb-3200-kcp432nd8-32.spm.7076212-m1f.jpeg"
    },
@@ -58693,7 +58684,7 @@
     "offers": [
      {
       "title": "Kingston DDR5 Fury Beast 16GB(2 8GB)/5600 CL40 black",
-      "price": 387.28,
+      "price": 387.03,
       "url": "https://www.eltek.lv/kingston-ddr5-fury-beast-16gb2-8gb-5600-cl40-black.3435138.p",
       "shop_sku": "3435138",
       "in_stock": true,
@@ -58703,7 +58694,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 387.28,
+    "min_price": 387.03,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7052896-m1b.jpeg"
    },
@@ -58753,7 +58744,7 @@
     "offers": [
      {
       "title": "Kingston DDR5 Fury Beast Black 64GB(232GB)/5600 CL40",
-      "price": 1417.94,
+      "price": 1416.99,
       "url": "https://www.eltek.lv/kingston-ddr5-fury-beast-black-64gb232gb-5600-cl40.3447517.p",
       "shop_sku": "3447517",
       "in_stock": true,
@@ -58763,7 +58754,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 1417.94,
+    "min_price": 1416.99,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/kingston-technology-fury-beast-64gb-5600mt-s-ddr5-cl40-dimm-kit-of-2-black.spm.8053774-m1V.jpeg"
    },
@@ -58773,7 +58764,7 @@
     "offers": [
      {
       "title": "Kingston DDR5 SODIMM Fury Impact 32GB(132GB)/4800 CL38",
-      "price": 708.02,
+      "price": 707.55,
       "url": "https://www.eltek.lv/kingston-ddr5-sodimm-fury-impact-32gb132gb-4800-cl38.3437548.p",
       "shop_sku": "3437548",
       "in_stock": true,
@@ -58783,7 +58774,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 708.02,
+    "min_price": 707.55,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/ddr5-sodimm-fury-impact-32gb132gb-4800-cl38.spm.6207212-m1e.jpeg"
    },
@@ -58793,7 +58784,7 @@
     "offers": [
      {
       "title": "Kingston DDR5 SODIMM Fury Impact 32GB(216GB)/4800 CL38",
-      "price": 714.65,
+      "price": 714.17,
       "url": "https://www.eltek.lv/kingston-ddr5-sodimm-fury-impact-32gb216gb-4800-cl38.3437184.p",
       "shop_sku": "3437184",
       "in_stock": true,
@@ -58803,7 +58794,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 714.65,
+    "min_price": 714.17,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.4180509-m1a.jpeg"
    },
@@ -63117,7 +63108,7 @@
     "offers": [
      {
       "title": "Kingston Memory DDR4 Fury Beast 16GB(2*8GB)/3200 CL16",
-      "price": 225.31,
+      "price": 225.15,
       "url": "https://www.eltek.lv/kingston-memory-ddr4-fury-beast-16gb2*8gb-3200-cl16.3356809.p",
       "shop_sku": "3356809",
       "in_stock": true,
@@ -63127,7 +63118,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 225.31,
+    "min_price": 225.15,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-fury-beast-16gb2*8gb-3200-cl16.spm.3705067-m1U.jpeg"
    },
@@ -63357,7 +63348,7 @@
     "offers": [
      {
       "title": "Kingston Memory DDR5 Fury Beast 16GB(1*16GB)/5200 CL40 black",
-      "price": 358.27,
+      "price": 358.03,
       "url": "https://www.eltek.lv/kingston-memory-ddr5-fury-beast-16gb1*16gb-5200-cl40-black.3434670.p",
       "shop_sku": "3434670",
       "in_stock": true,
@@ -63367,7 +63358,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 358.27,
+    "min_price": 358.03,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr5-fury-beast-16gb1*16gb-5200-cl40-black.spm.3943327-m1N.jpeg"
    },
@@ -63557,7 +63548,7 @@
     "offers": [
      {
       "title": "Kingston Memory DDR5 SODIMM Fury Impact 16GB(116GB)/4800 CL38",
-      "price": 357.32,
+      "price": 357.09,
       "url": "https://www.eltek.lv/kingston-memory-ddr5-sodimm-fury-impact-16gb116gb-4800-cl38.3435276.p",
       "shop_sku": "3435276",
       "in_stock": true,
@@ -63567,7 +63558,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 357.32,
+    "min_price": 357.09,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr5-sodimm-fury-impact-16gb116gb-4800-cl38.spm.4168651-m1B.jpeg"
    },
@@ -65086,6 +65077,26 @@
     "image": "https://www.eltek.lv/i/pamiec-lexar-ddr4-16-gb-3200mhz-cl22-ld4au016g-b3200gsst.spm.3376138-m1a.jpeg"
    },
    {
+    "key": "lexar-ddr5-16-gb-5600mhz-cl46-ld5u16g56c46st-bgs",
+    "name": "Lexar DDR5, 16 GB, 5600MHz, CL46 (LD5U16G56C46ST-BGS)",
+    "offers": [
+     {
+      "title": "Lexar DDR5, 16 GB, 5600MHz, CL46 (LD5U16G56C46ST-BGS)",
+      "price": 279.84,
+      "url": "https://www.eltek.lv/pamiec-lexar-ddr5-16-gb-5600mhz-cl46-ld5u16g56c46st-bgs.4173045.p",
+      "shop_sku": "4173045",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7058646-m1U.jpeg",
+      "brand_hint": "LEXAR",
+      "shop": "eltek",
+      "brand": "Lexar"
+     }
+    ],
+    "min_price": 279.84,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/.spm.7058646-m1U.jpeg"
+   },
+   {
     "key": "mpn-ld5du016gb4800gsst",
     "name": "Lexar DDR5, 16GB, 4800MT/s, CL40, Single stick",
     "offers": [
@@ -65173,7 +65184,7 @@
     "offers": [
      {
       "title": "Lexar Memory DDR4 16GB(1*16GB)/3200 CL22",
-      "price": 125.84,
+      "price": 122.16,
       "url": "https://www.eltek.lv/lexar-memory-ddr4-16gb1*16gb-3200-cl22.3434406.p",
       "shop_sku": "3434406",
       "in_stock": true,
@@ -65183,7 +65194,7 @@
       "brand": "Lexar"
      }
     ],
-    "min_price": 125.84,
+    "min_price": 122.16,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7045553-m1e.jpeg"
    },
@@ -65193,7 +65204,7 @@
     "offers": [
      {
       "title": "Lexar Memory DDR4 8GB(1*8GB)/3200 CL22",
-      "price": 71.91,
+      "price": 69.46,
       "url": "https://www.eltek.lv/lexar-memory-ddr4-8gb1*8gb-3200-cl22.3397243.p",
       "shop_sku": "3397243",
       "in_stock": true,
@@ -65203,7 +65214,7 @@
       "brand": "Lexar"
      }
     ],
-    "min_price": 71.91,
+    "min_price": 69.46,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7045552-m1O.jpeg"
    },
@@ -66789,6 +66800,17 @@
     "name": "Operatīvā atmiņa G.Skill Aegis 5 64GB",
     "offers": [
      {
+      "title": "G.Skill Aegis 5, DDR5, 64 GB, 5600MHz, CL36 (F5-5600J3636D32GX2-IS)",
+      "price": 1341.88,
+      "url": "https://www.eltek.lv/pamiec-g-skill-aegis-5-ddr5-64-gb-5600mhz-cl36-f5-5600j3636d32gx2-is.4288572.p",
+      "shop_sku": "4288572",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/g-skill-f5-5600j3636d32gx2-is-memory-module-64-gb-2-x-32-gb-ddr5-4800-mt-s.spm.6434550-m1d.jpeg",
+      "brand_hint": "G.SKILL",
+      "shop": "eltek",
+      "brand": "G.Skill"
+     },
+     {
       "title": "Operatīvā atmiņa G.Skill Aegis 5 64GB",
       "price": 1496.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-aegis-5-64gb-f5-5600j3636d32gx2-is",
@@ -66800,9 +66822,9 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 1496.95,
-    "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124211_1.jpg"
+    "min_price": 1341.88,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/g-skill-f5-5600j3636d32gx2-is-memory-module-64-gb-2-x-32-gb-ddr5-4800-mt-s.spm.6434550-m1d.jpeg"
    },
    {
     "key": "mpn-f56000j3636f32gx2is",
@@ -71042,7 +71064,7 @@
     "offers": [
      {
       "title": "Patriot DDR3 Viper 3 16GB/1866 (2*8GB) CL10",
-      "price": 60.56,
+      "price": 60.52,
       "url": "https://www.eltek.lv/patriot-ddr3-viper-3-16gb-1866-2*8gb-cl10.33087.p",
       "shop_sku": "33087",
       "in_stock": true,
@@ -71052,7 +71074,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 60.56,
+    "min_price": 60.52,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/patriot-memory-16gb-2-x-8gb-pc3-15000-1866mhz-kit-memory-module-2-x-8-gb-ddr3.spm.2883085-m1f.jpeg"
    },
@@ -71113,7 +71135,7 @@
     "offers": [
      {
       "title": "Patriot DDR4 Signature 8GB/2400(1*8GB) CL17",
-      "price": 62.49,
+      "price": 62.44,
       "url": "https://www.eltek.lv/patriot-ddr4-signature-8gb-24001*8gb-cl17.59088.p",
       "shop_sku": "59088",
       "in_stock": true,
@@ -71123,7 +71145,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 62.49,
+    "min_price": 62.44,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/ddr4-signature-8gb-24001*8gb-cl17.spm.7832346-m1d.jpeg"
    },
@@ -71133,7 +71155,7 @@
     "offers": [
      {
       "title": "Patriot DDR4 Viper Steel 16GB/3 200(28GB) Grey CL16",
-      "price": 130.74,
+      "price": 130.65,
       "url": "https://www.eltek.lv/patriot-ddr4-viper-steel-16gb-3-20028gb-grey-cl16.2900586.p",
       "shop_sku": "2900586",
       "in_stock": true,
@@ -71143,7 +71165,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 130.74,
+    "min_price": 130.65,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/patriot-memory-viper-steel-pvs416g320c6k-memory-module-16-gb-ddr4-3200-mhz.spm.2900586-m1b.jpeg"
    },
@@ -71153,7 +71175,7 @@
     "offers": [
      {
       "title": "Patriot DDR4 Viper Steel 16GB/3 600(28GB) Grey CL18",
-      "price": 129.46,
+      "price": 129.37,
       "url": "https://www.eltek.lv/patriot-ddr4-viper-steel-16gb-3-60028gb-grey-cl18.2854159.p",
       "shop_sku": "2854159",
       "in_stock": true,
@@ -71163,7 +71185,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 129.46,
+    "min_price": 129.37,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/patriot-memory-viper-steel-pvs416g360c8k-memory-module-16-gb-2-x-8-gb-ddr4-3600-mhz.spm.7934149-m1f.jpeg"
    },
@@ -71173,7 +71195,7 @@
     "offers": [
      {
       "title": "Patriot DDR4 Viper Steel 16GB/3200(1*16GB) Grey CL16",
-      "price": 133.3,
+      "price": 133.21,
       "url": "https://www.eltek.lv/patriot-ddr4-viper-steel-16gb-32001*16gb-grey-cl16.2481825.p",
       "shop_sku": "2481825",
       "in_stock": true,
@@ -71183,7 +71205,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 133.3,
+    "min_price": 133.21,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-patriot-viper-steel-ddr4-16-gb-3200mhz-cl16-pvs416g320c6.spm.2190302-m1V.jpeg"
    },
@@ -71193,7 +71215,7 @@
     "offers": [
      {
       "title": "Patriot DDR4 Viper Steel 16GB/3600(2*8GB) Grey CL17",
-      "price": 135.22,
+      "price": 135.13,
       "url": "https://www.eltek.lv/patriot-ddr4-viper-steel-16gb-36002*8gb-grey-cl17.2341079.p",
       "shop_sku": "2341079",
       "in_stock": true,
@@ -71203,7 +71225,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 135.22,
+    "min_price": 135.13,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-patriot-viper-steel-ddr4-16-gb-3600mhz-cl17-pvs416g360c7k.spm.2341079-m1c.jpeg"
    },
@@ -71213,7 +71235,7 @@
     "offers": [
      {
       "title": "Patriot DDR4 Viper Steel 32GB/3600(2*16GB) Grey CL18",
-      "price": 248.66,
+      "price": 248.5,
       "url": "https://www.eltek.lv/patriot-ddr4-viper-steel-32gb-36002*16gb-grey-cl18.2828342.p",
       "shop_sku": "2828342",
       "in_stock": true,
@@ -71223,7 +71245,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 248.66,
+    "min_price": 248.5,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-patriot-viper-steel-ddr4-32-gb-3600mhz-cl18-pvs432g360c8k.spm.2828342-m1O.jpeg"
    },
@@ -71326,7 +71348,7 @@
     "offers": [
      {
       "title": "Patriot Memory DDR4 SIGNATURE 16GB/3200 (1*16GB) CL22",
-      "price": 128.5,
+      "price": 128.41,
       "url": "https://www.eltek.lv/patriot-memory-ddr4-signature-16gb-3200-1*16gb-cl22.2876406.p",
       "shop_sku": "2876406",
       "in_stock": true,
@@ -71336,7 +71358,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 128.5,
+    "min_price": 128.41,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/patriot-memory-signature-psd416g32002s-memory-module-16-gb-1-x-16-gb-ddr4-3200-mhz.spm.4546564-m1b.jpeg"
    },
@@ -71346,7 +71368,7 @@
     "offers": [
      {
       "title": "Patriot Memory DDR4 SODIMM SIGNATURE 8GB/2666 CL19",
-      "price": 64.4,
+      "price": 64.36,
       "url": "https://www.eltek.lv/patriot-memory-ddr4-sodimm-signature-8gb-2666-cl19.2760972.p",
       "shop_sku": "2760972",
       "in_stock": true,
@@ -71356,7 +71378,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 64.4,
+    "min_price": 64.36,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-do-laptopa-patriot-signature-sodimm-ddr4-8-gb-2666-mhz-cl19-psd48g266681s.spm.2360714-m1c.jpeg"
    },
@@ -71366,7 +71388,7 @@
     "offers": [
      {
       "title": "Patriot Memory DDR4 Signature 8GB/3200 (1*8GB) CL22",
-      "price": 70.49,
+      "price": 70.44,
       "url": "https://www.eltek.lv/patriot-memory-ddr4-signature-8gb-3200-1*8gb-cl22.2995897.p",
       "shop_sku": "2995897",
       "in_stock": true,
@@ -71376,7 +71398,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 70.49,
+    "min_price": 70.44,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-signature-8gb-3200-1*8gb-cl22.spm.7781209-m1Z.jpeg"
    },
@@ -71386,7 +71408,7 @@
     "offers": [
      {
       "title": "Patriot Memory DDR4 Signature Premium 16GB/3200(2*8GB) CL22 black",
-      "price": 124.32,
+      "price": 124.24,
       "url": "https://www.eltek.lv/patriot-memory-ddr4-signature-premium-16gb-32002*8gb-cl22-black.2900794.p",
       "shop_sku": "2900794",
       "in_stock": true,
@@ -71396,7 +71418,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 124.32,
+    "min_price": 124.24,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-signature-premium-16gb-32002*8gb-cl22-black.spm.7807833-m1c.jpeg"
    },
@@ -71406,7 +71428,7 @@
     "offers": [
      {
       "title": "Patriot Memory DDR4 Viper Steel 64GB/3200(2*32GB) Grey CL16",
-      "price": 530.82,
+      "price": 530.47,
       "url": "https://www.eltek.lv/patriot-memory-ddr4-viper-steel-64gb-32002*32gb-grey-cl16.2810501.p",
       "shop_sku": "2810501",
       "in_stock": true,
@@ -71416,7 +71438,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 530.82,
+    "min_price": 530.47,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-ddr4-viper-steel-64gb-32002*32gb-grey-cl16.spm.8077950-m1B.jpeg"
    },
@@ -71466,7 +71488,7 @@
     "offers": [
      {
       "title": "Patriot Memory Signature DDR5 16GB/4800(1*16GB) CL40",
-      "price": 239.69,
+      "price": 239.53,
       "url": "https://www.eltek.lv/patriot-memory-signature-ddr5-16gb-48001*16gb-cl40.3434570.p",
       "shop_sku": "3434570",
       "in_stock": true,
@@ -71476,7 +71498,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 239.69,
+    "min_price": 239.53,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/memory-signature-ddr5-16gb-48001*16gb-cl40.spm.7805739-m1O.jpeg"
    },
@@ -73113,7 +73135,7 @@
     "offers": [
      {
       "title": "PATRIOT DDR4 Viper Steel 8GB 3000MHz PVS48G320C6",
-      "price": 64.09,
+      "price": 64.05,
       "url": "https://www.eltek.lv/patriot-ddr4-viper-steel-8gb-3000mhz-pvs48g320c6.2431453.p",
       "shop_sku": "2431453",
       "in_stock": true,
@@ -73145,7 +73167,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 64.09,
+    "min_price": 64.05,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/ddr4-viper-steel-8gb-3000mhz.spm.2431453-m1U.jpeg"
    },
@@ -80269,48 +80291,6 @@
     "image": "https://www.eltek.lv/i/external-sc740-1tb-u3-2c-1050-1000-mb-s-blue.spm.6370610-m1O.jpeg"
    },
    {
-    "key": "st-adata-sd620-1000",
-    "name": "ADATA SD620 1 TB",
-    "offers": [
-     {
-      "title": "SSD Adata SD620 1TB (SD620-1TCRD)",
-      "price": 163.25,
-      "url": "https://www.eltek.lv/dysk-ssd-adata-sd620-1tb-sd620-1tcrd.3906970.p",
-      "shop_sku": "3906970",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/external-ssd-sd620-1tb-u3-2a-520-460-mb-s-red.spm.5643487-m1N.jpeg",
-      "brand_hint": "ADATA",
-      "shop": "eltek",
-      "brand": "ADATA"
-     },
-     {
-      "title": "SSD Adata SD620 1TB (SD620-1TCBL)",
-      "price": 167.11,
-      "url": "https://www.eltek.lv/dysk-ssd-adata-sd620-1tb-sd620-1tcbl.3906969.p",
-      "shop_sku": "3906969",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/external-ssd-sd620-1tb-u3-2a-520-460-mb-s-blue.spm.5643486-m1d.jpeg",
-      "brand_hint": "ADATA",
-      "shop": "eltek",
-      "brand": "ADATA"
-     },
-     {
-      "title": "SSD Adata SD620 1TB (SD620-1TCBK)",
-      "price": 167.24,
-      "url": "https://www.eltek.lv/dysk-ssd-adata-sd620-1tb-sd620-1tcbk.3906968.p",
-      "shop_sku": "3906968",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/external-ssd-sd620-1tb-u3-2a-520-460-mb-s-black.spm.5643485-m1B.jpeg",
-      "brand_hint": "ADATA",
-      "shop": "eltek",
-      "brand": "ADATA"
-     }
-    ],
-    "min_price": 163.25,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/external-ssd-sd620-1tb-u3-2a-520-460-mb-s-red.spm.5643487-m1N.jpeg"
-   },
-   {
     "key": "st-adata-sd620-2000",
     "name": "ADATA SD620 2 TB",
     "offers": [
@@ -80566,6 +80546,26 @@
     "image": "https://www.eltek.lv/i/.spm.7044111-m1M.jpeg"
    },
    {
+    "key": "st-adata-ultimatesu630-1920",
+    "name": "ADATA Ultimate SU630 1920 GB",
+    "offers": [
+     {
+      "title": "Adata Ultimate SU630 1.92TB 2.5\" SATA III (ASU630SS-1T92Q-R)",
+      "price": 222.71,
+      "url": "https://www.eltek.lv/dysk-ssd-adata-ultimate-su630-1-92tb-2-5-sata-iii-asu630ss-1t92q-r.4418019.p",
+      "shop_sku": "4418019",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/disc-ssd-ultimate-su630-1-92-tb-2-5-s3-520-450-mb-s.spm.8107608-m1M.jpeg",
+      "brand_hint": "ADATA",
+      "shop": "eltek",
+      "brand": "ADATA"
+     }
+    ],
+    "min_price": 222.71,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/disc-ssd-ultimate-su630-1-92-tb-2-5-s3-520-450-mb-s.spm.8107608-m1M.jpeg"
+   },
+   {
     "key": "st-adata-ultimatesu630-240",
     "name": "ADATA Ultimate SU630 240 GB",
     "offers": [
@@ -80635,9 +80635,9 @@
     "name": "ADATA Ultimate SU630 480 GB",
     "offers": [
      {
-      "title": "ADATA Ultimate SU630 2.5\" 480 GB l ATA QLC 3D NAND",
-      "price": 61.64,
-      "url": "https://www.eltek.lv/adata-ultimate-su630-2-5-480-gb-l-ata-qlc-3d-nand.2094765.p",
+      "title": "Adata Drive SSD Ultimate SU630 480GB 2.5 S3 3D QLC Retail",
+      "price": 59.88,
+      "url": "https://www.eltek.lv/adata-drive-ssd-ultimate-su630-480gb-2-5-s3-3d-qlc-retail.2094765.p",
       "shop_sku": "2094765",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/dysk-ssd-adata-ultimate-su630-480gb-2-5-sata-iii-asu630ss-480gq-r.spm.2094765-m1a.jpeg",
@@ -80691,7 +80691,7 @@
       "brand": "ADATA"
      }
     ],
-    "min_price": 61.64,
+    "min_price": 59.88,
     "shop_count": 5,
     "image": "https://www.eltek.lv/i/dysk-ssd-adata-ultimate-su630-480gb-2-5-sata-iii-asu630ss-480gq-r.spm.2094765-m1a.jpeg"
    },
@@ -80708,6 +80708,17 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_111170_1.jpg",
       "mpn": "ASU650NS38-1TT-C",
       "shop": "balticdata",
+      "brand": "ADATA"
+     },
+     {
+      "title": "Adata Ultimate SU650 1TB M.2 2280 SATA III (ASU650NS38-1TT-C)",
+      "price": 127.27,
+      "url": "https://www.eltek.lv/dysk-ssd-adata-ultimate-su650-1tb-m-2-2280-sata-iii-asu650ns38-1tt-c.4821676.p",
+      "shop_sku": "4821676",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-adata-ultimate-su650-1tb-m-2-2280-sata-iii-asu650ns38-1tt-c.spm.5336806-m1Z.jpeg",
+      "brand_hint": "ADATA",
+      "shop": "eltek",
       "brand": "ADATA"
      },
      {
@@ -80995,7 +81006,7 @@
       "price": 75.0,
       "url": "https://www.m79.lv/p/products/402926043/SSD+diski/ADATA/ASU650SS-512GT-R",
       "shop_sku": "402926043",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "mpn": "ASU650SS-512GT-R",
@@ -87589,49 +87600,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130927_1.jpg"
    },
    {
-    "key": "st-goodram-px500-512",
-    "name": "Goodram PX500 512 GB",
-    "offers": [
-     {
-      "title": "Cietais disks Goodram PX500 512GB",
-      "price": 92.0,
-      "url": "https://www.m79.lv/p/products/281173/SSD+diski/Goodram/PX500+GEN.3+SSDPR-PX500-512-80-G3",
-      "shop_sku": "281173",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GoodramPX500_GEN3_SSDPR-PX500-512-80-G3_2811730.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GoodramPX500_GEN3_SSDPR-PX500-512-80-G3_2811730.webp",
-      "mpn": "PX500 GEN.3 SSDPR-PX500-512-80-G3",
-      "shop": "m79",
-      "brand": "Goodram"
-     },
-     {
-      "title": "Cietais disks Goodram PX500 512GB",
-      "price": 99.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/cietais-disks-goodram-px500-512gb",
-      "shop_sku": "124013",
-      "in_stock": true,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124013_1.png",
-      "mpn": "SSDPR-PX500-512-80G3",
-      "shop": "balticdata",
-      "brand": "Goodram"
-     },
-     {
-      "title": "Goodram PX500-G3, 512GB, M.2 Gen3 x4",
-      "price": 109.28,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1155254-goodram-px500-g3-512gb-m-2-gen3-x4",
-      "shop_sku": "1155254",
-      "in_stock": true,
-      "image": "https://www.dateks.lv/images/pic/400/400/903/1755.jpg",
-      "mpn": "SSDPR-PX500-512-80-G3",
-      "shop": "dateks",
-      "brand": "Goodram"
-     }
-    ],
-    "min_price": 92.0,
-    "shop_count": 3,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/GoodramPX500_GEN3_SSDPR-PX500-512-80-G3_2811730.webp"
-   },
-   {
     "key": "st-goodram-px500gen3-128",
     "name": "Goodram PX500 GEN.3 128 GB",
     "offers": [
@@ -87735,6 +87703,60 @@
     "min_price": 86.73,
     "shop_count": 4,
     "image": "https://multicore.lv/image/254800564/c3995e38-545b-4834-88a2-12b24265f719.Jpeg"
+   },
+   {
+    "key": "st-goodram-px500g3-512",
+    "name": "Goodram PX500-G3 512 GB",
+    "offers": [
+     {
+      "title": "GOODRAM SSD drive PX500-G3 512GB M.2 PCIe 3x4 NVMe 2280 3200/2400",
+      "price": 84.97,
+      "url": "https://www.eltek.lv/goodram-ssd-drive-px500-g3-512gb-m-2-pcie-3x4-nvme-2280-3200-2400.4219860.p",
+      "shop_sku": "4219860",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/goodram-px500-gen-3-ssdpr-px500-512-80-g3-internal-solid-state-drive-512-gb-m-2-pci-express-3-0-nvme-3d-nand.spm.6259508-m1V.jpeg",
+      "brand_hint": "GOODRAM",
+      "shop": "eltek",
+      "brand": "Goodram"
+     },
+     {
+      "title": "Cietais disks Goodram PX500 512GB",
+      "price": 92.0,
+      "url": "https://www.m79.lv/p/products/281173/SSD+diski/Goodram/PX500+GEN.3+SSDPR-PX500-512-80-G3",
+      "shop_sku": "281173",
+      "in_stock": true,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GoodramPX500_GEN3_SSDPR-PX500-512-80-G3_2811730.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GoodramPX500_GEN3_SSDPR-PX500-512-80-G3_2811730.webp",
+      "mpn": "PX500 GEN.3 SSDPR-PX500-512-80-G3",
+      "shop": "m79",
+      "brand": "Goodram"
+     },
+     {
+      "title": "Cietais disks Goodram PX500 512GB",
+      "price": 99.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/cietais-disks-goodram-px500-512gb",
+      "shop_sku": "124013",
+      "in_stock": true,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124013_1.png",
+      "mpn": "SSDPR-PX500-512-80G3",
+      "shop": "balticdata",
+      "brand": "Goodram"
+     },
+     {
+      "title": "Goodram PX500-G3, 512GB, M.2 Gen3 x4",
+      "price": 109.28,
+      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1155254-goodram-px500-g3-512gb-m-2-gen3-x4",
+      "shop_sku": "1155254",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/903/1755.jpg",
+      "mpn": "SSDPR-PX500-512-80-G3",
+      "shop": "dateks",
+      "brand": "Goodram"
+     }
+    ],
+    "min_price": 84.97,
+    "shop_count": 4,
+    "image": "https://www.eltek.lv/i/goodram-px500-gen-3-ssdpr-px500-512-80-g3-internal-solid-state-drive-512-gb-m-2-pci-express-3-0-nvme-3d-nand.spm.6259508-m1V.jpeg"
    },
    {
     "key": "st-goodram-px600-1000",
@@ -89616,17 +89638,6 @@
     "name": "Innovation IT Superior Q 512 GB",
     "offers": [
      {
-      "title": "Innovation IT SuperiorQ 512GB 2.5\" SATA III (00-512888)",
-      "price": 77.05,
-      "url": "https://www.eltek.lv/dysk-ssd-innovation-it-superiorq-512gb-2-5-sata-iii-00-512888.5133617.p",
-      "shop_sku": "5133617",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/dysk-ssd-innovation-it-superiorq-512gb-2-5-sata-iii-00-512888.spm.8075783-m1B.jpeg",
-      "brand_hint": "Innovation IT",
-      "shop": "eltek",
-      "brand": "Innovation IT"
-     },
-     {
       "title": "Innovation IT Superior Q, 512GB, Bulk",
       "price": 84.02,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1002042-innovation-it-superior-q-512gb-bulk",
@@ -89638,9 +89649,9 @@
       "brand": "Innovation IT"
      }
     ],
-    "min_price": 77.05,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/dysk-ssd-innovation-it-superiorq-512gb-2-5-sata-iii-00-512888.spm.8075783-m1B.jpeg"
+    "min_price": 84.02,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/455/1808.jpg"
    },
    {
     "key": "st-intenso-2-960",
@@ -94548,6 +94559,17 @@
     "name": "Lexar NM990 1 TB",
     "offers": [
      {
+      "title": "Lexar NM990 1TB M.2 2280 PCI-E x4 Gen5 NVMe (LNM990X001T-RNNNG)",
+      "price": 203.77,
+      "url": "https://www.eltek.lv/dysk-ssd-lexar-nm990-1tb-m-2-2280-pci-e-x4-gen5-nvme-lnm990x001t-rnnng.4544772.p",
+      "shop_sku": "4544772",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/ssd-nm990-1tb-gen5-14000-7500.spm.6817683-m1V.jpeg",
+      "brand_hint": "LEXAR",
+      "shop": "eltek",
+      "brand": "Lexar"
+     },
+     {
       "title": "Cietais disks Lexar NM990 1TB",
       "price": 226.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/cietais-disks-lexar-nm990-1tb",
@@ -94570,9 +94592,9 @@
       "brand": "Lexar"
      }
     ],
-    "min_price": 226.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134084_1.webp?v=aaa0f5b558d47bfd2e0eb541"
+    "min_price": 203.77,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/ssd-nm990-1tb-gen5-14000-7500.spm.6817683-m1V.jpeg"
    },
    {
     "key": "st-lexar-nm990-4000",
@@ -97453,6 +97475,26 @@
     "image": "https://www.eltek.lv/i/ssd-drive-500gb-2-5-sata3.spm.5258791-m1M.jpeg"
    },
    {
+    "key": "st-pny-cs1030-2000",
+    "name": "PNY CS1030 2 TB",
+    "offers": [
+     {
+      "title": "PNY CS1030 2TB M.2 2280 PCI-E x4 Gen3 NVMe (M280CS1030-2TB-RB)",
+      "price": 353.17,
+      "url": "https://www.eltek.lv/dysk-ssd-pny-cs1030-2tb-m-2-2280-pci-e-x4-gen3-nvme-m280cs1030-2tb-rb.3957873.p",
+      "shop_sku": "3957873",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/ssd-2tb-m-2-2280-pcie-cs1030-m280cs1030-2tb-rb.spm.6858460-m1a.jpeg",
+      "brand_hint": "PNY",
+      "shop": "eltek",
+      "brand": "PNY"
+     }
+    ],
+    "min_price": 353.17,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/ssd-2tb-m-2-2280-pcie-cs1030-m280cs1030-2tb-rb.spm.6858460-m1a.jpeg"
+   },
+   {
     "key": "st-pny-cs1030-256",
     "name": "PNY CS1030 256 GB",
     "offers": [
@@ -100021,6 +100063,26 @@
     "min_price": 100.77,
     "shop_count": 3,
     "image": "https://www.eltek.lv/i/ssd-drive-500gb-viper-p400-lite-3500-2400mb-s-pcie-m-2-gen-4x4-nvme1-4.spm.6971357-m1b.jpeg"
+   },
+   {
+    "key": "st-patriot-viperp410-1000",
+    "name": "Patriot Viper P410 1 TB",
+    "offers": [
+     {
+      "title": "SSD Patriot Viper P410 M.2 PCI-Ex4 NVMe 1.4 1TB 5GB/s (P410P1TBM28H)",
+      "price": 165.68,
+      "url": "https://www.eltek.lv/ssd-patriot-viper-p410-m-2-pci-ex4-nvme-1-4-1tb-5gb-s-p410p1tbm28h.4614377.p",
+      "shop_sku": "4614377",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/ssd-patriot-viper-p410-m-2-pci-ex4-nvme-1-4-1tb-5gb-s-p410p1tbm28h.spm.6917568-m1N.jpeg",
+      "brand_hint": "Patriot Memory",
+      "shop": "eltek",
+      "brand": "Patriot"
+     }
+    ],
+    "min_price": 165.68,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/ssd-patriot-viper-p410-m-2-pci-ex4-nvme-1-4-1tb-5gb-s-p410p1tbm28h.spm.6917568-m1N.jpeg"
    },
    {
     "key": "st-patriot-viperp410-500",
@@ -111033,6 +111095,26 @@
     "min_price": 190.13,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.5351743-m1P.jpeg"
+   },
+   {
+    "key": "st-verbatim-vi7000g-2000",
+    "name": "Verbatim Vi7000G 2 TB",
+    "offers": [
+     {
+      "title": "Verbatim Vi7000G 2TB M.2 2280 PCI-E x4 Gen4 NVMe (49368)",
+      "price": 377.88,
+      "url": "https://www.eltek.lv/dysk-ssd-verbatim-vi7000g-2tb-m-2-2280-pci-e-x4-gen4-nvme-49368.3905907.p",
+      "shop_sku": "3905907",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/disk-ssd-2tb-vi7000g-pcie-nvme-m-2-7000-6500.spm.8090826-m1C.jpeg",
+      "brand_hint": "VERBATIM",
+      "shop": "eltek",
+      "brand": "Verbatim"
+     }
+    ],
+    "min_price": 377.88,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/disk-ssd-2tb-vi7000g-pcie-nvme-m-2-7000-6500.spm.8090826-m1C.jpeg"
    },
    {
     "key": "st-verbatim-vx500-240",
@@ -135509,7 +135591,7 @@
       "url": "https://www.eltek.lv/gigabyte-motherboard-b860m-eagle-v2-s1851-2ddr5-hdmi-dp-matx.4372986.p",
       "shop_sku": "4372986",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/.spm.7661630-m1f.jpeg",
+      "image": "https://www.eltek.lv/i/motherboard-b860m-eagle-v2-s1851-2ddr5-hdmi-dp-matx.spm.6907525-m1b.jpeg",
       "brand_hint": "GIGABYTE",
       "shop": "eltek",
       "brand": "Gigabyte"
@@ -135551,7 +135633,7 @@
     ],
     "min_price": 133.63,
     "shop_count": 4,
-    "image": "https://www.eltek.lv/i/.spm.7661630-m1f.jpeg"
+    "image": "https://www.eltek.lv/i/motherboard-b860m-eagle-v2-s1851-2ddr5-hdmi-dp-matx.spm.6907525-m1b.jpeg"
    },
    {
     "key": "mb-gigabyte-b860mwifi",
@@ -139430,8 +139512,8 @@
       "url": "https://www.m79.lv/p/products/402913789/Matesplates/MSI/A520M-A+PRO",
       "shop_sku": "402913789",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_7C96-001R_MBMC-410_0_MBMC-410_0fe4585337cb7b9b12a5354bf7039250daa56479.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_7C96-001R_MBMC-410_0_MBMC-410_0fe4585337cb7b9b12a5354bf7039250daa56479.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_MSI_7C96-001R_342981_0_94d824d4e0827ee66ab70b3ba51d69e58e90c5f6.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_MSI_7C96-001R_342981_0_94d824d4e0827ee66ab70b3ba51d69e58e90c5f6.webp",
       "mpn": "A520M-A PRO",
       "shop": "m79",
       "brand": "MSI"
@@ -139494,7 +139576,7 @@
     ],
     "min_price": 63.0,
     "shop_count": 5,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_7C96-001R_MBMC-410_0_MBMC-410_0fe4585337cb7b9b12a5354bf7039250daa56479.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_MSI_7C96-001R_342981_0_94d824d4e0827ee66ab70b3ba51d69e58e90c5f6.webp"
    },
    {
     "key": "mb-msi-b550",
@@ -158213,6 +158295,26 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_132702_1.webp?v=8b378cdb90923e6726bc4ab6"
    },
    {
+    "key": "psu-deepcool-ps650g",
+    "name": "DeepCool PS650G",
+    "offers": [
+     {
+      "title": "DEEPCOOL PS650G PSU",
+      "price": 116.2,
+      "url": "https://multicore.lv/product/r-ps650g-fe0b-jgeu_deepcool-ps650g-psu",
+      "shop_sku": "r-ps650g-fe0b-jgeu_deepcool-ps650g-psu",
+      "in_stock": true,
+      "image": "https://multicore.lv/images/comingsoon-square.png",
+      "mpn": "R-PS650G-FE0B-JGEU",
+      "shop": "multicore",
+      "brand": "DeepCool"
+     }
+    ],
+    "min_price": 116.2,
+    "shop_count": 1,
+    "image": "https://multicore.lv/images/comingsoon-square.png"
+   },
+   {
     "key": "psu-deepcool-ps750g",
     "name": "DeepCool PS750G",
     "offers": [
@@ -163386,6 +163488,17 @@
       "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEGP-P650G_PG5_EU_19490260.webp",
       "mpn": "GP-P650G PG5",
       "shop": "m79",
+      "brand": "Gigabyte"
+     },
+     {
+      "title": "Gigabyte GP-P650G power supply unit 650 W 20+4 pin ATX ATX Black",
+      "price": 60.2,
+      "url": "https://www.eltek.lv/gigabyte-gp-p650g-power-supply-unit-650-w-20-4-pin-atx-atx-black.4646576.p",
+      "shop_sku": "4646576",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7661299-m1P.jpeg",
+      "brand_hint": "GIGABYTE",
+      "shop": "eltek",
       "brand": "Gigabyte"
      },
      {
@@ -180907,6 +181020,17 @@
     "name": "be quiet! Pure Power 12 1000W",
     "offers": [
      {
+      "title": "be quiet! Pure Power 12 1000W ATX 3.1 (BP005EU)",
+      "price": 127.63,
+      "url": "https://www.eltek.lv/zasilacz-be-quiet-pure-power-12-1000w-atx-3-1-bp005eu.4239945.p",
+      "shop_sku": "4239945",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/zasilacz-be-quiet-pure-power-12-1000w-atx-3-1-bp005eu.spm.6304228-m1Z.jpeg",
+      "brand_hint": "BE QUIET!",
+      "shop": "eltek",
+      "brand": "be quiet!"
+     },
+     {
       "title": "Be Quiet Pure Power 12, 1000W, ATX 3.1, 80PLUS Gold, PCIe 5.1",
       "price": 135.42,
       "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1158966-bequiet-pure-power-12-1000w-atx-3-1-80plus-gold-pcie-5-1",
@@ -180918,9 +181042,9 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 135.42,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/557/1841.jpg"
+    "min_price": 127.63,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/zasilacz-be-quiet-pure-power-12-1000w-atx-3-1-bp005eu.spm.6304228-m1Z.jpeg"
    },
    {
     "key": "psu-be-quiet-pure-power-12-1200",
@@ -199419,26 +199543,6 @@
     "image": "https://multicore.lv/image/254778819/original.jpg"
    },
    {
-    "key": "m-fractal-design-meshify3ambienceproclear",
-    "name": "Fractal Design Meshify 3 Ambience Pro Clear",
-    "offers": [
-     {
-      "title": "Fractal Design Meshify 3 Ambience Pro ARGB Clear Tint (FD-C-MES3A-05)",
-      "price": 285.27,
-      "url": "https://www.eltek.lv/o-fractal-design-meshify-3-ambience-pro-argb-clear-tint-fd-c-mes3a-05.4437797.p",
-      "shop_sku": "4437797",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg",
-      "brand_hint": "FRACTAL DESIGN",
-      "shop": "eltek",
-      "brand": "Fractal Design"
-     }
-    ],
-    "min_price": 285.27,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg"
-   },
-   {
     "key": "m-fractal-design-meshify3solid",
     "name": "Fractal Design Meshify 3 Solid",
     "offers": [
@@ -212233,6 +212337,17 @@
     "name": "NZXT H6 Flow",
     "offers": [
      {
+      "title": "Nzxt H6 Flow (CC-H61FB-01)",
+      "price": 88.54,
+      "url": "https://www.eltek.lv/o-nzxt-h6-flow-cc-h61fb-01.4410964.p",
+      "shop_sku": "4410964",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pc-case-h6-flow-with-window-black.spm.5716860-m1d.jpeg",
+      "brand_hint": "NZXT",
+      "shop": "eltek",
+      "brand": "NZXT"
+     },
+     {
       "title": "Nzxt H6 Flow (CC-H61FW-01)",
       "price": 91.13,
       "url": "https://www.eltek.lv/o-nzxt-h6-flow-cc-h61fw-01.3910378.p",
@@ -212335,9 +212450,9 @@
       "brand": "NZXT"
      }
     ],
-    "min_price": 91.13,
+    "min_price": 88.54,
     "shop_count": 4,
-    "image": "https://www.eltek.lv/i/pc-case-h6-flow-with-window-white.spm.5716861-m1c.jpeg"
+    "image": "https://www.eltek.lv/i/pc-case-h6-flow-with-window-black.spm.5716860-m1d.jpeg"
    },
    {
     "key": "m-nzxt-h6flowwindow",
@@ -213143,7 +213258,7 @@
       "price": 37.0,
       "url": "https://www.m79.lv/p/products/661358/Datoru+korpusi/NATEC/NPC-2038",
       "shop_sku": "661358",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/NATECNPC-2038_6613580.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/NATECNPC-2038_6613580.webp",
       "mpn": "NPC-2038",
@@ -213288,7 +213403,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/151567/Datoru+korpusi/Lian+Li/O11DERGBW",
       "shop_sku": "151567",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiPC-O11DERGBW_1515670.webp",
       "mpn": "O11DERGBW",
@@ -218541,6 +218656,26 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_78437_1.jpg"
    },
    {
+    "key": "m-thermaltake-600tg",
+    "name": "Thermaltake 6 00 TG",
+    "offers": [
+     {
+      "title": "Thermaltake The Tower 6 00 TG - Black",
+      "price": 167.01,
+      "url": "https://www.eltek.lv/thermaltake-the-tower-6-00-tg-black.4196566.p",
+      "shop_sku": "4196566",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/thermaltake-the-tower-6-00-tg-black.pp.4196566-m1d.jpeg",
+      "brand_hint": "THERMALTAKE",
+      "shop": "eltek",
+      "brand": "Thermaltake"
+     }
+    ],
+    "min_price": 167.01,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/thermaltake-the-tower-6-00-tg-black.pp.4196566-m1d.jpeg"
+   },
+   {
     "key": "m-thermaltake-600",
     "name": "Thermaltake 600",
     "offers": [
@@ -221927,26 +222062,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/420/1226.jpg"
    },
    {
-    "key": "m-xilence-xilentbeam",
-    "name": "Xilence Xilent Beam",
-    "offers": [
-     {
-      "title": "Xilence Xilent Beam (X218.ARGB)",
-      "price": 80.37,
-      "url": "https://www.eltek.lv/o-xilence-xilent-beam-x218-argb.4436130.p",
-      "shop_sku": "4436130",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/obudowa-xilence-xilent-beam-czarna-x218-argb.spm.6750570-m1c.jpeg",
-      "brand_hint": "XILENCE",
-      "shop": "eltek",
-      "brand": "Xilence"
-     }
-    ],
-    "min_price": 80.37,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/obudowa-xilence-xilent-beam-czarna-x218-argb.spm.6750570-m1c.jpeg"
-   },
-   {
     "key": "m-xilence-xilentblastx505argb",
     "name": "Xilence Xilent Blast X505.ARGB",
     "offers": [
@@ -223143,6 +223258,26 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_75222_1.jpg"
    },
    {
+    "key": "m-zalman-s3tg3gab",
+    "name": "Zalman S3 TG (3 gab.)",
+    "offers": [
+     {
+      "title": "Zalman S3 TG, ATX Mid Tower PC Case, 3 x 120mm Fans, Black",
+      "price": 25.28,
+      "url": "https://www.eltek.lv/zalman-s3-tg-atx-mid-tower-pc-case-3-x-120mm-fans-black.3255553.p",
+      "shop_sku": "3255553",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pc-case-s3-tg-atx-mid-tower-pc-case-tg-fan-x3.spm.3339056-m1c.jpeg",
+      "brand_hint": "ZALMAN",
+      "shop": "eltek",
+      "brand": "Zalman"
+     }
+    ],
+    "min_price": 25.28,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/pc-case-s3-tg-atx-mid-tower-pc-case-tg-fan-x3.spm.3339056-m1c.jpeg"
+   },
+   {
     "key": "mpn-s3case",
     "name": "Zalman S3, Acrylic, Black",
     "offers": [
@@ -224093,6 +224228,17 @@
     "name": "be quiet! LIGHT BASE 600 DX",
     "offers": [
      {
+      "title": "be quiet! Light Base 600 DX ARGB (BGW65)",
+      "price": 109.03,
+      "url": "https://www.eltek.lv/o-be-quiet-light-base-600-dx-argb-bgw65.4210648.p",
+      "shop_sku": "4210648",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/be-quiet-light-base-600-dx-black.spm.6313137-m1b.jpeg",
+      "brand_hint": "BE QUIET!",
+      "shop": "eltek",
+      "brand": "be quiet!"
+     },
+     {
       "title": "Datora korpuss be quiet! LIGHT BASE 600 DX Black Midi Tower",
       "price": 123.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-be-quiet-light-base-600-dx-black-midi-tower",
@@ -224126,7 +224272,7 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 123.95,
+    "min_price": 109.03,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_121368_1.jpg"
    },
@@ -232906,8 +233052,8 @@
       "url": "https://www.m79.lv/p/products/1697104/Datoru+dzesetaji/ARCTIC/ACFRE00181A",
       "shop_sku": "1697104",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Arctic_ACFRE00181A_WASE-986_0_WASE-986_52b2fbefa245ac1026303083ee60f0ea5315fbcd.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Arctic_ACFRE00181A_WASE-986_0_WASE-986_52b2fbefa245ac1026303083ee60f0ea5315fbcd.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Arctic_ACFRE00181A_548779_0_8c611581be64b5d282781d5419e0a3efd4234e5d.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Arctic_ACFRE00181A_548779_0_8c611581be64b5d282781d5419e0a3efd4234e5d.webp",
       "mpn": "ACFRE00181A",
       "shop": "m79",
       "brand": "Arctic"
@@ -233011,7 +233157,7 @@
     ],
     "min_price": 79.32,
     "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Arctic_ACFRE00181A_WASE-986_0_WASE-986_52b2fbefa245ac1026303083ee60f0ea5315fbcd.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Arctic_ACFRE00181A_548779_0_8c611581be64b5d282781d5419e0a3efd4234e5d.webp"
    },
    {
     "key": "m-arctic-liquidfreezerws3604710",
@@ -234416,8 +234562,8 @@
       "url": "https://www.m79.lv/p/products/401794426/Datoru+dzesetaji/Arctic+Cooling/ACFAN00323A",
       "shop_sku": "401794426",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Arctic_ACFAN00323A_LUAR-146_0_LUAR-146_514221e939a0abcf4e3a941ee52d9ce2be63333e.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Arctic_ACFAN00323A_LUAR-146_0_LUAR-146_514221e939a0abcf4e3a941ee52d9ce2be63333e.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Arctic_ACFAN00323A_15648167_0_15648167_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Arctic_ACFAN00323A_15648167_0_15648167_0_f.webp",
       "mpn": "ACFAN00323A",
       "shop": "m79",
       "brand": "Arctic"
@@ -244371,6 +244517,17 @@
       "shop_sku": "3758315",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/cpu-cooler-spartan-5-max.spm.5282765-m1Z.jpeg",
+      "brand_hint": "Endorfy",
+      "shop": "eltek",
+      "brand": "Endorfy"
+     },
+     {
+      "title": "ENDORFY Spartan 5 MAX ARGB Processor Air cooler 12 cm Black 1 pc(s)",
+      "price": 23.8,
+      "url": "https://www.eltek.lv/endorfy-spartan-5-max-argb-processor-air-cooler-12-cm-black-1-pcs.3765112.p",
+      "shop_sku": "3765112",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/cpu-cooler-spartan-5-max-argb-ey3a004.spm.5734490-m1M.jpeg",
       "brand_hint": "Endorfy",
       "shop": "eltek",
       "brand": "Endorfy"
@@ -272602,7 +272759,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -301598,6 +301755,17 @@
     "name": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
     "offers": [
      {
+      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
+      "price": 120.47,
+      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
+      "shop_sku": "733172",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
       "price": 140.34,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/88092-asus-sbc-06d2x-u-blu-ray-drive-black",
@@ -301609,9 +301777,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 140.34,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg"
+    "min_price": 120.47,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
     "key": "mpn-sbw06d2xublkgas",
@@ -302077,17 +302245,6 @@
     "name": "Asus - DVD±RW (±R DL)/DVD-RAM/BD-ROM drive - Interface USB 2.0 - Disk drive - CD read speed 24x (CD) / 8x (DVD) / 6x (BD) x - CD write…",
     "offers": [
      {
-      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
-      "price": 120.47,
-      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
-      "shop_sku": "733172",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "model_hint": "Iekšējs: Nē Mērķis, rezultāts: Desktops Optiskās diskierīces tips: Blu-Ray DVD Combo Interfeiss: USB 2.0 DVD+R rakstīšanas ātrums: 8 x | ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "price": 121.0,
@@ -302112,9 +302269,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 120.47,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
+    "min_price": 121.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
    },
    {
     "key": "mpn-90dd027xb10000",
@@ -308704,7 +308861,7 @@
       "price": 4.8,
       "url": "https://www.m79.lv/p/products/154048/Termopasta+datoram/Gembird/TG-G3.0-01",
       "shop_sku": "154048",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GembirdTG-G30-01_1540480.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GembirdTG-G30-01_1540480.webp",
       "mpn": "TG-G3.0-01",
