@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:38:59+00:00",
+ "updated_at": "2026-12-19T20:08:17+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -544,7 +544,7 @@
       "url": "https://multicore.lv/product/vn2103nhg6_graphics-card-biostar-nvidia-vn2103nhg6",
       "shop_sku": "vn2103nhg6_graphics-card-biostar-nvidia-vn2103nhg6",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254957245/8bdc4576-91de-47fc-9471-9b9f351fd90b.Jpeg",
+      "image": "https://multicore.lv/image/255161517/8bdc4576-91de-47fc-9471-9b9f351fd90b.Jpeg",
       "mpn": "VN2103NHG6",
       "shop": "multicore",
       "vram": 1,
@@ -678,7 +678,7 @@
       "url": "https://multicore.lv/product/vn6103thx6_graphics-card-biostar-nvidia-vn6103thx6",
       "shop_sku": "vn6103thx6_graphics-card-biostar-nvidia-vn6103thx6",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963469/061f27c6-ddbc-4816-a29b-53064799e129.Jpeg",
+      "image": "https://multicore.lv/image/255168230/061f27c6-ddbc-4816-a29b-53064799e129.Jpeg",
       "mpn": "VN6103THX6",
       "shop": "multicore",
       "vram": 2,
@@ -2239,7 +2239,7 @@
       "url": "https://multicore.lv/product/gv-n3050wf2ocv2-8gd_gigabyte-geforce-rtx-3050-2",
       "shop_sku": "gv-n3050wf2ocv2-8gd_gigabyte-geforce-rtx-3050-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254968165/original.png",
+      "image": "https://multicore.lv/image/255164322/original.png",
       "mpn": "GV-N3050WF2OCV2-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -2275,7 +2275,7 @@
       "url": "https://multicore.lv/product/90yv0gh6-m0na00_asus-dual-nvidia-geforce-rtx",
       "shop_sku": "90yv0gh6-m0na00_asus-dual-nvidia-geforce-rtx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254971726/original.jpg",
+      "image": "https://multicore.lv/image/255167383/original.jpg",
       "mpn": "90YV0GH6-M0NA00",
       "shop": "multicore",
       "vram": 8,
@@ -2835,7 +2835,7 @@
       "url": "https://multicore.lv/product/gv-n3060wf2oc-12gd-2-0_gigabyte-rtx-3060-windforce",
       "shop_sku": "gv-n3060wf2oc-12gd-2-0_gigabyte-rtx-3060-windforce",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969359/original.jpg",
+      "image": "https://multicore.lv/image/255165342/original.jpg",
       "mpn": "GV-N3060WF2OC-12GD-2-0",
       "shop": "multicore",
       "vram": 12,
@@ -7553,7 +7553,7 @@
      },
      {
       "title": "PNY Technologies GeForce RTX 5070, 12GB GDDR7, Triple Fan (DLSS 4)",
-      "price": 1175.16,
+      "price": 1175.11,
       "url": "https://www.dateks.lv/cenas/videokartes/1225995-pny-technologies-geforce-rtx-5070-12gb-gddr7-triple-fan-dlss-4-",
       "shop_sku": "1225995",
       "in_stock": false,
@@ -22713,7 +22713,7 @@
       "url": "https://multicore.lv/product/100-100001237box_amd-ryz5-8600g-5-05ghz-am5-6c",
       "shop_sku": "100-100001237box_amd-ryz5-8600g-5-05ghz-am5-6c",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254974905/original.png",
+      "image": "https://multicore.lv/image/255170365/original.png",
       "mpn": "100-100001237BOX",
       "shop": "multicore",
       "brand": "AMD"
@@ -30249,7 +30249,7 @@
       "url": "https://multicore.lv/product/bx8071514100_intel-core-i3-14100-3-5ghz-2",
       "shop_sku": "bx8071514100_intel-core-i3-14100-3-5ghz-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254971970/original.jpg",
+      "image": "https://multicore.lv/image/255167596/original.jpg",
       "mpn": "BX8071514100",
       "shop": "multicore",
       "brand": "Intel"
@@ -30414,7 +30414,7 @@
       "url": "https://multicore.lv/product/bx8071514100f_intel-core-i3-14100f-3-5ghz-2",
       "shop_sku": "bx8071514100f_intel-core-i3-14100f-3-5ghz-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254971973/original.jpg",
+      "image": "https://multicore.lv/image/255167599/original.jpg",
       "mpn": "BX8071514100F",
       "shop": "multicore",
       "brand": "Intel"
@@ -31660,7 +31660,7 @@
       "url": "https://multicore.lv/product/bx8071514400_intel-i5-14400-fclga1700",
       "shop_sku": "bx8071514400_intel-i5-14400-fclga1700",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254971964/original.jpg",
+      "image": "https://multicore.lv/image/255167594/original.jpg",
       "mpn": "BX8071514400",
       "shop": "multicore",
       "brand": "Intel"
@@ -31837,7 +31837,7 @@
       "url": "https://multicore.lv/product/bx8071514400f_intel-i5-14400f-fclga1700",
       "shop_sku": "bx8071514400f_intel-i5-14400f-fclga1700",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254971968/original.jpg",
+      "image": "https://multicore.lv/image/255167595/original.jpg",
       "mpn": "BX8071514400F",
       "shop": "multicore",
       "brand": "Intel"
@@ -32133,7 +32133,7 @@
       "url": "https://multicore.lv/product/bx8071514600k_intel-core-i5-14600k-3-5ghz-2",
       "shop_sku": "bx8071514600k_intel-core-i5-14600k-3-5ghz-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967294/original.jpg",
+      "image": "https://multicore.lv/image/255163540/original.jpg",
       "mpn": "BX8071514600K",
       "shop": "multicore",
       "brand": "Intel"
@@ -33098,7 +33098,7 @@
       "url": "https://multicore.lv/product/bx8071514700_intel-core-i7-14700-2-1ghz-2",
       "shop_sku": "bx8071514700_intel-core-i7-14700-2-1ghz-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254971979/original.jpg",
+      "image": "https://multicore.lv/image/255167602/original.jpg",
       "mpn": "BX8071514700",
       "shop": "multicore",
       "brand": "Intel"
@@ -33296,7 +33296,7 @@
       "url": "https://multicore.lv/product/bx8071514700k_intel-core-i7-14700k-3-4ghz-2",
       "shop_sku": "bx8071514700k_intel-core-i7-14700k-3-4ghz-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967306/original.jpg",
+      "image": "https://multicore.lv/image/255163546/original.jpg",
       "mpn": "BX8071514700K",
       "shop": "multicore",
       "brand": "Intel"
@@ -45112,7 +45112,7 @@
       "price": 271.0,
       "url": "https://www.m79.lv/p/products/104107/Operativa+atmina+(RAM)/G.Skill/F4-3200C16D-32GIS",
       "shop_sku": "104107",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C16D-32GIS_1041070.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C16D-32GIS_1041070.webp",
       "mpn": "F4-3200C16D-32GIS",
@@ -48694,6 +48694,50 @@
     "min_price": 721.89,
     "shop_count": 4,
     "image": "https://www.dateks.lv/images/pic/400/400/153/1111.jpg"
+   },
+   {
+    "key": "mpn-f56000j3238f16gx2tz5n",
+    "name": "G.SKILL Trident Z5 Neo (AMD EXPO), DDR5, 32GB, 6000MT/s, CL32, Kit of 2",
+    "offers": [
+     {
+      "title": "G.Skill Trident Z5 Neo F5-6000J3238F16GX2-TZ5N",
+      "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC/serveris Iekšējā atmiņa: 32 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 16 GB | G.Skill Trident Z5 Neo F5-6000J3238F16GX2-TZ5N",
+      "price": 797.0,
+      "url": "https://www.m79.lv/p/products/100435/Operativa+atmina+(RAM)/G.Skill/F5-6000J3238F16GX2-TZ5N",
+      "shop_sku": "100435",
+      "in_stock": true,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3238F16GX2-TZ5N_1004350.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF5-6000J3238F16GX2-TZ5N_1004350.webp",
+      "mpn": "F5-6000J3238F16GX2-TZ5N",
+      "shop": "m79",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "Operatīvā atmiņa G.Skill Trident Z5 NEO Series 32GB Black",
+      "price": 841.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-trident-z5-neo-series-32gb-black-f5-6000j3238f16gx2-tz5n",
+      "shop_sku": "96974",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_96974_1.jpg",
+      "mpn": "F5-6000J3238F16GX2-TZ5N",
+      "shop": "balticdata",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "G.SKILL Trident Z5 Neo (AMD EXPO), DDR5, 32GB, 6000MT/s, CL32, Kit of 2",
+      "price": 884.35,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/894143-g-skill-trident-z5-neo-amd-expo-ddr5-32gb-6000mt-s-cl32-kit-of-2",
+      "shop_sku": "894143",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/242/1318.jpg",
+      "mpn": "F5-6000J3238F16GX2-TZ5N",
+      "shop": "dateks",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 797.0,
+    "shop_count": 3,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3238F16GX2-TZ5N_1004350.webp"
    },
    {
     "key": "mpn-f56000j3636f16gx2tz5n",
@@ -56607,7 +56651,7 @@
       "url": "https://multicore.lv/product/kf432c16bb2a-8_kingston-8gb-3200mt-s-ddr4",
       "shop_sku": "kf432c16bb2a-8_kingston-8gb-3200mt-s-ddr4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967214/original.jpg",
+      "image": "https://multicore.lv/image/255163468/original.jpg",
       "mpn": "KF432C16BB2A-8",
       "shop": "multicore",
       "brand": "Kingston"
@@ -58163,8 +58207,8 @@
       "url": "https://www.m79.lv/p/products/402922682/Operativa+atmina+(RAM)/Kingston+Technology/KCP556US6-8",
       "shop_sku": "402922682",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_KCP556US6-8_740617334319_0_bbf666eff806eb71901e7a093c483cfe644fb297e2f5d0664112c6afc60a.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_KCP556US6-8_740617334319_0_bbf666eff806eb71901e7a093c483cfe644fb297e2f5d0664112c6afc60a.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Kingston_Technology_KCP556US6-8_M740617334319_0_kingston_technology_kcp556us6-8_memory_module_8_gb_1_x_8_gb_.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Kingston_Technology_KCP556US6-8_M740617334319_0_kingston_technology_kcp556us6-8_memory_module_8_gb_1_x_8_gb_.webp",
       "mpn": "KCP556US6-8",
       "shop": "m79",
       "brand": "Kingston"
@@ -58205,7 +58249,7 @@
     ],
     "min_price": 187.18,
     "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_KCP556US6-8_740617334319_0_bbf666eff806eb71901e7a093c483cfe644fb297e2f5d0664112c6afc60a.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Kingston_Technology_KCP556US6-8_M740617334319_0_kingston_technology_kcp556us6-8_memory_module_8_gb_1_x_8_gb_.webp"
    },
    {
     "key": "kingston-beast-rgb-ddr4-8-gb-3600mhz-cl17",
@@ -59100,7 +59144,7 @@
       "url": "https://multicore.lv/product/kf560c36bbek2-16_memory-dimm-16gb-ddr5-6000-k2",
       "shop_sku": "kf560c36bbek2-16_memory-dimm-16gb-ddr5-6000-k2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254972771/original.jpg",
+      "image": "https://multicore.lv/image/255168347/original.jpg",
       "mpn": "KF560C36BBEK2-16",
       "shop": "multicore",
       "brand": "Kingston"
@@ -59130,7 +59174,7 @@
     ],
     "min_price": 340.09,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254972771/original.jpg"
+    "image": "https://multicore.lv/image/255168347/original.jpg"
    },
    {
     "key": "mpn-kf560c36bbe216",
@@ -60238,7 +60282,7 @@
       "url": "https://multicore.lv/product/kf560c36bbeak2-16_memory-dimm-16gb-ddr5-6000-k2-1",
       "shop_sku": "kf560c36bbeak2-16_memory-dimm-16gb-ddr5-6000-k2-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254972779/original.jpg",
+      "image": "https://multicore.lv/image/255168355/original.jpg",
       "mpn": "KF560C36BBEAK2-16",
       "shop": "multicore",
       "brand": "Kingston"
@@ -68235,39 +68279,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3238G32GX2-TZ5S_1000210.webp"
    },
    {
-    "key": "mpn-f56000j3238f16gx2tz5n",
-    "name": "Operatīvā atmiņa G.Skill Trident Z5 NEO Series 32GB Black",
-    "offers": [
-     {
-      "title": "G.Skill Trident Z5 Neo F5-6000J3238F16GX2-TZ5N",
-      "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC/serveris Iekšējā atmiņa: 32 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 16 GB | G.Skill Trident Z5 Neo F5-6000J3238F16GX2-TZ5N",
-      "price": 797.0,
-      "url": "https://www.m79.lv/p/products/100435/Operativa+atmina+(RAM)/G.Skill/F5-6000J3238F16GX2-TZ5N",
-      "shop_sku": "100435",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3238F16GX2-TZ5N_1004350.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF5-6000J3238F16GX2-TZ5N_1004350.webp",
-      "mpn": "F5-6000J3238F16GX2-TZ5N",
-      "shop": "m79",
-      "brand": "G.Skill"
-     },
-     {
-      "title": "Operatīvā atmiņa G.Skill Trident Z5 NEO Series 32GB Black",
-      "price": 841.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-trident-z5-neo-series-32gb-black-f5-6000j3238f16gx2-tz5n",
-      "shop_sku": "96974",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_96974_1.jpg",
-      "mpn": "F5-6000J3238F16GX2-TZ5N",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 797.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3238F16GX2-TZ5N_1004350.webp"
-   },
-   {
     "key": "mpn-f55600j4040d48gx2tz5nr",
     "name": "Operatīvā atmiņa G.Skill Trident Z5 Neo RGB (AMD Expo) 96GB",
     "offers": [
@@ -71639,7 +71650,7 @@
     "offers": [
      {
       "title": "PATRIOT SIGNATURE SERIES 8GB 1x8GB",
-      "price": 172.58,
+      "price": 172.57,
       "url": "https://multicore.lv/product/psd58g560081_patriot-signature-series-8gb-psd58g560081",
       "shop_sku": "psd58g560081_patriot-signature-series-8gb-psd58g560081",
       "in_stock": true,
@@ -71660,7 +71671,7 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 172.58,
+    "min_price": 172.57,
     "shop_count": 2,
     "image": "https://multicore.lv/images/comingsoon-square.png"
    },
@@ -72996,26 +73007,6 @@
     "min_price": 634.07,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/338/2545.jpg"
-   },
-   {
-    "key": "mpn-veu532g6036k",
-    "name": "Patriot Viper Elite 5, DDR5, 32GB, 6000MT/s, CL36, Kit of 2",
-    "offers": [
-     {
-      "title": "Patriot Viper Elite 5, DDR5, 32GB, 6000MT/s, CL36, Kit of 2",
-      "price": 680.01,
-      "url": "https://www.dateks.lv/cenas/atmina-ram/1396052-patriot-viper-elite-5-ddr5-32gb-6000mt-s-cl36-kit-of-2",
-      "shop_sku": "1396052",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/366/2295.jpg",
-      "mpn": "VEU532G6036K",
-      "shop": "dateks",
-      "brand": "Patriot"
-     }
-    ],
-    "min_price": 680.01,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/366/2295.jpg"
    },
    {
     "key": "mpn-pve2416g320c8",
@@ -74693,7 +74684,7 @@
       "url": "https://multicore.lv/product/f5-6800j3445g32gx2-tz5rk_memory-dimm-64gb-ddr5-6800-k2-1",
       "shop_sku": "f5-6800j3445g32gx2-tz5rk_memory-dimm-64gb-ddr5-6800-k2-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254966367/original.jpg",
+      "image": "https://multicore.lv/image/255162663/original.jpg",
       "mpn": "F5-6800J3445G32GX2-TZ5RK",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -80029,7 +80020,7 @@
      },
      {
       "title": "ADATA LEGEND 860 - SSD - 1000 GB - Solid-state drive interface PCIe 4.0 x4 (NVMe) - Write speed 4000 MB/s",
-      "price": 236.1,
+      "price": 236.11,
       "url": "https://multicore.lv/product/sleg-860-1000gcs_adatalegend8601tb-pcie-m-2-ssd",
       "shop_sku": "sleg-860-1000gcs_adatalegend8601tb-pcie-m-2-ssd",
       "in_stock": true,
@@ -80136,7 +80127,7 @@
      },
      {
       "title": "SSD|ADATA|M8S|500GB|M.2|PCIE|3D NAND|Write speed 3000 MBytes/sec|Read speed 5000 MBytes/sec|TBW 160 TB|MTBF 200000 hours|SLEG-860-500GCS",
-      "price": 127.3,
+      "price": 127.32,
       "url": "https://multicore.lv/product/sleg-860-500gcs_adatalegend860500gb-pcie-m-2",
       "shop_sku": "sleg-860-500gcs_adatalegend860500gb-pcie-m-2",
       "in_stock": true,
@@ -81680,11 +81671,11 @@
      },
      {
       "title": "SSD|AGI TECHNOLOGY|256 GB|Serial ATA III|Write speed 510 MB/s|Read speed 530 MB/s|Hanging box|2.5\"|MTBF 1500000 h|AGI256G25AI238-CB",
-      "price": 59.36,
+      "price": 59.37,
       "url": "https://multicore.lv/product/agi256g25ai238-cb_ssd-agi-technology-256-gb",
       "shop_sku": "agi256g25ai238-cb_ssd-agi-technology-256-gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254958582/cee28a08-44b0-4e3d-9807-7b00ed2e5920.Jpeg",
+      "image": "https://multicore.lv/image/255163227/cee28a08-44b0-4e3d-9807-7b00ed2e5920.Jpeg",
       "mpn": "AGI256G25AI238-CB",
       "shop": "multicore",
       "brand": "AGI"
@@ -88264,11 +88255,11 @@
     "offers": [
      {
       "title": "SSD|GOODRAM|PX600|250GB|M.2|PCIe Gen4|NVMe|3D NAND|Write speed 1700 MBytes/sec|Read speed 3200 MBytes/sec|3.8mm|TBW 100 TB|MTBF 2000000…",
-      "price": 69.82,
+      "price": 69.87,
       "url": "https://multicore.lv/product/ssdpr-px600-250-80_ssd-goodram-px600-250gb-m-2",
       "shop_sku": "ssdpr-px600-250-80_ssd-goodram-px600-250gb-m-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963852/9bbcf808-ab31-4fda-bb34-be1a5a1715a5.Jpeg",
+      "image": "https://multicore.lv/image/255168474/9bbcf808-ab31-4fda-bb34-be1a5a1715a5.Jpeg",
       "mpn": "SSDPR-PX600-250-80",
       "shop": "multicore",
       "brand": "Goodram"
@@ -88319,9 +88310,9 @@
       "brand": "Goodram"
      }
     ],
-    "min_price": 69.82,
+    "min_price": 69.87,
     "shop_count": 5,
-    "image": "https://multicore.lv/image/254963852/9bbcf808-ab31-4fda-bb34-be1a5a1715a5.Jpeg"
+    "image": "https://multicore.lv/image/255168474/9bbcf808-ab31-4fda-bb34-be1a5a1715a5.Jpeg"
    },
    {
     "key": "st-goodram-px600-500",
@@ -91096,7 +91087,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -92115,7 +92106,7 @@
       "url": "https://multicore.lv/product/skc600-1024g_ssd-kingston-kc600-1tb-sata-3",
       "shop_sku": "skc600-1024g_ssd-kingston-kc600-1tb-sata-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254968641/original.jpg",
+      "image": "https://multicore.lv/image/255164727/original.jpg",
       "mpn": "SKC600-1024G",
       "shop": "multicore",
       "brand": "Kingston"
@@ -96344,11 +96335,11 @@
      },
      {
       "title": "SSD|MSI|SPATIUM S270|240GB|SATA|3D NAND|Write speed 400 MBytes/sec|Read speed 500 MBytes/sec|2,5\"|TBW 250 TB|MTBF 2000000…",
-      "price": 71.74,
+      "price": 71.79,
       "url": "https://multicore.lv/product/s78-440n070-p83_ssd-msi-spatium-s270-240gb-1",
       "shop_sku": "s78-440n070-p83_ssd-msi-spatium-s270-240gb-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254964555/5b2750ab-a71b-44bf-8224-961ec8f907a6.Jpeg",
+      "image": "https://multicore.lv/image/255169230/5b2750ab-a71b-44bf-8224-961ec8f907a6.Jpeg",
       "mpn": "S78-440N070-P83",
       "shop": "multicore",
       "brand": "MSI"
@@ -98939,7 +98930,7 @@
       "url": "https://multicore.lv/product/p210s256g25_patriot-p210-ssd-2-5inch",
       "shop_sku": "p210s256g25_patriot-p210-ssd-2-5inch",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254964818/ca6e981e-2c99-4e96-b587-b49a24a2df2d.Jpeg",
+      "image": "https://multicore.lv/image/255169546/ca6e981e-2c99-4e96-b587-b49a24a2df2d.Jpeg",
       "mpn": "P210S256G25",
       "shop": "multicore",
       "brand": "Patriot"
@@ -102691,7 +102682,7 @@
       "url": "https://multicore.lv/product/mz-v9p4t0gw_ssd-samsung-990-pro-heatsink-5",
       "shop_sku": "mz-v9p4t0gw_ssd-samsung-990-pro-heatsink-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254968293/original.png",
+      "image": "https://multicore.lv/image/255164430/original.png",
       "mpn": "MZ-V9P4T0GW",
       "shop": "multicore",
       "brand": "Samsung"
@@ -110654,37 +110645,6 @@
     "image": "https://www.eltek.lv/i/verbatim-ssd-internal-drive-1tb-sata-iii-black.pp.2479944-m1B.jpeg"
    },
    {
-    "key": "st-verbatim-vi3000-2000",
-    "name": "Verbatim VI3000 2 TB",
-    "offers": [
-     {
-      "title": "Verbatim VI3000, 2TB, M.2 Gen3 x4",
-      "price": 299.19,
-      "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/972111-verbatim-vi3000-2tb-m-2-gen3-x4",
-      "shop_sku": "972111",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/496/1454.jpg",
-      "mpn": "49376",
-      "shop": "dateks",
-      "brand": "Verbatim"
-     },
-     {
-      "title": "Verbatim Vi3000 2TB M.2 2280 PCI-E x4 Gen3 NVMe (49376)",
-      "price": 314.13,
-      "url": "https://www.eltek.lv/dysk-ssd-verbatim-vi3000-2tb-m-2-2280-pci-e-x4-gen3-nvme-49376.3905797.p",
-      "shop_sku": "3905797",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/dysk-ssd-verbatim-vi3000-2tb-m-2-2280-pci-e-x4-gen3-nvme-49376.spm.5626452-m1V.jpeg",
-      "brand_hint": "VERBATIM",
-      "shop": "eltek",
-      "brand": "Verbatim"
-     }
-    ],
-    "min_price": 299.19,
-    "shop_count": 2,
-    "image": "https://www.dateks.lv/images/pic/400/400/496/1454.jpg"
-   },
-   {
     "key": "st-verbatim-vi7000-1000",
     "name": "Verbatim VI7000 1 TB",
     "offers": [
@@ -110757,6 +110717,26 @@
     "min_price": 153.73,
     "shop_count": 4,
     "image": "https://www.eltek.lv/i/dysk-ssd-verbatim-vi3000-1tb-m-2-2280-pci-e-x4-gen3-nvme-49375.spm.5590372-m1V.jpeg"
+   },
+   {
+    "key": "st-verbatim-vi3000-2000",
+    "name": "Verbatim Vi3000 2 TB",
+    "offers": [
+     {
+      "title": "Verbatim Vi3000 2TB M.2 2280 PCI-E x4 Gen3 NVMe (49376)",
+      "price": 314.13,
+      "url": "https://www.eltek.lv/dysk-ssd-verbatim-vi3000-2tb-m-2-2280-pci-e-x4-gen3-nvme-49376.3905797.p",
+      "shop_sku": "3905797",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-verbatim-vi3000-2tb-m-2-2280-pci-e-x4-gen3-nvme-49376.spm.5626452-m1V.jpeg",
+      "brand_hint": "VERBATIM",
+      "shop": "eltek",
+      "brand": "Verbatim"
+     }
+    ],
+    "min_price": 314.13,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/dysk-ssd-verbatim-vi3000-2tb-m-2-2280-pci-e-x4-gen3-nvme-49376.spm.5626452-m1V.jpeg"
    },
    {
     "key": "st-verbatim-vi3000-256",
@@ -112987,11 +112967,11 @@
      },
      {
       "title": "Mainboard|ASROCK|AMD A520|SAM4|Micro-ATX|Memory DDR4|Memory slots 2|1xPCI-Express 3.0 1x|1xPCI-Express 3.0 16x|1xM.2|1x15pin…",
-      "price": 79.64,
+      "price": 79.7,
       "url": "https://multicore.lv/product/a520m-hdv_asrock-a520m-hdv-am4-2xddr4",
       "shop_sku": "a520m-hdv_asrock-a520m-hdv-am4-2xddr4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967970/46f4c248-50b0-49d1-ba28-7e9f9a823e21.Jpeg",
+      "image": "https://multicore.lv/image/255173277/46f4c248-50b0-49d1-ba28-7e9f9a823e21.Jpeg",
       "mpn": "A520M-HDV",
       "shop": "multicore",
       "brand": "ASRock"
@@ -113052,11 +113032,11 @@
      },
      {
       "title": "Mainboard|ASROCK|AMD A520|SAM4|Micro-ATX|Memory DDR4|Memory slots 2|1xPCI-Express 3.0 1x|1xPCI-Express 3.0 16x|1xM.2|1x15pin…",
-      "price": 76.65,
+      "price": 76.7,
       "url": "https://multicore.lv/product/a520m-hvs_asrock-a520m-hvs-am4-2xddr4",
       "shop_sku": "a520m-hvs_asrock-a520m-hvs-am4-2xddr4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254966726/7e937e27-b45e-4940-891e-fc17730cc3a8.Jpeg",
+      "image": "https://multicore.lv/image/255171642/7e937e27-b45e-4940-891e-fc17730cc3a8.Jpeg",
       "mpn": "A520M-HVS",
       "shop": "multicore",
       "brand": "ASRock"
@@ -118617,7 +118597,7 @@
      },
      {
       "title": "ASRock Z890M Riptide WiFi",
-      "price": 269.99,
+      "price": 270.16,
       "url": "https://www.dateks.lv/cenas/sistemplates-intel-procesoriem/1153580-asrock-z890m-riptide-wifi",
       "shop_sku": "1153580",
       "in_stock": false,
@@ -119242,11 +119222,11 @@
      },
      {
       "title": "Mainboard|ASUS|AMD A520|SAM4|Micro-ATX|Memory DDR4|Memory slots 2|1xPCI-Express 3.0 1x|1xPCI-Express 3.0 16x|1xM.2|1xHDMI|2xUSB 2.0|4xUSB…",
-      "price": 71.54,
+      "price": 71.57,
       "url": "https://multicore.lv/product/primea520m-r_mainboard-asus-amd-a520-sam4-3",
       "shop_sku": "primea520m-r_mainboard-asus-amd-a520-sam4-3",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254964325/e9a9c24a-fbb2-4acd-9606-3c596ed9d777.Jpeg",
+      "image": "https://multicore.lv/image/255169069/e9a9c24a-fbb2-4acd-9606-3c596ed9d777.Jpeg",
       "mpn": "PRIMEA520M-R",
       "shop": "multicore",
       "brand": "ASUS"
@@ -120870,7 +120850,7 @@
      },
      {
       "title": "ASUS PRIME B840M-A-CSM",
-      "price": 198.0,
+      "price": 197.99,
       "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/1177712-asus-prime-b840m-a-csm",
       "shop_sku": "1177712",
       "in_stock": false,
@@ -129190,11 +129170,11 @@
      },
      {
       "title": "Mainboard|BIOSTAR|AMD A520|Socket AM4|micro ATX|RAM DDR4-SDRAM|2xSlots|1xNumber of M.2 (M) slots|A520MHP2.0",
-      "price": 66.97,
+      "price": 67.02,
       "url": "https://multicore.lv/product/a520mhp-2-0_mb-amd-a520-sam4-matx-a520mhp",
       "shop_sku": "a520mhp-2-0_mb-amd-a520-sam4-matx-a520mhp",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254962275/6ad3ba70-0569-44e8-a659-5ced5925f15c.Jpeg",
+      "image": "https://multicore.lv/image/255167494/6ad3ba70-0569-44e8-a659-5ced5925f15c.Jpeg",
       "mpn": "A520MHP-2-0",
       "shop": "multicore",
       "brand": "Biostar"
@@ -129412,11 +129392,11 @@
      },
      {
       "title": "Mainboard|BIOSTAR|Intel H610|LGA1700|Micro-ATX|Memory DDR4|Memory slots 2|H610MHC2.0",
-      "price": 77.08,
+      "price": 77.13,
       "url": "https://multicore.lv/product/h610mhc-2-0_mainboard-biostar-intel-h610",
       "shop_sku": "h610mhc-2-0_mainboard-biostar-intel-h610",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254966823/afcd93bc-0271-45f9-a25d-6a24eb583cc7.Jpeg",
+      "image": "https://multicore.lv/image/255171801/afcd93bc-0271-45f9-a25d-6a24eb583cc7.Jpeg",
       "mpn": "H610MHC-2-0",
       "shop": "multicore",
       "brand": "Biostar"
@@ -130029,11 +130009,11 @@
      },
      {
       "title": "Mainboard|GIGABYTE|AMD A520|Socket AM4|micro ATX|RAM DDR4-SDRAM|2xSlots|1xNumber of M.2 (M) slots|A520MS2HP1.0",
-      "price": 79.8,
+      "price": 79.84,
       "url": "https://multicore.lv/product/a520m-s2hp-1-0_mainboard-gigabyte-amd-a520-5",
       "shop_sku": "a520m-s2hp-1-0_mainboard-gigabyte-amd-a520-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254968163/a86e9c02-383f-41d9-8385-d67e68c4a94e.Jpeg",
+      "image": "https://multicore.lv/image/255173517/a86e9c02-383f-41d9-8385-d67e68c4a94e.Jpeg",
       "mpn": "A520M-S2HP-1-0",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -133246,7 +133226,7 @@
      },
      {
       "title": "GIGABYTE B840 GAMING X WIFI6E, mātesplate - Lig",
-      "price": 152.0,
+      "price": 161.0,
       "url": "https://www.m79.lv/p/products/401795108/Matesplates/GIGABYTE/B840+GAMING+X+WF6E",
       "shop_sku": "401795108",
       "in_stock": false,
@@ -133948,7 +133928,7 @@
     "offers": [
      {
       "title": "Gigabyte B850 AORUS ELITE X3D",
-      "price": 313.09,
+      "price": 313.07,
       "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/1453089-gigabyte-b850-aorus-elite-x3d",
       "shop_sku": "1453089",
       "in_stock": false,
@@ -133969,7 +133949,7 @@
       "brand": "Gigabyte"
      }
     ],
-    "min_price": 313.09,
+    "min_price": 313.07,
     "shop_count": 2,
     "image": "https://www.dateks.lv/images/pic/400/400/186/2474.jpg"
    },
@@ -135920,7 +135900,7 @@
       "price": 135.0,
       "url": "https://www.m79.lv/p/products/401892042/Matesplates/Gigabyte/B860M+EAGLE+V2",
       "shop_sku": "401892042",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "mpn": "B860M EAGLE V2",
@@ -140473,8 +140453,8 @@
       "url": "https://www.m79.lv/p/products/1575392/Matesplates/MSI/B850+GAMING+PLUS+WIFI6E",
       "shop_sku": "1575392",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_MSI_7E80-001R_547297_0_6e99163711e61746266a2aa5f3ebedc2cf3d5641.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_MSI_7E80-001R_547297_0_6e99163711e61746266a2aa5f3ebedc2cf3d5641.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_B850_GAMING_PLUS_WIFI6E_15400195_0_15400195_1_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_B850_GAMING_PLUS_WIFI6E_15400195_0_15400195_1_f.webp",
       "mpn": "B850 GAMING PLUS WIFI6E",
       "shop": "m79",
       "brand": "MSI"
@@ -140643,7 +140623,7 @@
      },
      {
       "title": "MSI B860 GAMING PLUS WIFI - Processor family Intel - Processor socket LGA1851 - DDR5 - Supported hard disk drive interfaces SATA, M.2…",
-      "price": 228.05,
+      "price": 228.04,
       "url": "https://multicore.lv/product/b860-gaming-plus-wifi_msi-b860-gaming-plus-wifi",
       "shop_sku": "b860-gaming-plus-wifi_msi-b860-gaming-plus-wifi",
       "in_stock": false,
@@ -141477,7 +141457,7 @@
      },
      {
       "title": "MSI MEG X870E GODLIKE - Processor family AMD - Processor socket AM5 - Supported hard disk drive interfaces SATA, M.2 - Number of SATA…",
-      "price": 1512.89,
+      "price": 1512.88,
       "url": "https://multicore.lv/product/meg-x870e-godlike_mainboard-msi-amd-x870e-sam5-2",
       "shop_sku": "meg-x870e-godlike_mainboard-msi-amd-x870e-sam5-2",
       "in_stock": false,
@@ -143367,7 +143347,7 @@
       "url": "https://multicore.lv/product/pro-h610m-g_msi-pro-h610m-g-intel-ddr5",
       "shop_sku": "pro-h610m-g_msi-pro-h610m-g-intel-ddr5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969117/original.jpg",
+      "image": "https://multicore.lv/image/255165143/original.jpg",
       "mpn": "PRO-H610M-G",
       "shop": "multicore",
       "brand": "MSI"
@@ -146565,6 +146545,26 @@
     "image": "https://www.eltek.lv/i/zasilacz-1stcool-white-storm-700w-ecp-700a-14-85.spm.5797760-m1b.jpeg"
    },
    {
+    "key": "mpn-sku6895",
+    "name": "48 V 200 W V-TAC VT-6129 kopnes barošanas bloks.",
+    "offers": [
+     {
+      "title": "48 V 200 W V-TAC VT-6129 kopnes barošanas bloks.",
+      "price": 64.0,
+      "url": "https://www.m79.lv/p/products/1578749/Barosanas+bloki+(PSU)/V-TAC/SKU+6895",
+      "shop_sku": "1578749",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_V-TAC_6895_3800157697491_0_aHR0cHM6Ly9iMmIubGVkLWV1cm9wZS5wbC9fZGF0YS9wcm9kdWN0cy9za3Ut.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_V-TAC_6895_3800157697491_0_aHR0cHM6Ly9iMmIubGVkLWV1cm9wZS5wbC9fZGF0YS9wcm9kdWN0cy9za3Ut.webp",
+      "mpn": "SKU 6895",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 64.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_V-TAC_6895_3800157697491_0_aHR0cHM6Ly9iMmIubGVkLWV1cm9wZS5wbC9fZGF0YS9wcm9kdWN0cy9za3Ut.webp"
+   },
+   {
     "key": "psu-a1000g",
     "name": "A1000G",
     "offers": [
@@ -147063,11 +147063,11 @@
      },
      {
       "title": "Power Supply|ADATA|PROBE BRONZE Power Supply|700 Watts|Efficiency 80 PLUS BRONZE|PFC Active|MTBF 100000 hours|PROBE700B-BKCEU",
-      "price": 65.73,
+      "price": 65.75,
       "url": "https://multicore.lv/product/probe700b-bkceu_power-supply-adata-probe-2",
       "shop_sku": "probe700b-bkceu_power-supply-adata-probe-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254961993/4729091e-1550-4ca6-a450-56ce4c2c8bff.Jpeg",
+      "image": "https://multicore.lv/image/255167160/4729091e-1550-4ca6-a450-56ce4c2c8bff.Jpeg",
       "mpn": "PROBE700B-BKCEU",
       "shop": "multicore",
       "brand": "ADATA"
@@ -147125,11 +147125,11 @@
      },
      {
       "title": "Power Supply|ADATA|XPG PYLON II|ATX 3.1|650 Watts|Efficiency 80 PLUS BRONZE|MTBF 100000 hours|PYLON650IIB-BKCEU",
-      "price": 63.69,
+      "price": 63.74,
       "url": "https://multicore.lv/product/pylon650iib-bkceu_power-supply-adata-xpg-pylon-1",
       "shop_sku": "pylon650iib-bkceu_power-supply-adata-xpg-pylon-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254960693/b2c76da4-1130-46e6-ae53-cc9a6769fc91.Jpeg",
+      "image": "https://multicore.lv/image/255165857/b2c76da4-1130-46e6-ae53-cc9a6769fc91.Jpeg",
       "mpn": "PYLON650IIB-BKCEU",
       "shop": "multicore",
       "brand": "ADATA"
@@ -147167,11 +147167,11 @@
      },
      {
       "title": "Power Supply|ADATA|XPG PYLON II|ATX 3.1|750 Watts|Efficiency 80 PLUS BRONZE|MTBF 100000 hours|PYLON750IIB-BKCEU",
-      "price": 75.29,
+      "price": 75.32,
       "url": "https://multicore.lv/product/pylon750iib-bkceu_power-supply-adata-xpg-pylon",
       "shop_sku": "pylon750iib-bkceu_power-supply-adata-xpg-pylon",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254966285/bf47e802-e052-4036-a88d-d3cfc4190e10.Jpeg",
+      "image": "https://multicore.lv/image/255171224/bf47e802-e052-4036-a88d-d3cfc4190e10.Jpeg",
       "mpn": "PYLON750IIB-BKCEU",
       "shop": "multicore",
       "brand": "ADATA"
@@ -147870,11 +147870,11 @@
     "offers": [
      {
       "title": "Power Supply|ASROCK|ATX|PC|100 - 240 V|750 W|PRO-750B",
-      "price": 70.54,
+      "price": 70.58,
       "url": "https://multicore.lv/product/pro-750b_power-supply-asrock-atx-pc-5",
       "shop_sku": "pro-750b_power-supply-asrock-atx-pc-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963977/36a3d898-9172-4b74-a293-b4cfe4004fdd.Jpeg",
+      "image": "https://multicore.lv/image/255168570/36a3d898-9172-4b74-a293-b4cfe4004fdd.Jpeg",
       "mpn": "PRO-750B",
       "shop": "multicore",
       "brand": "ASRock"
@@ -147902,9 +147902,9 @@
       "brand": "ASRock"
      }
     ],
-    "min_price": 70.54,
+    "min_price": 70.58,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254963977/36a3d898-9172-4b74-a293-b4cfe4004fdd.Jpeg"
+    "image": "https://multicore.lv/image/255168570/36a3d898-9172-4b74-a293-b4cfe4004fdd.Jpeg"
    },
    {
     "key": "psu-asrock-pro850b",
@@ -147912,11 +147912,11 @@
     "offers": [
      {
       "title": "Power Supply|ASROCK|ATX|PC|100 - 240 V|850 W|PRO-850B",
-      "price": 80.07,
+      "price": 80.13,
       "url": "https://multicore.lv/product/pro-850b_power-supply-asrock-atx-pc-2",
       "shop_sku": "pro-850b_power-supply-asrock-atx-pc-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254968307/20fb5b4d-829c-4fe5-9052-5082c4bb5643.Jpeg",
+      "image": "https://multicore.lv/image/255173704/20fb5b4d-829c-4fe5-9052-5082c4bb5643.Jpeg",
       "mpn": "PRO-850B",
       "shop": "multicore",
       "brand": "ASRock"
@@ -147933,9 +147933,9 @@
       "brand": "ASRock"
      }
     ],
-    "min_price": 80.07,
+    "min_price": 80.13,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254968307/20fb5b4d-829c-4fe5-9052-5082c4bb5643.Jpeg"
+    "image": "https://multicore.lv/image/255173704/20fb5b4d-829c-4fe5-9052-5082c4bb5643.Jpeg"
    },
    {
     "key": "psu-asrock-pro850g",
@@ -151209,10 +151209,22 @@
       "brand_hint": "AZZA",
       "shop": "eltek",
       "brand": "Azza"
+     },
+     {
+      "title": "Azza PSAZ-750W barošanas bloks 20+4 kontaktu AT",
+      "price": 65.0,
+      "url": "https://www.m79.lv/p/products/504011/Barosanas+bloki+(PSU)/Azza/PSAZ-750W",
+      "shop_sku": "504011",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/AzzaPSAZ-750W_5040110.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/AzzaPSAZ-750W_5040110.webp",
+      "mpn": "PSAZ-750W",
+      "shop": "m79",
+      "brand": "Azza"
      }
     ],
     "min_price": 63.85,
-    "shop_count": 1,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/zasilacz-azza-750w-psaz-750w.spm.3244077-m1X.jpeg"
    },
    {
@@ -151338,6 +151350,27 @@
     "min_price": 155.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ThermaltakePS-SPD-0550MNFABE-3_3776990.webp"
+   },
+   {
+    "key": "psu-bpx750c",
+    "name": "BPX-750-C",
+    "offers": [
+     {
+      "title": "VITA SM3 BPX-750-C 750W Black",
+      "price": 62.0,
+      "url": "https://www.m79.lv/p/products/1565026/Barosanas+bloki+(PSU)/Chieftec/BPX-750-C",
+      "shop_sku": "1565026",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecBPX-750-C_15650260.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/ChieftecBPX-750-C_15650260.webp",
+      "mpn": "BPX-750-C",
+      "shop": "m79",
+      "brand": "Chieftec"
+     }
+    ],
+    "min_price": 62.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecBPX-750-C_15650260.webp"
    },
    {
     "key": "mpn-x3kj8",
@@ -152055,11 +152088,11 @@
      },
      {
       "title": "Power Supply|CHIEFTEC|Core 600W|PS/2|PC|100 - 240 V|600 W|BBS-600S",
-      "price": 81.51,
+      "price": 81.54,
       "url": "https://multicore.lv/product/bbs-600s_power-supply-chieftec-600-3",
       "shop_sku": "bbs-600s_power-supply-chieftec-600-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967196/c016b20d-37f8-4642-9488-0c42b325ed1e.Jpeg",
+      "image": "https://multicore.lv/image/255172231/c016b20d-37f8-4642-9488-0c42b325ed1e.Jpeg",
       "mpn": "BBS-600S",
       "shop": "multicore",
       "brand": "Chieftec"
@@ -152097,11 +152130,11 @@
      },
      {
       "title": "Power Supply|CHIEFTEC|BBS-700S|PS/2|PC|100 - 240 V|700 W|BBS-700S",
-      "price": 92.02,
+      "price": 92.08,
       "url": "https://multicore.lv/product/bbs-700s_power-supply-chieftec-700-5",
       "shop_sku": "bbs-700s_power-supply-chieftec-700-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969403/e391bff3-e747-4aa9-8bc3-696c7d600333.Jpeg",
+      "image": "https://multicore.lv/image/255174687/e391bff3-e747-4aa9-8bc3-696c7d600333.Jpeg",
       "mpn": "BBS-700S",
       "shop": "multicore",
       "brand": "Chieftec"
@@ -152117,19 +152150,19 @@
     "offers": [
      {
       "title": "Power Supply|CHIEFTEC|BDF-500S|PS/2|PC|115 - 230 V|500 W|BDF-500S",
-      "price": 69.54,
+      "price": 69.58,
       "url": "https://multicore.lv/product/bdf-500s_power-supply-chieftec-500-2",
       "shop_sku": "bdf-500s_power-supply-chieftec-500-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254961174/58bb6b99-e247-44d3-b2ab-bd18b98b21c2.Jpeg",
+      "image": "https://multicore.lv/image/255166528/58bb6b99-e247-44d3-b2ab-bd18b98b21c2.Jpeg",
       "mpn": "BDF-500S",
       "shop": "multicore",
       "brand": "Chieftec"
      }
     ],
-    "min_price": 69.54,
+    "min_price": 69.58,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254961174/58bb6b99-e247-44d3-b2ab-bd18b98b21c2.Jpeg"
+    "image": "https://multicore.lv/image/255166528/58bb6b99-e247-44d3-b2ab-bd18b98b21c2.Jpeg"
    },
    {
     "key": "psu-chieftec-bdf650c",
@@ -152704,19 +152737,19 @@
     "offers": [
      {
       "title": "Power Supply|CHIEFTEC|PS/2|PC|200 - 240 V|700 W|ELP-700S",
-      "price": 62.7,
+      "price": 62.75,
       "url": "https://multicore.lv/product/elp-700s_power-supply-chieftec-700-2",
       "shop_sku": "elp-700s_power-supply-chieftec-700-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254960331/639fcd6a-71b8-42ea-83df-ef8ec25f4355.Jpeg",
+      "image": "https://multicore.lv/image/255165472/639fcd6a-71b8-42ea-83df-ef8ec25f4355.Jpeg",
       "mpn": "ELP-700S",
       "shop": "multicore",
       "brand": "Chieftec"
      }
     ],
-    "min_price": 62.7,
+    "min_price": 62.75,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254960331/639fcd6a-71b8-42ea-83df-ef8ec25f4355.Jpeg"
+    "image": "https://multicore.lv/image/255165472/639fcd6a-71b8-42ea-83df-ef8ec25f4355.Jpeg"
    },
    {
     "key": "psu-chieftec-eco-600",
@@ -153774,6 +153807,18 @@
       "brand": "Chieftec"
      },
      {
+      "title": "Chieftec Vega PPG-750-C barošanas bloks 750 W 2",
+      "price": 81.0,
+      "url": "https://www.m79.lv/p/products/402930507/Barosanas+bloki+(PSU)/Chieftec/PPG-750-C",
+      "shop_sku": "402930507",
+      "in_stock": true,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Chieftec_PPG-750-C_7610913_0_19447464.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_Chieftec_PPG-750-C_7610913_0_19447464.webp",
+      "mpn": "PPG-750-C",
+      "shop": "m79",
+      "brand": "Chieftec"
+     },
+     {
       "title": "Barošanas bloks Chieftec Vega PPG-750-C 750W 80 PLUS GOLD",
       "price": 85.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/barosanas-bloks-chieftec-vega-ppg-750-c-750w-80-plus-gold",
@@ -153797,7 +153842,7 @@
      }
     ],
     "min_price": 77.94,
-    "shop_count": 3,
+    "shop_count": 4,
     "image": "https://www.eltek.lv/i/zasilacz-chieftec-vega-m-750w-atx-3-1-ppg-750-c.spm.6520821-m1c.jpeg"
    },
    {
@@ -154476,11 +154521,11 @@
      },
      {
       "title": "Power Supply|CHIEFTEC|700 Watts|Efficiency 80 PLUS BRONZE|PFC Active|TPS-700S",
-      "price": 67.82,
+      "price": 67.87,
       "url": "https://multicore.lv/product/tps-700s_power-supply-chieftec-700-3",
       "shop_sku": "tps-700s_power-supply-chieftec-700-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254960167/bb781ab0-7571-4be6-a1fc-cccc6a17f8f8.Jpeg",
+      "image": "https://multicore.lv/image/255165235/bb781ab0-7571-4be6-a1fc-cccc6a17f8f8.Jpeg",
       "mpn": "TPS-700S",
       "shop": "multicore",
       "brand": "Chieftec"
@@ -155721,7 +155766,7 @@
       "url": "https://multicore.lv/product/cp-9020277-eu_corsair-cx-series-cx550-psu-1",
       "shop_sku": "cp-9020277-eu_corsair-cx-series-cx550-psu-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254970226/original.jpg",
+      "image": "https://multicore.lv/image/255166077/original.jpg",
       "mpn": "CP-9020277-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -155739,22 +155784,22 @@
      },
      {
       "title": "Power Supply|CORSAIR|ATX|PC|100 - 240 V|550 W|CX Series CX550 550 Watt ATX 3.1|CP-9020324-EU",
-      "price": 77.37,
+      "price": 77.42,
       "url": "https://multicore.lv/product/cp-9020324-eu_power-supply-corsair-atx-pc",
       "shop_sku": "cp-9020324-eu_power-supply-corsair-atx-pc",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254966987/2a65e207-b064-4a08-91fb-7e7fbda8b091.Jpeg",
+      "image": "https://multicore.lv/image/255171926/2a65e207-b064-4a08-91fb-7e7fbda8b091.Jpeg",
       "mpn": "CP-9020324-EU",
       "shop": "multicore",
       "brand": "Corsair"
      },
      {
       "title": "Power Supply|CORSAIR|ATX|PC|100 - 240 V|550 W|CX550|CP-9020327-EU",
-      "price": 77.37,
+      "price": 77.42,
       "url": "https://multicore.lv/product/cp-9020327-eu_power-supply-corsair-atx-pc-1",
       "shop_sku": "cp-9020327-eu_power-supply-corsair-atx-pc-1",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254966997/12d0e422-45a0-4045-af7b-1472a68b5127.Jpeg",
+      "image": "https://multicore.lv/image/255171949/12d0e422-45a0-4045-af7b-1472a68b5127.Jpeg",
       "mpn": "CP-9020327-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -155980,6 +156025,30 @@
     "name": "Corsair RM1000E",
     "offers": [
      {
+      "title": "Corsair RM1000e (3. paaudze) (balts, ThermalPro",
+      "price": 156.0,
+      "url": "https://www.m79.lv/p/products/402814638/Barosanas+bloki+(PSU)/Corsair/CP-9020339-EU",
+      "shop_sku": "402814638",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Corsair_CP-9020339-EU_NECS-196_0_NECS-196_47e0cd6d44928bf9f011090a260e8e477d1ba920.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Corsair_CP-9020339-EU_NECS-196_0_NECS-196_47e0cd6d44928bf9f011090a260e8e477d1ba920.webp",
+      "mpn": "CP-9020339-EU",
+      "shop": "m79",
+      "brand": "Corsair"
+     },
+     {
+      "title": "Corsair RM1000e (2024) (melns, 2x 12 kontaktu j",
+      "price": 167.0,
+      "url": "https://www.m79.lv/p/products/402926362/Barosanas+bloki+(PSU)/Corsair/CP-9020297-EU",
+      "shop_sku": "402926362",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/ea4ba387_Corsair_Microsystems_CP-9020297-EU_0840006691327_0_gAAAAABrEp6fyX84nO3bns_d8TbTFG1lEYHlRdi1NHDR00kFIq32MDaJFvTu.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/ea4ba387_Corsair_Microsystems_CP-9020297-EU_0840006691327_0_gAAAAABrEp6fyX84nO3bns_d8TbTFG1lEYHlRdi1NHDR00kFIq32MDaJFvTu.webp",
+      "mpn": "CP-9020297-EU",
+      "shop": "m79",
+      "brand": "Corsair"
+     },
+     {
       "title": "Corsair PSU RM1000e WHITE 80+GOLD F.MODULAR ATX3.1",
       "price": 173.79,
       "url": "https://www.eltek.lv/corsair-psu-rm1000e-white-80-gold-f-modular-atx3-1.4385053.p",
@@ -156035,9 +156104,9 @@
       "brand": "Corsair"
      }
     ],
-    "min_price": 173.79,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/psu-rm1000e-white-80-gold-f-modular-atx3-1.spm.6582143-m1N.jpeg"
+    "min_price": 156.0,
+    "shop_count": 3,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Corsair_CP-9020339-EU_NECS-196_0_NECS-196_47e0cd6d44928bf9f011090a260e8e477d1ba920.webp"
    },
    {
     "key": "psu-corsair-rm1000x",
@@ -156576,7 +156645,7 @@
      },
      {
       "title": "Corsair Fully Modular 80 PLUS Platinum SFX Power Supply (EU) - SF Series SF1000 - 1000 W",
-      "price": 257.69,
+      "price": 257.68,
       "url": "https://multicore.lv/product/cp-9020257-eu_corsair-sf-series-2024-sf1000-1",
       "shop_sku": "cp-9020257-eu_corsair-sf-series-2024-sf1000-1",
       "in_stock": true,
@@ -157066,6 +157135,27 @@
     "min_price": 331.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BN331_7166390.webp"
+   },
+   {
+    "key": "psu-darkflash-pmt-80-ana-750",
+    "name": "Darkflash Pmt 80 Ana 750W",
+    "offers": [
+     {
+      "title": "Darkflash PMT 80 Plus Gold 750W datora barošana",
+      "price": 56.0,
+      "url": "https://www.m79.lv/p/products/1568639/Barosanas+bloki+(PSU)/Darkflash/PMT750+Black(Gold)",
+      "shop_sku": "1568639",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/1571faf1_darkFlash_PMT750_Black_Gold_53558_0_53558_1.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/1571faf1_darkFlash_PMT750_Black_Gold_53558_0_53558_1.webp",
+      "mpn": "PMT750 Black(Gold)",
+      "shop": "m79",
+      "brand": "Darkflash"
+     }
+    ],
+    "min_price": 56.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/1571faf1_darkFlash_PMT750_Black_Gold_53558_0_53558_1.webp"
    },
    {
     "key": "psu-deepcool-pf350",
@@ -157972,7 +158062,7 @@
       "url": "https://multicore.lv/product/r-pn650m-fc0b-jgeu_deepcool-80plus-gold-psu-1",
       "shop_sku": "r-pn650m-fc0b-jgeu_deepcool-80plus-gold-psu-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254973688/original.jpg",
+      "image": "https://multicore.lv/image/255169224/original.jpg",
       "mpn": "R-PN650M-FC0B-JGEU",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -159028,7 +159118,7 @@
       "url": "https://multicore.lv/product/ey7a013_power-supply-endorfy-atx-pc-3",
       "shop_sku": "ey7a013_power-supply-endorfy-atx-pc-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254964515/13d1bd2f-3b4e-4d0a-ab98-19b0063a57cf.Jpeg",
+      "image": "https://multicore.lv/image/255169166/13d1bd2f-3b4e-4d0a-ab98-19b0063a57cf.Jpeg",
       "mpn": "EY7A013",
       "shop": "multicore",
       "brand": "Endorfy"
@@ -159036,7 +159126,7 @@
     ],
     "min_price": 117.98,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254964515/13d1bd2f-3b4e-4d0a-ab98-19b0063a57cf.Jpeg"
+    "image": "https://multicore.lv/image/255169166/13d1bd2f-3b4e-4d0a-ab98-19b0063a57cf.Jpeg"
    },
    {
     "key": "psu-endorfy-vero-l5-500",
@@ -161035,6 +161125,18 @@
     "name": "FSP Vic Gd 750W",
     "offers": [
      {
+      "title": "FSP VIC GD 750W barošanas bloks ATX ATX3.1 melns",
+      "price": 73.0,
+      "url": "https://www.m79.lv/p/products/402814679/Barosanas+bloki+(PSU)/FSP/POA7500101",
+      "shop_sku": "402814679",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_FSP_POA7500101_M4711498482105_0_fsp_vic_gd_850w_power_supply_unit_atx_atx3.1_black.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_FSP_POA7500101_M4711498482105_0_fsp_vic_gd_850w_power_supply_unit_atx_atx3.1_black.webp",
+      "mpn": "POA7500101",
+      "shop": "m79",
+      "brand": "FSP"
+     },
+     {
       "title": "FSP VIC GD, 750W, 80PLUS Gold, ATX 3.1, PCIe 5.1",
       "price": 91.2,
       "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1451382-fsp-vic-gd-750w-80plus-gold-atx-3-1-pcie-5-1",
@@ -161046,9 +161148,9 @@
       "brand": "FSP"
      }
     ],
-    "min_price": 91.2,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/030/2468.jpg"
+    "min_price": 73.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_FSP_POA7500101_M4711498482105_0_fsp_vic_gd_850w_power_supply_unit_atx_atx3.1_black.webp"
    },
    {
     "key": "psu-fsp-vita-bd-550",
@@ -163345,6 +163447,18 @@
     "offers": [
      {
       "title": "Barošanas bloks Gigabyte GP-UD850GM PG5 850W",
+      "price": 121.0,
+      "url": "https://www.m79.lv/p/products/114170/Barosanas+bloki+(PSU)/GIGABYTE/GP-UD850GM+PG5+2.0",
+      "shop_sku": "114170",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GIGABYTEGP-UD850GM_PG5_1141700.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GIGABYTEGP-UD850GM_PG5_1141700.webp",
+      "mpn": "GP-UD850GM PG5 2.0",
+      "shop": "m79",
+      "brand": "Gigabyte"
+     },
+     {
+      "title": "Barošanas bloks Gigabyte GP-UD850GM PG5 850W",
       "price": 129.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/barosanas-bloks-gigabyte-gp-ud850gm-pg5-850w",
       "shop_sku": "125602",
@@ -163355,9 +163469,9 @@
       "brand": "Gigabyte"
      }
     ],
-    "min_price": 129.95,
-    "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125602_1.png"
+    "min_price": 121.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/GIGABYTEGP-UD850GM_PG5_1141700.webp"
    },
    {
     "key": "psu-gigabyte-gex-x2-850",
@@ -167508,11 +167622,11 @@
      },
      {
       "title": "Power Supply|MSI|550 Watts|Efficiency 80 PLUS BRONZE|PFC Active|MAGA550BN",
-      "price": 67.6,
+      "price": 67.64,
       "url": "https://multicore.lv/product/maga550bn_power-supply-msi-550-watts",
       "shop_sku": "maga550bn_power-supply-msi-550-watts",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254962595/1d85319b-7d27-416c-9517-1ca911bf311a.Jpeg",
+      "image": "https://multicore.lv/image/255167645/1d85319b-7d27-416c-9517-1ca911bf311a.Jpeg",
       "mpn": "MAGA550BN",
       "shop": "multicore",
       "brand": "MSI"
@@ -167581,6 +167695,18 @@
       "brand": "MSI"
      },
      {
+      "title": "MSI MAG A650BN UK barošanas bloks '650W, 80 Plu",
+      "price": 71.0,
+      "url": "https://www.m79.lv/p/products/402923168/Barosanas+bloki+(PSU)/MSI/MAG+A650BN",
+      "shop_sku": "402923168",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_MSI_MAG_A650BN_M4719072849627_0_msi_mag_a550bn_uk_psu_550w_80_plus_bronze_certified_12v_sing.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_MSI_MAG_A650BN_M4719072849627_0_msi_mag_a550bn_uk_psu_550w_80_plus_bronze_certified_12v_sing.webp",
+      "mpn": "MAG A650BN",
+      "shop": "m79",
+      "brand": "MSI"
+     },
+     {
       "title": "MSI MAG A650BN",
       "price": 71.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/msi-mag-a650bn",
@@ -167593,11 +167719,11 @@
      },
      {
       "title": "Power Supply|MSI|650 Watts|Efficiency 80 PLUS BRONZE|PFC Active|MAGA650BN",
-      "price": 76.01,
+      "price": 76.06,
       "url": "https://multicore.lv/product/maga650bn_power-supply-msi-650-watts",
       "shop_sku": "maga650bn_power-supply-msi-650-watts",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254966525/6c36ba1f-fb3c-4a9b-9666-bae3e7dc00ef.Jpeg",
+      "image": "https://multicore.lv/image/255171389/6c36ba1f-fb3c-4a9b-9666-bae3e7dc00ef.Jpeg",
       "mpn": "MAGA650BN",
       "shop": "multicore",
       "brand": "MSI"
@@ -167648,7 +167774,7 @@
      }
     ],
     "min_price": 68.87,
-    "shop_count": 4,
+    "shop_count": 5,
     "image": "https://www.eltek.lv/i/.spm.7047450-m1N.jpeg"
    },
    {
@@ -167961,6 +168087,18 @@
       "image": "https://www.eltek.lv/i/msi-barosanas-bloks-850w.spm.6975860-m1P.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
+      "brand": "MSI"
+     },
+     {
+      "title": "MSI MAG A850GL PCIE5 II barošanas bloks 850 W 2",
+      "price": 119.0,
+      "url": "https://www.m79.lv/p/products/402915466/Barosanas+bloki+(PSU)/MSI/MAG+A850GL+PCIE5+II",
+      "shop_sku": "402915466",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_MAG_A850GL_PCIE5_II_14504304_0_14504304_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_MAG_A850GL_PCIE5_II_14504304_0_14504304_0_f.webp",
+      "mpn": "MAG A850GL PCIE5 II",
+      "shop": "m79",
       "brand": "MSI"
      },
      {
@@ -168335,6 +168473,18 @@
     "name": "Mars Gaming MPB1000PSI",
     "offers": [
      {
+      "title": "Mars Gaming MPB1000PSI barošanas bloks 1000 W 2",
+      "price": 112.0,
+      "url": "https://www.m79.lv/p/products/1567536/Barosanas+bloki+(PSU)/Mars+Gaming/TACMARS-MPB1000PSI",
+      "shop_sku": "1567536",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Mars_GamingMPB1000PSI_15675360.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Mars_GamingMPB1000PSI_15675360.webp",
+      "mpn": "TACMARS-MPB1000PSI",
+      "shop": "m79",
+      "brand": "Mars Gaming"
+     },
+     {
       "title": "Mars Gaming MPB1000PSI, 1000W, 80PLUS Gold, ATX 3.1, PCIe 5.1",
       "price": 128.11,
       "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1237151-mars-gaming-mpb1000psi-1000w-80plus-gold-atx-3-1-pcie-5-1",
@@ -168346,9 +168496,9 @@
       "brand": "Mars Gaming"
      }
     ],
-    "min_price": 128.11,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/748/1970.jpg"
+    "min_price": 112.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Mars_GamingMPB1000PSI_15675360.webp"
    },
    {
     "key": "psu-mars-gaming-mpb550si",
@@ -168639,10 +168789,22 @@
       "brand_hint": "MARS GAMING",
       "shop": "eltek",
       "brand": "Mars Gaming"
+     },
+     {
+      "title": "Mars Gaming MPIII850W barošanas bloks 850 W 20+",
+      "price": 64.0,
+      "url": "https://www.m79.lv/p/products/1584981/Barosanas+bloki+(PSU)/Mars+Gaming/MPIII850W",
+      "shop_sku": "1584981",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Mars_GamingMPIII850W_15849810.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Mars_GamingMPIII850W_15849810.webp",
+      "mpn": "MPIII850W",
+      "shop": "m79",
+      "brand": "Mars Gaming"
      }
     ],
     "min_price": 61.81,
-    "shop_count": 1,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/mars-gaming-mpiii850w-barosanas-bloks-atx-850w.spm.7886773-m1O.jpeg"
    },
    {
@@ -168742,11 +168904,11 @@
      },
      {
       "title": "Power Supply|MONTECH|APX 750W|ATX|PC|100 - 240 V|750 W|APX750",
-      "price": 69.5,
+      "price": 69.55,
       "url": "https://multicore.lv/product/apx750_power-supply-montech-apx-750w-1",
       "shop_sku": "apx750_power-supply-montech-apx-750w-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963477/b7c7de59-f3aa-4deb-b949-5e1ee282aed4.Jpeg",
+      "image": "https://multicore.lv/image/255168256/b7c7de59-f3aa-4deb-b949-5e1ee282aed4.Jpeg",
       "mpn": "APX750",
       "shop": "multicore",
       "brand": "Montech"
@@ -168813,11 +168975,11 @@
     "offers": [
      {
       "title": "Power Supply|MONTECH|BETA 2|ATX|PC|100 - 240 V|650 W|BETA2650W",
-      "price": 73.19,
+      "price": 73.24,
       "url": "https://multicore.lv/product/beta-2-650w_power-supply-montech-beta-2-1",
       "shop_sku": "beta-2-650w_power-supply-montech-beta-2-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254965345/c9178f29-b558-4d5c-ae81-79589ea9cccd.Jpeg",
+      "image": "https://multicore.lv/image/255170000/c9178f29-b558-4d5c-ae81-79589ea9cccd.Jpeg",
       "mpn": "BETA-2-650W",
       "shop": "multicore",
       "brand": "Montech"
@@ -168845,9 +169007,9 @@
       "brand": "Montech"
      }
     ],
-    "min_price": 73.19,
+    "min_price": 73.24,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254965345/c9178f29-b558-4d5c-ae81-79589ea9cccd.Jpeg"
+    "image": "https://multicore.lv/image/255170000/c9178f29-b558-4d5c-ae81-79589ea9cccd.Jpeg"
    },
    {
     "key": "psu-montech-beta-2-bronze-750",
@@ -168866,11 +169028,11 @@
      },
      {
       "title": "Power Supply|MONTECH|BETA 2|ATX|PC|100 - 240 V|750 W|BETA2750W",
-      "price": 78.75,
+      "price": 78.81,
       "url": "https://multicore.lv/product/beta-2-750w_power-supply-montech-beta-2-2",
       "shop_sku": "beta-2-750w_power-supply-montech-beta-2-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967679/2cdfe99d-af5d-4059-9117-318b95ad3559.Jpeg",
+      "image": "https://multicore.lv/image/255172905/2cdfe99d-af5d-4059-9117-318b95ad3559.Jpeg",
       "mpn": "BETA-2-750W",
       "shop": "multicore",
       "brand": "Montech"
@@ -168939,11 +169101,11 @@
     "offers": [
      {
       "title": "Power Supply|MONTECH|BETA 2|ATX|PC|100 - 240 V|550 W|BETA2550W",
-      "price": 62.1,
+      "price": 62.13,
       "url": "https://multicore.lv/product/beta-2-550w_power-supply-montech-beta-2",
       "shop_sku": "beta-2-550w_power-supply-montech-beta-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254960088/895208aa-225e-49e3-9cf7-f5e7ac67cab2.Jpeg",
+      "image": "https://multicore.lv/image/255165126/895208aa-225e-49e3-9cf7-f5e7ac67cab2.Jpeg",
       "mpn": "BETA-2-550W",
       "shop": "multicore",
       "brand": "Montech"
@@ -168971,9 +169133,9 @@
       "brand": "Montech"
      }
     ],
-    "min_price": 62.1,
+    "min_price": 62.13,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/254960088/895208aa-225e-49e3-9cf7-f5e7ac67cab2.Jpeg"
+    "image": "https://multicore.lv/image/255165126/895208aa-225e-49e3-9cf7-f5e7ac67cab2.Jpeg"
    },
    {
     "key": "psu-montech-century-1050",
@@ -169346,6 +169508,27 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/NZXTPA-2G2BW-EU_5549940.webp"
    },
    {
+    "key": "psu-nzxt-c1500",
+    "name": "NZXT C1500",
+    "offers": [
+     {
+      "title": "NZXT C1500 Platinum ATX 3.1 barošanas bloks 150",
+      "price": 324.0,
+      "url": "https://www.m79.lv/p/products/1565445/Barosanas+bloki+(PSU)/NZXT/PA-5P1BB-EU",
+      "shop_sku": "1565445",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/NZXTPA-5P1BB-EU_15654450.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/NZXTPA-5P1BB-EU_15654450.webp",
+      "mpn": "PA-5P1BB-EU",
+      "shop": "m79",
+      "brand": "NZXT"
+     }
+    ],
+    "min_price": 324.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/NZXTPA-5P1BB-EU_15654450.webp"
+   },
+   {
     "key": "psu-nzxt-c750",
     "name": "NZXT C750",
     "offers": [
@@ -169547,19 +169730,19 @@
     "offers": [
      {
       "title": "Power Supply|OCYPUS|ATX|PC|100 - 240 V|650 W|DELTA-P650-B1FDBK024X-EU",
-      "price": 70.6,
+      "price": 70.65,
       "url": "https://multicore.lv/product/delta-p650-b1fdbk024x-eu_power-supply-ocypus-atx-pc-delta-p650-b1fdbk024x-eu",
       "shop_sku": "delta-p650-b1fdbk024x-eu_power-supply-ocypus-atx-pc-delta-p650-b1fdbk024x-eu",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254963987/bba33e7b-a0bb-47fb-8014-4a826c8deeff.Jpeg",
+      "image": "https://multicore.lv/image/255168626/bba33e7b-a0bb-47fb-8014-4a826c8deeff.Jpeg",
       "mpn": "DELTA-P650-B1FDBK024X-EU",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 70.6,
+    "min_price": 70.65,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254963987/bba33e7b-a0bb-47fb-8014-4a826c8deeff.Jpeg"
+    "image": "https://multicore.lv/image/255168626/bba33e7b-a0bb-47fb-8014-4a826c8deeff.Jpeg"
    },
    {
     "key": "psu-ocypus-gammap650w1hdbk024xeu",
@@ -169607,19 +169790,19 @@
     "offers": [
      {
       "title": "Power Supply|OCYPUS|ATX|PC|200 - 240 V|850 W|GAMMA-P850-W1HDBK024X-EU",
-      "price": 63.39,
+      "price": 63.44,
       "url": "https://multicore.lv/product/gamma-p850-w1hdbk024x-eu_power-supply-ocypus-atx-pc-5",
       "shop_sku": "gamma-p850-w1hdbk024x-eu_power-supply-ocypus-atx-pc-5",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254960522/587bfb53-98e5-4302-b9d6-25243c700d30.Jpeg",
+      "image": "https://multicore.lv/image/255165747/587bfb53-98e5-4302-b9d6-25243c700d30.Jpeg",
       "mpn": "GAMMA-P850-W1HDBK024X-EU",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 63.39,
+    "min_price": 63.44,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254960522/587bfb53-98e5-4302-b9d6-25243c700d30.Jpeg"
+    "image": "https://multicore.lv/image/255165747/587bfb53-98e5-4302-b9d6-25243c700d30.Jpeg"
    },
    {
     "key": "psu-ocypus-p1000",
@@ -169740,11 +169923,11 @@
     "offers": [
      {
       "title": "Power Supply|OCYPUS|ATX|PC|80 PLUS Bronze|110 - 240 V|750 W|Delta P750S|DELTA-P750S-BDFBK025X-EU",
-      "price": 72.27,
+      "price": 72.32,
       "url": "https://multicore.lv/product/delta-p750s-bdfbk025x-eu_power-supply-ocypus-delta",
       "shop_sku": "delta-p750s-bdfbk025x-eu_power-supply-ocypus-delta",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254964824/991db0a2-9af0-4732-a872-d423d3f8ddf3.Jpeg",
+      "image": "https://multicore.lv/image/255169558/991db0a2-9af0-4732-a872-d423d3f8ddf3.Jpeg",
       "mpn": "DELTA-P750S-BDFBK025X-EU",
       "shop": "multicore",
       "brand": "Ocypus"
@@ -169761,9 +169944,9 @@
       "brand": "Ocypus"
      }
     ],
-    "min_price": 72.27,
+    "min_price": 72.32,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254964824/991db0a2-9af0-4732-a872-d423d3f8ddf3.Jpeg"
+    "image": "https://multicore.lv/image/255169558/991db0a2-9af0-4732-a872-d423d3f8ddf3.Jpeg"
    },
    {
     "key": "psu-ocypus-p850",
@@ -169836,6 +170019,27 @@
     "min_price": 175.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Asrock90-UXP130-GFEAAB_15511950.webp"
+   },
+   {
+    "key": "psu-pmt850a3",
+    "name": "PMT850A3",
+    "offers": [
+     {
+      "title": "PMT850A3 850W",
+      "price": 82.0,
+      "url": "https://www.m79.lv/p/products/1568007/Barosanas+bloki+(PSU)/Darkflash/PMT850A3",
+      "shop_sku": "1568007",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/1571faf1_darkFlash_PMT850A3_Black_53553_0_53553_7.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/1571faf1_darkFlash_PMT850A3_Black_53553_0_53553_7.webp",
+      "mpn": "PMT850A3",
+      "shop": "m79",
+      "brand": "Darkflash"
+     }
+    ],
+    "min_price": 82.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/1571faf1_darkFlash_PMT850A3_Black_53553_0_53553_7.webp"
    },
    {
     "key": "psu-psspr0600nhsawe1",
@@ -171192,11 +171396,11 @@
     "offers": [
      {
       "title": "Power Supply|SEASONIC|ATX|PC|100 - 240 V|750 W|SRP-CBC751-A5A51JF",
-      "price": 69.54,
+      "price": 69.58,
       "url": "https://multicore.lv/product/srp-cbc751-a5a51jf_power-supply-seasonic-atx-pc-1",
       "shop_sku": "srp-cbc751-a5a51jf_power-supply-seasonic-atx-pc-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963601/a331fdd6-4117-481e-930d-68127d734f65.Jpeg",
+      "image": "https://multicore.lv/image/255168287/a331fdd6-4117-481e-930d-68127d734f65.Jpeg",
       "mpn": "SRP-CBC751-A5A51JF",
       "shop": "multicore",
       "brand": "Seasonic"
@@ -171213,9 +171417,9 @@
       "brand": "Seasonic"
      }
     ],
-    "min_price": 69.54,
+    "min_price": 69.58,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254963601/a331fdd6-4117-481e-930d-68127d734f65.Jpeg"
+    "image": "https://multicore.lv/image/255168287/a331fdd6-4117-481e-930d-68127d734f65.Jpeg"
    },
    {
     "key": "psu-seasonic-core-bc-850",
@@ -171223,11 +171427,11 @@
     "offers": [
      {
       "title": "Power Supply|SEASONIC|ATX|PC|100 - 240 V|850 W|SRP-CBC851-A5A51JF",
-      "price": 79.51,
+      "price": 79.55,
       "url": "https://multicore.lv/product/srp-cbc851-a5a51jf_power-supply-seasonic-atx-pc-3",
       "shop_sku": "srp-cbc851-a5a51jf_power-supply-seasonic-atx-pc-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967936/5a78a9f5-3eb1-48f5-942e-9c5406be68b6.Jpeg",
+      "image": "https://multicore.lv/image/255173215/5a78a9f5-3eb1-48f5-942e-9c5406be68b6.Jpeg",
       "mpn": "SRP-CBC851-A5A51JF",
       "shop": "multicore",
       "brand": "Seasonic"
@@ -171244,9 +171448,9 @@
       "brand": "Seasonic"
      }
     ],
-    "min_price": 79.51,
+    "min_price": 79.55,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254967936/5a78a9f5-3eb1-48f5-942e-9c5406be68b6.Jpeg"
+    "image": "https://multicore.lv/image/255173215/5a78a9f5-3eb1-48f5-942e-9c5406be68b6.Jpeg"
    },
    {
     "key": "psu-seasonic-core-gc-650",
@@ -171910,6 +172114,29 @@
     "name": "Seasonic Focus Gx 750W",
     "offers": [
      {
+      "title": "Seasonic CORE GX-750 ATX 3.1",
+      "price": 107.25,
+      "url": "https://www.eltek.lv/seasonic-core-gx-750-atx-3-1.4532385.p",
+      "shop_sku": "4532385",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.6799323-m1X.jpeg",
+      "brand_hint": "SEASONIC",
+      "shop": "eltek",
+      "brand": "Seasonic"
+     },
+     {
+      "title": "Seasonic FOCUS GX-750 ATX3.0, datora barošanas",
+      "price": 123.0,
+      "url": "https://www.m79.lv/p/products/402921464/Barosanas+bloki+(PSU)/Seasonic/FOCUS-GX-750-V4-WHITE",
+      "shop_sku": "402921464",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/SeaSonic_FOCUS-GX-750-V4-WHITE_14746155_0_14746155_8_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/SeaSonic_FOCUS-GX-750-V4-WHITE_14746155_0_14746155_8_f.webp",
+      "mpn": "FOCUS-GX-750-V4-WHITE",
+      "shop": "m79",
+      "brand": "Seasonic"
+     },
+     {
       "title": "Focus GX V4 ATX 3.1 750W",
       "price": 132.0,
       "url": "https://www.m79.lv/p/products/126618/Barosanas+bloki+(PSU)/Seasonic/FOCUS-GX-750-V4",
@@ -171944,9 +172171,9 @@
       "brand": "Seasonic"
      }
     ],
-    "min_price": 132.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_SeaSonic_FOCUS-GX-750-V4_M4711173878445_0_seasonic_focus_gx_power_supply_unit_750_w_204_pin_atx_atx_bl.webp"
+    "min_price": 107.25,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/.spm.6799323-m1X.jpeg"
    },
    {
     "key": "psu-seasonic-g12-gc-750",
@@ -172172,26 +172399,6 @@
     "min_price": 166.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SeaSonic_FOCUS-GX-1000-V4-WHITE_14629236_0_14629236_3_f.webp"
-   },
-   {
-    "key": "psu-seasonic-gx750",
-    "name": "Seasonic GX-750",
-    "offers": [
-     {
-      "title": "Seasonic CORE GX-750 ATX 3.1",
-      "price": 107.25,
-      "url": "https://www.eltek.lv/seasonic-core-gx-750-atx-3-1.4532385.p",
-      "shop_sku": "4532385",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/.spm.6799323-m1X.jpeg",
-      "brand_hint": "SEASONIC",
-      "shop": "eltek",
-      "brand": "Seasonic"
-     }
-    ],
-    "min_price": 107.25,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/.spm.6799323-m1X.jpeg"
    },
    {
     "key": "psu-seasonic-gx850",
@@ -174207,6 +174414,27 @@
     "min_price": 124.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/b622ee5b_Zalman_ZM850-TMX2_WH_2406600_0_7va3w4yz_full.webp"
+   },
+   {
+    "key": "psu-thermalright-kg750",
+    "name": "Thermalright KG-750",
+    "offers": [
+     {
+      "title": "Thermalright KG-750 barošanas avotu vienība 750",
+      "price": 92.0,
+      "url": "https://www.m79.lv/p/products/403174541/Barosanas+bloki+(PSU)/Thermalright/TR-KG750",
+      "shop_sku": "403174541",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "TR-KG750",
+      "shop": "m79",
+      "brand": "Thermalright"
+     }
+    ],
+    "min_price": 92.0,
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "psu-thermalright-sg750s",
@@ -176936,6 +177164,18 @@
     "name": "Thermaltake Toughpower Gt 1200W",
     "offers": [
      {
+      "title": "Thermaltake Toughpower GT Snow 1200W, datora ba",
+      "price": 151.0,
+      "url": "https://www.m79.lv/p/products/1564950/Barosanas+bloki+(PSU)/Thermaltake/PS-TPT-1200FNFAGE-W",
+      "shop_sku": "1564950",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Thermaltake_PS-TPT-1200FNFAGE-W_7781033_0_19439389.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_Thermaltake_PS-TPT-1200FNFAGE-W_7781033_0_19439389.webp",
+      "mpn": "PS-TPT-1200FNFAGE-W",
+      "shop": "m79",
+      "brand": "Thermaltake"
+     },
+     {
       "title": "Thermaltake Toughpower GT, 1200W, 80PLUS Gold, ATX 3.1, PCIe 5.1",
       "price": 173.18,
       "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1245584-thermaltake-toughpower-gt-1200w-80plus-gold-atx-3-1-pcie-5-1",
@@ -176947,9 +177187,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 173.18,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/131/2002.jpg"
+    "min_price": 151.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Thermaltake_PS-TPT-1200FNFAGE-W_7781033_0_19439389.webp"
    },
    {
     "key": "psu-thermaltake-toughpower-gt-750",
@@ -178958,19 +179198,19 @@
     "offers": [
      {
       "title": "Power Supply|XILENCE|550 Watts|Efficiency 80 PLUS BRONZE|PFC Active|XN215",
-      "price": 62.33,
+      "price": 62.36,
       "url": "https://multicore.lv/product/xn215_power-supply-xilence-550",
       "shop_sku": "xn215_power-supply-xilence-550",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254960205/7ca8feb0-1d76-47ea-bf13-a308c93724af.Jpeg",
+      "image": "https://multicore.lv/image/255165285/7ca8feb0-1d76-47ea-bf13-a308c93724af.Jpeg",
       "mpn": "XN215",
       "shop": "multicore",
       "brand": "Xilence"
      }
     ],
-    "min_price": 62.33,
+    "min_price": 62.36,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254960205/7ca8feb0-1d76-47ea-bf13-a308c93724af.Jpeg"
+    "image": "https://multicore.lv/image/255165285/7ca8feb0-1d76-47ea-bf13-a308c93724af.Jpeg"
    },
    {
     "key": "psu-xilence-watts-efficiency-80-650",
@@ -178978,11 +179218,11 @@
     "offers": [
      {
       "title": "Power Supply|XILENCE|650 Watts|Efficiency 80 PLUS BRONZE|PFC Active|XN220",
-      "price": 68.63,
+      "price": 68.68,
       "url": "https://multicore.lv/product/xn220_power-supply-xilence-650-2",
       "shop_sku": "xn220_power-supply-xilence-650-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963161/f1267156-b912-4b90-86e7-5b1217f829dc.Jpeg",
+      "image": "https://multicore.lv/image/255167975/f1267156-b912-4b90-86e7-5b1217f829dc.Jpeg",
       "mpn": "XN220",
       "shop": "multicore",
       "brand": "Xilence"
@@ -178999,9 +179239,9 @@
       "brand": "Xilence"
      }
     ],
-    "min_price": 68.63,
+    "min_price": 68.68,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254963161/f1267156-b912-4b90-86e7-5b1217f829dc.Jpeg"
+    "image": "https://multicore.lv/image/255167975/f1267156-b912-4b90-86e7-5b1217f829dc.Jpeg"
    },
    {
     "key": "psu-xilence-watts-efficiency-80-750",
@@ -179550,11 +179790,11 @@
      },
      {
       "title": "Power Supply|XILENCE|Performance C+ - XP750R6.2|XN430",
-      "price": 69.32,
+      "price": 69.37,
       "url": "https://multicore.lv/product/xn430_power-supply-xilence-1",
       "shop_sku": "xn430_power-supply-xilence-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963429/f7c86c74-d304-4a2a-9151-a3e3e4780b37.Jpeg",
+      "image": "https://multicore.lv/image/255168210/f7c86c74-d304-4a2a-9151-a3e3e4780b37.Jpeg",
       "mpn": "XN430",
       "shop": "multicore",
       "brand": "Xilence"
@@ -180525,6 +180765,27 @@
     "image": "https://www.eltek.lv/i/zalman-zm750-gvii-gigamax-750w-80-bronze.spm.6231164-m1X.jpeg"
    },
    {
+    "key": "psu-zalman-zm750tmx",
+    "name": "Zalman ZM750-TMX",
+    "offers": [
+     {
+      "title": "Zalman ZM750-TMX TerraMax 80 PLUS GOLD PSU 750W",
+      "price": 164.0,
+      "url": "https://www.m79.lv/p/products/403173657/Barosanas+bloki+(PSU)/Zalman/8809213762994",
+      "shop_sku": "403173657",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "8809213762994",
+      "shop": "m79",
+      "brand": "Zalman"
+     }
+    ],
+    "min_price": 164.0,
+    "shop_count": 1,
+    "image": null
+   },
+   {
     "key": "psu-zalman-zm750tmx2",
     "name": "Zalman ZM750-TMX2",
     "offers": [
@@ -180596,6 +180857,27 @@
     "min_price": 118.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ZalmanZM800-EBTII_1652220.webp"
+   },
+   {
+    "key": "psu-zalman-zm800gv2se",
+    "name": "Zalman ZM800-GV2SE",
+    "offers": [
+     {
+      "title": "Zalman Gigamax ZM800-GV2SE 800W | Datora tīkla",
+      "price": 129.0,
+      "url": "https://www.m79.lv/p/products/1420746/Barosanas+bloki+(PSU)/Zalman/ZM800-GV2SE",
+      "shop_sku": "1420746",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "ZM800-GV2SE",
+      "shop": "m79",
+      "brand": "Zalman"
+     }
+    ],
+    "min_price": 129.0,
+    "shop_count": 1,
+    "image": null
    },
    {
     "key": "psu-zalman-zm850arx",
@@ -187031,19 +187313,19 @@
     "offers": [
      {
       "title": "Case|ADATA|INVADER X MINI|MidiTower|Case product features Transparent panel|ATX|MicroATX|MiniITX|Colour White|INVADERXMINIMT-WHCWW",
-      "price": 70.79,
+      "price": 70.83,
       "url": "https://multicore.lv/product/invaderxminimt-whcww_case-adata-invader-x-mini",
       "shop_sku": "invaderxminimt-whcww_case-adata-invader-x-mini",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254964024/a1086cec-2ce8-4beb-a5c4-8d5333c16ac9.Jpeg",
+      "image": "https://multicore.lv/image/255168701/a1086cec-2ce8-4beb-a5c4-8d5333c16ac9.Jpeg",
       "mpn": "INVADERXMINIMT-WHCWW",
       "shop": "multicore",
       "brand": "ADATA"
      }
     ],
-    "min_price": 70.79,
+    "min_price": 70.83,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254964024/a1086cec-2ce8-4beb-a5c4-8d5333c16ac9.Jpeg"
+    "image": "https://multicore.lv/image/255168701/a1086cec-2ce8-4beb-a5c4-8d5333c16ac9.Jpeg"
    },
    {
     "key": "mpn-valorairplusmtabkcww",
@@ -187765,19 +188047,19 @@
     "offers": [
      {
       "title": "Case|CHIEFTEC|ATX/micro ATX/Mini-ITX/EATX|Black|Midi Tower|PC|Chieftec Night Hunter GS-03B-BLK-OP|GS-03B-BLK-OP",
-      "price": 64.41,
+      "price": 64.46,
       "url": "https://multicore.lv/product/gs-03b-blk-op-night-hunter_case-chieftec-night-hunter",
       "shop_sku": "gs-03b-blk-op-night-hunter_case-chieftec-night-hunter",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254961120/c85d025e-b337-4fd2-a578-467022cf1111.Jpeg",
+      "image": "https://multicore.lv/image/255166502/c85d025e-b337-4fd2-a578-467022cf1111.Jpeg",
       "mpn": "GS-03B-BLK-OP-NIGHT-HUNTER",
       "shop": "multicore",
       "brand": "Chieftec"
      }
     ],
-    "min_price": 64.41,
+    "min_price": 64.46,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254961120/c85d025e-b337-4fd2-a578-467022cf1111.Jpeg"
+    "image": "https://multicore.lv/image/255166502/c85d025e-b337-4fd2-a578-467022cf1111.Jpeg"
    },
    {
     "key": "mpn-gl03bop",
@@ -187805,19 +188087,19 @@
     "offers": [
      {
       "title": "Case|CHIEFTEC|ATX/micro ATX/Mini-ITX|White|Midi Tower|PC|GL-03W-OP",
-      "price": 119.79,
+      "price": 119.85,
       "url": "https://multicore.lv/product/gl-03w-op_chieftec-scorpion-3-white-atx",
       "shop_sku": "gl-03w-op_chieftec-scorpion-3-white-atx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967170/aab2fa66-140c-4c1d-8fc6-84e706341678.Jpeg",
+      "image": "https://multicore.lv/image/255172157/aab2fa66-140c-4c1d-8fc6-84e706341678.Jpeg",
       "mpn": "GL-03W-OP",
       "shop": "multicore",
       "brand": "Chieftec"
      }
     ],
-    "min_price": 119.79,
+    "min_price": 119.85,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254967170/aab2fa66-140c-4c1d-8fc6-84e706341678.Jpeg"
+    "image": "https://multicore.lv/image/255172157/aab2fa66-140c-4c1d-8fc6-84e706341678.Jpeg"
    },
    {
     "key": "mpn-as01bop",
@@ -187845,19 +188127,19 @@
     "offers": [
      {
       "title": "Case|CHIEFTEC|GS-02B-OP|Midi Tower|Black|ATX/micro ATX/Micro-ITX|Tempered glass panel(s) Yes|GS-02B-OP",
-      "price": 73.53,
+      "price": 73.57,
       "url": "https://multicore.lv/product/gs-02b-op_chieftec-hunter-2-gaming",
       "shop_sku": "gs-02b-op_chieftec-hunter-2-gaming",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254965518/39effb26-68dc-4c4d-bbb1-8c5ac11a6400.Jpeg",
+      "image": "https://multicore.lv/image/255170346/39effb26-68dc-4c4d-bbb1-8c5ac11a6400.Jpeg",
       "mpn": "GS-02B-OP",
       "shop": "multicore",
       "brand": "Chieftec"
      }
     ],
-    "min_price": 73.53,
+    "min_price": 73.57,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254965518/39effb26-68dc-4c4d-bbb1-8c5ac11a6400.Jpeg"
+    "image": "https://multicore.lv/image/255170346/39effb26-68dc-4c4d-bbb1-8c5ac11a6400.Jpeg"
    },
    {
     "key": "mpn-gs01bop",
@@ -187865,19 +188147,19 @@
     "offers": [
      {
       "title": "Case|CHIEFTEC|HUNTER|MidiTower|Not included|ATX|MiniITX|Colour Black|GS-01B-OP",
-      "price": 64.41,
+      "price": 64.46,
       "url": "https://multicore.lv/product/gs-01b-op_chieftec-hunter-gaming",
       "shop_sku": "gs-01b-op_chieftec-hunter-gaming",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254961131/976bf2bc-6844-4cd7-9455-285863b3cde0.Jpeg",
+      "image": "https://multicore.lv/image/255166510/976bf2bc-6844-4cd7-9455-285863b3cde0.Jpeg",
       "mpn": "GS-01B-OP",
       "shop": "multicore",
       "brand": "Chieftec"
      }
     ],
-    "min_price": 64.41,
+    "min_price": 64.46,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254961131/976bf2bc-6844-4cd7-9455-285863b3cde0.Jpeg"
+    "image": "https://multicore.lv/image/255166510/976bf2bc-6844-4cd7-9455-285863b3cde0.Jpeg"
    },
    {
     "key": "mpn-ht01bop",
@@ -187937,19 +188219,19 @@
     "offers": [
      {
       "title": "Case|GIGABYTE|C200 GLASS|MidiTower|Not included|ATX|MicroATX|MiniITX|Colour Black|GB-C200G",
-      "price": 82.5,
+      "price": 82.53,
       "url": "https://multicore.lv/product/gb-c200g_case-gigabyte-c200-glass",
       "shop_sku": "gb-c200g_case-gigabyte-c200-glass",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969585/e3a2ca7b-38a0-49de-bd7f-7116c1b5ac50.Jpeg",
+      "image": "https://multicore.lv/image/255174827/e3a2ca7b-38a0-49de-bd7f-7116c1b5ac50.Jpeg",
       "mpn": "GB-C200G",
       "shop": "multicore",
       "brand": "Gigabyte"
      }
     ],
-    "min_price": 82.5,
+    "min_price": 82.53,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254969585/e3a2ca7b-38a0-49de-bd7f-7116c1b5ac50.Jpeg"
+    "image": "https://multicore.lv/image/255174827/e3a2ca7b-38a0-49de-bd7f-7116c1b5ac50.Jpeg"
    },
    {
     "key": "mpn-raiderdk6",
@@ -188377,19 +188659,19 @@
     "offers": [
      {
       "title": "Case|LIAN LI|Tempered glass panel(s) Yes|micro ATX/Mini-ITX|Black|Midi Tower|PC|Lian Li 011 Vision O11 VISION-M Black…",
-      "price": 80.13,
+      "price": 80.17,
       "url": "https://multicore.lv/product/g99-o11vmx-00_case-lian-li-tempered-glass",
       "shop_sku": "g99-o11vmx-00_case-lian-li-tempered-glass",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254968345/cd1ae1c7-21aa-4f1f-b6ee-0173660535a3.Jpeg",
+      "image": "https://multicore.lv/image/255173763/cd1ae1c7-21aa-4f1f-b6ee-0173660535a3.Jpeg",
       "mpn": "G99-O11VMX-00",
       "shop": "multicore",
       "brand": "Lian Li"
      }
     ],
-    "min_price": 80.13,
+    "min_price": 80.17,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254968345/cd1ae1c7-21aa-4f1f-b6ee-0173660535a3.Jpeg"
+    "image": "https://multicore.lv/image/255173763/cd1ae1c7-21aa-4f1f-b6ee-0173660535a3.Jpeg"
    },
    {
     "key": "mpn-g99a3xwd00",
@@ -188671,19 +188953,19 @@
     "offers": [
      {
       "title": "Case|MONTECH|X3 Glass|MidiTower|Case product features Transparent panel|Not included|ATX|MicroATX|MiniITX|Colour White|X3GLASS(W)",
-      "price": 63.94,
+      "price": 63.98,
       "url": "https://multicore.lv/product/x3glass-w_case-montech-x3-glass",
       "shop_sku": "x3glass-w_case-montech-x3-glass",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254960892/41a7d415-bb30-47fc-995d-a972705ae184.Jpeg",
+      "image": "https://multicore.lv/image/255166100/41a7d415-bb30-47fc-995d-a972705ae184.Jpeg",
       "mpn": "X3GLASS-W",
       "shop": "multicore",
       "brand": "Montech"
      }
     ],
-    "min_price": 63.94,
+    "min_price": 63.98,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254960892/41a7d415-bb30-47fc-995d-a972705ae184.Jpeg"
+    "image": "https://multicore.lv/image/255166100/41a7d415-bb30-47fc-995d-a972705ae184.Jpeg"
    },
    {
     "key": "mpn-x3meshw",
@@ -188691,19 +188973,19 @@
     "offers": [
      {
       "title": "Case|MONTECH|X3 Mesh|MidiTower|Not included|ATX|MicroATX|MiniITX|Colour White|X3MESH(W)",
-      "price": 63.94,
+      "price": 63.98,
       "url": "https://multicore.lv/product/x3mesh-w_case-montech-x3-mesh",
       "shop_sku": "x3mesh-w_case-montech-x3-mesh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254960884/3daba993-a834-42dd-8131-4280c9b9faf7.Jpeg",
+      "image": "https://multicore.lv/image/255166091/3daba993-a834-42dd-8131-4280c9b9faf7.Jpeg",
       "mpn": "X3MESH-W",
       "shop": "multicore",
       "brand": "Montech"
      }
     ],
-    "min_price": 63.94,
+    "min_price": 63.98,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254960884/3daba993-a834-42dd-8131-4280c9b9faf7.Jpeg"
+    "image": "https://multicore.lv/image/255166091/3daba993-a834-42dd-8131-4280c9b9faf7.Jpeg"
    },
    {
     "key": "mpn-x3meshb",
@@ -188731,19 +189013,19 @@
     "offers": [
      {
       "title": "Case|MONTECH|X5|MidiTower|Case product features Transparent panel|Not included|Colour White|X5(W)",
-      "price": 69.68,
+      "price": 69.73,
       "url": "https://multicore.lv/product/x5-w_case-montech-x5-miditower-1",
       "shop_sku": "x5-w_case-montech-x5-miditower-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963684/7e66fb7a-0d95-4b50-8506-05e88b069dee.Jpeg",
+      "image": "https://multicore.lv/image/255168354/7e66fb7a-0d95-4b50-8506-05e88b069dee.Jpeg",
       "mpn": "X5-W",
       "shop": "multicore",
       "brand": "Montech"
      }
     ],
-    "min_price": 69.68,
+    "min_price": 69.73,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254963684/7e66fb7a-0d95-4b50-8506-05e88b069dee.Jpeg"
+    "image": "https://multicore.lv/image/255168354/7e66fb7a-0d95-4b50-8506-05e88b069dee.Jpeg"
    },
    {
     "key": "mpn-king15prob",
@@ -189107,19 +189389,19 @@
     "offers": [
      {
       "title": "Case|OCYPUS|ATX/micro ATX/ITX|White|Midi Tower|PC|Gamma C72|GAMMA-C72-WHD400XX-GL",
-      "price": 63.13,
+      "price": 63.17,
       "url": "https://multicore.lv/product/gamma-c72-whd400xx-gl_case-ocypus-atx-micro-atx-itx-gamma-c72-whd400xx-gl",
       "shop_sku": "gamma-c72-whd400xx-gl_case-ocypus-atx-micro-atx-itx-gamma-c72-whd400xx-gl",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254960479/0c72281a-4de1-496b-8248-8039a8e9fa39.Jpeg",
+      "image": "https://multicore.lv/image/255165668/0c72281a-4de1-496b-8248-8039a8e9fa39.Jpeg",
       "mpn": "GAMMA-C72-WHD400XX-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 63.13,
+    "min_price": 63.17,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254960479/0c72281a-4de1-496b-8248-8039a8e9fa39.Jpeg"
+    "image": "https://multicore.lv/image/255165668/0c72281a-4de1-496b-8248-8039a8e9fa39.Jpeg"
    },
    {
     "key": "mpn-iotac70whd400cdgl",
@@ -189187,19 +189469,19 @@
     "offers": [
      {
       "title": "Case|OCYPUS|OCYPUS Gamma C74 ARGB White (GAMMA-C74-WHD400XX-GL)|Midi Tower|White|ATX/micro ATX/Mini-ITX/BTF|Tempered glass panel(s)…",
-      "price": 64.83,
+      "price": 64.88,
       "url": "https://multicore.lv/product/gamma-c74-whd400xx-gl_case-ocypus-atx-micro-atx-1",
       "shop_sku": "gamma-c74-whd400xx-gl_case-ocypus-atx-micro-atx-1",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254961276/712101a7-0aac-40c6-a1f9-db6ab07eacd7.Jpeg",
+      "image": "https://multicore.lv/image/255166605/712101a7-0aac-40c6-a1f9-db6ab07eacd7.Jpeg",
       "mpn": "GAMMA-C74-WHD400XX-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 64.83,
+    "min_price": 64.88,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254961276/712101a7-0aac-40c6-a1f9-db6ab07eacd7.Jpeg"
+    "image": "https://multicore.lv/image/255166605/712101a7-0aac-40c6-a1f9-db6ab07eacd7.Jpeg"
    },
    {
     "key": "mpn-gammac54bkd300xxgl",
@@ -189307,19 +189589,19 @@
     "offers": [
      {
       "title": "Case|XILENCE|ATX/micro ATX/Mini-ITX|Black|Midi Tower|PC|XG161",
-      "price": 77.89,
+      "price": 77.95,
       "url": "https://multicore.lv/product/xg161_case-xilence-atx-micro-atx-4",
       "shop_sku": "xg161_case-xilence-atx-micro-atx-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967374/f8e18fe4-0730-46ba-b4ac-a5b6bfa2ac7a.Jpeg",
+      "image": "https://multicore.lv/image/255172511/f8e18fe4-0730-46ba-b4ac-a5b6bfa2ac7a.Jpeg",
       "mpn": "XG161",
       "shop": "multicore",
       "brand": "Xilence"
      }
     ],
-    "min_price": 77.89,
+    "min_price": 77.95,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254967374/f8e18fe4-0730-46ba-b4ac-a5b6bfa2ac7a.Jpeg"
+    "image": "https://multicore.lv/image/255172511/f8e18fe4-0730-46ba-b4ac-a5b6bfa2ac7a.Jpeg"
    },
    {
     "key": "mpn-xg271",
@@ -189379,11 +189661,11 @@
      },
      {
       "title": "Case|XILENCE|XILENT BREEZE|MidiTower|Not included|ATX|MicroATX|MiniITX|Colour Black|XG131",
-      "price": 81.74,
+      "price": 81.8,
       "url": "https://multicore.lv/product/xg131_case-xilence-xilent-breeze-1",
       "shop_sku": "xg131_case-xilence-xilent-breeze-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969233/50600c59-2097-4848-a1bd-b5dba01abfbe.Jpeg",
+      "image": "https://multicore.lv/image/255174454/50600c59-2097-4848-a1bd-b5dba01abfbe.Jpeg",
       "mpn": "XG131",
       "shop": "multicore",
       "brand": "Xilence"
@@ -191276,11 +191558,11 @@
      },
      {
       "title": "Case|CHIEFTEC|ATX/micro ATX/Mini-ATX|Black|Midi Tower|PC|GL-03B-UC-OP",
-      "price": 122.63,
+      "price": 122.71,
       "url": "https://multicore.lv/product/gl-03b-uc-op_case-chieftec-atx-micro-atx-3",
       "shop_sku": "gl-03b-uc-op_case-chieftec-atx-micro-atx-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963847/60a389a7-3c1b-4cc6-97f9-216077e91f79.Jpeg",
+      "image": "https://multicore.lv/image/255168443/60a389a7-3c1b-4cc6-97f9-216077e91f79.Jpeg",
       "mpn": "GL-03B-UC-OP",
       "shop": "multicore",
       "brand": "Chieftec"
@@ -194413,7 +194695,7 @@
       "url": "https://multicore.lv/product/r-cc560-bknaa0-g-2_deepcool-cc560-v2-limited",
       "shop_sku": "r-cc560-bknaa0-g-2_deepcool-cc560-v2-limited",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969347/original.png",
+      "image": "https://multicore.lv/image/255165335/original.png",
       "mpn": "R-CC560-BKNAA0-G-2",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -194480,7 +194762,7 @@
       "url": "https://multicore.lv/product/r-cc560-bkgaa4-g-2_deepcool-case-cc560-v2-black",
       "shop_sku": "r-cc560-bkgaa4-g-2_deepcool-case-cc560-v2-black",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969974/original.jpg",
+      "image": "https://multicore.lv/image/255165876/original.jpg",
       "mpn": "R-CC560-BKGAA4-G-2",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -195672,7 +195954,7 @@
       "url": "https://multicore.lv/product/r-ch360-whape3d-g-1_deepcool-ch360-white-mid",
       "shop_sku": "r-ch360-whape3d-g-1_deepcool-ch360-white-mid",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254973681/original.jpg",
+      "image": "https://multicore.lv/image/255169218/original.jpg",
       "mpn": "R-CH360-WHAPE3D-G-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -196736,7 +197018,7 @@
       "url": "https://multicore.lv/product/r-matrexx55-bcada4-g-4_deepcool-case-matrexx-55-v4-c",
       "shop_sku": "r-matrexx55-bcada4-g-4_deepcool-case-matrexx-55-v4-c",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254979744/original.png",
+      "image": "https://multicore.lv/image/255175345/original.png",
       "mpn": "R-MATREXX55-BCADA4-G-4",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -198829,7 +199111,7 @@
      },
      {
       "title": "Fractal Design Case - Epoch - ATX - Black Solid",
-      "price": 128.01,
+      "price": 127.98,
       "url": "https://multicore.lv/product/fd-c-epo1a-01_fractal-design-epoch-black",
       "shop_sku": "fd-c-epo1a-01_fractal-design-epoch-black",
       "in_stock": true,
@@ -198840,7 +199122,7 @@
      },
      {
       "title": "Fractal Design Case - Epoch - ATX - Black TG Light Tint",
-      "price": 128.02,
+      "price": 128.01,
       "url": "https://multicore.lv/product/fd-c-epo1a-02_fractal-design-epoch-black-tg",
       "shop_sku": "fd-c-epo1a-02_fractal-design-epoch-black-tg",
       "in_stock": true,
@@ -199845,7 +200127,7 @@
       "url": "https://multicore.lv/product/fd-c-nor1x-04_fractal-design-north-xl-chalk-2",
       "shop_sku": "fd-c-nor1x-04_fractal-design-north-xl-chalk-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254971528/original.jpg",
+      "image": "https://multicore.lv/image/255167235/original.jpg",
       "mpn": "FD-C-NOR1X-04",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -205644,7 +205926,7 @@
       "url": "https://multicore.lv/product/nfo-2154_natec-fury-shobo-sh4f-rgb-1",
       "shop_sku": "nfo-2154_natec-fury-shobo-sh4f-rgb-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254975137/original.png",
+      "image": "https://multicore.lv/image/255170590/original.png",
       "mpn": "NFO-2154",
       "shop": "multicore",
       "brand": "Kingston"
@@ -208604,11 +208886,11 @@
      },
      {
       "title": "Case|MSI|MAG FORGE 120A AIRFLOW|MidiTower|Not included|ATX|MicroATX|MiniITX|Colour Black|MAGFORGE120AAIRFLOW",
-      "price": 82.63,
+      "price": 82.69,
       "url": "https://multicore.lv/product/magforge120aairflow_case-msi-mag-forge-120a-1",
       "shop_sku": "magforge120aairflow_case-msi-mag-forge-120a-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969629/068e8188-fb96-4eeb-9c42-70130bec4552.Jpeg",
+      "image": "https://multicore.lv/image/255174873/068e8188-fb96-4eeb-9c42-70130bec4552.Jpeg",
       "mpn": "MAGFORGE120AAIRFLOW",
       "shop": "multicore",
       "brand": "MSI"
@@ -208740,11 +209022,11 @@
      },
      {
       "title": "Case|MSI|MAG Forge 100R|MidiTower|Not included|ATX|MicroATX|MiniITX|Colour Black|MAGFORGE100R",
-      "price": 70.54,
+      "price": 70.58,
       "url": "https://multicore.lv/product/magforge100r_case-msi-mag-forge-100r",
       "shop_sku": "magforge100r_case-msi-mag-forge-100r",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254963981/886e07dd-2844-4fcc-a729-20942f21b9f6.Jpeg",
+      "image": "https://multicore.lv/image/255168606/886e07dd-2844-4fcc-a729-20942f21b9f6.Jpeg",
       "mpn": "MAGFORGE100R",
       "shop": "multicore",
       "brand": "MSI"
@@ -208921,11 +209203,11 @@
      },
      {
       "title": "Case|MSI|MAG FORGE M100R|Micro|Not included|MicroATX|MiniITX|Colour Black|MAGFORGEM100R",
-      "price": 68.26,
+      "price": 68.29,
       "url": "https://multicore.lv/product/magforgem100r_case-msi-mag-forge-m100r-1",
       "shop_sku": "magforgem100r_case-msi-mag-forge-m100r-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254962912/22499371-f2e5-4634-8b45-925c4147cdac.Jpeg",
+      "image": "https://multicore.lv/image/255167861/22499371-f2e5-4634-8b45-925c4147cdac.Jpeg",
       "mpn": "MAGFORGEM100R",
       "shop": "multicore",
       "brand": "MSI"
@@ -212567,6 +212849,17 @@
       "brand": "NZXT"
      },
      {
+      "title": "Case|NZXT|H7 Flow RGB|MidiTower|ATX|EATX|MicroATX|MiniITX|Colour Black|CM-H72FB-R1",
+      "price": 159.59,
+      "url": "https://multicore.lv/product/cm-h72fb-r1_nzxt-pc-case-h7-flow-2024-rgb",
+      "shop_sku": "cm-h72fb-r1_nzxt-pc-case-h7-flow-2024-rgb",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/255002610/319ab6ac-6d56-47bd-a655-a2b50c08b374.Jpeg",
+      "mpn": "CM-H72FB-R1",
+      "shop": "multicore",
+      "brand": "NZXT"
+     },
+     {
       "title": "Case|NZXT|H7 Flow RGB|MidiTower|ATX|EATX|MicroATX|MiniITX|Colour White|CM-H72FW-R1",
       "price": 178.75,
       "url": "https://multicore.lv/product/cm-h72fw-r1_nzxt-pc-case-h7-flow-rgb-2024",
@@ -213455,22 +213748,22 @@
     "offers": [
      {
       "title": "Case|OCYPUS|ATX/micro ATX/Mini-ITX/EATX|Black|Midi Tower|PC|Ocypus Delta C70 ARGB (DELTA-C70-BKG400XX-GL)|DELTA-C70-BKG400XX-GL",
-      "price": 75.48,
+      "price": 75.53,
       "url": "https://multicore.lv/product/delta-c70-bkg400xx-gl_case-ocypus-atx-micro-atx",
       "shop_sku": "delta-c70-bkg400xx-gl_case-ocypus-atx-micro-atx",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254966347/d9ad9dc1-b074-47dd-9b6c-fa65369868fa.Jpeg",
+      "image": "https://multicore.lv/image/255171240/d9ad9dc1-b074-47dd-9b6c-fa65369868fa.Jpeg",
       "mpn": "DELTA-C70-BKG400XX-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      },
      {
       "title": "Case|OCYPUS|ATX/micro ATX/Mini-ITX/EATX|White|Midi Tower|PC|Ocypus Delta C70 ARGB (DELTA-C70-WHG400XX-GL)|DELTA-C70-WHG400XX-GL",
-      "price": 77.88,
+      "price": 77.92,
       "url": "https://multicore.lv/product/delta-c70-whg400xx-gl_case-ocypus-atx-micro-atx-2",
       "shop_sku": "delta-c70-whg400xx-gl_case-ocypus-atx-micro-atx-2",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254967311/ae8f2b83-f15e-448b-bc3b-38acd49ee0a4.Jpeg",
+      "image": "https://multicore.lv/image/255172489/ae8f2b83-f15e-448b-bc3b-38acd49ee0a4.Jpeg",
       "mpn": "DELTA-C70-WHG400XX-GL",
       "shop": "multicore",
       "brand": "Ocypus"
@@ -213498,9 +213791,9 @@
       "brand": "Ocypus"
      }
     ],
-    "min_price": 75.48,
+    "min_price": 75.53,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/254966347/d9ad9dc1-b074-47dd-9b6c-fa65369868fa.Jpeg"
+    "image": "https://multicore.lv/image/255171240/d9ad9dc1-b074-47dd-9b6c-fa65369868fa.Jpeg"
    },
    {
     "key": "m-ocypus-gammac50",
@@ -225990,19 +226283,19 @@
     "offers": [
      {
       "title": "CPU COOLER MULTI SOCKET/PRO 240 ARGB ASROCK",
-      "price": 69.26,
+      "price": 69.31,
       "url": "https://multicore.lv/product/pro-240-argb_cpu-cooler-multi-socket-pro-1",
       "shop_sku": "pro-240-argb_cpu-cooler-multi-socket-pro-1",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254963398/26c8442c-89d7-4564-bf02-7328da6dca4c.Jpeg",
+      "image": "https://multicore.lv/image/255168197/26c8442c-89d7-4564-bf02-7328da6dca4c.Jpeg",
       "mpn": "PRO-240-ARGB",
       "shop": "multicore",
       "brand": "ASRock"
      }
     ],
-    "min_price": 69.26,
+    "min_price": 69.31,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254963398/26c8442c-89d7-4564-bf02-7328da6dca4c.Jpeg"
+    "image": "https://multicore.lv/image/255168197/26c8442c-89d7-4564-bf02-7328da6dca4c.Jpeg"
    },
    {
     "key": "m-asrock-multisocketpro360",
@@ -226010,19 +226303,19 @@
     "offers": [
      {
       "title": "CPU COOLER MULTI SOCKET/PRO 360 ARGB ASROCK",
-      "price": 85.2,
+      "price": 85.26,
       "url": "https://multicore.lv/product/pro-360-argb_cpu-cooler-multi-socket-pro",
       "shop_sku": "pro-360-argb_cpu-cooler-multi-socket-pro",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254970830/2c997588-2dcb-4800-8491-a13d97fcf070.Jpeg",
+      "image": "https://multicore.lv/image/255176353/2c997588-2dcb-4800-8491-a13d97fcf070.Jpeg",
       "mpn": "PRO-360-ARGB",
       "shop": "multicore",
       "brand": "ASRock"
      }
     ],
-    "min_price": 85.2,
+    "min_price": 85.26,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254970830/2c997588-2dcb-4800-8491-a13d97fcf070.Jpeg"
+    "image": "https://multicore.lv/image/255176353/2c997588-2dcb-4800-8491-a13d97fcf070.Jpeg"
    },
    {
     "key": "m-asrock-phantom360lcd",
@@ -229498,11 +229791,11 @@
      },
      {
       "title": "CPU COOLER 4U-SP5/ACFRE00158A ARCTIC",
-      "price": 66.45,
+      "price": 66.5,
       "url": "https://multicore.lv/product/acfre00158a_cpu-cooler-4u-sp5-acfre00158a",
       "shop_sku": "acfre00158a_cpu-cooler-4u-sp5-acfre00158a",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254962171/87a22613-c59e-45a3-a534-7a84e181503b.Jpeg",
+      "image": "https://multicore.lv/image/255167298/87a22613-c59e-45a3-a534-7a84e181503b.Jpeg",
       "mpn": "ACFRE00158A",
       "shop": "multicore",
       "brand": "Arctic"
@@ -230883,11 +231176,11 @@
      },
      {
       "title": "CPU COOLER S_MULTI/ACFRE00133B ARCTIC",
-      "price": 66.45,
+      "price": 66.5,
       "url": "https://multicore.lv/product/acfre00133b_cpu-cooler-s-multi-acfre00133b",
       "shop_sku": "acfre00133b_cpu-cooler-s-multi-acfre00133b",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254962163/19e25a2d-8e63-4169-956c-80a168f80155.Jpeg",
+      "image": "https://multicore.lv/image/255167290/19e25a2d-8e63-4169-956c-80a168f80155.Jpeg",
       "mpn": "ACFRE00133B",
       "shop": "multicore",
       "brand": "Arctic"
@@ -231104,11 +231397,11 @@
      },
      {
       "title": "CPU COOLER S_MULTI/ACFRE00178A ARCTIC",
-      "price": 82.33,
+      "price": 82.36,
       "url": "https://multicore.lv/product/acfre00178a_cpu-cooler-s-multi-acfre00178a-2",
       "shop_sku": "acfre00178a_cpu-cooler-s-multi-acfre00178a-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969498/e1cb238b-cc47-40d6-823c-20a9b2398b22.Jpeg",
+      "image": "https://multicore.lv/image/255174814/e1cb238b-cc47-40d6-823c-20a9b2398b22.Jpeg",
       "mpn": "ACFRE00178A",
       "shop": "multicore",
       "brand": "Arctic"
@@ -238164,7 +238457,7 @@
       "url": "https://multicore.lv/product/r-asn4s-whgpmn-g_deepcool-cpu-cooler-assassin-2",
       "shop_sku": "r-asn4s-whgpmn-g_deepcool-cpu-cooler-assassin-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254978934/original.jpg",
+      "image": "https://multicore.lv/image/255174543/original.jpg",
       "mpn": "R-ASN4S-WHGPMN-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -238242,7 +238535,7 @@
       "url": "https://multicore.lv/product/r-asn4s-bkgpmn-g_deepcool-cpu-cooler-assassin-3",
       "shop_sku": "r-asn4s-bkgpmn-g_deepcool-cpu-cooler-assassin-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254978948/original.jpg",
+      "image": "https://multicore.lv/image/255174558/original.jpg",
       "mpn": "R-ASN4S-BKGPMN-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -239018,7 +239311,7 @@
       "url": "https://multicore.lv/product/r-ak620-bknpmn-e_deepcool-cpu-air-cooler-ak620-r-ak620-bknpmn-e",
       "shop_sku": "r-ak620-bknpmn-e_deepcool-cpu-air-cooler-ak620-r-ak620-bknpmn-e",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254973909/original.jpg",
+      "image": "https://multicore.lv/image/255169442/original.jpg",
       "mpn": "R-AK620-BKNPMN-E",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -240831,7 +241124,7 @@
       "url": "https://multicore.lv/product/r-ld360-bkmsn-g-1_deepcool-liquid-cooler-ld360-2",
       "shop_sku": "r-ld360-bkmsn-g-1_deepcool-liquid-cooler-ld360-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254973709/original.jpg",
+      "image": "https://multicore.lv/image/255169243/original.jpg",
       "mpn": "R-LD360-BKMSN-G-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -241221,7 +241514,7 @@
       "url": "https://multicore.lv/product/r-lx550-bkdsnc-g-1_deepcool-cpu-cooler-mystique-5",
       "shop_sku": "r-lx550-bkdsnc-g-1_deepcool-cpu-cooler-mystique-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254973716/original.jpg",
+      "image": "https://multicore.lv/image/255169249/original.jpg",
       "mpn": "R-LX550-BKDSNC-G-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -241264,7 +241557,7 @@
       "url": "https://multicore.lv/product/r-lx750-bkdsnmp-g-1_deepcool-cpu-cooler-mystique-4",
       "shop_sku": "r-lx750-bkdsnmp-g-1_deepcool-cpu-cooler-mystique-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254972791/original.jpg",
+      "image": "https://multicore.lv/image/255168366/original.jpg",
       "mpn": "R-LX750-BKDSNMP-G-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -253623,11 +253916,11 @@
      },
      {
       "title": "CPU COOLER MULTI SOCKET/CORELIQUID A13 240 WHITE MSI",
-      "price": 83.42,
+      "price": 83.47,
       "url": "https://multicore.lv/product/mag-coreliquid-a13-240-white_msi-mag-coreliquid-a13-240-1",
       "shop_sku": "mag-coreliquid-a13-240-white_msi-mag-coreliquid-a13-240-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254969849/039b3540-3751-402c-b6fc-fe2615e146e6.Jpeg",
+      "image": "https://multicore.lv/image/255175199/039b3540-3751-402c-b6fc-fe2615e146e6.Jpeg",
       "mpn": "MAG-CORELIQUID-A13-240-WHITE",
       "shop": "multicore",
       "brand": "MSI"
@@ -255683,22 +255976,22 @@
      },
      {
       "title": "CPU COOLER MULTI SOCKET/LIGHTFLOW 240 ARGB (W) MONTECH",
-      "price": 78.75,
+      "price": 78.81,
       "url": "https://multicore.lv/product/lightflow-240-argb-w_cpu-cooler-multi-socket-lightflow-240-argb-w-",
       "shop_sku": "lightflow-240-argb-w_cpu-cooler-multi-socket-lightflow-240-argb-w-",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967662/e12cdda9-cd02-4553-ae25-5c684d95c65f.Jpeg",
+      "image": "https://multicore.lv/image/255172873/e12cdda9-cd02-4553-ae25-5c684d95c65f.Jpeg",
       "mpn": "LIGHTFLOW-240-ARGB-W",
       "shop": "multicore",
       "brand": "Montech"
      },
      {
       "title": "CPU COOLER MULTI SOCKET/LIGHTFLOW 240 ARGB (B) MONTECH",
-      "price": 78.75,
+      "price": 78.81,
       "url": "https://multicore.lv/product/lightflow-240-argb-b_cpu-cooler-multi-socket-lightflow-240-argb-b--2",
       "shop_sku": "lightflow-240-argb-b_cpu-cooler-multi-socket-lightflow-240-argb-b--2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967694/0594c6cb-2fe0-47cb-993d-51a84b1eb98e.Jpeg",
+      "image": "https://multicore.lv/image/255172914/0594c6cb-2fe0-47cb-993d-51a84b1eb98e.Jpeg",
       "mpn": "LIGHTFLOW-240-ARGB-B",
       "shop": "multicore",
       "brand": "Montech"
@@ -257213,11 +257506,11 @@
      },
      {
       "title": "CASE FAN 360MM/F360 RGB CORE NZXT",
-      "price": 78.63,
+      "price": 78.66,
       "url": "https://multicore.lv/product/rf-u36hf-w1_nzxt-fan-f360-rgb-core-white",
       "shop_sku": "rf-u36hf-w1_nzxt-fan-f360-rgb-core-white",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254967595/27aa1a6f-75b8-42f8-bb92-5c21858ea42d.Jpeg",
+      "image": "https://multicore.lv/image/255172831/27aa1a6f-75b8-42f8-bb92-5c21858ea42d.Jpeg",
       "mpn": "RF-U36HF-W1",
       "shop": "multicore",
       "brand": "NZXT"
@@ -263929,19 +264222,19 @@
     "offers": [
      {
       "title": "CPU COOLER S_MULTI/DELTA L24 BK ARGB V2 OCYPUS",
-      "price": 66.24,
+      "price": 66.28,
       "url": "https://multicore.lv/product/delta-l24-bk2aawnn02x-gl_cpu-cooler-s-multi-delta-l24",
       "shop_sku": "delta-l24-bk2aawnn02x-gl_cpu-cooler-s-multi-delta-l24",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254962072/95290ec0-645f-42be-8318-8c7847242847.Jpeg",
+      "image": "https://multicore.lv/image/255167209/95290ec0-645f-42be-8318-8c7847242847.Jpeg",
       "mpn": "DELTA-L24-BK2AAWNN02X-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 66.24,
+    "min_price": 66.28,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254962072/95290ec0-645f-42be-8318-8c7847242847.Jpeg"
+    "image": "https://multicore.lv/image/255167209/95290ec0-645f-42be-8318-8c7847242847.Jpeg"
    },
    {
     "key": "m-ocypus-smultideltal36elitebk",
@@ -263969,19 +264262,19 @@
     "offers": [
      {
       "title": "CPU COOLER S_MULTI/DELTA L36 WH ARGB V2 OCYPUS",
-      "price": 77.44,
+      "price": 77.49,
       "url": "https://multicore.lv/product/delta-l36-wh3aawnn02x-gl_cpu-cooler-s-multi-delta-l36-1",
       "shop_sku": "delta-l36-wh3aawnn02x-gl_cpu-cooler-s-multi-delta-l36-1",
       "in_stock": false,
-      "image": "https://multicore.lv/image/254967061/976ae3c5-9cf5-42fd-a172-78faac80ed85.Jpeg",
+      "image": "https://multicore.lv/image/255172241/976ae3c5-9cf5-42fd-a172-78faac80ed85.Jpeg",
       "mpn": "DELTA-L36-WH3AAWNN02X-GL",
       "shop": "multicore",
       "brand": "Ocypus"
      }
     ],
-    "min_price": 77.44,
+    "min_price": 77.49,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254967061/976ae3c5-9cf5-42fd-a172-78faac80ed85.Jpeg"
+    "image": "https://multicore.lv/image/255172241/976ae3c5-9cf5-42fd-a172-78faac80ed85.Jpeg"
    },
    {
     "key": "m-ocypus-smultigammaa20bk",
@@ -270135,7 +270428,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -280836,19 +281129,19 @@
     "offers": [
      {
       "title": "CPU COOLER S_MULTI/PURE ROCK PR3LX BK043 BE QUIET",
-      "price": 71.26,
+      "price": 71.31,
       "url": "https://multicore.lv/product/bk043_cpu-cooler-s-multi-pure-rock-5",
       "shop_sku": "bk043_cpu-cooler-s-multi-pure-rock-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/254964177/e9eb3a36-482e-408b-947c-4311a7825d3f.Jpeg",
+      "image": "https://multicore.lv/image/255168801/e9eb3a36-482e-408b-947c-4311a7825d3f.Jpeg",
       "mpn": "BK043",
       "shop": "multicore",
       "brand": "be quiet!"
      }
     ],
-    "min_price": 71.26,
+    "min_price": 71.31,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/254964177/e9eb3a36-482e-408b-947c-4311a7825d3f.Jpeg"
+    "image": "https://multicore.lv/image/255168801/e9eb3a36-482e-408b-947c-4311a7825d3f.Jpeg"
    },
    {
     "key": "m-be-quiet-smultisilentloop3bw024",
@@ -295062,7 +295355,7 @@
      },
      {
       "title": "HDD NAS WD Red Pro (3.5'', 10TB, 512MB, 7200 RPM, SATA 6 Gb/s)",
-      "price": 701.7,
+      "price": 701.69,
       "url": "https://multicore.lv/product/wd103kfbx_hdd-western-digital-red-pro-2",
       "shop_sku": "wd103kfbx_hdd-western-digital-red-pro-2",
       "in_stock": true,
@@ -298551,17 +298844,6 @@
     "name": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
     "offers": [
      {
-      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
-      "price": 120.54,
-      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
-      "shop_sku": "733172",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
       "price": 140.34,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/88092-asus-sbc-06d2x-u-blu-ray-drive-black",
@@ -298573,9 +298855,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 120.54,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
+    "min_price": 140.34,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg"
    },
    {
     "key": "mpn-sbw06d2xublkgas",
@@ -299041,6 +299323,17 @@
     "name": "Asus - DVD±RW (±R DL)/DVD-RAM/BD-ROM drive - Interface USB 2.0 - Disk drive - CD read speed 24x (CD) / 8x (DVD) / 6x (BD) x - CD write…",
     "offers": [
      {
+      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
+      "price": 120.54,
+      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
+      "shop_sku": "733172",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "model_hint": "Iekšējs: Nē Mērķis, rezultāts: Desktops Optiskās diskierīces tips: Blu-Ray DVD Combo Interfeiss: USB 2.0 DVD+R rakstīšanas ātrums: 8 x | ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "price": 121.0,
@@ -299065,9 +299358,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 121.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
+    "min_price": 120.54,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
     "key": "mpn-90dd027xb10000",
@@ -304494,7 +304787,7 @@
       "price": 25.0,
       "url": "https://www.m79.lv/p/products/713349/Termopasta+datoram/Thermal+Grizzly/TG-CE-001-R",
       "shop_sku": "713349",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "mpn": "TG-CE-001-R",
