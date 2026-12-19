@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T03:24:39+00:00",
+ "updated_at": "2026-12-19T03:49:14+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -18099,18 +18099,6 @@
       "brand": "XFX"
      },
      {
-      "title": "Gigabyte Radeon RX 9070 XT GAMING OC 16GB (GV-R9070XTGAMING OC-16GD)",
-      "price": 1257.18,
-      "url": "https://www.eltek.lv/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gv-r9070xtgaming-oc-16gd.4303258.p",
-      "shop_sku": "4303258",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/graphics-card-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-256bit-2dp-2hdmi.spm.6856343-m1Z.jpeg",
-      "brand_hint": "GIGABYTE",
-      "shop": "eltek",
-      "vram": 16,
-      "brand": "Gigabyte"
-     },
-     {
       "title": "XFX Swift AMD Radeon RX 9070 XT White",
       "price": 1259.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-xfx-swift-amd-radeon-rx-9070-xt-white",
@@ -25532,6 +25520,17 @@
       "image": "https://www.dateks.lv/images/pic/400/400/413/2321.jpg",
       "mpn": "100-100001978WOF",
       "shop": "dateks",
+      "brand": "AMD"
+     },
+     {
+      "title": "AMD Ryzen 9 9950X3D2, 4.3 GHz, 192 MB, BOX (100-100001978WOF)",
+      "price": 866.62,
+      "url": "https://www.eltek.lv/procesor-amd-ryzen-9-9950x3d2-4-3-ghz-192-mb-box-100-100001978wof.4862881.p",
+      "shop_sku": "4862881",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/procesor-amd-ryzen-9-9950x3d2-4-3-ghz-192-mb-box-100-100001978wof.spm.7579990-m1e.jpeg",
+      "brand_hint": "AMD",
+      "shop": "eltek",
       "brand": "AMD"
      },
      {
@@ -44944,7 +44943,7 @@
       "price": 271.0,
       "url": "https://www.m79.lv/p/products/104107/Operativa+atmina+(RAM)/G.Skill/F4-3200C16D-32GIS",
       "shop_sku": "104107",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C16D-32GIS_1041070.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C16D-32GIS_1041070.webp",
       "mpn": "F4-3200C16D-32GIS",
@@ -46915,7 +46914,7 @@
      {
       "title": "G.Skill Ripjaws V F4-3200C16D-16GVKB atmiņas mo",
       "model_hint": "Iekšējās atmiņas tips: DDR4 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC/serveris Iekšējā atmiņa: 16 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 8 GB | G.Skill Ripjaws V F4-3200C16D-16GVKB atmiņas mo",
-      "price": 146.0,
+      "price": 147.0,
       "url": "https://www.m79.lv/p/products/106971/Operativa+atmina+(RAM)/G.Skill/F4-3200C16D-16GVKB",
       "shop_sku": "106971",
       "in_stock": true,
@@ -46959,7 +46958,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 146.0,
+    "min_price": 147.0,
     "shop_count": 4,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C16D-16GVKB_1069710.webp"
    },
@@ -47776,7 +47775,7 @@
      {
       "title": "G.Skill Trident Z F4-3600C16D-16GTZNC atmiņas m",
       "model_hint": "Iekšējās atmiņas tips: DDR4 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC/serveris Iekšējā atmiņa: 16 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 8 GB | G.Skill Trident Z F4-3600C16D-16GTZNC atmiņas m",
-      "price": 169.0,
+      "price": 170.0,
       "url": "https://www.m79.lv/p/products/104254/Operativa+atmina+(RAM)/G.Skill/F4-3600C16D-16GTZNC",
       "shop_sku": "104254",
       "in_stock": true,
@@ -47820,7 +47819,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 169.0,
+    "min_price": 170.0,
     "shop_count": 4,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3600C16D-16GTZNC_1042540.webp"
    },
@@ -49904,7 +49903,7 @@
      {
       "title": "G.Skill Trident Z5 Neo RGB F5-6000J3238G32GX2-T",
       "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC (dators) Iekšējā atmiņa: 64 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 32 GB | G.Skill Trident Z5 Neo RGB F5-6000J3238G32GX2-T",
-      "price": 1668.0,
+      "price": 1669.0,
       "url": "https://www.m79.lv/p/products/100294/Operativa+atmina+(RAM)/G.Skill/F5-6000J3238G32GX2-TZ5NR",
       "shop_sku": "100294",
       "in_stock": true,
@@ -49937,7 +49936,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 1668.0,
+    "min_price": 1669.0,
     "shop_count": 3,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3238G32GX2-TZ5NR_1002940.webp"
    },
@@ -49992,7 +49991,7 @@
      {
       "title": "G.Skill Trident Z RGB F5-6000J3040G32GX2-TZ5RS",
       "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Nē Atmiņas formas standarts: 288-pin DIMM Komponente: PC (dators) Iekšējā atmiņa: 64 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 32 GB | G.Skill Trident Z RGB F5-6000J3040G32GX2-TZ5RS",
-      "price": 1666.0,
+      "price": 1667.0,
       "url": "https://www.m79.lv/p/products/562688/Operativa+atmina+(RAM)/G.Skill/F5-6000J3040G32GX2-TZ5RS",
       "shop_sku": "562688",
       "in_stock": true,
@@ -50025,7 +50024,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 1666.0,
+    "min_price": 1667.0,
     "shop_count": 3,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3040G32GX2-TZ5RS_5626880.webp"
    },
@@ -51873,7 +51872,7 @@
       "price": 74.0,
       "url": "https://www.m79.lv/p/products/124319/Operativa+atmina+(RAM)/G.Skill/F4-3200C22S-8GRS",
       "shop_sku": "124319",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C22S-8GRS_1243190.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C22S-8GRS_1243190.webp",
       "mpn": "F4-3200C22S-8GRS",
@@ -63290,6 +63289,26 @@
     "image": "https://www.eltek.lv/i/kingston-technology-valueram-memory-module-8-gb-1-x-8-gb-ddr5-6400-mt-s-288-pin-dimm.spm.7954738-m1e.jpeg"
    },
    {
+    "key": "kingston-memory-ddr5-csodimm-32gb-1-32-6400-cl52-1rx8",
+    "name": "Kingston Memory DDR5 CSODIMM 32GB(1*32)/6400 CL52 1Rx8",
+    "offers": [
+     {
+      "title": "Kingston Memory DDR5 CSODIMM 32GB(1*32)/6400 CL52 1Rx8",
+      "price": 714.79,
+      "url": "https://www.eltek.lv/kingston-memory-ddr5-csodimm-32gb1*32-6400-cl52-1rx8.4322262.p",
+      "shop_sku": "4322262",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/kingston-technology-valueram-memory-module-32-gb-1-x-32-gb-ddr5-6400-mt-s-262-pin-so-dimm.spm.7961570-m1P.jpeg",
+      "brand_hint": "KINGSTON",
+      "shop": "eltek",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 714.79,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/kingston-technology-valueram-memory-module-32-gb-1-x-32-gb-ddr5-6400-mt-s-262-pin-so-dimm.spm.7961570-m1P.jpeg"
+   },
+   {
     "key": "kingston-memory-ddr5-csodimm-32gb-1-32-6400-cl52-2rx8",
     "name": "Kingston Memory DDR5 CSODIMM 32GB(1*32)/6400 CL52 2Rx8",
     "offers": [
@@ -65558,7 +65577,7 @@
      {
       "title": "G.Skill Trident Z F5-6000J3040G32GX2-TZ5K atmiņ",
       "model_hint": "Iekšējās atmiņas tips: DDR5 ECC: Nē Komponente: PC (dators) Iekšējā atmiņa: 64 GB Atmiņas izkārtojums (moduļi x izmērs): 2 x 32 GB | G.Skill Trident Z F5-6000J3040G32GX2-TZ5K atmiņ",
-      "price": 1659.0,
+      "price": 1660.0,
       "url": "https://www.m79.lv/p/products/101214/Operativa+atmina+(RAM)/G.Skill/F5-6000J3040G32GX2-TZ5K",
       "shop_sku": "101214",
       "in_stock": true,
@@ -65602,7 +65621,7 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 1659.0,
+    "min_price": 1660.0,
     "shop_count": 4,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF5-6000J3040G32GX2-TZ5K_1012140.webp"
    },
@@ -81941,6 +81960,26 @@
     "image": "https://www.eltek.lv/i/afox-me300-ssd-m-2-pci-ex4-128gb-tlc-1-6-gb-s-nvme.spm.7109936-m1U.jpeg"
    },
    {
+    "key": "st-afox-me300-2000",
+    "name": "Afox ME300 2 TB",
+    "offers": [
+     {
+      "title": "AFOX ME300 SSD M.2 PCI-Ex4 2TB TLC 3.5 / 2.6 GB/s NVMe",
+      "price": 275.43,
+      "url": "https://www.eltek.lv/afox-me300-ssd-m-2-pci-ex4-2tb-tlc-3-5-2-6-gb-s-nvme.5135440.p",
+      "shop_sku": "5135440",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/afox-me300-ssd-m-2-pci-ex4-2tb-tlc-3-5-2-6-gb-s-nvme.spm.8090549-m1B.jpeg",
+      "brand_hint": "AFOX",
+      "shop": "eltek",
+      "brand": "Afox"
+     }
+    ],
+    "min_price": 275.43,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/afox-me300-ssd-m-2-pci-ex4-2tb-tlc-3-5-2-6-gb-s-nvme.spm.8090549-m1B.jpeg"
+   },
+   {
     "key": "st-afox-me300-256",
     "name": "Afox ME300 256 GB",
     "offers": [
@@ -84681,7 +84720,7 @@
     "offers": [
      {
       "title": "DC3000ME 7.68TB SEDC3000ME/7T6",
-      "price": 4312.0,
+      "price": 4315.0,
       "url": "https://www.m79.lv/p/products/264684/SSD+diski/Kingston+Technology/SEDC3000ME=7T6",
       "shop_sku": "264684",
       "in_stock": true,
@@ -84692,7 +84731,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 4312.0,
+    "min_price": 4315.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Kingston_TechnologySEDC3000ME_7T6_2646840.webp"
    },
@@ -90233,6 +90272,17 @@
       "shop_sku": "943847",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/dysk-ssd-intenso-top-128gb-m-2-2280-sata-iii-3832430.spm.1297990-m1M.jpeg",
+      "brand_hint": "INTENSO",
+      "shop": "eltek",
+      "brand": "Intenso"
+     },
+     {
+      "title": "Intenso Top 128GB M.2 2280 SATA III (3832430)",
+      "price": 26.1,
+      "url": "https://www.eltek.lv/dysk-ssd-intenso-top-128gb-m-2-2280-sata-iii-3832430.5140386.p",
+      "shop_sku": "5140386",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-intenso-top-128gb-m-2-2280-sata-iii-3832430.spm.8088211-m1B.jpeg",
       "brand_hint": "INTENSO",
       "shop": "eltek",
       "brand": "Intenso"
@@ -96398,6 +96448,17 @@
     "name": "MediaRange MR1032 512 GB",
     "offers": [
      {
+      "title": "MediaRange MR1032 512GB M.2 2280 PCI-E x4 Gen3.1 NVMe",
+      "price": 103.01,
+      "url": "https://www.eltek.lv/dysk-ssd-mediarange-mr1032-512gb-m-2-2280-pci-e-x4-gen3-1-nvme.5148062.p",
+      "shop_sku": "5148062",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-mediarange-mr1032-512gb-m-2-2280-pci-e-x4-gen3-1-nvme.spm.8096594-m1M.jpeg",
+      "brand_hint": "MEDIARANGE",
+      "shop": "eltek",
+      "brand": "MediaRange"
+     },
+     {
       "title": "MediaRange MR1032, 512GB, M.2 Gen3 x4",
       "price": 114.93,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/959819-mediarange-mr1032-512gb-m-2-gen3-x4",
@@ -96409,14 +96470,25 @@
       "brand": "MediaRange"
      }
     ],
-    "min_price": 114.93,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/065/1719.jpg"
+    "min_price": 103.01,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/dysk-ssd-mediarange-mr1032-512gb-m-2-2280-pci-e-x4-gen3-1-nvme.spm.8096594-m1M.jpeg"
    },
    {
     "key": "st-mediarange-mr1033-1000",
     "name": "MediaRange MR1033 1 TB",
     "offers": [
+     {
+      "title": "MediaRange MR1033 1TB M.2 2280 PCI-E x4 Gen4 NVMe",
+      "price": 170.37,
+      "url": "https://www.eltek.lv/dysk-ssd-mediarange-mr1033-1tb-m-2-2280-pci-e-x4-gen4-nvme.5147889.p",
+      "shop_sku": "5147889",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-mediarange-mr1033-1tb-m-2-2280-pci-e-x4-gen4-nvme.spm.8098478-m1a.jpeg",
+      "brand_hint": "MEDIARANGE",
+      "shop": "eltek",
+      "brand": "MediaRange"
+     },
      {
       "title": "MediaRange MR1033, 1TB, M.2 Gen3 x4",
       "price": 180.22,
@@ -96429,9 +96501,9 @@
       "brand": "MediaRange"
      }
     ],
-    "min_price": 180.22,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/066/1719.jpg"
+    "min_price": 170.37,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/dysk-ssd-mediarange-mr1033-1tb-m-2-2280-pci-e-x4-gen4-nvme.spm.8098478-m1a.jpeg"
    },
    {
     "key": "st-mediarange-x4gen31-1000",
@@ -101662,6 +101734,17 @@
       "mpn": "MZ-V9V1T0BW",
       "shop": "dateks",
       "brand": "Samsung"
+     },
+     {
+      "title": "Samsung 990 1TB M.2 2280 PCI-E x4 Gen4 NVMe",
+      "price": 215.22,
+      "url": "https://www.eltek.lv/dysk-ssd-samsung-990-1tb-m-2-2280-pci-e-x4-gen4-nvme.5139225.p",
+      "shop_sku": "5139225",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-samsung-990-1tb-m-2-2280-pci-e-x4-gen4-nvme.spm.8086284-m1B.jpeg",
+      "brand_hint": "SAMSUNG",
+      "shop": "eltek",
+      "brand": "Samsung"
      }
     ],
     "min_price": 171.75,
@@ -102289,8 +102372,8 @@
       "url": "https://www.m79.lv/p/products/402927390/SSD+diski/Samsung/MZ-V9P4T0CW",
       "shop_sku": "402927390",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Samsung_MZ-V9P4T0CW_444500_0_2a70fb72e2165391b8c427bb69d157da9007a9b9.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Samsung_MZ-V9P4T0CW_444500_0_2a70fb72e2165391b8c427bb69d157da9007a9b9.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Samsung_MZ-V9P4T0CW_M8806094946857_0_samsung_990_pro_m.2_4_tb_pci_express_4.0_v-nand_tlc_nvme.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Samsung_MZ-V9P4T0CW_M8806094946857_0_samsung_990_pro_m.2_4_tb_pci_express_4.0_v-nand_tlc_nvme.webp",
       "mpn": "MZ-V9P4T0CW",
       "shop": "m79",
       "brand": "Samsung"
@@ -102898,6 +102981,17 @@
     "name": "Samsung PRO 1 TB",
     "offers": [
      {
+      "title": "Samsung 9100 Pro 1TB M.2 2280 PCI-E x4 Gen5 NVMe (MZ-VAP1T0BW)",
+      "price": 234.78,
+      "url": "https://www.eltek.lv/dysk-ssd-samsung-9100-pro-1tb-m-2-2280-pci-e-x4-gen5-nvme-mz-vap1t0bw.4305099.p",
+      "shop_sku": "4305099",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/ssd-9100-pro-nvme-mz-vap1t0bw.spm.7613883-m1C.jpeg",
+      "brand_hint": "SAMSUNG",
+      "shop": "eltek",
+      "brand": "Samsung"
+     },
+     {
       "title": "Samsung 9100 PRO PCIe® 5.0 NVMe™ M.2 SSD — 1 TB",
       "price": 240.0,
       "url": "https://www.m79.lv/p/products/554268/SSD+diski/Samsung/MZ-VAP1T0BW",
@@ -102918,17 +103012,6 @@
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124851_1.jpg",
       "mpn": "MZ-VAP1T0BW",
       "shop": "balticdata",
-      "brand": "Samsung"
-     },
-     {
-      "title": "Samsung 9100 PRO PCIe® 5.0 NVMe™ M.2 SSD - 1 TB",
-      "price": 253.78,
-      "url": "https://www.eltek.lv/samsung-9100-pro-pcieR-5-0-nvmeTM-m-2-ssd-1-tb.4305099.p",
-      "shop_sku": "4305099",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/ssd-9100-pro-nvme-mz-vap1t0bw.spm.7613883-m1C.jpeg",
-      "brand_hint": "Samsung Electronics Polska",
-      "shop": "eltek",
       "brand": "Samsung"
      },
      {
@@ -102999,9 +103082,9 @@
       "brand": "Samsung"
      }
     ],
-    "min_price": 240.0,
+    "min_price": 234.78,
     "shop_count": 5,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-VAP1T0BW_5542680.webp"
+    "image": "https://www.eltek.lv/i/ssd-9100-pro-nvme-mz-vap1t0bw.spm.7613883-m1C.jpeg"
    },
    {
     "key": "st-samsung-pro-2000",
@@ -103472,6 +103555,17 @@
     "name": "SanDisk 320 500 GB",
     "offers": [
      {
+      "title": "SanDisk 320 SATA SSD 500GB 2.5\" SATA III (SDSS31500GBB-000G0)",
+      "price": 145.58,
+      "url": "https://www.eltek.lv/dysk-ssd-sandisk-320-sata-ssd-500gb-2-5-sata-iii-sdss31500gbb-000g0.5139214.p",
+      "shop_sku": "5139214",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-320-sata-ssd-500gb-2-5-sata-iii-sdss31500gbb-000g0.spm.8086254-m1B.jpeg",
+      "brand_hint": "SANDISK",
+      "shop": "eltek",
+      "brand": "SanDisk"
+     },
+     {
       "title": "SanDisk 320 SATA, 500GB",
       "price": 149.12,
       "url": "https://www.dateks.lv/cenas/cietie-diski-ssd/1531019-sandisk-320-sata-500gb",
@@ -103483,9 +103577,9 @@
       "brand": "SanDisk"
      }
     ],
-    "min_price": 149.12,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/357/2505.jpg"
+    "min_price": 145.58,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/dysk-ssd-sandisk-320-sata-ssd-500gb-2-5-sata-iii-sdss31500gbb-000g0.spm.8086254-m1B.jpeg"
    },
    {
     "key": "st-sandisk-520-1000",
@@ -116948,7 +117042,7 @@
       "price": 242.0,
       "url": "https://www.m79.lv/p/products/401968813/Matesplates/ASRock/90-MXBUK0-A0UAYZ",
       "shop_sku": "401968813",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_Asrock_90-MXBUK0-A0UAYZ_8298283_0_19892908.webp",
       "mpn": "90-MXBUK0-A0UAYZ",
@@ -124717,7 +124811,7 @@
      },
      {
       "title": "ROG Strix B850-G Gaming WiFi",
-      "price": 336.0,
+      "price": 334.0,
       "url": "https://www.m79.lv/p/products/1425314/Matesplates/ASUS/ROG+STRIX+B850-G+GAMING+WIFI",
       "shop_sku": "1425314",
       "in_stock": false,
@@ -130010,6 +130104,17 @@
     "offers": [
      {
       "title": "Gigabyte B550 X EAGLE",
+      "price": 115.22,
+      "url": "https://www.eltek.lv/gigabyte-b550-x-eagle.5031205.p",
+      "shop_sku": "5031205",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/plyta-glowna-gigabyte-b550-x-eagle.spm.7936423-m1a.jpeg",
+      "brand_hint": "GIGABYTE",
+      "shop": "eltek",
+      "brand": "Gigabyte"
+     },
+     {
+      "title": "Gigabyte B550 X EAGLE",
       "price": 131.07,
       "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/1494051-gigabyte-b550-x-eagle",
       "shop_sku": "1494051",
@@ -130020,9 +130125,9 @@
       "brand": "Gigabyte"
      }
     ],
-    "min_price": 131.07,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/148/2520.jpg"
+    "min_price": 115.22,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/plyta-glowna-gigabyte-b550-x-eagle.spm.7936423-m1a.jpeg"
    },
    {
     "key": "mb-gigabyte-b550xeaglewifi6e",
@@ -130415,8 +130520,8 @@
       "url": "https://www.m79.lv/p/products/402728689/Matesplates/GIGABYTE/B550M+K",
       "shop_sku": "402728689",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B550M_K_430856_0_d28ceaccacb479e831abfa64528598be6e4d4129.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B550M_K_430856_0_d28ceaccacb479e831abfa64528598be6e4d4129.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_1_0_M4719331852764_0_gigabyte_b550m_k_motherboard-amd_ryzen_5000_cpus_up_to_4733m.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_1_0_M4719331852764_0_gigabyte_b550m_k_motherboard-amd_ryzen_5000_cpus_up_to_4733m.webp",
       "mpn": "B550M K",
       "shop": "m79",
       "brand": "Gigabyte"
@@ -130488,7 +130593,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -130532,8 +130637,8 @@
       "url": "https://www.m79.lv/p/products/402958826/Matesplates/GIGABYTE/B550M+GAMING+X",
       "shop_sku": "402958826",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Gigabyte_4719331882853_600491359_0_600491359_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/f790405f_Gigabyte_4719331882853_600491359_0_600491359_0_f.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_GAMING_X_M4719331882853_0_gigabyte_b550m_gaming_x_motherboard.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_GAMING_X_M4719331882853_0_gigabyte_b550m_gaming_x_motherboard.webp",
       "mpn": "B550M GAMING X",
       "shop": "m79",
       "brand": "Gigabyte"
@@ -130585,7 +130690,7 @@
     ],
     "min_price": 103.0,
     "shop_count": 5,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Gigabyte_4719331882853_600491359_0_600491359_0_f.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_GAMING_X_M4719331882853_0_gigabyte_b550m_gaming_x_motherboard.webp"
    },
    {
     "key": "mb-gigabyte-b550mxaoruselite",
@@ -131267,7 +131372,7 @@
       "price": 169.0,
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
@@ -132351,7 +132456,7 @@
      },
      {
       "title": "GIGABYTE B760M DS3H WIFI6E GEN5 - Socket 1700 -",
-      "price": 124.0,
+      "price": 126.0,
       "url": "https://www.m79.lv/p/products/401893686/Matesplates/Gigabyte/B760M+DS3H+WF6E+GEN5",
       "shop_sku": "401893686",
       "in_stock": false,
@@ -135389,7 +135494,7 @@
       "price": 135.0,
       "url": "https://www.m79.lv/p/products/401892042/Matesplates/Gigabyte/B860M+EAGLE+V2",
       "shop_sku": "401892042",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "mpn": "B860M EAGLE V2",
@@ -138388,8 +138493,8 @@
       "url": "https://www.m79.lv/p/products/401897687/Matesplates/Gigabyte/Z890+A+ELITE+X+ICE",
       "shop_sku": "401897687",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_Z890_A_ELITE_X_ICE_504691_0_36af56aa552bb57f1fd55a535996c41e15d261a1.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_Z890_A_ELITE_X_ICE_504691_0_36af56aa552bb57f1fd55a535996c41e15d261a1.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_Z890_A_ELITE_X_ICE_M4719331864989_0_gigabyte_z890_aorus_elite_x_ice_motherboard-supports_intel_c.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_Z890_A_ELITE_X_ICE_M4719331864989_0_gigabyte_z890_aorus_elite_x_ice_motherboard-supports_intel_c.webp",
       "mpn": "Z890 A ELITE X ICE",
       "shop": "m79",
       "brand": "Gigabyte"
@@ -138441,7 +138546,7 @@
     ],
     "min_price": 255.0,
     "shop_count": 5,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_Z890_A_ELITE_X_ICE_504691_0_36af56aa552bb57f1fd55a535996c41e15d261a1.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_Z890_A_ELITE_X_ICE_M4719331864989_0_gigabyte_z890_aorus_elite_x_ice_motherboard-supports_intel_c.webp"
    },
    {
     "key": "mb-gigabyte-z890aorusmaster",
@@ -140113,8 +140218,8 @@
       "url": "https://www.m79.lv/p/products/401668815/Matesplates/MSI/B860+GAMING+PLUS+WIFI",
       "shop_sku": "401668815",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_MSI_7E41-003R_518425_0_4dbd3884da8c006a1e3929332d8ac18614e5e89e.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_MSI_7E41-003R_518425_0_4dbd3884da8c006a1e3929332d8ac18614e5e89e.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_MSI_B860_GAMING_PLUS_WIFI_M4711377289764_0_msi_b860_gaming_plus_wifi_motherboard_intel_b860_lga_1851_so.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_MSI_B860_GAMING_PLUS_WIFI_M4711377289764_0_msi_b860_gaming_plus_wifi_motherboard_intel_b860_lga_1851_so.webp",
       "mpn": "B860 GAMING PLUS WIFI",
       "shop": "m79",
       "brand": "MSI"
@@ -140208,7 +140313,7 @@
       "price": 174.0,
       "url": "https://www.m79.lv/p/products/403028393/Matesplates/MSI/MAG+B550+TOMAHAWK+WIFI",
       "shop_sku": "403028393",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/eeab088e_MSI_MAG_B550_TOMAHAWK_WIFI_1470714_0_f31af93e-5a66-4e0f-b7da-a8801390b9e6.webp",
       "mpn": "MAG B550 TOMAHAWK WIFI",
@@ -141705,6 +141810,17 @@
     "name": "MSI PRO B550-S WIFI6E",
     "offers": [
      {
+      "title": "MSI Motherboard PRO B550-S WIFI6E AM4 4DDR4 ATX",
+      "price": 141.96,
+      "url": "https://www.eltek.lv/msi-motherboard-pro-b550-s-wifi6e-am4-4ddr4-atx.5039827.p",
+      "shop_sku": "5039827",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/motherboard-pro-b550-s-wifi6e-am4-4ddr4-atx.spm.7991763-m1O.jpeg",
+      "brand_hint": "MSI",
+      "shop": "eltek",
+      "brand": "MSI"
+     },
+     {
       "title": "MSI PRO B550-S WIFI6E",
       "price": 162.96,
       "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/1496247-microstar-pro-b550-s-wifi6e",
@@ -141716,9 +141832,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 162.96,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/340/2530.jpg"
+    "min_price": 141.96,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/motherboard-pro-b550-s-wifi6e-am4-4ddr4-atx.spm.7991763-m1O.jpeg"
    },
    {
     "key": "mb-msi-prob550mb",
@@ -142072,8 +142188,8 @@
       "url": "https://www.m79.lv/p/products/400006442/Matesplates/MSI/PRO+B760M-P+DDR4",
       "shop_sku": "400006442",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_MSI_7E02-001R_420738_0_ba0c7172fa546ac1824d4d86ec586064e9acadea.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_MSI_7E02-001R_420738_0_ba0c7172fa546ac1824d4d86ec586064e9acadea.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_MSI_PRO_B760M-P_DDR4_M4711377030991_0_msi_pro_b760m-p_ddr4_motherboard_intel_b760_lga_1700_micro_a.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_MSI_PRO_B760M-P_DDR4_M4711377030991_0_msi_pro_b760m-p_ddr4_motherboard_intel_b760_lga_1700_micro_a.webp",
       "mpn": "PRO B760M-P DDR4",
       "shop": "m79",
       "brand": "MSI"
@@ -183411,8 +183527,8 @@
       "url": "https://www.m79.lv/p/products/114035/Datoru+korpusi/ASUS/90DC00G0-B39010",
       "shop_sku": "114035",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_ASUS_90DC00G0-B39010_424023_0_72d2f226b15ac9b586ee79ba0d0f96107e784a9d.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_ASUS_90DC00G0-B39010_424023_0_72d2f226b15ac9b586ee79ba0d0f96107e784a9d.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_ASUS_90DC00G0-B39010_M4711081771838_0_asus_ap201_prime_case_tg_mini_tower_black.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_ASUS_90DC00G0-B39010_M4711081771838_0_asus_ap201_prime_case_tg_mini_tower_black.webp",
       "mpn": "90DC00G0-B39010",
       "shop": "m79",
       "brand": "ASUS"
@@ -183593,6 +183709,17 @@
     "name": "ASUS ProArt PA602 Wood",
     "offers": [
      {
+      "title": "Asus ProArt PA602 Wood (90DC00J0-B09020)",
+      "price": 221.23,
+      "url": "https://www.eltek.lv/o-asus-proart-pa602-wood-90dc00j0-b09020.4240967.p",
+      "shop_sku": "4240967",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/asus-proart-pa602-wood-edition-metal-panel-midi-tower-black.spm.6558022-m1f.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "Asus ProArt PA602 Wood (90DC00J0-B09010)",
       "price": 232.06,
       "url": "https://www.eltek.lv/o-asus-proart-pa602-wood-90dc00j0-b09010.4241082.p",
@@ -183604,9 +183731,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 232.06,
+    "min_price": 221.23,
     "shop_count": 1,
-    "image": "https://www.eltek.lv/i/asus-proart-pa602-wood-edition-midi-tower-black.spm.6558023-m1d.jpeg"
+    "image": "https://www.eltek.lv/i/asus-proart-pa602-wood-edition-metal-panel-midi-tower-black.spm.6558022-m1f.jpeg"
    },
    {
     "key": "m-asus-proartpa602woodedition",
@@ -196660,7 +196787,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/667547/Datoru+korpusi/GENESIS/NPC-2172",
       "shop_sku": "667547",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2172_6675470.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2172_6675470.webp",
       "mpn": "NPC-2172",
@@ -196681,7 +196808,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/283915/Datoru+korpusi/GENESIS/NPC-2173",
       "shop_sku": "283915",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2173_2839150.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2173_2839150.webp",
       "mpn": "NPC-2173",
@@ -198200,6 +198327,17 @@
     "name": "Fractal Design Core 1100",
     "offers": [
      {
+      "title": "Fractal Design Core 1100 (FD-CA-CORE-1100-BL)",
+      "price": 49.86,
+      "url": "https://www.eltek.lv/o-fractal-design-core-1100-fd-ca-core-1100-bl.4102759.p",
+      "shop_sku": "4102759",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/core-110-0-black-fd-ca-core1100bl.spm.18586-m1f.jpeg",
+      "brand_hint": "FRACTAL DESIGN",
+      "shop": "eltek",
+      "brand": "Fractal Design"
+     },
+     {
       "title": "Fractial Design Core 1100 Black",
       "price": 58.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/fractial-design-core-1100-black",
@@ -198221,9 +198359,9 @@
       "brand": "Fractal Design"
      }
     ],
-    "min_price": 58.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_34334_1.jpg"
+    "min_price": 49.86,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/core-110-0-black-fd-ca-core1100bl.spm.18586-m1f.jpeg"
    },
    {
     "key": "m-fractal-design-define7compact",
@@ -198583,46 +198721,6 @@
     "min_price": 158.02,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/698/2196.jpg"
-   },
-   {
-    "key": "m-fractal-design-fdemeshify3ambienceprorgb",
-    "name": "Fractal Design FDE Meshify 3 Ambience ProRGB",
-    "offers": [
-     {
-      "title": "Fractal Design FDE Meshify 3 Ambience ProRGB Black TG Light",
-      "price": 245.3,
-      "url": "https://www.eltek.lv/fractal-design-fde-meshify-3-ambience-prorgb-black-tg-light.4437799.p",
-      "shop_sku": "4437799",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/fde-meshify-3-ambience-prorgb-black-tg-light.spm.6790589-m1Z.jpeg",
-      "brand_hint": "FRACTAL DESIGN",
-      "shop": "eltek",
-      "brand": "Fractal Design"
-     }
-    ],
-    "min_price": 245.3,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/fde-meshify-3-ambience-prorgb-black-tg-light.spm.6790589-m1Z.jpeg"
-   },
-   {
-    "key": "m-fractal-design-fdemeshify3tglight",
-    "name": "Fractal Design FDE Meshify 3 TG Light",
-    "offers": [
-     {
-      "title": "Fractal Design FDE Meshify 3 Black TG Light Tint",
-      "price": 149.67,
-      "url": "https://www.eltek.lv/fractal-design-fde-meshify-3-black-tg-light-tint.4437802.p",
-      "shop_sku": "4437802",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/fde-meshify-3-black-tg-light-tint.spm.6791406-m1f.jpeg",
-      "brand_hint": "FRACTAL DESIGN",
-      "shop": "eltek",
-      "brand": "Fractal Design"
-     }
-    ],
-    "min_price": 149.67,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/fde-meshify-3-black-tg-light-tint.spm.6791406-m1f.jpeg"
    },
    {
     "key": "m-fractal-design-focus2",
@@ -199312,26 +199410,6 @@
     "min_price": 212.96,
     "shop_count": 1,
     "image": "https://multicore.lv/image/254778850/original.png"
-   },
-   {
-    "key": "m-fractal-design-meshify3xlambiencepro",
-    "name": "Fractal Design Meshify 3 XL Ambience Pro",
-    "offers": [
-     {
-      "title": "Fractal Design Meshify 3 XL Ambience Pro ARGB Light Tint (FD-C-MES3X-05)",
-      "price": 324.27,
-      "url": "https://www.eltek.lv/o-fractal-design-meshify-3-xl-ambience-pro-argb-light-tint-fd-c-mes3x-05.4437850.p",
-      "shop_sku": "4437850",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pc-case-meshify3xl-ambience-prorgb-whitetg-clear.spm.7371246-m1U.jpeg",
-      "brand_hint": "FRACTAL DESIGN",
-      "shop": "eltek",
-      "brand": "Fractal Design"
-     }
-    ],
-    "min_price": 324.27,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pc-case-meshify3xl-ambience-prorgb-whitetg-clear.spm.7371246-m1U.jpeg"
    },
    {
     "key": "m-fractal-design-meshifyc",
@@ -207229,10 +207307,10 @@
      },
      {
       "title": "Lian Li O11 Dynamic EVO XL Tower White",
-      "price": 261.0,
+      "price": 262.0,
       "url": "https://www.m79.lv/p/products/714854/Datoru+korpusi/Lian+Li/O11DEXL-W",
       "shop_sku": "714854",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiO11DEXL-W_7148540.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiO11DEXL-W_7148540.webp",
       "mpn": "O11DEXL-W",
@@ -230578,26 +230656,6 @@
     "image": "https://www.eltek.lv/i/wentylator-antec-p12-argb-3-pack-bialy-0-761345-40043-5.spm.6377326-m1e.jpeg"
    },
    {
-    "key": "m-antec-p12rreverse",
-    "name": "Antec P12R Reverse",
-    "offers": [
-     {
-      "title": "Antec P12R ARGB Reverse (0-761345-40042-8)",
-      "price": 14.98,
-      "url": "https://www.eltek.lv/antec-p12r-argb-reverse-0-761345-40042-8.4344391.p",
-      "shop_sku": "4344391",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/wentylator-antec-p12r-argb-reverse-bialy-0-761345-40042-8.spm.6544331-m1U.jpeg",
-      "brand_hint": "ANTEC",
-      "shop": "eltek",
-      "brand": "Antec"
-     }
-    ],
-    "min_price": 14.98,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/wentylator-antec-p12r-argb-reverse-bialy-0-761345-40042-8.spm.6544331-m1U.jpeg"
-   },
-   {
     "key": "m-antec-stormt3120mm",
     "name": "Antec Storm T3 120 mm",
     "offers": [
@@ -230687,26 +230745,6 @@
     "min_price": 18.42,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/wentylator-antec-tranquil-120mm-argb-czarny-0-761345-40041-1.spm.6543335-m1b.jpeg"
-   },
-   {
-    "key": "m-antec-tranquil3packkontroler3gab",
-    "name": "Antec Tranquil 3-pack kontroler (3 gab.)",
-    "offers": [
-     {
-      "title": "Antec Tranquil 140mm ARGB 3-pack + kontroler (0-761345-40037-4)",
-      "price": 57.92,
-      "url": "https://www.eltek.lv/antec-tranquil-140mm-argb-3-pack-kontroler-0-761345-40037-4.4344392.p",
-      "shop_sku": "4344392",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/wentylator-antec-tranquil-140mm-argb-3-pack-kontroler-czarny-0-761345-40037-4.spm.6544386-m1b.jpeg",
-      "brand_hint": "ANTEC",
-      "shop": "eltek",
-      "brand": "Antec"
-     }
-    ],
-    "min_price": 57.92,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/wentylator-antec-tranquil-140mm-argb-3-pack-kontroler-czarny-0-761345-40037-4.spm.6544386-m1b.jpeg"
    },
    {
     "key": "m-antec-tranquilpwm",
@@ -235781,6 +235819,25 @@
     "image": "https://www.eltek.lv/i/chlodzenie-cpu-titan-dc-ha11tz-rpw-33740m.spm.5839521-m1Z.jpeg"
    },
    {
+    "key": "cpu-titan-dc-ha21tz-rpw-33740n",
+    "name": "CPU Titan DC-HA21TZ/RPW (33740N)",
+    "offers": [
+     {
+      "title": "CPU Titan DC-HA21TZ/RPW (33740N)",
+      "price": 15.52,
+      "url": "https://www.eltek.lv/chlodzenie-cpu-titan-dc-ha21tz-rpw-33740n.3966336.p",
+      "shop_sku": "3966336",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/chlodzenie-cpu-titan-dc-ha21tz-rpw-33740n.spm.5838849-m1X.jpeg",
+      "brand_hint": "TITAN",
+      "shop": "eltek"
+     }
+    ],
+    "min_price": 15.52,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/chlodzenie-cpu-titan-dc-ha21tz-rpw-33740n.spm.5838849-m1X.jpeg"
+   },
+   {
     "key": "mpn-rmach120gywpn3gas",
     "name": "Case Fan - MACH120 3IN1 - Black",
     "offers": [
@@ -239337,7 +239394,7 @@
     "offers": [
      {
       "title": "AK400 DIGITAL Pro White",
-      "price": 50.0,
+      "price": 55.0,
       "url": "https://www.m79.lv/p/products/119857/Datoru+dzesetaji/DeepCool/R-AK400-WHAPMN-G",
       "shop_sku": "119857",
       "in_stock": false,
@@ -239359,7 +239416,7 @@
       "brand": "DeepCool"
      }
     ],
-    "min_price": 50.0,
+    "min_price": 55.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-AK400-WHAPMN-G_1198570.webp"
    },
@@ -242063,18 +242120,6 @@
     "name": "DeepCool LT720 WH",
     "offers": [
      {
-      "title": "LT720 WH 120 mm CPU Cooler R-LT720-WHAMNF-G-1",
-      "price": 85.0,
-      "url": "https://www.m79.lv/p/products/122353/Datoru+dzesetaji/DeepCool/R-LT720-WHAMNF-G-1",
-      "shop_sku": "122353",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-LT720-WHAMNF-G-1_1223530.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-LT720-WHAMNF-G-1_1223530.webp",
-      "mpn": "R-LT720-WHAMNF-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     },
-     {
       "title": "Dzesētājs Deepcool LT720 WH",
       "price": 92.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/dzesetaji/dzesetajs-deepcool-lt720-wh",
@@ -242086,9 +242131,9 @@
       "brand": "DeepCool"
      }
     ],
-    "min_price": 85.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-LT720-WHAMNF-G-1_1223530.webp"
+    "min_price": 92.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_108647_1.jpg"
    },
    {
     "key": "m-deepcool-liquid",
@@ -249695,6 +249740,17 @@
     "name": "Jonsbo HP-600",
     "offers": [
      {
+      "title": "CPU Jonsbo HP-600",
+      "price": 41.31,
+      "url": "https://www.eltek.lv/chlodzenie-cpu-jonsbo-hp-600.4241119.p",
+      "shop_sku": "4241119",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/chlodzenie-cpu-jonsbo-hp-600-czarne.spm.6307317-m1O.jpeg",
+      "brand_hint": "JONSBO",
+      "shop": "eltek",
+      "brand": "Jonsbo"
+     },
+     {
       "title": "Jonsbo HP-600, Black",
       "price": 53.07,
       "url": "https://www.dateks.lv/cenas/procesoru-gaisa-dzesetaji/1162258-jonsbo-hp-600-black",
@@ -249717,9 +249773,9 @@
       "brand": "Jonsbo"
      }
     ],
-    "min_price": 53.07,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/426/1973.jpg"
+    "min_price": 41.31,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/chlodzenie-cpu-jonsbo-hp-600-czarne.spm.6307317-m1O.jpeg"
    },
    {
     "key": "m-jonsbo-hx6250",
@@ -250285,17 +250341,6 @@
     "name": "Jonsbo ZA-240BR",
     "offers": [
      {
-      "title": "Jonsbo ZA-240BR",
-      "price": 33.48,
-      "url": "https://www.eltek.lv/jonsbo-za-240br.4344418.p",
-      "shop_sku": "4344418",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/wentylator-jonsbo-za-240br.spm.6546083-m1M.jpeg",
-      "brand_hint": "JONSBO",
-      "shop": "eltek",
-      "brand": "Jonsbo"
-     },
-     {
       "title": "Jonsbo ZA-240BR ARGB, Reverse Blade, Black",
       "price": 42.46,
       "url": "https://www.dateks.lv/cenas/ventilatori/1203204-jonsbo-za-240br-argb-reverse-blade-black",
@@ -250307,9 +250352,9 @@
       "brand": "Jonsbo"
      }
     ],
-    "min_price": 33.48,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/wentylator-jonsbo-za-240br.spm.6546083-m1M.jpeg"
+    "min_price": 42.46,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/099/1945.jpg"
    },
    {
     "key": "m-jonsbo-za240w",
@@ -250467,17 +250512,6 @@
     "name": "Jonsbo ZB-240W",
     "offers": [
      {
-      "title": "Jonsbo ZB-240W",
-      "price": 31.06,
-      "url": "https://www.eltek.lv/jonsbo-zb-240w.4344412.p",
-      "shop_sku": "4344412",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/wentylator-jonsbo-zb-240w.spm.6545675-m1e.jpeg",
-      "brand_hint": "JONSBO",
-      "shop": "eltek",
-      "brand": "Jonsbo"
-     },
-     {
       "title": "Jonsbo ZB-240W ARGB, White",
       "price": 40.44,
       "url": "https://www.dateks.lv/cenas/ventilatori/1203200-jonsbo-zb-240w-argb-white",
@@ -250489,9 +250523,9 @@
       "brand": "Jonsbo"
      }
     ],
-    "min_price": 31.06,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/wentylator-jonsbo-zb-240w.spm.6545675-m1e.jpeg"
+    "min_price": 40.44,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/402/1945.jpg"
    },
    {
     "key": "m-jonsbo-zb240wr",
@@ -253832,7 +253866,7 @@
     "offers": [
      {
       "title": "Lian Li UF-SLIN140-1B datora dzesēšanas sistēma",
-      "price": 29.0,
+      "price": 30.0,
       "url": "https://www.m79.lv/p/products/151811/Datoru+dzesetaji/Lian+Li/UF-SLIN140-1B",
       "shop_sku": "151811",
       "in_stock": true,
@@ -253865,7 +253899,7 @@
       "brand": "Lian Li"
      }
     ],
-    "min_price": 29.0,
+    "min_price": 30.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiUF-SLIN140-1B_1518110.webp"
    },
@@ -264948,6 +264982,26 @@
     "min_price": 152.1,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/chlodzenie-cpu-noctua-nh-u9-dx-4677.spm.5799464-m1U.jpeg"
+   },
+   {
+    "key": "m-noctua-nhu9tr4sp3",
+    "name": "Noctua NH-U9 TR4-SP3",
+    "offers": [
+     {
+      "title": "CPU Noctua NH-U9 TR4-SP3",
+      "price": 101.71,
+      "url": "https://www.eltek.lv/chlodzenie-cpu-noctua-nh-u9-tr4-sp3.911034.p",
+      "shop_sku": "911034",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/chlodzenie-cpu-noctua-nh-u9-tr4-sp3.spm.1341210-m1d.jpeg",
+      "brand_hint": "NOCTUA",
+      "shop": "eltek",
+      "brand": "Noctua"
+     }
+    ],
+    "min_price": 101.71,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/chlodzenie-cpu-noctua-nh-u9-tr4-sp3.spm.1341210-m1d.jpeg"
    },
    {
     "key": "m-noctua-nhu9s",
@@ -276921,6 +276975,25 @@
     "min_price": 11.89,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/wentylator-titan-tfd-b5015m12b.spm.3627354-m1U.jpeg"
+   },
+   {
+    "key": "titan-tfd-b6015m12b",
+    "name": "Titan TFD-B6015M12B",
+    "offers": [
+     {
+      "title": "Titan TFD-B6015M12B",
+      "price": 11.97,
+      "url": "https://www.eltek.lv/titan-tfd-b6015m12b.3408122.p",
+      "shop_sku": "3408122",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/wentylator-titan-tfd-b6015m12b.spm.3527078-m1O.jpeg",
+      "brand_hint": "TITAN",
+      "shop": "eltek"
+     }
+    ],
+    "min_price": 11.97,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/wentylator-titan-tfd-b6015m12b.spm.3527078-m1O.jpeg"
    },
    {
     "key": "titan-tfd-b7530m12b-radialny-33162a",
@@ -290308,6 +290381,26 @@
     "image": "https://www.eltek.lv/i/seagate-barracuda-st4000dm004-internal-hard-drive-4-tb-5400-rpm-256-mb-3-5-serial-ata-iii.spm.7618791-m1f.jpeg"
    },
    {
+    "key": "st-seagate-barracuda35-8000",
+    "name": "Seagate BarraCuda 3.5\" 8 TB",
+    "offers": [
+     {
+      "title": "Seagate HDD BarraCuda 8TB 3.5 inches ST8000DM004",
+      "price": 297.01,
+      "url": "https://www.eltek.lv/seagate-hdd-barracuda-8tb-3-5-inches-st8000dm004.887214.p",
+      "shop_sku": "887214",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/dysk-seagate-barracuda-8tb-3-5-sata-iii-st8000dm004.spm.1268072-m1P.jpeg",
+      "brand_hint": "SEAGATE",
+      "shop": "eltek",
+      "brand": "Seagate"
+     }
+    ],
+    "min_price": 297.01,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/dysk-seagate-barracuda-8tb-3-5-sata-iii-st8000dm004.spm.1268072-m1P.jpeg"
+   },
+   {
     "key": "st-seagate-barracuda-4000",
     "name": "Seagate BarraCuda 4 TB",
     "offers": [
@@ -301404,17 +301497,6 @@
     "name": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
     "offers": [
      {
-      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
-      "price": 120.47,
-      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
-      "shop_sku": "733172",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
       "price": 140.34,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/88092-asus-sbc-06d2x-u-blu-ray-drive-black",
@@ -301426,9 +301508,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 120.47,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
+    "min_price": 140.34,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg"
    },
    {
     "key": "mpn-sbw06d2xublkgas",
@@ -301894,6 +301976,17 @@
     "name": "Asus - DVD±RW (±R DL)/DVD-RAM/BD-ROM drive - Interface USB 2.0 - Disk drive - CD read speed 24x (CD) / 8x (DVD) / 6x (BD) x - CD write…",
     "offers": [
      {
+      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
+      "price": 120.47,
+      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
+      "shop_sku": "733172",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "model_hint": "Iekšējs: Nē Mērķis, rezultāts: Desktops Optiskās diskierīces tips: Blu-Ray DVD Combo Interfeiss: USB 2.0 DVD+R rakstīšanas ātrums: 8 x | ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "price": 121.0,
@@ -301918,9 +302011,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 121.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
+    "min_price": 120.47,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
     "key": "mpn-90dd027xb10000",
@@ -303798,6 +303891,26 @@
     "min_price": 30.77,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/naped-intenso-eod-400d-slim-czarny-5401400.spm.7246172-m1a.jpeg"
+   },
+   {
+    "key": "internal-dvd-rw-recorder-12-7mm-slim-gtc2n-bulk-hitachi-lg",
+    "name": "Internal DVD-RW recorder 12.7MM SLIM GTC2N BULK / HITACHI-LG",
+    "offers": [
+     {
+      "title": "Internal DVD-RW recorder 12.7MM SLIM GTC2N BULK / HITACHI-LG",
+      "price": 26.34,
+      "url": "https://www.eltek.lv/internal-dvd-rw-recorder-12-7mm-slim-gtc2n-bulk-hitachi-lg.3442881.p",
+      "shop_sku": "3442881",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/internal-dvd-rw-recorder-12-7mm-slim-gtc2n-bulk-hitachi-lg.spm.6443754-m1d.jpeg",
+      "brand_hint": "LG",
+      "shop": "eltek",
+      "brand": "LG"
+     }
+    ],
+    "min_price": 26.34,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/internal-dvd-rw-recorder-12-7mm-slim-gtc2n-bulk-hitachi-lg.spm.6443754-m1d.jpeg"
    },
    {
     "key": "krux-external-dvd-optical-drive",
@@ -307305,7 +307418,7 @@
       "price": 25.0,
       "url": "https://www.m79.lv/p/products/713349/Termopasta+datoram/Thermal+Grizzly/TG-CE-001-R",
       "shop_sku": "713349",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_GrizzlyTG-CE-001-R_7133490.webp",
       "mpn": "TG-CE-001-R",
@@ -308310,6 +308423,25 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Gelid_SolutionsTP-GP04-R-C_2005120.webp"
    },
    {
+    "key": "gelid-thermal-pad-120-x-120-mm-x-1-mm-tp-gp01-s-b",
+    "name": "Gelid Thermal Pad 120 x 120 mm x 1 mm (TP-GP01-S-B)",
+    "offers": [
+     {
+      "title": "Gelid Thermal Pad 120 x 120 mm x 1 mm (TP-GP01-S-B)",
+      "price": 37.17,
+      "url": "https://www.eltek.lv/gelid-thermal-pad-120-x-120-mm-x-1-mm-tp-gp01-s-b.4657221.p",
+      "shop_sku": "4657221",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/gelid-thermal-pad-120-x-120-mm-x-1-mm-tp-gp01-s-b.spm.7001351-m1U.jpeg",
+      "brand_hint": "GELID",
+      "shop": "eltek"
+     }
+    ],
+    "min_price": 37.17,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/gelid-thermal-pad-120-x-120-mm-x-1-mm-tp-gp01-s-b.spm.7001351-m1U.jpeg"
+   },
+   {
     "key": "gelid-thermal-pad-120-x-120-mm-x-1-5-mm-tp-gp01-sc",
     "name": "Gelid Thermal Pad 120 x 120 mm x 1.5 mm (TP-GP01-SC)",
     "offers": [
@@ -308384,6 +308516,44 @@
     "min_price": 10.26,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/gelid-thermal-pad-40-x-80-mm-x-0-5-mm-tp-gp01-a.spm.7000641-m1X.jpeg"
+   },
+   {
+    "key": "gelid-thermal-pad-40-x-80-mm-x-1-5-mm-tp-gp01-c",
+    "name": "Gelid Thermal Pad 40 x 80 mm x 1.5 mm (TP-GP01-C)",
+    "offers": [
+     {
+      "title": "Gelid Thermal Pad 40 x 80 mm x 1.5 mm (TP-GP01-C)",
+      "price": 9.24,
+      "url": "https://www.eltek.lv/gelid-thermal-pad-40-x-80-mm-x-1-5-mm-tp-gp01-c.5079225.p",
+      "shop_sku": "5079225",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/gelid-thermal-pad-40-x-80-mm-x-1-5-mm-tp-gp01-c.spm.7173427-m1d.jpeg",
+      "brand_hint": "GELID",
+      "shop": "eltek"
+     }
+    ],
+    "min_price": 9.24,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/gelid-thermal-pad-40-x-80-mm-x-1-5-mm-tp-gp01-c.spm.7173427-m1d.jpeg"
+   },
+   {
+    "key": "gelid-thermal-pad-40-x-80-mm-x-2-mm-tp-gp01-d",
+    "name": "Gelid Thermal Pad 40 x 80 mm x 2 mm (TP-GP01-D)",
+    "offers": [
+     {
+      "title": "Gelid Thermal Pad 40 x 80 mm x 2 mm (TP-GP01-D)",
+      "price": 11.27,
+      "url": "https://www.eltek.lv/gelid-thermal-pad-40-x-80-mm-x-2-mm-tp-gp01-d.4657217.p",
+      "shop_sku": "4657217",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/nofoto.m.jpeg",
+      "brand_hint": "GELID",
+      "shop": "eltek"
+     }
+    ],
+    "min_price": 11.27,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/nofoto.m.jpeg"
    },
    {
     "key": "gelid-thermal-pad-40-x-80-mm-x-3-mm-tp-gp01-e",
@@ -311476,7 +311646,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
@@ -315877,6 +316047,26 @@
     "image": "https://www.eltek.lv/i/anbernic-konsola-przenosna-rg34xx-sp-zolta.spm.7735020-m1V.jpeg"
    },
    {
+    "key": "anbernic-portat-v-rg35xx-h",
+    "name": "Anbernic portatīvā RG35XX H",
+    "offers": [
+     {
+      "title": "Anbernic portatīvā RG35XX H",
+      "price": 86.72,
+      "url": "https://www.eltek.lv/anbernic-przenosna-rg35xx-h.4916766.p",
+      "shop_sku": "4916766",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/anbernic-konsola-przenosna-rg35xx-h-czarna.spm.7699104-m1Z.jpeg",
+      "brand_hint": "ANBERNIC",
+      "shop": "eltek",
+      "brand": "Anbernic"
+     }
+    ],
+    "min_price": 86.72,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/anbernic-konsola-przenosna-rg35xx-h-czarna.spm.7699104-m1Z.jpeg"
+   },
+   {
     "key": "anbernic-portat-v-rg406-h",
     "name": "Anbernic portatīvā RG406 H",
     "offers": [
@@ -315935,26 +316125,6 @@
     "min_price": 200.5,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/anbernic-konsola-przenosna-rg476-h-szara.spm.7706693-m1N.jpeg"
-   },
-   {
-    "key": "anbernic-retro-rg40xx-v-blue",
-    "name": "Anbernic retro (RG40XX V) Blue",
-    "offers": [
-     {
-      "title": "Anbernic retro (RG40XX V) Blue",
-      "price": 86.42,
-      "url": "https://www.eltek.lv/anbernic-retro-rg40xx-v-blue.5116334.p",
-      "shop_sku": "5116334",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/retro-gaming-console-anbernic-rg40xx-v-blue.spm.8113829-m1M.jpeg",
-      "brand_hint": "ANBERNIC",
-      "shop": "eltek",
-      "brand": "Anbernic"
-     }
-    ],
-    "min_price": 86.42,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/retro-gaming-console-anbernic-rg40xx-v-blue.spm.8113829-m1M.jpeg"
    },
    {
     "key": "anbernic-retro-anbernic-rg556-black",
@@ -316732,6 +316902,26 @@
     "image": "https://www.eltek.lv/i/nofoto.m.jpeg"
    },
    {
+    "key": "nintendo-switch-2-konsole-mario-world-256gb",
+    "name": "Nintendo Switch 2 Konsole + Mario World 256GB",
+    "offers": [
+     {
+      "title": "Nintendo Switch 2 Konsole + Mario World 256GB",
+      "price": 731.8,
+      "url": "https://www.eltek.lv/nintendo-switch-2-konsole-mario-world-256gb.4530134.p",
+      "shop_sku": "4530134",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/nintendo-switch-2-mario-kart-world-portable-game-console-20-1-cm-7-9-256-gb-touchscreen-wi-fi-black.spm.6827693-m1V.jpeg",
+      "brand_hint": "NINTENDO",
+      "shop": "eltek",
+      "brand": "Nintendo"
+     }
+    ],
+    "min_price": 731.8,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/nintendo-switch-2-mario-kart-world-portable-game-console-20-1-cm-7-9-256-gb-touchscreen-wi-fi-black.spm.6827693-m1V.jpeg"
+   },
+   {
     "key": "nintendo-switch-2-p-rn-s-jam-sp-u-konsole-256-gb-melna",
     "name": "Nintendo Switch 2 Pārnēsājamā spēļu konsole 256 GB melna",
     "offers": [
@@ -316909,6 +317099,26 @@
     "min_price": 215.54,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/retro-gaming-console-anbernic-rg406h-black.spm.7995807-m1e.jpeg"
+   },
+   {
+    "key": "retro-gaming-console-anbernic-rg40xx-v-blue",
+    "name": "Retro gaming console ANBERNIC RG40XX V Blue",
+    "offers": [
+     {
+      "title": "Retro gaming console ANBERNIC RG40XX V Blue",
+      "price": 82.22,
+      "url": "https://www.eltek.lv/retro-gaming-console-anbernic-rg40xx-v-blue.5116334.p",
+      "shop_sku": "5116334",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/retro-gaming-console-anbernic-rg40xx-v-blue.spm.8113829-m1M.jpeg",
+      "brand_hint": "ANBERNIC",
+      "shop": "eltek",
+      "brand": "Anbernic"
+     }
+    ],
+    "min_price": 82.22,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/retro-gaming-console-anbernic-rg40xx-v-blue.spm.8113829-m1M.jpeg"
    },
    {
     "key": "retro-gaming-console-anbernic-rg40xx-v-white",
