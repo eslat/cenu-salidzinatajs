@@ -5,6 +5,8 @@ from urllib.parse import urljoin, urlparse
 import requests
 
 USER_AGENT = "LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
+# lieliem vispārīgiem sarakstiem (visas peles, austiņas, spēles) ņem tikai pirmās lapas, lai skrāpēšana nekļūst pārāk gara
+CAT_MAX_PAGES = {"spelu-austinas": 10, "spelu-klaviaturas": 10, "spelu-peles": 10, "speles": 10, "spelu-kresli": 8, "pelu-paliktni": 8}
 DELAY_SECONDS = 3.0  # pieklājīga pauze starp pieprasījumiem
 
 
@@ -61,7 +63,7 @@ class Shop:
 
     def _scrape_listing(self, first: str, category: str, seen: set) -> list[dict]:
         out = []
-        for page in range(1, self.max_pages + 1):
+        for page in range(1, min(self.max_pages, CAT_MAX_PAGES.get(category, 999)) + 1):
             html = self.fetch(self.page_url(first, page))
             if not html:
                 break

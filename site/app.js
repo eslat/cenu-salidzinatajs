@@ -13,7 +13,15 @@ const CATEGORIES = [
   { id: "skanas-kartes", name: "Skaņas kartes", sec: "pc" },
   { id: "diskdzini", name: "Diskdziņi (DVD, Blu-ray)", sec: "pc" },
   { id: "konsoles", name: "Spēļu konsoles", sec: "games" },
-  { id: "konsolu-aksesuari", name: "Konsoļu aksesuāri un pultis", sec: "games" },
+  { id: "speles", name: "Spēles", sec: "games" },
+  { id: "spelu-pultis", name: "Spēļu pultis un stūres", sec: "games" },
+  { id: "spelu-austinas", name: "Spēļu austiņas", sec: "games" },
+  { id: "spelu-klaviaturas", name: "Spēļu klaviatūras", sec: "games" },
+  { id: "spelu-peles", name: "Spēļu peles", sec: "games" },
+  { id: "pelu-paliktni", name: "Peļu paliktņi", sec: "games" },
+  { id: "spelu-kresli", name: "Spēļu un datorkrēsli", sec: "games" },
+  { id: "vr-brilles", name: "VR brilles", sec: "games" },
+  { id: "konsolu-aksesuari", name: "Konsoļu aksesuāri", sec: "games" },
 ];
 // galvenās sadaļas augšējā joslā (katrai sava ikona)
 const SECTIONS = [{ id: "pc", name: "Datoru komponentes" }, { id: "games", name: "Spēļu zona" }];
@@ -100,8 +108,28 @@ const PH_ICONS = {
     <path d="M18 26v12M12 32h12" fill="none" stroke="#fff" stroke-width="4"/><circle cx="44" cy="27" r="3" fill="#7ed957"/><circle cx="50" cy="32" r="3" fill="#f2665e"/><circle cx="44" cy="37" r="3" fill="#f2c14e"/><circle cx="38" cy="32" r="3" fill="#8fd3fe"/>`),
 };
 PH_ICONS["konsolu-aksesuari"] = PH_ICONS.konsoles;
+Object.assign(PH_ICONS, {
+  "spelu-pultis": PH(`<path d="M18 18h28c7 0 11 5 13 12l1 10c1 6-2 10-6 10-3 0-5-2-7-5l-3-4H20l-3 4c-2 3-4 5-7 5-4 0-7-4-6-10l1-10c2-7 6-12 13-12z" fill="#3a3f47"/>
+    <path d="M18 27v10M13 32h10" fill="none" stroke="#fff" stroke-width="3.4"/><circle cx="45" cy="28" r="2.8" fill="#f2c14e"/><circle cx="50" cy="33" r="2.8" fill="#f2665e"/><circle cx="40" cy="33" r="2.8" fill="#64b5f6"/><circle cx="45" cy="38" r="2.8" fill="#7ed957"/>`),
+  speles: PH(`<rect x="14" y="4" width="36" height="56" rx="3" fill="#4a7fd4"/><rect x="14" y="4" width="36" height="9" rx="3" fill="#1d2330"/><rect x="19" y="18" width="26" height="30" rx="2" fill="#f2c14e"/>
+    <path d="M24 40l6-12 5 8 3-4 5 8z" fill="#2e8b57" stroke-width="1.6"/><circle cx="38" cy="24" r="3" fill="#fff" stroke-width="1.6"/>`),
+  "spelu-austinas": PH(`<path d="M12 36v-6a20 20 0 0 1 40 0v6" fill="none" stroke-width="4"/><rect x="6" y="34" width="13" height="20" rx="5" fill="#f2665e"/><rect x="45" y="34" width="13" height="20" rx="5" fill="#f2665e"/>
+    <path d="M12 52q0 8 12 8h4" fill="none" stroke-width="2.4"/><rect x="27" y="57" width="7" height="5" rx="2" fill="#3a3f47"/>`),
+  "spelu-klaviaturas": PH(`<rect x="3" y="18" width="58" height="28" rx="3" fill="#3a3f47"/>${[0, 1, 2].map((r) => [0, 1, 2, 3, 4, 5, 6, 7, 8].map((c) => `<rect x="${7 + c * 5.8}" y="${22 + r * 6}" width="4.4" height="4.4" rx="1" fill="${["#f2665e", "#f2c14e", "#7ed957", "#64b5f6", "#b388ff"][(c + r) % 5]}" stroke-width="0.8"/>`).join("")).join("")}
+    <rect x="16" y="40" width="32" height="3.6" rx="1" fill="#e9edf2" stroke-width="0.8"/>`),
+  "spelu-peles": PH(`<path d="M32 6c-10 0-16 8-16 20v14c0 10 7 18 16 18s16-8 16-18V26C48 14 42 6 32 6z" fill="#3a3f47"/><path d="M32 6v18M16 24h32" fill="none" stroke="#9aa5b1" stroke-width="1.6"/>
+    <rect x="30" y="12" width="4" height="8" rx="2" fill="#f2665e" stroke-width="1.4"/><path d="M20 42q12 6 24 0" fill="none" stroke="#64b5f6" stroke-width="2.4"/>`),
+  "pelu-paliktni": PH(`<path d="M4 22l40-10 16 22-40 12z" fill="#3a3f47"/><path d="M8 24l35-8 13 18-35 10z" fill="none" stroke="#f2665e" stroke-width="1.6"/>
+    <path d="M38 26c-3 1-4 4-3 6l2 3c1 2 4 2 6 1s3-4 2-6l-2-3c-1-1-3-2-5-1z" fill="#e9edf2" stroke-width="1.6"/>`),
+  "spelu-kresli": PH(`<path d="M22 4h20c3 0 4 2 4 5l-2 24H20L18 9c0-3 1-5 4-5z" fill="#f2665e"/><path d="M26 8h12l-1 20H27z" fill="#3a3f47" stroke-width="1.4"/>
+    <rect x="16" y="32" width="32" height="7" rx="3" fill="#3a3f47"/><path d="M12 26v10h6M52 26v10h-6" fill="none" stroke-width="2.6"/><path d="M32 39v10M20 56l12-7 12 7M32 49v8" fill="none" stroke-width="2.8"/>
+    <circle cx="20" cy="57" r="2.4" fill="#1d2330"/><circle cx="44" cy="57" r="2.4" fill="#1d2330"/><circle cx="32" cy="59" r="2.4" fill="#1d2330"/>`),
+  "vr-brilles": PH(`<path d="M8 22h48c3 0 5 2 5 5v14c0 3-2 5-5 5H42l-5-6h-10l-5 6H8c-3 0-5-2-5-5V27c0-3 2-5 5-5z" fill="#e9edf2"/>
+    <rect x="9" y="27" width="18" height="11" rx="3" fill="#3a3f47"/><rect x="37" y="27" width="18" height="11" rx="3" fill="#3a3f47"/><path d="M14 22l4-6h28l4 6" fill="#c9d1db"/>`),
+});
 const catIcon = (cat) => PH_ICONS[cat] || CAT_ICONS[cat] || CAT_ICONS.procesori;
-const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss", dzesetaji: "Dzesētājs", hdd: "Cietais disks", "skanas-kartes": "Skaņas karte", diskdzini: "Diskdzinis", termopasta: "Termopasta", konsoles: "Spēļu konsole", "konsolu-aksesuari": "Konsoles aksesuārs" };
+const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss", dzesetaji: "Dzesētājs", hdd: "Cietais disks", "skanas-kartes": "Skaņas karte", diskdzini: "Diskdzinis", termopasta: "Termopasta", konsoles: "Spēļu konsole", "konsolu-aksesuari": "Konsoles aksesuārs",
+  speles: "Spēle", "spelu-pultis": "Spēļu pults", "spelu-austinas": "Austiņas", "spelu-klaviaturas": "Klaviatūra", "spelu-peles": "Pele", "pelu-paliktni": "Peles paliktnis", "spelu-kresli": "Krēsls", "vr-brilles": "VR brilles" };
 // liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
 const placeholder = (cat) => `<span class="ph"><span class="ph-ic">${catIcon(cat)}</span><span class="ph-t">${esc(CAT_NAMES[cat] || "Prece")}</span><span class="ph-s">Bilde nav pieejama</span></span>`;
 // src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda kategorijas ikonu
@@ -218,6 +246,17 @@ async function load() {
     if (acc.length) {
       offers.categories.konsoles = offers.categories.konsoles.filter((p) => !acc.includes(p));
       offers.categories["konsolu-aksesuari"] = [...(offers.categories["konsolu-aksesuari"] || []), ...acc];
+    }
+  }
+  // pultis un stūres no aksesuāriem – atsevišķā kategorijā (tas pats ir skrāpētājā)
+  if (offers.categories["konsolu-aksesuari"]) {
+    const PAD = /controller|kontrolier|gamepad|dualsense|dualshock|joy-?con|\bpults\b|stūre|racing wheel|\bwheel\b|joystick|fight ?stick|arcade stick|hotas/i;
+    const NOTPAD = /lādē|charg|stacij|station|dock|etui|\bcase\b|maciņ|soma|uzlīm|skin|thumb|\bgrips?\b|kabelis|cable|turētāj|holder|stand\b|statīv|cover|vāciņ|baterij|battery|\bmAh\b|mount|aizsarg|protect|aksesuār|accessor/i;
+    const pads = offers.categories["konsolu-aksesuari"].filter((p) => p.offers.every((o) => PAD.test(o.title) && !NOTPAD.test(o.title)));
+    if (pads.length) {
+      offers.categories["konsolu-aksesuari"] = offers.categories["konsolu-aksesuari"].filter((p) => !pads.includes(p));
+      const have = new Set((offers.categories["spelu-pultis"] || []).map((p) => p.key));
+      offers.categories["spelu-pultis"] = [...(offers.categories["spelu-pultis"] || []), ...pads.filter((p) => !have.has(p.key))];
     }
   }
   if (offers.categories.konsoles) {
@@ -483,7 +522,7 @@ function viewHome() {
       <p>Izvēlies kategoriju un uzreiz redzi, kurš veikals piedāvā lētāk, kā cena mainījusies un vai ir atlaižu kods.</p></section>
     ${SECTIONS.map((sec) => `<h2 class="home-sec">${sec.name}</h2><div class="cat-grid">${CATEGORIES.filter((c) => c.sec === sec.id).map((c) => {
       const n = (state.data.categories[c.id] || []).length;
-      return `<a class="cat-tile ${n ? "" : "soon"}" href="#/k/${c.id}"><div class="name">${c.name}</div>
+      return `<a class="cat-tile ${n ? "" : "soon"}" href="#/k/${c.id}"><div class="ct-ico">${catIcon(c.id)}</div><div class="name">${c.name}</div>
         <div class="shops">${n ? `${n} modeļi` : "Drīzumā"}</div></a>`;
     }).join("")}</div>`).join("")}
     <h2>Populārākās videokartes</h2>
@@ -896,6 +935,9 @@ const EXTRA = {
   "konsolu-aksesuari": { info: accInfo, fill: ["_atype", "_plat"],
     line: (o) => [o._atype, o._plat !== CON_PLAT[4] ? o._plat : "", o._color],
     rows: [["Veids", (o) => o._atype], ["Konsolei", (o) => (o._plat !== CON_PLAT[4] ? o._plat : null)], ["Krāsa", (o) => o._color]] },
+  "spelu-pultis": { info: (t) => ({ _plat: consoleInfo(t)._plat, _color: colorOf(t) }), fill: ["_plat"],
+    line: (o) => [o._plat !== CON_PLAT[4] ? o._plat : "", o._color],
+    rows: [["Konsolei", (o) => (o._plat !== CON_PLAT[4] ? o._plat : null)], ["Krāsa", (o) => o._color]] },
   konsoles: { info: consoleInfo, fill: ["_plat", "_cmodel", "_cap", "_gbx", "_cdisc"],
     line: (o) => [o._cmodel || o._plat, o._cap ? capFmt(o._cap) : "", o._cdisc, o._bundle ? o._bundle.toLowerCase() : ""],
     rows: [["Konsole", (o) => o._plat], ["Modelis", (o) => o._cmodel], ["Atmiņa (vieta spēlēm)", (o) => (o._cap ? capFmt(o._cap) : null)], ["Disku lasītājs", (o) => o._cdisc], ["Komplektā", (o) => o._bundle], ["Krāsa", (o) => o._color]] },
@@ -1638,7 +1680,9 @@ function viewProduct(cat, key, vram = 0) {
 // ---------- konkrētu piedāvājumu (karšu) salīdzināšana ----------
 const MAX_OCMP = 4;
 const oid = (cat, key, o) => `${cat}|${key}|${o.url}`;
-const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"], "barosanas-bloki": ["Barošanas bloku", "Barošanas bloki", "blokus"], korpusi: ["Korpusu", "Korpusi", "korpusus"], dzesetaji: ["Dzesētāju", "Dzesētāji", "dzesētājus"], hdd: ["Disku", "Diski", "diskus"], "skanas-kartes": ["Skaņas karšu", "Skaņas kartes", "kartes"], diskdzini: ["Diskdziņu", "Diskdziņi", "diskdziņus"], termopasta: ["Termopastu", "Termopastas", "termopastas"], konsoles: ["Konsoļu", "Konsoles", "konsoles"], "konsolu-aksesuari": ["Aksesuāru", "Aksesuāri", "aksesuārus"] };
+const OCMP_WORDS = { videokartes: ["Karšu", "Kartes", "kartes"], procesori: ["Procesoru", "Procesori", "procesorus"], "operativa-atmina": ["Atmiņu", "Atmiņas", "atmiņas"], ssd: ["SSD disku", "SSD diski", "diskus"], matesplates: ["Mātesplašu", "Mātesplates", "mātesplates"], "barosanas-bloki": ["Barošanas bloku", "Barošanas bloki", "blokus"], korpusi: ["Korpusu", "Korpusi", "korpusus"], dzesetaji: ["Dzesētāju", "Dzesētāji", "dzesētājus"], hdd: ["Disku", "Diski", "diskus"], "skanas-kartes": ["Skaņas karšu", "Skaņas kartes", "kartes"], diskdzini: ["Diskdziņu", "Diskdziņi", "diskdziņus"], termopasta: ["Termopastu", "Termopastas", "termopastas"], konsoles: ["Konsoļu", "Konsoles", "konsoles"], "konsolu-aksesuari": ["Aksesuāru", "Aksesuāri", "aksesuārus"],
+  speles: ["Spēļu", "Spēles", "spēles"], "spelu-pultis": ["Pulšu", "Pultis", "pultis"], "spelu-austinas": ["Austiņu", "Austiņas", "austiņas"], "spelu-klaviaturas": ["Klaviatūru", "Klaviatūras", "klaviatūras"],
+  "spelu-peles": ["Peļu", "Peles", "peles"], "pelu-paliktni": ["Paliktņu", "Paliktņi", "paliktņus"], "spelu-kresli": ["Krēslu", "Krēsli", "krēslus"], "vr-brilles": ["VR briļļu", "VR brilles", "brilles"] };
 const ocmpWords = (cat) => OCMP_WORDS[cat] || ["Preču", "Preces", "preces"];
 function findOffer(id) {
   const [cat, key, ...rest] = id.split("|");

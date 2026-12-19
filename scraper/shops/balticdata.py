@@ -27,7 +27,14 @@ class BalticData(Shop):
         "skanas-kartes": "https://www.balticdata.lv/lv/datoru-komponentes/skanas-kartes",
         "diskdzini": "https://www.balticdata.lv/lv/datoru-komponentes/diskdzini-cd-rom-dvd-rom",
         "termopasta": "https://www.balticdata.lv/lv/datoru-komponentes/termopastas-un-termopaliktni-termopadi",
-        "konsolu-aksesuari": ["https://www.balticdata.lv/lv/spelu-zona/spelu-atributika-aksesuari", "https://www.balticdata.lv/lv/spelu-zona/spelu-kontrolieri-sures"],
+        "konsolu-aksesuari": "https://www.balticdata.lv/lv/spelu-zona/spelu-atributika-aksesuari",
+        "spelu-pultis": "https://www.balticdata.lv/lv/spelu-zona/spelu-kontrolieri-sures",
+        "spelu-austinas": "https://www.balticdata.lv/lv/spelu-zona/austinas-spelem",
+        "spelu-klaviaturas": "https://www.balticdata.lv/lv/spelu-zona/klaviaturas-spelem",
+        "spelu-peles": "https://www.balticdata.lv/lv/spelu-zona/datorpeles-spelem",
+        "pelu-paliktni": "https://www.balticdata.lv/lv/spelu-zona/pelu-paliktni-spelem",
+        "spelu-kresli": "https://www.balticdata.lv/lv/spelu-zona/kresli",
+        "vr-brilles": "https://www.balticdata.lv/lv/spelu-zona/vr-brilles",
     }
 
     def page_url(self, first_url: str, page: int) -> str:

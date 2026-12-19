@@ -56,6 +56,9 @@ class Eltek(Shop):
         "diskdzini": "https://www.eltek.lv/diskdzini-arejie-diskdzini.478.g",
         "termopasta": "https://www.eltek.lv/piederumi-dzesetajiem-termopasta-ramji-u-c.485.g",
         "konsoles": "https://www.eltek.lv/spelu-konsoles-arkades-konsoles.533.g",
+        "speles": "https://www.eltek.lv/microsoft-xbox-one-speles.538.g",
+        "spelu-klaviaturas": "https://www.eltek.lv/klaviaturas-bluetooth-klaviaturas.388.g",
+        "spelu-peles": "https://www.eltek.lv/peles.385.g",
     }
 
     def fetch(self, url: str) -> str | None:

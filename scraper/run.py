@@ -273,6 +273,14 @@ def main():
         raw.setdefault("konsolu-aksesuari", []).extend(acc)
         raw["konsoles"] = [o for o in raw["konsoles"] if not acc_of(o)]
 
+    # pultis un stūres no aksesuāru sarakstiem – uz atsevišķu kategoriju "Spēļu pultis un stūres"
+    pad = re.compile(r"controller|kontrolier|gamepad|dualsense|dualshock|joy-?con|\bpults\b|stūre|racing wheel|\bwheel\b|joystick|fight ?stick|arcade stick|hotas", re.I)
+    notpad = re.compile(r"lādē|charg|stacij|station|dock|etui|\bcase\b|maciņ|soma|uzlīm|skin|thumb|\bgrips?\b|kabelis|cable|turētāj|holder|stand\b|statīv|cover|vāciņ|baterij|battery|\bmAh\b|mount|aizsarg|protect|aksesuār|accessor", re.I)
+    pads = [o for o in raw.get("konsolu-aksesuari", []) if pad.search(o["title"]) and not notpad.search(o["title"])]
+    if pads:
+        raw.setdefault("spelu-pultis", []).extend(pads)
+        raw["konsolu-aksesuari"] = [o for o in raw["konsolu-aksesuari"] if o not in pads]
+
     if not any(raw.values()):
         print("Nekas netika savākts - offers.json netiek pārrakstīts.")
         return 1

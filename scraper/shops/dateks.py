@@ -26,7 +26,15 @@ class Dateks(Shop):
         "diskdzini": ["https://www.dateks.lv/cenas/dvd-rw-bd-r", "https://www.dateks.lv/cenas/external-dvd-rw"],
         "termopasta": "https://www.dateks.lv/cenas/termopasta",
         "konsoles": "https://www.dateks.lv/cenas/spelu-konsoles",
-        "konsolu-aksesuari": ["https://www.dateks.lv/cenas/aksesuari-spelu-konsolem", "https://www.dateks.lv/cenas/spelu-kontrolieri"],
+        "konsolu-aksesuari": "https://www.dateks.lv/cenas/aksesuari-spelu-konsolem",
+        "spelu-pultis": "https://www.dateks.lv/cenas/spelu-kontrolieri",
+        "speles": "https://www.dateks.lv/cenas/speles",
+        "spelu-austinas": "https://www.dateks.lv/cenas/austinas",
+        "spelu-klaviaturas": "https://www.dateks.lv/cenas/klaviaturas",
+        "spelu-peles": "https://www.dateks.lv/cenas/peles",
+        "pelu-paliktni": "https://www.dateks.lv/cenas/pelu-paliktni",
+        "spelu-kresli": "https://www.dateks.lv/cenas/datorkresli",
+        "vr-brilles": "https://www.dateks.lv/cenas/virtuala-realitate",
     }
 
     def page_url(self, first_url: str, page: int) -> str:

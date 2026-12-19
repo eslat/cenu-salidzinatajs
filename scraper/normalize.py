@@ -167,6 +167,12 @@ _MUST_RE = {
     "konsolu-aksesuari": re.compile(
         r"playstation|\bps[345]\b|dualsense|dualshock|xbox|nintendo|switch|joy-?con|steam deck|rog ally|legion go|console|konsol"
         r"|gamepad|controller|kontrolier|\bpad\b|amiibo|splatoon", re.I),
+    # spēļu zona: vispārīgos sarakstos (visas peles, klaviatūras, austiņas) atstāj tikai spēlēm domātās
+    "spelu-austinas": re.compile(r"(?=.*(?:austiņ|headset|headphone|słuchawk|kopfh|\bcloud\b|arctis|kraken|quantum|inzone|\bausis\b))(?=.*(?:gaming|gamer|spēļu|spelu|\bgame\b|esport|\bG\s?PRO\b|\bG\d{3}\b|hyperx|steelseries|razer|corsair|roccat|turtle ?beach|\bastro\b|\bepos\b|\brog\b|\btuf\b|\bgxt|genesis|redragon|marvo|endorfy|\bfury\b|white shark|krux|mad ?catz|glorious|zowie|cooler master|\bmsi\b|legion|alienware|arctis|kraken|\bcloud\b|quantum|inzone|pulse 3d|deathadder|viper|basilisk|naga|blackwidow|huntsman|\bapex\b|\brival\b|aerox|pulsefire|alloy|lamzu|pulsar|wooting|ducky|keychron|varmilo|akko|mehānisk|mechanical|\brgb\b)).*", re.I),
+    "spelu-klaviaturas": re.compile(r"(?=.*(?:klaviat|keyboard|tastat|klawiat|\bkeys?\b|\bTKL\b|\d{2}%))(?=.*(?:gaming|gamer|spēļu|spelu|\bgame\b|esport|\bG\s?PRO\b|\bG\d{3}\b|hyperx|steelseries|razer|corsair|roccat|turtle ?beach|\bastro\b|\bepos\b|\brog\b|\btuf\b|\bgxt|genesis|redragon|marvo|endorfy|\bfury\b|white shark|krux|mad ?catz|glorious|zowie|cooler master|\bmsi\b|legion|alienware|arctis|kraken|\bcloud\b|quantum|inzone|pulse 3d|deathadder|viper|basilisk|naga|blackwidow|huntsman|\bapex\b|\brival\b|aerox|pulsefire|alloy|lamzu|pulsar|wooting|ducky|keychron|varmilo|akko|mehānisk|mechanical|\brgb\b)).*", re.I),
+    "spelu-peles": re.compile(r"(?=.*(?:\bpele\b|peles|mouse|mysz|maus))(?=.*(?:gaming|gamer|spēļu|spelu|\bgame\b|esport|\bG\s?PRO\b|\bG\d{3}\b|hyperx|steelseries|razer|corsair|roccat|turtle ?beach|\bastro\b|\bepos\b|\brog\b|\btuf\b|\bgxt|genesis|redragon|marvo|endorfy|\bfury\b|white shark|krux|mad ?catz|glorious|zowie|cooler master|\bmsi\b|legion|alienware|arctis|kraken|\bcloud\b|quantum|inzone|pulse 3d|deathadder|viper|basilisk|naga|blackwidow|huntsman|\bapex\b|\brival\b|aerox|pulsefire|alloy|lamzu|pulsar|wooting|ducky|keychron|varmilo|akko|mehānisk|mechanical|\brgb\b)).*", re.I),
+    "vr-brilles": re.compile(r"\bvr\b|virtu|quest|vive|pico|index|meta|reality|realitāt|brilles", re.I),
+    "spelu-pultis": re.compile(r"controller|kontrolier|gamepad|pults|pultis|\bpad\b|joy-?con|dualsense|dualshock|joystick|stūre|wheel|\bpedāļ|pedal|arcade|fight ?stick|flight|hotas|throttle|racing", re.I),
     # termopasta un termopaliktņi
     "termopasta": re.compile(
         r"past|grease|compound|termo|thermal ?pad|špakt|spilv|plāksn|metāl|cryofuze|paliktn|\bpads?\b|putty|phasesheet|kryosheet|\bsheet\b|heat absorber|siltuma izkliedētāja"
@@ -206,6 +212,13 @@ _DENY_RE = {"videokartes": re.compile(
         r"|m\.2\b|\bssd\b|nvme|logotip|\blogo\b|tīrīš|\bipa\b|isopropy|clean|rotaļ|plīš|plush|leantoys|dinozaur|fidget|riepu|mērītāj|skrūv|griezēj|termopudel|thermos|\bfiltr|dust filter|spilventiņ|ptm7950|mounting kit|montāžas komplekt|mocowa|thinkcentre|\btoy\b"
         r"|dzesēšanas sistēmas de|cooling system part|ūdens bloks|\bwater ?block\b|\bWB\b|\bEK-FC|EK-Quantum Torque|sūknis|\bpump\b|terminālis|\bterminal\b|adapter|šķidrums|coolant|kristāli|\bradiators\b|radiatora bloks|fitting|eiszapfen|eisfluegel|eisdecke|vairāku barošanas|do wentylatorów|splitter|sadalītāj|^[A-Za-z][\w!.-]*(?:\s[A-Za-z][\w!.-]*)?\s[\d-]{5,}\s*$",
         re.I),
+    "spelu-peles": re.compile(r"paliktn|mouse ?pad|mousepad|bungee|grip tape|skates|kājiņ|\bfeet\b|komplekt|\bset\b|\bcombo\b|klaviat|keyboard", re.I),
+    "spelu-klaviaturas": re.compile(r"keycap|taustiņu vāciņ|wrist|plaukstas|ipad|planšet|tablet|\bfolio\b|\bcase\b|maciņ|kabelis|cable|switch(?:es)? (?:set|pack)|slēdži", re.I),
+    "spelu-austinas": re.compile(r"ausu spilven|ear ?pads?|\bstand\b|statīv|turētāj|kabelis|cable|adapter|mikrofon(?!s?\b.*austiņ)", re.I),
+    "spelu-kresli": re.compile(r"paklāj|\bmat\b|ritentiņ|\bwheels?\b|castor|kāju paliktn|footrest|cushion|spilven|pārvalk|cover|galda|desk\b", re.I),
+    "vr-brilles": re.compile(r"\bcase\b|maciņ|soma|\bbag\b|kabelis|cable|lādē|charg|stand|statīv|turētāj|lens|lēca|facial|interface|siksn|strap|cover", re.I),
+    "speles": re.compile(r"gift ?card|dāvanu kart|\bkarte\b.*(?:psn|xbox|nintendo)|subscription|abonement|\bmonths?\b|mēneš", re.I),
+    "spelu-pultis": re.compile(r"lādē|charg|stacij|station|dock|etui|\bcase\b|maciņ|soma|uzlīm|skin|thumb ?grip|\bgrips?\b|kabelis|cable|turētāj|holder|stand\b|statīv|\bcover\b|vāciņ|baterij|battery|\bmAh\b|mount", re.I),
     "hdd": re.compile(r"\bssd\b|nvme|external|ārēj|\busb\b|portable|enclosure|korpus|docking|\bdock|adapter|kabel|cable|my passport|elements|armor|\bHBA\b", re.I),
     "skanas-kartes": re.compile(r"\b\d(?:[.,]\d)?\s?m\b|trrs|kabel|cable|austiņ|headset|mikrofon|microphone|skaļrun|speaker", re.I),
     "diskdzini": re.compile(r"adapter|zasilacz|bracket|brcket|atskaņotāj|player|\bdisc\b|\b(?:10|25|50|100)\s?(?:pcs|gab|pack)|spindle|cake ?box|matē|printable|tukš|blank", re.I),
@@ -226,7 +239,8 @@ _PSU_SMALL = re.compile(r"zasila|netzteil|klēpjdator|laptop|notebook|\busb\b|us
 # acīmredzami kļūdainas cenas (veikala lapas kļūda), piem. korpuss par 251 911 €
 MAX_PRICE = {"korpusi": 3000, "barosanas-bloki": 3000, "matesplates": 5000, "operativa-atmina": 30000,
              "ssd": 40000, "procesori": 30000, "videokartes": 100000,
-             "dzesetaji": 2000, "hdd": 10000, "skanas-kartes": 3000, "diskdzini": 1000, "termopasta": 300, "konsoles": 3000, "konsolu-aksesuari": 1000}
+             "dzesetaji": 2000, "hdd": 10000, "skanas-kartes": 3000, "diskdzini": 1000, "termopasta": 300, "konsoles": 3000, "konsolu-aksesuari": 1000,
+             "speles": 200, "spelu-pultis": 2500, "spelu-austinas": 1000, "spelu-klaviaturas": 800, "spelu-peles": 500, "pelu-paliktni": 300, "spelu-kresli": 2000, "vr-brilles": 3000}
 
 
 def is_accessory(title: str) -> bool:
