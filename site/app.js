@@ -361,6 +361,13 @@ async function load() {
   }
   for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
+  // preces cenu vēsturi rēķinām no TAGAD tajā esošajiem piedāvājumiem (katram ir sava vēsture). Tā vecā kopējā vēsture
+  // nesatur kļūdaini piešķirtus lētus piedāvājumus, kas vēlāk izņemti (citādi rādās nepatiess "▲78%").
+  if (state.ohist && Object.keys(state.ohist).length) for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) {
+    const buy = p.offers.filter((o) => !o.nobuy), use = buy.length ? buy : p.offers;
+    state.history[`${cat}/${p.key}`] = offersHistory(use);
+    for (const v of new Set(use.map((o) => o.vram).filter(Boolean))) state.history[`${cat}/${p.key}@${v}`] = offersHistory(use.filter((o) => o.vram === v));
+  }
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
   window.addEventListener("hashchange", route);
   document.getElementById("search-form").addEventListener("submit", (e) => {
