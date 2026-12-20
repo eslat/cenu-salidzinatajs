@@ -196,7 +196,11 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
     for cat, offers in raw.items():
         fn = MODEL_FNS.get(cat)
         products = {}
+        seen_urls = set()
         for o in offers:
+            if o["url"] in seen_urls:  # rotācijā paturēts piedāvājums var atkārtoties ar svaigi pārvietoto
+                continue
+            seen_urls.add(o["url"])
             if is_junk(o["title"], cat) or not MIN_PRICE.get(cat, 0) < o["price"] <= MAX_PRICE.get(cat, float("inf")):
                 continue
             model = (fn(re.sub(r"[™®]", "", o.pop("model_hint", None) or o["title"])) if fn else None) or mpn_model(o["title"], o.get("mpn"))
@@ -310,6 +314,15 @@ def main():
     if pads:
         raw.setdefault("spelu-pultis", []).extend(pads)
         raw["konsolu-aksesuari"] = [o for o in raw["konsolu-aksesuari"] if o not in pads]
+
+    # VR brilles (piem. PlayStation VR2) no konsoļu sarakstiem – uz "VR brilles"
+    vr = re.compile(r"\bvr\s?2\b|playstation vr|virtuālās realitātes brilles|\bquest\s?(?:2|3s?|pro)\b|vive (?:focus|pro|xr|cosmos)|pico 4", re.I)
+    notvr = re.compile(r"lādē|charg|stacij|station|dock|\bcase\b|maciņ|soma|\bbag\b|turētāj|holder|stand\b|statīv|cover|vāciņ|kabelis|cable|adapter|strap|siksn|lens|lēc|grip|controller|kontrolier|sense|aizsarg|protect|battery|baterij|facial|interface|\bspēle\b|\bgame\b", re.I)
+    for src in ("konsolu-aksesuari", "konsoles"):
+        hs = [o for o in raw.get(src, []) if vr.search(o["title"]) and not notvr.search(o["title"])]
+        if hs:
+            raw.setdefault("vr-brilles", []).extend(hs)
+            raw[src] = [o for o in raw[src] if o not in hs]
 
     if not any(raw.values()):
         print("Nekas netika savākts - offers.json netiek pārrakstīts.")

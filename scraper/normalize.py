@@ -477,9 +477,29 @@ def storage_model(title: str) -> dict | None:
     return {"key": "st-" + slug(brand) + "-" + re.sub(r"[^a-z0-9]", "", name.lower()) + f"-{gb}", "name": f"{brand} {name} {cap_txt}"}
 
 
+# ---------- VR brilles: modelis + atmiņa ("Meta Oculus Quest 3S 256GB White" = "Oculus Meta Quest 3S, 256GB") ----------
+_VR_MODELS = [
+    ("Meta Quest 3S", r"quest\s?3\s?s\b"), ("Meta Quest 3", r"quest\s?3\b"), ("Meta Quest Pro", r"quest\s?pro"), ("Meta Quest 2", r"quest\s?2\b"),
+    ("PlayStation VR2", r"(?:playstation|ps)\s?vr\s?2|\bvr2\b"), ("HTC Vive Focus Vision", r"vive focus vision"), ("HTC Vive Focus 3", r"vive focus 3"),
+    ("HTC Vive XR Elite", r"vive xr elite"), ("HTC Vive Pro 2", r"vive pro 2"), ("HTC Vive Pro", r"vive pro\b"), ("HTC Vive Cosmos", r"vive cosmos"),
+    ("Pico 4 Ultra", r"pico\s?4\s?ultra"), ("Pico 4", r"pico\s?4\b"), ("Valve Index", r"valve index"), ("Apple Vision Pro", r"vision pro"),
+]
+_VR_RE = [(n, re.compile(rx, re.I)) for n, rx in _VR_MODELS]
+
+
+def vr_model(title: str) -> dict | None:
+    name = next((n for n, rx in _VR_RE if rx.search(title)), None)
+    if not name:
+        return None
+    gb = re.search(r"\b(64|128|256|512)\s?GB\b", title, re.I)
+    full = f"{name} {gb.group(1)} GB" if gb else name
+    return {"key": "vr-" + slug(full), "name": full}
+
+
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model,
              "korpusi": generic_model, "dzesetaji": generic_model, "skanas-kartes": generic_model,
-             "ssd": storage_model, "hdd": storage_model, "arejie-diski": storage_model, "usb-zibatmina": storage_model}
+             "ssd": storage_model, "hdd": storage_model, "arejie-diski": storage_model, "usb-zibatmina": storage_model,
+             "vr-brilles": vr_model}
 
 
 # ---------- ražotājs (zīmols) ----------
