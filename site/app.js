@@ -355,6 +355,10 @@ async function load() {
   // + ražotāja/veikala kodi iekavās "(UMM230155)", "(R8-L313-G002-SR8)" – pircējam tie nav vajadzīgi
   const cutTail = (x) => x.replace(/\s*\((?!\d+\s?x\s?\d|\d+\s?G[Bb])(?=[^)]*\d)(?=[^)]*[A-Z])[A-Z0-9][A-Za-z0-9\-\/._]{4,}\)/g, "").replace(/,\s+\d{1,2}$/, "").trim();
   for (const ps of Object.values(offers.categories)) for (const p of ps) { p.name = cutTail(p.name); for (const o of p.offers) o.title = cutTail(o.title); }
+  // internetā nenopērkamie ("Pieejams tikai veikalā") – aiz nopērkamajiem, "lētākajā" cenā neskaitās
+  for (const ps of Object.values(offers.categories)) for (const p of ps) if (p.offers.some((o) => o.nobuy)) {
+    p.offers.sort((a, b) => !!a.nobuy - !!b.nobuy || a.price - b.price); p.min_price = p.offers[0].price; p.nobuy = p.offers.every((o) => o.nobuy);
+  }
   for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
@@ -593,6 +597,54 @@ function renderCompareBar() {
   if (c2) c2.onclick = () => { state.ocmp = []; localStorage.setItem("ocmp", "[]"); route(); };
 }
 
+// ---------- "Paziņot, kad pieejams" ----------
+const NOBUY_CHIP = '<span class="chip warn-chip" title="Šo preci veikals internetā nepārdod (piem. pieejama tikai veikalā uz vietas)">Nav pieejams internetā</span>';
+const watchBtn = (cat, key, o) => `<button class="btn watch-btn" data-watch="${esc(o.url)}" data-wcat="${esc(cat)}" data-wkey="${esc(key)}">🔔 Paziņot, kad pieejams</button>`;
+function bindWatch() {
+  $app.querySelectorAll("[data-watch]").forEach((b) => (b.onclick = (e) => {
+    e.stopPropagation();
+    const p = findProduct(b.dataset.wcat, b.dataset.wkey), o = p && p.offers.find((x) => x.url === b.dataset.watch);
+    if (o) openWatch(b.dataset.wcat, p, o);
+  }));
+}
+function openWatch(cat, p, o) {
+  const dlg = document.createElement("div");
+  dlg.className = "modal-bg";
+  dlg.innerHTML = `<form class="modal watch" role="dialog" aria-modal="true" aria-labelledby="wtitle">
+    <h2 id="wtitle">Paziņot, kad pieejams</h2>
+    <p><b>${esc(shortName({ cat, ...p }))}</b><br>${esc(shopName(o.shop))} · tagad ${eur(o.price)}</p>
+    <p class="muted">Ziņosim, kad šo preci varēs nopirkt internetā. Ja cena mainīsies, ziņā rakstīsim arī, par cik eiro tā kļuvusi lielāka vai mazāka.</p>
+    <label class="wf">E-pasts<input type="email" name="email" autocomplete="email" placeholder="vards@epasts.lv"></label>
+    <label class="wf">Telefons (SMS)<input type="tel" name="phone" autocomplete="tel" placeholder="+371 2xxxxxxx"></label>
+    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="muted small">Pietiek ar vienu no tiem. Kontaktu izmantosim tikai šim paziņojumam, un katrā ziņā būs saite, lai to atceltu.</p>
+    <p class="werr" hidden></p>
+    <div class="modal-actions"><button type="button" class="btn ghost" id="w-cancel">Atcelt</button><button class="btn" type="submit">Paziņot man</button></div></form>`;
+  const close = () => { dlg.remove(); document.removeEventListener("keydown", onKey); };
+  const onKey = (ev) => { if (ev.key === "Escape") close(); };
+  dlg.onclick = (ev) => { if (ev.target === dlg) close(); };
+  document.body.appendChild(dlg); document.addEventListener("keydown", onKey);
+  dlg.querySelector("#w-cancel").onclick = close;
+  const f = dlg.querySelector("form"), err = dlg.querySelector(".werr");
+  f.email.focus();
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const email = f.email.value.trim(), phone = f.phone.value.replace(/[^\d+]/g, "");
+    if (!email && !phone) { err.hidden = false; err.textContent = "Ieraksti e-pastu vai telefona numuru."; return; }
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.hidden = false; err.textContent = "E-pasta adrese izskatās nepareiza."; return; }
+    if (phone && !/^\+?\d{8,15}$/.test(phone)) { err.hidden = false; err.textContent = "Telefona numurs izskatās nepareizs."; return; }
+    f.querySelector("[type=submit]").disabled = true;
+    try {
+      const r = await fetch("/api/watch", { method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ email, phone, website: f.website.value, url: o.url, shop: o.shop, cat, key: p.key, name: shortName({ cat, ...p }), price: o.price }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || "Neizdevās. Pamēģini vēlāk.");
+      f.innerHTML = `<h2>Paldies!</h2><p>Kad <b>${esc(shortName({ cat, ...p }))}</b> būs pieejams internetā, mēs tev paziņosim.</p><div class="modal-actions"><button type="button" class="btn" id="w-ok">Labi</button></div>`;
+      f.querySelector("#w-ok").onclick = close;
+    } catch (e2) { err.hidden = false; err.textContent = e2.message; f.querySelector("[type=submit]").disabled = false; }
+  };
+}
+
 // ---------- kartītes ----------
 function productCard(p) {
   const html = cardRaw(p), nm = shortName(p);
@@ -618,7 +670,7 @@ function cardRaw(p) {
       <div class="price-row"><div><div class="from">sākot no</div><div class="price">${eur(p.min_price)}</div></div>
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
       <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}
-        ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}</div>
+        ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}${p.nobuy ? ` ${NOBUY_CHIP}` : ""}</div>
     </div></a>`);
 }
 // ja parametru nav, rādām vismaz kategoriju – tad visas kartītes rindā ir vienāda auguma
@@ -1987,11 +2039,11 @@ function viewProduct(cat, key, vram = 0) {
       ${imgWell(offerImgs(cat, p, o), o.title, "sm", cat)}
       <div class="o-main"><div class="o-title" title="${esc(o.title)}">${esc(stripSpecs(o.title, oi))}</div>
         <div class="o-meta">
-        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${o._bundle ? `<span class="chip">${esc(o._bundle)}</span>` : ""}${lowPrice(o) ? lowWarn : ""}</div>
+        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${o.nobuy ? NOBUY_CHIP : i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${o._bundle ? `<span class="chip">${esc(o._bundle)}</span>` : ""}${!o.nobuy && lowPrice(o) ? lowWarn : ""}</div>
         ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
       <div class="o-shop">${shopBadge(o.shop, true)}</div>
       <div class="pr">${eur(o.price)}</div>
-      <div class="o-act"><a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
+      <div class="o-act">${o.nobuy ? watchBtn(cat, key, o) : ""}<a class="btn${o.nobuy ? " soft" : ""}" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
         ${NO_OCMP.has(cat) ? "" : `<button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button>`}</div>
     </div>`;
   };
@@ -2029,7 +2081,8 @@ function viewProduct(cat, key, vram = 0) {
           <div class="best-shop">${shopBadge(best.shop)}<span>${esc(shopName(best.shop))}</span>${pick ? "" : ` · ${pl(shownOffers.length || p.offers.length, "piedāvājums", "piedāvājumi")}`}</div>
           <div class="muted small">${agoTxt}</div>
           ${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
-          <div class="best-actions"><a class="btn" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
+          ${best.nobuy ? `<div class="best-warn">${NOBUY_CHIP}</div>` : ""}
+          <div class="best-actions">${best.nobuy ? watchBtn(cat, key, best) : ""}<a class="btn${best.nobuy ? " soft" : ""}" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
 </div></div>
       <div class="p-chart">
         <div class="panel-head"><h3>Cenu vēsture<div class="muted small">${histLbl}</div></h3>
@@ -2057,7 +2110,7 @@ function viewProduct(cat, key, vram = 0) {
   bindSidebar(cat, f, () => viewProduct(cat, key), sb);
   const fc2 = document.getElementById("fclear2");
   if (fc2) fc2.onclick = () => { setFilters(cat, {}); viewProduct(cat, key); };
-  bindOcmpButtons();
+  bindOcmpButtons(); bindWatch();
   $app.querySelectorAll("[data-pick]").forEach((el) => (el.onclick = (e) => {
     if (e.target.closest("a,button")) return;
     state.pick = { k: `${cat}/${key}`, url: el.dataset.pick }; viewProduct(cat, key); window.scrollTo({ top: 0, behavior: "smooth" });

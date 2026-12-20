@@ -418,3 +418,7 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .card-body .price-row{margin-top:auto;padding-top:4px}
 .cat-layout.nofilt{grid-template-columns:minmax(0,1fr)}
 .p-specline{color:var(--muted);font-size:16px;margin:-4px 0 10px}
+.watch .wf{display:flex;flex-direction:column;align-items:stretch;gap:6px;margin:0 0 12px;font-weight:600}
+.watch .wf input{height:46px;border-radius:10px;border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:0 12px;font:inherit;font-size:17px}
+.watch .hp{position:absolute;left:-9999px;width:1px;height:1px}.watch .werr{color:var(--red);font-weight:600}
+.watch-btn{margin-bottom:6px;white-space:nowrap}.btn.soft{background:transparent;border:1px solid var(--line);color:var(--text)}

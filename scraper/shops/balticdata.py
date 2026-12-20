@@ -68,4 +68,7 @@ class BalticData(Shop):
                 "image": self.absolute(img["src"]) if img and img.get("src") else None,
                 "mpn": card.get("data-product-code") or None,
             })
+            # "Pieejams tikai veikalā": groza pogas nav, internetā nopirkt nevar
+            if "catalog-product-card--retail" in (card.get("class") or []) or card.select_one(".catalog-card-retail-only"):
+                out[-1]["nobuy"] = True
         return out

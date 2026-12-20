@@ -2,6 +2,9 @@
 // POST /api/contact            – jauna ziņa (glabājas KV "MSGS")
 // GET  /api/messages            – visas ziņas (galvenē X-Admin-Key)
 // DELETE /api/messages/<id>     – dzēst ziņu (galvenē X-Admin-Key)
+// POST /api/watch               – "Paziņot, kad pieejams" (e-pasts un/vai telefons; glabājas KV ar priedēkli "w:")
+// GET  /api/unwatch?id=&t=      – atteikties no paziņojuma (saite katrā ziņā)
+// Sūtīšana notiek cron laikā caur Brevo, ja ir noslēpums BREVO_KEY (+ MAIL_FROM e-pastiem, SMS_SENDER īsziņām). Bez tiem nesūta neko.
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 const clip = (v, n) => String(v ?? "").trim().slice(0, n);
 
@@ -35,6 +38,87 @@ async function contact(req, env) {
   return json({ ok: true });
 }
 
+const SITE = "https://cenu-salidzinatajs.cepumstv1.workers.dev";
+const eurTxt = (v) => `${Number(v).toFixed(2).replace(".", ",")} €`;
+
+async function watch(req, env) {
+  let b;
+  try { b = await req.json(); } catch { return json({ error: "Nederīgi dati" }, 400); }
+  if (b.website) return json({ ok: true });
+  const email = clip(b.email, 150).toLowerCase(), phone = clip(b.phone, 20).replace(/[^\d+]/g, "");
+  if (!email && !phone) return json({ error: "Ieraksti e-pastu vai telefona numuru." }, 400);
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "E-pasta adrese izskatās nepareiza." }, 400);
+  if (phone && !/^\+?\d{8,15}$/.test(phone)) return json({ error: "Telefona numurs izskatās nepareizs." }, 400);
+  const url = clip(b.url, 500);
+  if (!/^https:\/\//.test(url)) return json({ error: "Nederīgi dati" }, 400);
+  const ip = req.headers.get("cf-connecting-ip") || "?";
+  const rk = `rlw:${await sha256(ip)}`;
+  const n = +(await env.MSGS.get(rk)) || 0;
+  if (n >= 10) return json({ error: "Pārāk daudz pieteikumu. Pamēģini vēlāk." }, 429);
+  await env.MSGS.put(rk, String(n + 1), { expirationTtl: 3600 });
+  const id = `w:${crypto.randomUUID()}`, tok = crypto.randomUUID().replace(/-/g, "");
+  const w = { email, phone: phone ? (phone.startsWith("+") ? phone : phone.length === 8 ? `+371${phone}` : `+${phone}`) : "", url, shop: clip(b.shop, 30), cat: clip(b.cat, 40), key: clip(b.key, 200),
+    name: clip(b.name, 200), price: Number(b.price) || null, at: new Date().toISOString(), tok };
+  await env.MSGS.put(id, JSON.stringify(w), { expirationTtl: 60 * 60 * 24 * 180 }); // pusgadu
+  return json({ ok: true });
+}
+
+async function unwatch(url, env) {
+  const id = url.searchParams.get("id") || "", t = url.searchParams.get("t") || "";
+  const v = id.startsWith("w:") && (await env.MSGS.get(id));
+  const page = (msg) => new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>CenuRadars</title><body style="font:20px system-ui;padding:40px;max-width:600px;margin:auto"><p>${msg}</p><p><a href="/">Uz CenuRadars</a></p>`, { headers: { "content-type": "text/html; charset=utf-8" } });
+  if (!v || JSON.parse(v).tok !== t) return page("Šis paziņojums jau ir atcelts.");
+  await env.MSGS.delete(id);
+  return page("Paziņojums atcelts. Vairs nerakstīsim.");
+}
+
+async function sendMail(env, to, subject, text) {
+  if (!env.BREVO_KEY || !env.MAIL_FROM || !to) return false;
+  const r = await fetch("https://api.brevo.com/v3/smtp/email", { method: "POST", headers: { "api-key": env.BREVO_KEY, "content-type": "application/json", accept: "application/json" },
+    body: JSON.stringify({ sender: { email: env.MAIL_FROM, name: "CenuRadars" }, to: [{ email: to }], subject, textContent: text }) });
+  if (!r.ok) console.log("mail failed", r.status);
+  return r.ok;
+}
+async function sendSms(env, to, text) {
+  if (!env.BREVO_KEY || !env.SMS_SENDER || !to) return false;
+  const r = await fetch("https://api.brevo.com/v3/transactionalSMS/sms", { method: "POST", headers: { "api-key": env.BREVO_KEY, "content-type": "application/json", accept: "application/json" },
+    body: JSON.stringify({ sender: env.SMS_SENDER, recipient: to.replace(/^\+/, ""), content: text, type: "transactional" }) });
+  if (!r.ok) console.log("sms failed", r.status);
+  return r.ok;
+}
+
+// salīdzina pieteikumus ar jaunākajām cenām: kad prece kļūst nopērkama – ziņo; ja cena mainījusies – pasaka, par cik
+async function checkWatches(env) {
+  if (!env.BREVO_KEY) return;
+  const r = await env.ASSETS.fetch(new Request(`${SITE}/data/offers.json`));
+  if (!r.ok) return;
+  const data = await r.json(), byUrl = new Map();
+  for (const ps of Object.values(data.categories || {})) for (const p of ps) for (const o of p.offers) byUrl.set(o.url, o);
+  let cursor;
+  do {
+    const l = await env.MSGS.list({ prefix: "w:", cursor });
+    for (const k of l.keys) {
+      const raw = await env.MSGS.get(k.name); if (!raw) continue;
+      const w = JSON.parse(raw), o = byUrl.get(w.url);
+      if (!o) continue;
+      const diff = w.price ? Math.round((o.price - w.price) * 100) / 100 : 0;
+      const priceTxt = diff > 0 ? `Uzmanību: cena ir PALIELINĀJUSIES par ${eurTxt(diff)} (bija ${eurTxt(w.price)}, tagad ${eurTxt(o.price)}).`
+        : diff < 0 ? `Cena ir samazinājusies par ${eurTxt(-diff)} (bija ${eurTxt(w.price)}, tagad ${eurTxt(o.price)}).` : `Cena: ${eurTxt(o.price)}.`;
+      const off = `${SITE}/api/unwatch?id=${encodeURIComponent(k.name)}&t=${w.tok}`;
+      if (!o.nobuy) {
+        const text = `${w.name} tagad ir pieejams internetā (${w.shop}).\n${priceTxt}\n\nUz veikalu: ${o.url}\n\nAtteikties: ${off}`;
+        const ok = (await sendMail(env, w.email, `Pieejams: ${w.name}`, text)) | (await sendSms(env, w.phone, `CenuRadars: ${w.name} ir pieejams. ${priceTxt} ${o.url}`));
+        if (ok) await env.MSGS.delete(k.name);
+      } else if (diff !== 0) {
+        const text = `${w.name} (${w.shop}) vēl nav pieejams internetā, bet tā cena ir mainījusies.\n${priceTxt}\n\nAtteikties: ${off}`;
+        const ok = (await sendMail(env, w.email, `Cena mainījusies: ${w.name}`, text)) | (await sendSms(env, w.phone, `CenuRadars: ${w.name}. ${priceTxt}`));
+        if (ok) await env.MSGS.put(k.name, JSON.stringify({ ...w, price: o.price }), { expirationTtl: 60 * 60 * 24 * 180 });
+      }
+    }
+    cursor = l.list_complete ? null : l.cursor;
+  } while (cursor);
+}
+
 async function list(env) {
   const out = [];
   let cursor;
@@ -50,6 +134,7 @@ export default {
   // Cenu atjaunošana: GitHub grafiks bieži neiedarbojas, tāpēc Cloudflare ik pēc 30 min palaiž scrape.yml.
   // Vajag noslēpumu GH_TOKEN (fine-grained, tikai šim repozitorijam, Actions: Read and write). Bez tā nedara neko.
   async scheduled(ev, env, ctx) {
+    ctx.waitUntil(checkWatches(env).catch((e) => console.log("watch check failed", e)));
     if (!env.GH_TOKEN) return;
     ctx.waitUntil(fetch("https://api.github.com/repos/eslat/cenu-salidzinatajs/actions/workflows/scrape.yml/dispatches", {
       method: "POST",
@@ -60,6 +145,8 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === "/api/contact" && req.method === "POST") return contact(req, env);
+    if (url.pathname === "/api/watch" && req.method === "POST") return watch(req, env);
+    if (url.pathname === "/api/unwatch" && req.method === "GET") return unwatch(url, env);
     if (url.pathname === "/api/messages" && req.method === "GET") {
       if (!(await isAdmin(req, env))) return json({ error: "Nepareiza atslēga" }, 401);
       return json({ messages: await list(env) });
