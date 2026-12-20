@@ -348,7 +348,7 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .pad-ic .b2{animation-delay:.12s!important}.pad-ic .b3{animation-delay:.24s!important}.pad-ic .b4{animation-delay:.36s!important}
 @keyframes padwob{0%,100%{transform:rotate(0)}15%{transform:rotate(-7deg)}35%{transform:rotate(6deg)}55%{transform:rotate(-4deg)}75%{transform:rotate(2deg)}}
 @keyframes padpress{0%,100%{transform:scale(1);fill:transparent}50%{transform:scale(.6);fill:currentColor}}
-.sec.open .pad-ic,.sec-btn.on .pad-ic{color:var(--accent)}
+.sec-btn.on .pad-ic{color:var(--accent)}
 /* ☰ izvēlnes sadaļas kreisajā pusē */
 #drawer-secs{display:flex;flex-direction:column;gap:4px}
 #drawer-secs button{display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:10px;padding:10px 12px;color:var(--text);font:inherit;font-size:18px;font-weight:800;cursor:pointer;text-align:left}
@@ -401,7 +401,7 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .sec:hover .lap-ic .ln,.sec.open .lap-ic .ln,#drawer-secs button:hover .lap-ic .ln{animation:lntype 1.6s ease-out 1}
 .lap-ic .l2{animation-delay:.2s!important}.lap-ic .l3{animation-delay:.4s!important}
 @keyframes lntype{0%{stroke-dashoffset:30}60%,100%{stroke-dashoffset:0}}
-.sec.open .lap-ic,.sec-btn.on .lap-ic{color:var(--accent)}
+.sec-btn.on .lap-ic{color:var(--accent)}
 /* kartītes: nosaukums un parametri vienmēr aizņem 2 rindas, lai cenas visās kartītēs ir vienā augstumā un nav lielu tukšumu */
 .card .name{line-height:1.3;min-height:2.6em}
 .card-body .specline{line-height:1.35;min-height:2.7em}
