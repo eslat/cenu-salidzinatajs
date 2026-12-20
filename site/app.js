@@ -295,7 +295,7 @@ async function load() {
   // poļu valodas vārdi veikalu nosaukumos – latviski (vai ārā), lai lapā nav poļu teksta
   // tas pats saraksts kā scraper/polish.py (poļu vārdi -> latviski; neiztulkotie vārdi ar poļu burtiem tiek izmesti)
   const PL_WORDS = [[/Nagrywarka zewn[eę]trzna/gi, "Ārējais DVD rakstītājs"], [/zewn[eę]trzna karta graficzna/gi, "ārējā video uztveršanas karte"], [/Pad termoprzewodz[aą]cy/gi, "Termopaliktnis"], [/termoprzewodz[aą]c\w*/gi, "termo"], [/Nap[eę]d optyczny/gi, "Diskdzinis"], [/dysk optyczny/gi, "optiskais diskdzinis"], [/\boptyczn\w*/gi, "optiskais diskdzinis"], [/Dysk SSD/gi, "SSD disks"], [/\bDysk\w*/gi, "disks"], [/Karta sieciowa/gi, "Tīkla karte"], [/Karta graficzna/gi, "Videokarte"], [/P[lł]yta g[lł][oó]wna/gi, "Mātesplate"], [/Zasilacz(?=ATX)/gi, "Barošanas bloks "], [/\bZasilacz\w*/gi, "Barošanas bloks"], [/z wentylatorem/gi, "ar ventilatoru"], [/\bWentylator\w*/gi, "Ventilators"], [/Ch[lł]odzenie\w*/gi, "Dzesēšana"], [/\bObudow\w*/gi, "Korpuss"], [/\bPami[eę][cć]\w*/gi, "Atmiņa"], [/\bKlawiatur\w*/gi, "Klaviatūra"], [/\bmechaniczn\w*/gi, "mehāniskā"], [/\bmembranow\w*/gi, "membrānas"], [/\bgamingow\w*/gi, "spēļu"], [/dla graczy/gi, "spēlētājiem"], [/\bbezprzewodow\w*/gi, "bezvadu"], [/\bprzewodow\w*/gi, "ar vadu"], [/z pod[sś]wietleniem/gi, "ar apgaismojumu"], [/\bpod[sś]wietl\w*/gi, "ar apgaismojumu"], [/\bPodk[lł]adk\w*/gi, "peles paliktnis"], [/\bMysz\w*/gi, "Pele"], [/\bS[lł]uchawk\w*/gi, "Austiņas"], [/\bFotel\w*/gi, "Krēsls"], [/\bG[lł]o[sś]nik\w*/gi, "Skaļruņi"], [/\bKamera internetowa/gi, "Web kamera"], [/\bCzytnik\w*/gi, "Lasītājs"], [/\bKabel\b/gi, "Kabelis"], [/\bPrzew[oó]d\w*/gi, "Vads"], [/\b[LŁ]adowark\w*/gi, "Lādētājs"], [/\bUchwyt\w*/gi, "Stiprinājums"], [/\bmonitory\b/gi, "monitoriem"], [/\bZestaw\w*/gi, "Komplekts"], [/Stacja dokuj[aą]ca|\bdokuj[aą]c\w*/gi, "dokstacija"], [/\bEtui(?:konsol[eę])?/gi, "Maciņš"], [/Deluxekonsol[eę]/gi, "Deluxe maciņš"], [/szk[lł]o hartowane|\bhartowan\w*/gi, "aizsargstikls"], [/folia ochronna/gi, "aizsargplēve"], [/\bnak[lł]adk\w*/gi, "uzlikas"], [/\bTorba\b/gi, "Soma"], [/\bPokrowiec\b/gi, "Pārvalks"], [/\bFutera[lł]\b/gi, "Futrālis"], [/\bOs[lł]on\w*/gi, "Aizsargs"], [/\bKierownic\w*/gi, "Stūre"], [/\bPeda[lł]y\b/gi, "Pedāļi"], [/\bKontroler\b/gi, "Kontrolieris"], [/z wymienn[aą] bateri[aą]/gi, "ar maināmu akumulatoru"], [/\bBateri\w*/gi, "Akumulators"], [/\bprzeno[sś]n\w*/gi, "portatīvs"], [/\bKONSOLA\b/gi, "Konsole"], [/\bGIER\b/gi, "spēles"], [/\bGry\b/gi, "Spēles"], [/Wisz[aą]cy Stoj[aą]cy Automat|Automat\s?Stoj[aą]c\w* Na/gi, "spēļu automāts"], [/\bpada\b/gi, "pultij"], [/\bdo konsoli\b/gi, "konsolei"], [/\bdo pad[oó]w/gi, "pultīm"], [/\bkonsolę\b/gi, "konsolei"], [/\bpod(?=Nintendo|PS|Xbox)/gi, "priekš "], [/\bz oknem\b/gi, "ar logu"], [/\bdachowy\b/gi, "jumta"], [/\bszaf\b/gi, "skapjiem"], [/\bpasywny\b/gi, "pasīvs"], [/\brejestratora\b/gi, "videoreģistratoram"], [/\bczarno-\w+/gi, "melns"], [/\bczarn\w*/gi, "melns"], [/\bbia[lł][aey]\b|\bbia[lł]y\b/gi, "balts"], [/\bszar[aey]\b|\bszary\b/gi, "pelēks"], [/\bsrebrn\w*-?/gi, "sudraba"], [/\bczerwon\w*/gi, "sarkans"], [/\bniebiesk\w*/gi, "zils"], [/\bzielon\w*/gi, "zaļš"], [/\br[oó][zż]ow\w*/gi, "rozā"], [/\bsza[lł]wiow\w*/gi, "zaļš"], [/\bzewn[eę]trzn\w*/gi, "ārējais"], [/\bwewn[eę]trzn\w*/gi, "iekšējais"], [/\boraz\b/gi, "un"], [/\bdla\b/gi, "priekš"], [/\bdo\b(?= [A-Z0-9])/gi, "priekš"], [/\bNA TV\b/gi, "TV"]];
-  const dePL = (t) => (t ? PL_WORDS.reduce((x, [rx, lv]) => x.replace(rx, lv), t).replace(/\S*[ąćęłńśźżĄĆĘŁŃŚŹŻ]\S*/g, "").replace(/\s{2,}/g, " ").replace(/^[\s,-]+|[\s,-]+$/g, "") : t);
+  const dePL = (t) => (t ? PL_WORDS.reduce((x, [rx, lv]) => x.replace(rx, lv), t.replace(/\*[^*]{2,40}\*|\bIR UZ VIETAS!?|\bAKCIJA!?|\bJAUNUMS!?|\bTOP PRECE!?/gi, " ")).replace(/\S*[ąćęłńśźżĄĆĘŁŃŚŹŻ]\S*/g, "").replace(/\s{2,}/g, " ").replace(/^[\s,-]+|[\s,-]+$/g, "") : t);
   for (const ps of Object.values(offers.categories)) for (const p of ps) { p.name = dePL(p.name); for (const o of p.offers) o.title = dePL(o.title); }
   for (const cat of ["spelu-austinas", "spelu-klaviaturas", "spelu-peles", "pelu-paliktni", "spelu-kresli", "vr-brilles", "spelu-pultis"]) for (const p of offers.categories[cat] || []) p.name = p.name.replace(GPRE, "").replace(/^\w/, (c) => c.toUpperCase());
   // vienādas konsoles (modelis + atmiņa + ar/bez diskdziņa) no dažādiem veikaliem/krāsām – viena prece
@@ -1108,10 +1108,22 @@ function extInfo(t) {
 }
 const camRes = (t) => (/\b4k\b|2160p|uhd/i.test(t) ? "4K" : /\b2k\b|1440p|qhd/i.test(t) ? "2K (1440p)" : /1080p?|full ?hd|\bfhd\b|\bc9[23]\d\b|\bc920|brio 100|streamcam/i.test(t) ? "Full HD (1080p)" : /\b720p?\b|\bhd\b/i.test(t) ? "HD (720p)" : null);
 const CAMRES = ["4K", "2K (1440p)", "Full HD (1080p)", "HD (720p)"];
-function micInfo(t) {
-  const usb = /\busb\b|usb-?c/i.test(t), xlr = /\bxlr\b/i.test(t);
+// spēļu austiņas: savienojums, mikrofons, telpiskā skaņa, skaļruņi, svars, akumulators, platforma
+function headsetInfo(t, d = {}) {
+  const wl = /wireless|bezvadu|bezprzewod|lightspeed|hyperspeed|bluetooth|\b2[.,]4\s?G/i.test(t) || /Bluetooth|2,4 GHz/.test(d.aconn || "");
+  const plat = /\bps5\b|playstation/i.test(t) ? "PlayStation" : /xbox/i.test(t) ? "Xbox" : /switch|nintendo/i.test(t) ? "Nintendo Switch" : null;
+  return { _conn: wl ? "Bezvadu" : /wired|ar vadu|przewodow|3[.,]5\s?mm|\busb\b|jack/i.test(t) || d.aconn ? "Ar vadu" : null, _aconn: d.aconn || null,
+    _mic: d.mic || (/mikrofon|microphone|\bmic\b/i.test(t) ? "Ir" : null), _sur: d.surround || (/7[.,]1/.test(t) ? "7.1 telpiskā skaņa" : null),
+    _drv: d.driver || numIn(/(\d{2})\s?mm/gi, t, 20, 70), _hg: d.weight || null, _bh: d.battery || null, _hplat: plat, _rgb: /\brgb\b|argb|lightsync|chroma/i.test(t) ? "Ir" : null, _color: colorOf(t) };
+}
+function chairInfo(t, d = {}) {
+  const mat = d.material || (/eco|eko|pu leather|mākslīg/i.test(t) ? "Ekoāda" : /fabric|audum/i.test(t) ? "Audums" : /mesh|siet/i.test(t) ? "Sietiņš (mesh)" : null);
+  return { _load: d.load || numIn(/(\d{3})\s?kg/gi, t, 80, 250), _mat: mat, _ang: d.angle || null, _arm: d.arm || ((/\b([1-6])\s?D\b/.exec(t) || [])[1] ? `${/\b([1-6])\s?D\b/.exec(t)[1]}D` : null), _color: colorOf(t) };
+}
+function micInfo(t, d = {}) {
+  const usb = /\busb\b|usb-?c/i.test(t) || /USB/.test(d.aconn || ""), xlr = /\bxlr\b/i.test(t) || /XLR/.test(d.aconn || "");
   const conn = usb && xlr ? "USB un XLR" : usb ? "USB" : xlr ? "XLR (studijas)" : /wireless|bezvadu|bluetooth|2[.,]4\s?g/i.test(t) ? "Bezvadu" : /3[.,]5\s?mm|jack|ligzd/i.test(t) ? "3,5 mm" : null;
-  return { _conn: conn, _rgb: /\brgb\b|argb/i.test(t) ? "Ir" : null, _color: colorOf(t) };
+  return { _conn: conn, _rgb: /\brgb\b|argb/i.test(t) ? "Ir" : null, _color: colorOf(t), _pat: d.pattern || (/cardioid|kardio/i.test(t) ? "Kardioīda (uztver no priekšas)" : null), _bits: d.bits || null };
 }
 const CABLE_RX = [["HDMI", /mini ?hdmi|micro ?hdmi|hdmi/i], ["DisplayPort", /mini ?dp|mini ?displayport|displayport|\bdp\b/i], ["Thunderbolt", /thunderbolt/i], ["USB-C", /usb-?c|type-?c/i], ["DVI", /\bdvi\b/i], ["VGA", /\bvga\b|d-?sub/i]];
 function cableInfo(t) {
@@ -1125,7 +1137,7 @@ function cableInfo(t) {
 }
 const lenFmt = (v) => `${String(v).replace(".", ",")} m`;
 // kategorijas, kur salīdzināšanai nav jēgas (parametri neko nepalīdz izvēlēties) – tikai filtri
-const NO_OCMP = new Set(["konsolu-aksesuari", "kabeli-adapteri", "spelu-pultis", "skanas-kartes"]);
+const NO_OCMP = new Set(["konsolu-aksesuari", "kabeli-adapteri", "spelu-pultis", "skanas-kartes", "pelu-paliktni", "speles", "vr-brilles", "usb-zibatmina", "spelu-kresli", "diskdzini"]);
 // katras jaunās kategorijas apraksts: info funkcija, lauki, kartiņas rinda, salīdzināšanas rindas
 const EXTRA = {
   dzesetaji: { info: coolerInfo, fill: ["_ctype", "_rad", "_fsize", "_rgb", "_color", "_noise", "_nlbl", "_cfm", "_press", "_rpmx", "_pipes", "_cscore", "_tdp"],
@@ -1210,9 +1222,16 @@ const EXTRA = {
     line: (o) => [o._camres, o._fps ? `${o._fps} kadri/s` : ""],
     rows: [["Izšķirtspēja", (o) => o._camres, (o) => (o._camres ? CAMRES.length - CAMRES.indexOf(o._camres) : null), true],
       ["Kadri sekundē", (o) => (o._fps ? `${o._fps}` : null), (o) => o._fps, true], ["Krāsa", (o) => o._color]] },
-  mikrofoni: { info: micInfo, fill: ["_conn"],
-    line: (o) => [o._conn, o._rgb ? "RGB" : "", o._color],
-    rows: [["Pieslēgums", (o) => o._conn], ["Apgaismojums (RGB)", (o) => o._rgb], ["Krāsa", (o) => o._color]] },
+  mikrofoni: { info: micInfo, fill: ["_conn", "_pat", "_bits"],
+    line: (o) => [o._conn, o._pat ? o._pat.split(" (")[0] : "", o._rgb ? "RGB" : ""],
+    rows: [["Pieslēgums", (o) => o._conn], ["Virziens (ko uztver)", (o) => o._pat], ["Ieraksta kvalitāte", (o) => o._bits, (o) => (o._bits ? +((/(\d+)-bit/.exec(o._bits) || [])[1] || 0) * 1000 + +((/([\d,]+) kHz/.exec(o._bits) || [])[1] || "0").replace(",", ".") : null), true],
+      ["Apgaismojums (RGB)", (o) => o._rgb], ["Krāsa", (o) => o._color]] },
+  "spelu-austinas": { info: headsetInfo, fill: ["_aconn", "_mic", "_sur", "_drv", "_hg", "_bh", "_hplat"],
+    line: (o) => [o._conn, o._sur ? "7.1" : "", o._mic ? "ar mikrofonu" : "", o._hplat],
+    rows: [["Savienojums", (o) => (o._conn ? `${o._conn}${o._aconn ? ` (${o._aconn})` : ""}` : o._aconn)], ["Mikrofons", (o) => o._mic], ["Telpiskā skaņa", (o) => o._sur],
+      ["Skaļruņu izmērs", (o) => (o._drv ? `${o._drv} mm` : null), (o) => o._drv, true], ["Svars", (o) => (o._hg ? `${o._hg} g` : null), (o) => o._hg, false],
+      ["Akumulators (bezvadu)", (o) => (o._bh ? `līdz ${o._bh} h` : null), (o) => o._bh, true], ["Konsolei", (o) => o._hplat || "PC (dators)"], ["Apgaismojums (RGB)", (o) => o._rgb], ["Krāsa", (o) => o._color]] },
+  "spelu-kresli": { info: chairInfo, fill: ["_load", "_mat", "_ang", "_arm"], line: (o) => [o._mat, o._load ? `līdz ${o._load} kg` : "", o._arm ? `${o._arm} roku balsti` : "", o._color], rows: [] },
   "kabeli-adapteri": { info: cableInfo, fill: ["_kconn", "_kver"],
     line: (o) => [o._kkind, o._kconn, o._klen ? lenFmt(o._klen) : "", o._kver],
     rows: [["Veids", (o) => o._kkind], ["Savienojums", (o) => o._kconn], ["Garums", (o) => (o._klen ? lenFmt(o._klen) : null)], ["Versija", (o) => o._kver]] },
@@ -1311,6 +1330,13 @@ const FACETS = [
   { id: "bundle", label: "Komplektā", val: (o) => o._bundle, fmt: (v) => v, always: true },
   { id: "kmech", label: "Klaviatūras tips", val: (o) => o._kmech, fmt: (v) => v, sort: bySort(KB_TYPES) },
   { id: "ksize", label: "Izmērs", val: (o) => o._ksize, fmt: (v) => v, sort: bySort(["Pilna izmēra", "96% (kompakta)", "TKL (bez ciparu bloka)", "75%", "65%", "60% (mazā)"]) },
+  { id: "mic", label: "Mikrofons", val: (o) => o._mic, fmt: () => "Ar mikrofonu", always: true },
+  { id: "sur", label: "Telpiskā skaņa", val: (o) => o._sur, fmt: (v) => v, always: true },
+  { id: "hplat", label: "Konsolei", val: (o) => o._hplat, fmt: (v) => v, sort: alpha },
+  { id: "pat", label: "Mikrofona virziens", val: (o) => o._pat, fmt: (v) => v, sort: alpha },
+  { id: "mat", label: "Materiāls", val: (o) => o._mat, fmt: (v) => v, sort: alpha },
+  { id: "load", label: "Maksimālā slodze", val: (o) => o._load, fmt: (v) => `līdz ${v} kg`, num: true },
+  { id: "arm", label: "Roku balsti", val: (o) => o._arm, fmt: (v) => v, sort: alpha },
   { id: "batt", label: "Akumulators", val: (o) => o._batt, fmt: (v) => v, always: true },
   { id: "conn", label: "Savienojums", val: (o) => o._conn, fmt: (v) => v, sort: alpha },
   { id: "hz", label: "Atjaunošanas biežums", val: (o) => o._hz, fmt: (v) => `${v} Hz`, num: true },
@@ -1386,7 +1412,6 @@ const FACETS = [
   { id: "dvi", label: "DVI", val: port("dvi"), fmt: portFmt, num: true },
   { id: "vga", label: "VGA (D-Sub)", val: port("vga"), fmt: portFmt, num: true },
   { id: "shop", label: "Veikals", val: (o) => o.shop, fmt: (v) => shopName(v), sort: alpha },
-  { id: "stock", label: "Pieejamība", val: (o) => (o.in_stock ? "y" : null), fmt: () => "Tikai pieejams uzreiz", always: true },
 ];
 const getFilters = (cat) => { try { const f = JSON.parse(sessionStorage.getItem(`flt-${cat}`)) || {}; if (f.seg) f.seg = f.seg.map((v) => (v === "Galddatoram" ? "Stacionāram datoram" : v)); if (f.use) f.use = f.use.map((v) => (v === "Spēlēm (ātrs)" ? "Spēlēm" : v)); if (f.pack) f.pack = f.pack.map((v) => (v.startsWith("BOX") ? "Ar kasti" : v.startsWith("Tray") ? "Bez kastes" : v)); return f; } catch { return {}; } };
 const setFilters = (cat, f) => sessionStorage.setItem(`flt-${cat}`, JSON.stringify(f));
@@ -1883,7 +1908,6 @@ function viewProduct(cat, key, vram = 0) {
       ${imgWell(offerImgs(cat, p, o), o.title, "sm", cat)}
       <div class="o-main"><div class="o-title">${esc(o.title)}</div>
         <div class="o-meta">
-        <span class="stock ${o.in_stock ? "y" : "n"}">${o.in_stock ? "● Pieejams" : "● Pasūtāms"}</span>
         ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${o._bundle ? `<span class="chip">${esc(o._bundle)}</span>` : ""}${lowPrice(o) ? lowWarn : ""}</div>
         ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
       <div class="o-shop">${shopBadge(o.shop, true)}</div>
@@ -2036,7 +2060,6 @@ function viewOfferCompare() {
   const base = [
     ["Cena", (it) => eur(it.o.price), num((it) => it.o.price, false)],
     ["Veikals", (it) => esc(shopName(it.o.shop)), () => false],
-    ["Pieejamība", (it) => (it.o.in_stock ? '<span class="stock y">● Pieejams</span>' : '<span class="stock n">● Pasūtāms</span>'), () => false],
     ["Ražotājs", (it) => esc(v(it.o._brand !== undefined ? it.o._brand : it.o.brand)), () => false],
   ];
   const cs = (it) => state.cpu[it.key] || {};

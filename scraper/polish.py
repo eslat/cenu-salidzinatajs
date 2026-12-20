@@ -33,9 +33,14 @@ _PL = [(re.compile(rx, re.I), lv) for rx, lv in PL_WORDS]
 _PL_LEFT = re.compile(r"\S*[ąćęłńśźżĄĆĘŁŃŚŹŻ]\S*")
 
 
+_SHOP_NOTES = re.compile(r"\*[^*]{2,40}\*|\bIR UZ VIETAS!?|\bAKCIJA!?|\bJAUNUMS!?|\bTOP PRECE!?", re.I)
+
+
 def de_pl(t: str) -> str:
+    """Poļu vārdi -> latviski, neiztulkotie izmesti; arī veikalu piezīmes ("*IR UZ VIETAS!*") ārā."""
     if not t:
         return t
+    t = _SHOP_NOTES.sub(" ", t)
     for rx, lv in _PL:
         t = rx.sub(lv, t)
     t = _PL_LEFT.sub("", t)  # neiztulkotie poļu vārdi

@@ -501,12 +501,123 @@ def extract_router_specs(html: str) -> dict:
     return out
 
 
+# --- austiņas, mikrofoni, krēsli ---
+def _aconn(v):
+    out = []
+    for name, rx in (("Bluetooth", r"bluetooth|\bbt\b"), ("2,4 GHz bezvadu", r"2[.,]4\s?ghz|dongle|lightspeed|hyperspeed|wireless|bezvadu"),
+                     ("USB", r"\busb\b|usb-?c"), ("3,5 mm", r"3[.,]5\s?mm|mini-?jack|jack"), ("XLR", r"\bxlr\b")):
+        if re.search(rx, v, re.I):
+            out.append(name)
+    return ", ".join(out) or None
+
+
+def _yesno(v):
+    if re.search(r"\b(nav|nē|no|none|brak)\b", v, re.I):
+        return None
+    if re.search(r"noņem|detach|atvieno|odłącz", v, re.I):
+        return "Ir (noņemams)"
+    return "Ir" if re.search(r"\b(ir|jā|yes|tak)\b|mikrofons|microphone|boom|iebūvēt", v, re.I) else None
+
+
+def _surround(v):
+    return "7.1 telpiskā skaņa" if re.search(r"7[.,]1", v) else ("Telpiskā skaņa" if re.search(r"surround|telpisk|spatial|3d", v, re.I) else None)
+
+
+def _driver(v):
+    m = re.search(r"(\d{2})\s*mm", v, re.I)
+    return int(m.group(1)) if m and 20 <= int(m.group(1)) <= 70 else None
+
+
+def _gweight(v):
+    m = re.search(_NUM + r"\s*(kg|g)\b", v, re.I)
+    if not m:
+        return None
+    x = _f(m.group(1)) * (1000 if m.group(2).lower() == "kg" else 1)
+    return round(x) if 50 <= x <= 1500 else None
+
+
+def _hours(v):
+    xs = [int(x) for x in re.findall(r"(\d{1,3})\s*(?:h\b|st\b|stund|hour|godz)", v, re.I) if 1 <= int(x) <= 400]
+    return max(xs) if xs else None
+
+
+def _pattern(v):
+    for name, rx in (("Kardioīda (uztver no priekšas)", r"cardio|kardio|nier"), ("Visvirziena", r"omni|visvirzien|dookoln"),
+                     ("Divvirzienu", r"bi-?directional|figure.?8|divvirzien|ósemk"), ("Stereo", r"stereo")):
+        if re.search(rx, v, re.I):
+            return name
+    return None
+
+
+def _bits(v):
+    b = re.search(r"(16|24|32)\s*-?\s*bit", v, re.I)
+    k = re.search(r"(44[.,]1|48|96|192)\s*k\s?hz", v, re.I)
+    return " / ".join(x for x in ((b.group(1) + "-bit") if b else "", (k.group(1).replace(".", ",") + " kHz") if k else "") if x) or None
+
+
+def _kgload(v):
+    m = re.search(r"(\d{2,3})\s*kg", v, re.I)
+    return int(m.group(1)) if m and 80 <= int(m.group(1)) <= 250 else None
+
+
+def _material(v):
+    for name, rx in (("Ekoāda", r"eko|eco|pu\b|pu leather|mākslīg|syntet|skóra ekolog"), ("Āda", r"\bāda\b|leather|skóra"),
+                     ("Audums", r"audum|fabric|tekstil|materiał|tkanin"), ("Sietiņš (mesh)", r"mesh|siet")):
+        if re.search(rx, v, re.I):
+            return name
+    return None
+
+
+def _angle(v):
+    xs = [int(x) for x in re.findall(r"(\d{2,3})\s*(?:°|grād|deg)", v, re.I) if 90 <= int(x) <= 180]
+    return max(xs) if xs else None
+
+
+def _armrest(v):
+    m = re.search(r"\b([1-6])\s?D\b", v)
+    return f"{m.group(1)}D" if m else None
+
+
+HEADSET_FIELDS = [
+    ("aconn", r"savienojum|pieslēg|connect|interfeis|interface|łączno|komunikac", _aconn),
+    ("mic", r"mikrofon|microphone", _yesno),
+    ("surround", r"telpisk|surround|skaņas sistēma|virtuāl", _surround),
+    ("driver", r"skaļruņ|draiver|driver|membrān|przetwornik|dinamiķ", _driver),
+    ("weight", r"svars|weight|waga|masa", _gweight),
+    ("battery", r"akumulator|battery|baterij|darbības laiks|darba laiks|czas pracy", _hours),
+]
+MIC_FIELDS = [
+    ("aconn", r"savienojum|pieslēg|connect|interfeis|interface|łączno", _aconn),
+    ("pattern", r"virzien|polar|pattern|charakterystyk|kapsul", _pattern),
+    ("bits", r"izšķirtspēj|bit|sample|diskretiz|rozdzielczo|próbkow", _bits),
+]
+CHAIR_FIELDS = [
+    ("load", r"slodz|max.*svar|maksimālais svars|nestspēj|load|max(?:imum)? weight|obciążen|udźwig", _kgload),
+    ("material", r"materiāl|apdare|pārklāj|material|tapicer|obicie", _material),
+    ("angle", r"atzveltn|atgāz|reclin|odchyl|slīpum", _angle),
+    ("arm", r"roku balst|elkoņ|armrest|podłokiet", _armrest),
+]
+
+
+def extract_headset_specs(html: str) -> dict:
+    return _extract_by(HEADSET_FIELDS, html, (("surround", r"(7[.,]1\s?(?:surround|telpisk|virtual)?)", _surround), ("driver", r"(\d{2}\s*mm\s*(?:driver|draiver|skaļru))", _driver)))
+
+
+def extract_mic_specs(html: str) -> dict:
+    return _extract_by(MIC_FIELDS, html, (("pattern", r"(cardioid|kardioīd\w*|omnidirectional|bidirectional)", _pattern), ("bits", r"(\d{2}\s*-?\s*bit\s*/\s*\d{2,3}(?:[.,]\d)?\s*k\s?hz)", _bits)))
+
+
+def extract_chair_specs(html: str) -> dict:
+    return _extract_by(CHAIR_FIELDS, html, (("arm", r"\b([1-6]\s?D)\s*(?:roku|armrest|podłok)", _armrest),))
+
+
 EXTRACTORS = {"videokartes": extract_specs, "dzesetaji": extract_cooler_specs, "spelu-peles": extract_mouse_specs, "spelu-klaviaturas": extract_keyboard_specs,
               "monitori": extract_monitor_specs, "portativie-datori": extract_laptop_specs, "spelu-datori": extract_laptop_specs,
-              "ruteri": extract_router_specs}
+              "ruteri": extract_router_specs, "spelu-austinas": extract_headset_specs, "mikrofoni": extract_mic_specs, "spelu-kresli": extract_chair_specs}
 
 
-def update_details(data: dict, shops: dict, category=("videokartes", "dzesetaji", "spelu-peles", "spelu-klaviaturas", "monitori", "portativie-datori", "spelu-datori", "ruteri"),
+def update_details(data: dict, shops: dict, category=("videokartes", "dzesetaji", "spelu-peles", "spelu-klaviaturas", "monitori", "portativie-datori", "spelu-datori", "ruteri",
+                                                         "spelu-austinas", "mikrofoni", "spelu-kresli"),
                    path: Path = DETAILS, limit: int = PER_SHOP_LIMIT) -> dict:
     cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     today = date.today()
