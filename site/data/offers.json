@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:30:40+00:00",
+ "updated_at": "2026-12-20T00:59:46+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -21410,7 +21410,7 @@
       "price": 145.0,
       "url": "https://www.m79.lv/p/products/149280/Procesori/AMD/100-100000927BOX",
       "shop_sku": "149280",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD100-100000927BOX_1492800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/AMD100-100000927BOX_1492800.webp",
       "mpn": "100-100000927BOX",
@@ -44993,7 +44993,7 @@
       "price": 271.0,
       "url": "https://www.m79.lv/p/products/104107/Operativa+atmina+(RAM)/G.Skill/F4-3200C16D-32GIS",
       "shop_sku": "104107",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C16D-32GIS_1041070.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C16D-32GIS_1041070.webp",
       "mpn": "F4-3200C16D-32GIS",
@@ -51552,6 +51552,28 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/G.SkillF3-1600C9D-16GRSL_1081040.webp"
    },
    {
+    "key": "mpn-f31600c9s8grsl",
+    "name": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+    "offers": [
+     {
+      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+      "model_hint": "Iekšējās atmiņas tips: DDR3 Atmiņas formas standarts: 204-pin SO-DIMM Komponente: Portatīvais dators Iekšējā atmiņa: 8 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 8 GB | G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+      "price": 49.0,
+      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
+      "shop_sku": "116356",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "mpn": "F3-1600C9S-8GRSL",
+      "shop": "m79",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 49.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp"
+   },
+   {
     "key": "mpn-f42400c16s8grs",
     "name": "G.Skill Ripjaws F4-2400C16S-8GRS atmiņas moduli",
     "offers": [
@@ -53136,39 +53158,6 @@
     "min_price": 92.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_70998_1.jpg"
-   },
-   {
-    "key": "mpn-f31600c9s8grsl",
-    "name": "G.skill Ripjaws 8GB 1600 MHz",
-    "offers": [
-     {
-      "title": "G.skill Ripjaws 8GB 1600 MHz",
-      "price": 48.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-ripjaws-8gb-1600-mhz",
-      "shop_sku": "83341",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83341_1.png",
-      "mpn": "F3-1600C9S-8GRSL",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     },
-     {
-      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-      "model_hint": "Iekšējās atmiņas tips: DDR3 Atmiņas formas standarts: 204-pin SO-DIMM Komponente: Portatīvais dators Iekšējā atmiņa: 8 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 8 GB | G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-      "price": 49.0,
-      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
-      "shop_sku": "116356",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "mpn": "F3-1600C9S-8GRSL",
-      "shop": "m79",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 48.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83341_1.png"
    },
    {
     "key": "mpn-f43600c18q128gvk",
@@ -58874,17 +58863,6 @@
       "brand": "Kingston"
      },
      {
-      "title": "Operatīvā atmiņa Kingston Fury Beast EXPO 16GB Black",
-      "price": 401.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-expo-16gb-black-kf556c36bbek2-16",
-      "shop_sku": "103209",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_103209_1.jpg",
-      "mpn": "KF556C36BBEK2-16",
-      "shop": "balticdata",
-      "brand": "Kingston"
-     },
-     {
       "title": "Kingston FURY Beast Black (EXPO + XMP), DDR5, 16GB, 5600MT/s CL36, Kit of 2",
       "price": 415.59,
       "url": "https://www.dateks.lv/cenas/atmina-ram/931052-kingston-fury-beast-black-expo-xmp-ddr5-16gb-5600mt-s-cl36-kit-of-2",
@@ -58897,7 +58875,7 @@
      }
     ],
     "min_price": 397.0,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Kingston_TechnologyKF556C36BBEK2-16_1858560.webp"
    },
    {
@@ -60549,6 +60527,17 @@
     "name": "Kingston FURY Beast RGB Black, DDR5, 32GB, 5200MT/s, CL40, Kit of 2",
     "offers": [
      {
+      "title": "Kingston Fury Beast RGB 2 x 16GB",
+      "price": 765.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-rgb-2-x-16gb-kf552c40bbak2-32",
+      "shop_sku": "93583",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_93583_1.jpg",
+      "mpn": "KF552C40BBAK2-32",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
       "title": "Kingston FURY Beast RGB Black, DDR5, 32GB, 5200MT/s, CL40, Kit of 2",
       "price": 772.11,
       "url": "https://www.dateks.lv/cenas/atmina-ram/861650-kingston-fury-beast-rgb-black-ddr5-32gb-5200mt-s-cl40-kit-of-2",
@@ -60571,9 +60560,9 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 772.11,
-    "shop_count": 2,
-    "image": "https://www.dateks.lv/images/pic/400/400/436/1225.jpg"
+    "min_price": 765.95,
+    "shop_count": 3,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_93583_1.jpg"
    },
    {
     "key": "mpn-kf552c40bba32",
@@ -61359,6 +61348,37 @@
     "min_price": 1024.43,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr4-64-gb-3600mhz-cl18-kf436c18bbk2-64.spm.3376241-m1f.jpeg"
+   },
+   {
+    "key": "mpn-kf552c40bbk264",
+    "name": "Kingston Fury Beast 2 x 32 GB Black",
+    "offers": [
+     {
+      "title": "Kingston Fury Beast 2 x 32 GB Black",
+      "price": 1544.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-2-32-gb-black-kf552c40bbk2-64",
+      "shop_sku": "90499",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg",
+      "mpn": "KF552C40BBK2-64",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
+      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
+      "price": 1574.02,
+      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
+      "shop_sku": "3487290",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
+      "brand_hint": "Urmet",
+      "shop": "eltek",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 1544.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg"
    },
    {
     "key": "mpn-kf436c18bb32",
@@ -62154,26 +62174,6 @@
     "min_price": 807.41,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-32-gb-6000mhz-cl30-kf560c30bwek2-32.spm.5886715-m1B.jpeg"
-   },
-   {
-    "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64",
-    "name": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
-    "offers": [
-     {
-      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
-      "price": 1574.02,
-      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
-      "shop_sku": "3487290",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
-      "brand_hint": "Urmet",
-      "shop": "eltek",
-      "brand": "Kingston"
-     }
-    ],
-    "min_price": 1574.02,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg"
    },
    {
     "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk4-64",
@@ -67182,26 +67182,6 @@
     "min_price": 1111.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109282_1.jpg"
-   },
-   {
-    "key": "mpn-f55600s4040a16gx1rs",
-    "name": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
-    "offers": [
-     {
-      "title": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
-      "price": 328.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-ripjaws-16gb-f5-5600s4040a16gx1-rs",
-      "shop_sku": "118735",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_118735_1.jpg",
-      "mpn": "F5-5600S4040A16GX1-RS",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 328.95,
-    "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_118735_1.jpg"
    },
    {
     "key": "mpn-f54800s3434a16gx1rs",
@@ -75272,7 +75252,7 @@
    },
    {
     "key": "mpn-sp008gbsfu266x02",
-    "name": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
+    "name": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
     "offers": [
      {
       "title": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
@@ -75286,10 +75266,21 @@
       "mpn": "SP008GBSFU266X02",
       "shop": "m79",
       "brand": "Silicon Power"
+     },
+     {
+      "title": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
+      "price": 68.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/silicon-power-sp008gbsfu266x02-8gb-2666-mhz",
+      "shop_sku": "83148",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83148_1.png",
+      "mpn": "SP008GBSFU266X02",
+      "shop": "balticdata",
+      "brand": "Silicon Power"
      }
     ],
     "min_price": 65.0,
-    "shop_count": 1,
+    "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP008GBSFU266X02_1192000.webp"
    },
    {
@@ -101698,7 +101689,7 @@
       "price": 190.0,
       "url": "https://www.m79.lv/p/products/103302/SSD+diski/Samsung/MZ-77E500B=EU",
       "shop_sku": "103302",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-77E500B_EU_1033020.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SamsungMZ-77E500B_EU_1033020.webp",
       "mpn": "MZ-77E500B/EU",
@@ -112782,20 +112773,21 @@
     "name": "ASRock A520M Phantom 4",
     "offers": [
      {
-      "title": "ASRock A520M Pro4",
-      "price": 96.23,
-      "url": "https://www.dateks.lv/cenas/sistemplates-amd-procesoriem/600282-asrock-a520m-pro4",
-      "shop_sku": "600282",
+      "title": "Asrock A520M Phantom Gaming 4 AMD A520 Socket A",
+      "price": 91.0,
+      "url": "https://www.m79.lv/p/products/486082/Matesplates/Asrock/90-MXBEK0-A0UAYZ",
+      "shop_sku": "486082",
       "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/667/779.jpg",
-      "mpn": "A520M Pro4",
-      "shop": "dateks",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Asrock90-MXBEK0-A0UAYZ_4860820.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Asrock90-MXBEK0-A0UAYZ_4860820.webp",
+      "mpn": "90-MXBEK0-A0UAYZ",
+      "shop": "m79",
       "brand": "ASRock"
      }
     ],
-    "min_price": 83.69,
-    "shop_count": 3,
-    "image": "https://www.eltek.lv/i/motherboard-a520m-pro4-am4-4ddr4-hdmi-dp-vga-m-2-matx.spm.7125788-m1a.jpeg"
+    "min_price": 91.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Asrock90-MXBEK0-A0UAYZ_4860820.webp"
    },
    {
     "key": "mb-asrock-a520mpro4",
@@ -130932,7 +130924,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -131711,7 +131703,7 @@
       "price": 169.0,
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
@@ -167820,6 +167812,18 @@
     "name": "MSI A750GL",
     "offers": [
      {
+      "title": "MAG A750GL PCIE5 II 750W",
+      "price": 92.0,
+      "url": "https://www.m79.lv/p/products/154229/Barosanas+bloki+(PSU)/MSI/MAG+A750GL+PCIE5+II",
+      "shop_sku": "154229",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_A750GL_PCIE5_II_1542290.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/MSIMAG_A750GL_PCIE5_II_1542290.webp",
+      "mpn": "MAG A750GL PCIE5 II",
+      "shop": "m79",
+      "brand": "MSI"
+     },
+     {
       "title": "MSI MAG A750GL PCIE5 II 750W (306-7ZP8E11-CE0)",
       "price": 101.13,
       "url": "https://www.eltek.lv/zasilacz-msi-mag-a750gl-pcie5-ii-750w-306-7zp8e11-ce0.4277646.p",
@@ -167828,18 +167832,6 @@
       "image": "https://www.eltek.lv/i/.spm.7060897-m1U.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
-      "brand": "MSI"
-     },
-     {
-      "title": "MAG A750GL PCIE5 II 750W",
-      "price": 110.0,
-      "url": "https://www.m79.lv/p/products/154229/Barosanas+bloki+(PSU)/MSI/MAG+A750GL+PCIE5+II",
-      "shop_sku": "154229",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_A750GL_PCIE5_II_1542290.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSIMAG_A750GL_PCIE5_II_1542290.webp",
-      "mpn": "MAG A750GL PCIE5 II",
-      "shop": "m79",
       "brand": "MSI"
      },
      {
@@ -167920,9 +167912,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 101.13,
+    "min_price": 92.0,
     "shop_count": 5,
-    "image": "https://www.eltek.lv/i/.spm.7060897-m1U.jpeg"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_A750GL_PCIE5_II_1542290.webp"
    },
    {
     "key": "psu-msi-a750gls",
@@ -167980,6 +167972,18 @@
     "name": "MSI A850GL",
     "offers": [
      {
+      "title": "MSI MAG A850GL PCIE5 II barošanas bloks 850 W 2",
+      "price": 96.0,
+      "url": "https://www.m79.lv/p/products/402915466/Barosanas+bloki+(PSU)/MSI/MAG+A850GL+PCIE5+II",
+      "shop_sku": "402915466",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_MAG_A850GL_PCIE5_II_14504304_0_14504304_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_MAG_A850GL_PCIE5_II_14504304_0_14504304_0_f.webp",
+      "mpn": "MAG A850GL PCIE5 II",
+      "shop": "m79",
+      "brand": "MSI"
+     },
+     {
       "title": "MSI MAG A850GL PCIE5 II 850W (306-7ZP8D11-CE0)",
       "price": 110.09,
       "url": "https://www.eltek.lv/zasilacz-msi-mag-a850gl-pcie5-ii-850w-306-7zp8d11-ce0.4263258.p",
@@ -167999,18 +168003,6 @@
       "image": "https://www.eltek.lv/i/msi-barosanas-bloks-850w.spm.6975860-m1P.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
-      "brand": "MSI"
-     },
-     {
-      "title": "MSI MAG A850GL PCIE5 II barošanas bloks 850 W 2",
-      "price": 119.0,
-      "url": "https://www.m79.lv/p/products/402915466/Barosanas+bloki+(PSU)/MSI/MAG+A850GL+PCIE5+II",
-      "shop_sku": "402915466",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_MAG_A850GL_PCIE5_II_14504304_0_14504304_0_f.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSI_MAG_A850GL_PCIE5_II_14504304_0_14504304_0_f.webp",
-      "mpn": "MAG A850GL PCIE5 II",
-      "shop": "m79",
       "brand": "MSI"
      },
      {
@@ -168125,9 +168117,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 110.09,
+    "min_price": 96.0,
     "shop_count": 5,
-    "image": "https://www.eltek.lv/i/.spm.7060896-m1c.jpeg"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSI_MAG_A850GL_PCIE5_II_14504304_0_14504304_0_f.webp"
    },
    {
     "key": "psu-msi-a850gls",
@@ -209161,6 +209153,18 @@
     "name": "MSI MAG PANO 100R PZ",
     "offers": [
      {
+      "title": "MSI MAG Pano 100R PZ Midi Tower, melns",
+      "price": 86.0,
+      "url": "https://www.m79.lv/p/products/151644/Datoru+korpusi/MSI/MAG+PANO+100R+PZ",
+      "shop_sku": "151644",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_PANO_100R_PZ_1516440.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/MSIMAG_PANO_100R_PZ_1516440.webp",
+      "mpn": "MAG PANO 100R PZ",
+      "shop": "m79",
+      "brand": "MSI"
+     },
+     {
       "title": "MSI MAG Pano 100R PZ Midi Tower Balts",
       "price": 94.0,
       "url": "https://www.m79.lv/p/products/750448/Datoru+korpusi/MSI/MAG+PANO+100R+PZ+WHITE",
@@ -209181,18 +209185,6 @@
       "image": "https://www.eltek.lv/i/msi-mag-pano-100r-pz-enclosure.spm.6288935-m1P.jpeg",
       "brand_hint": "MSI",
       "shop": "eltek",
-      "brand": "MSI"
-     },
-     {
-      "title": "MSI MAG Pano 100R PZ Midi Tower, melns",
-      "price": 116.0,
-      "url": "https://www.m79.lv/p/products/151644/Datoru+korpusi/MSI/MAG+PANO+100R+PZ",
-      "shop_sku": "151644",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_PANO_100R_PZ_1516440.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/MSIMAG_PANO_100R_PZ_1516440.webp",
-      "mpn": "MAG PANO 100R PZ",
-      "shop": "m79",
       "brand": "MSI"
      },
      {
@@ -209251,9 +209243,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 94.0,
+    "min_price": 86.0,
     "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_PANO_100R_PZ_WHITE_7504480.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/MSIMAG_PANO_100R_PZ_1516440.webp"
    },
    {
     "key": "m-msi-magpano110r",
@@ -213587,7 +213579,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/151567/Datoru+korpusi/Lian+Li/O11DERGBW",
       "shop_sku": "151567",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiPC-O11DERGBW_1515670.webp",
       "mpn": "O11DERGBW",
@@ -270229,7 +270221,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/402944343/Datoru+dzesetaji/Thermalright/Assassin+X+120+Refined+SE",
       "shop_sku": "402944343",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "mpn": "Assassin X 120 Refined SE",
@@ -270312,7 +270304,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -308876,7 +308868,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
