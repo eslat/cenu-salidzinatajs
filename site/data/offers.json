@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:55:37+00:00",
+ "updated_at": "2026-12-20T14:25:46+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -44044,17 +44044,6 @@
     "name": "G.SKILL Aegis 5 (EXPO + XMP), DDR5, 32GB, 5600MT/s, CL36, Single stick",
     "offers": [
      {
-      "title": "Operatīvā atmiņa G.Skill Aegis 5 32GB Black",
-      "price": 687.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-aegis-5-32gb-black-f5-5600j3636d32gx1-is",
-      "shop_sku": "124282",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124282_1.webp",
-      "mpn": "F5-5600J3636D32GX1-IS",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     },
-     {
       "title": "G.SKILL Aegis 5 (EXPO + XMP), DDR5, 32GB, 5600MT/s, CL36, Single stick",
       "price": 724.6,
       "url": "https://www.dateks.lv/cenas/atmina-ram/1191979-g-skill-aegis-5-expo-xmp-ddr5-32gb-5600mt-s-cl36-single-stick",
@@ -44066,9 +44055,9 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 687.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124282_1.webp"
+    "min_price": 724.6,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/348/1880.jpg"
    },
    {
     "key": "mpn-f56000j3636f16gx2is",
@@ -61115,6 +61104,37 @@
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr4-64-gb-3600mhz-cl18-kf436c18bbk2-64.spm.3376241-m1f.jpeg"
    },
    {
+    "key": "mpn-kf552c40bbk264",
+    "name": "Kingston Fury Beast 2 x 32 GB Black",
+    "offers": [
+     {
+      "title": "Kingston Fury Beast 2 x 32 GB Black",
+      "price": 1544.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-2-32-gb-black-kf552c40bbk2-64",
+      "shop_sku": "90499",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg",
+      "mpn": "KF552C40BBK2-64",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
+      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
+      "price": 1575.22,
+      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
+      "shop_sku": "3487290",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
+      "brand_hint": "Urmet",
+      "shop": "eltek",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 1544.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg"
+   },
+   {
     "key": "mpn-kf436c18bb32",
     "name": "Kingston Fury Beast 32GB Black",
     "offers": [
@@ -61887,26 +61907,6 @@
     "min_price": 808.04,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-32-gb-6000mhz-cl30-kf560c30bwek2-32.spm.5886715-m1B.jpeg"
-   },
-   {
-    "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64",
-    "name": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
-    "offers": [
-     {
-      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
-      "price": 1575.22,
-      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
-      "shop_sku": "3487290",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
-      "brand_hint": "Urmet",
-      "shop": "eltek",
-      "brand": "Kingston"
-     }
-    ],
-    "min_price": 1575.22,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg"
    },
    {
     "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk4-64",
@@ -80533,7 +80533,7 @@
       "price": 75.0,
       "url": "https://www.m79.lv/p/products/402926043/SSD+diski/ADATA/ASU650SS-512GT-R",
       "shop_sku": "402926043",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "mpn": "ASU650SS-512GT-R",
@@ -90486,7 +90486,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -101205,7 +101205,7 @@
       "price": 190.0,
       "url": "https://www.m79.lv/p/products/103302/SSD+diski/Samsung/MZ-77E500B=EU",
       "shop_sku": "103302",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-77E500B_EU_1033020.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SamsungMZ-77E500B_EU_1033020.webp",
       "mpn": "MZ-77E500B/EU",
@@ -135281,7 +135281,7 @@
       "price": 135.0,
       "url": "https://www.m79.lv/p/products/401892042/Matesplates/Gigabyte/B860M+EAGLE+V2",
       "shop_sku": "401892042",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B860M_EAGLE_V2_548579_0_fdd88c5012fcce98ed8f9f760be7fa355e099ba1.webp",
       "mpn": "B860M EAGLE V2",
@@ -195664,7 +195664,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/667547/Datoru+korpusi/GENESIS/NPC-2172",
       "shop_sku": "667547",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2172_6675470.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2172_6675470.webp",
       "mpn": "NPC-2172",
@@ -206145,7 +206145,7 @@
       "price": 262.0,
       "url": "https://www.m79.lv/p/products/714854/Datoru+korpusi/Lian+Li/O11DEXL-W",
       "shop_sku": "714854",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiO11DEXL-W_7148540.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiO11DEXL-W_7148540.webp",
       "mpn": "O11DEXL-W",
@@ -268216,7 +268216,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/402944343/Datoru+dzesetaji/Thermalright/Assassin+X+120+Refined+SE",
       "shop_sku": "402944343",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "mpn": "Assassin X 120 Refined SE",
@@ -303544,7 +303544,7 @@
       "price": 4.8,
       "url": "https://www.m79.lv/p/products/154048/Termopasta+datoram/Gembird/TG-G3.0-01",
       "shop_sku": "154048",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GembirdTG-G30-01_1540480.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GembirdTG-G30-01_1540480.webp",
       "mpn": "TG-G3.0-01",
@@ -381898,7 +381898,6 @@
       "shop_sku": "957119",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/adata-hd710-pro-external-hard-drive-5-tb-black.spm.2889095-m1M.jpeg",
-      "brand_hint": "ADATA",
       "shop": "eltek",
       "brand": "ADATA"
      }
@@ -382584,7 +382583,6 @@
       "shop_sku": "934510",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/adata-hd710-pro-external-hard-drive-1-tb-2-5-micro-usb-b-3-2-gen-1-3-1-gen-1-black-yellow.spm.2884787-m1P.jpeg",
-      "brand_hint": "ADATA",
       "shop": "eltek",
       "brand": "ADATA"
      },
@@ -388652,7 +388650,7 @@
       "url": "https://www.eltek.lv/dysk-hdd-wd-elements-portable-2tb-wdbu6y0020bbk-wesn.85277.p",
       "shop_sku": "85277",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/nofoto.m.jpeg",
+      "image": "https://www.eltek.lv/i/western-digital-elements-portable-external-hard-drive-2-tb-5400-rpm-2-5-micro-usb-b-3-2-gen-2-3-1-gen-2-black.spm.7745655-m1Z.jpeg",
       "shop": "eltek",
       "brand": "Western Digital"
      },
@@ -397343,6 +397341,26 @@
     "image": "https://www.dateks.lv/images/pic/400/400/324/1438.jpg"
    },
    {
+    "key": "mpn-podmicw",
+    "name": "Rode PodMic, White",
+    "offers": [
+     {
+      "title": "Rode PodMic, White",
+      "price": 110.67,
+      "url": "https://www.dateks.lv/cenas/mikrofoni/1008223-rode-podmic-white",
+      "shop_sku": "1008223",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/462/1773.jpg",
+      "mpn": "PODMICW",
+      "shop": "dateks",
+      "brand": "Rode"
+     }
+    ],
+    "min_price": 110.67,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/462/1773.jpg"
+   },
+   {
     "key": "mpn-vmgoiih",
     "name": "Rode VideoMic GO II Helix",
     "offers": [
@@ -397548,7 +397566,7 @@
     "offers": [
      {
       "title": "Rode Wireless PRO, Black",
-      "price": 316.05,
+      "price": 306.15,
       "url": "https://www.dateks.lv/cenas/mikrofoni/998738-rode-wireless-pro-black",
       "shop_sku": "998738",
       "in_stock": true,
@@ -397558,7 +397576,7 @@
       "brand": "Rode"
      }
     ],
-    "min_price": 316.05,
+    "min_price": 306.15,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/034/1498.jpg"
    },
