@@ -611,14 +611,21 @@ function productCard(p) {
         ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}</div>
     </div></a>`);
 }
-// parametru rindā nerādām to, kas jau ir nosaukumā (piem. "160 W", ja nosaukumā "160W"); tukšu rindu izmetam
-const normTxt = (x) => x.toLowerCase().replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/(\d),(\d)/g, "$1.$2").replace(/[\s,]+/g, "").replace(/(?:''|”|″|inch(?:es)?|collas)/g, '"');
+// parametri (piem. "160 W", collas, GB) paliek rindā zem nosaukuma, bet no paša nosaukuma tos izņemam
+const unEsc = (x) => x.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+const itemRx = (t) => {
+  const body = [...t.trim()].map((ch, k, a) => (/\s/.test(ch) ? "\\s*" : /[.,]/.test(ch) && /\d/.test(a[k - 1] || "") && /\d/.test(a[k + 1] || "") ? "[.,]" : ch === '"' ? `(?:"|”|″|''|\\s?(?:inch(?:es)?|collas))` : ch.replace(/[.*+?^${}()|[\]\\/-]/g, "\\$&"))).join("");
+  return new RegExp(`(?<![\\w.])${body}(?![\\w])`, "i");
+};
 function dropKnown(name, html) {
-  const n = normTxt(name);
-  return html.replace(/<div class="specline">(.*?)<\/div>/g, (m, body) => {
-    const keep = body.split(" · ").filter((t) => t.includes("<") || !n.includes(normTxt(t)));
-    return keep.length ? `<div class="specline">${keep.join(" · ")}</div>` : "";
-  });
+  let nm = name;
+  const items = [...html.matchAll(/<div class="specline">(.*?)<\/div>/g)].flatMap((m) => m[1].split(" · ")).filter((t) => !t.includes("<")).map(unEsc);
+  // "8 GB RAM" → arī "8 GB"; "Intel Core i5-10310U" → arī "i5-10310U"
+  const cands = items.flatMap((t) => [t, (t.match(/^\d[\d.,]*\s?(?:GB|TB|MB|W|Hz|MHz|mm|kg)\b/i) || [])[0], (t.match(/\b(?:i[3579]-\d{4,5}\w*|Ultra [579] \d{3}\w*|Ryzen [3579] \d{4}\w*)/i) || [])[0]]).filter(Boolean);
+  for (const t of cands) if (/\d/.test(t) && t.length <= 24) { try { nm = nm.replace(itemRx(t), " "); } catch (e) { /* nederīgs raksts – izlaižam */ } }
+  nm = nm.replace(/\(\s*\)/g, "").replace(/\s{2,}/g, " ").replace(/\s+([,.)])/g, "$1").replace(/,(?:\s*,)+/g, ",").replace(/,\s*\(/g, " (").replace(/^[\s,;\-–/]+|[\s,;\-–/]+$/g, "").trim();
+  if (nm.length < 4 || nm === name) return html;
+  return html.replace(`<div class="name">${esc(name)}</div>`, `<div class="name" title="${esc(name)}">${esc(nm)}</div>`);
 }
 
 function viewHome() {
