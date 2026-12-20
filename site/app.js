@@ -1946,7 +1946,13 @@ function sparkHtml(cat, key, days) {
   const line = s.map((p, i) => `${i ? "L" : "M"}${X(+p.d).toFixed(1)},${Y(p.v).toFixed(1)}`).join("");
   const pts = s.map((p) => [+(X(+p.d) / W * 100).toFixed(2), +(Y(p.v) / H * 100).toFixed(2), p.v, p.d.toLocaleDateString("lv-LV").replace(/\.$/, "")]);
   return `<div class="spark-wrap" data-pts='${JSON.stringify(pts)}'><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" class="spark-svg"><path d="${line}L${W},${H}L0,${H}Z" class="spark-fill"/><path d="${line}" class="spark-line"/></svg>
-    <div class="sp-x" hidden></div><div class="sp-dot" hidden></div><div class="sp-tip" hidden></div></div>`;
+    <div class="sp-x" hidden></div><div class="sp-dot" hidden></div><div class="sp-tip" hidden></div></div>${flatNote(cat, key, ys)}`;
+}
+// taisna līnija mulsina – paskaidrojam, ka cena nav mainījusies un kopš kura laika vēsture tiek krāta
+function flatNote(cat, key, ys) {
+  if (Math.max(...ys) - Math.min(...ys) > 0.005) return "";
+  const all = series(cat, key), from = key === "__sel" && all.length === 2 ? all[1] : all[0];
+  return `<div class="spark-note">Cena nav mainījusies: ${eur(ys[0])}. Cenas vācam kopš ${from ? from.d.toLocaleDateString("lv-LV").replace(/\.$/, "") : "šodienas"}.</div>`;
 }
 // mazā grafika kursors: punktēta līnija, punkts un cena ar datumu
 function bindSpark(root) {
@@ -2036,7 +2042,8 @@ function viewProduct(cat, key, vram = 0) {
   // augšā rāda izvēlēto konkrēto karti (klikšķis uz piedāvājuma) vai lētāko no filtrētajiem (piem. tikai Palit)
   const pick = (state.pick && state.pick.k === `${cat}/${key}` && shownOffers.find((o) => o.url === state.pick.url)) || null;
   const best = pick || shownOffers[0] || p.offers[0];
-  const headImgs = pick || (shownOffers.length && filtersActive(f)) ? [...offerImgs(cat, p, best), ...prodImgs(p)].filter(Boolean) : prodImgs(p);
+  // izvēlētai kartei – tikai tās pašas bilde (citas kartes bilde maldinātu); filtriem – tikai atfiltrēto piedāvājumu bildes
+  const headImgs = pick ? [best.image, best.image_fb].filter(Boolean) : shownOffers.length && filtersActive(f) ? shownOffers.flatMap((o) => [o.image, o.image_fb]).filter(Boolean).slice(0, 8) : prodImgs(p);
   const shops = [...new Set(p.offers.map((o) => o.shop))];
   // neparasti zema cena salīdzinājumā ar citiem tā paša modeļa (un atmiņas) piedāvājumiem: var būt veikala kļūda vai jau mainījusies
   const lowPrice = (o) => {

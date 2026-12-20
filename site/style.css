@@ -423,3 +423,6 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .watch .hp{position:absolute;left:-9999px;width:1px;height:1px}.watch .werr{color:var(--red);font-weight:600}
 .watch-btn{margin-bottom:6px;white-space:nowrap}.btn.soft{background:transparent;border:1px solid var(--line);color:var(--text)}
 .watch .ios-hint{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;line-height:1.5}.watch .ios-hint ol{margin:8px 0 0;padding-left:22px}.watch .ios-hint li{margin:4px 0}
+.img-well.sm .ph{padding:4px;justify-content:center;align-items:center;text-align:center}.img-well.sm .ph-t{width:100%;text-align:center;font-size:12px;line-height:1.15;overflow-wrap:anywhere}
+.spark-note{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.4}
+@media(min-width:761px){.p-head>.p-spark{align-self:start}}
