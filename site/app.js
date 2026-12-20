@@ -351,6 +351,10 @@ async function load() {
     const unCode = (x) => x.replace(/^Game console\s+/i, "").replace(/\s*\((?:CFI-[\w-]+|[A-Z0-9]{2,}[-\w]*\d[-\w]*)\)/g, "").replace(/\s*\/\s*[A-Z][\w-]*\d[\w-]*$/, "").trim();
     for (const p of offers.categories.konsoles) { p.name = unCode(p.name); for (const o of p.offers) o.title = unCode(o.title); }
   }
+  // veikala nogriezts nosaukums "…Pelēks, 1" / "…klēpjdators, 4" – pēdējo nepabeigto gabalu izmetam
+  // + ražotāja/veikala kodi iekavās "(UMM230155)", "(R8-L313-G002-SR8)" – pircējam tie nav vajadzīgi
+  const cutTail = (x) => x.replace(/\s*\((?!\d+\s?x\s?\d|\d+\s?G[Bb])(?=[^)]*\d)(?=[^)]*[A-Z])[A-Z0-9][A-Za-z0-9\-\/._]{4,}\)/g, "").replace(/,\s+\d{1,2}$/, "").trim();
+  for (const ps of Object.values(offers.categories)) for (const p of ps) { p.name = cutTail(p.name); for (const o of p.offers) o.title = cutTail(o.title); }
   for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   document.getElementById("updated").textContent = `Pēdējā atjaunošana: ${new Date(offers.updated_at).toLocaleString("lv-LV")}.`;
@@ -595,7 +599,7 @@ function productCard(p) {
   const sp = specFor(p);
   const cs = p.cat === "procesori" && state.cpu[p.key];
   const tr = trend(p.cat, p.hkey || p.key, 30);
-  return dropKnown(p.name, `<a class="card" href="${pHref(p)}">
+  return dropKnown(p.name, specFallback(p.cat, `<a class="card" href="${pHref(p)}">
     ${imgWell(prodImgs(p), p.name, "", p.cat)}
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
@@ -611,8 +615,10 @@ function productCard(p) {
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
       <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}
         ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}</div>
-    </div></a>`);
+    </div></a>`));
 }
+// ja parametru nav, rādām vismaz kategoriju – tad visas kartītes rindā ir vienāda auguma
+const specFallback = (cat, html) => (html.includes('class="specline"') ? html : html.replace('<div class="price-row">', `<div class="specline">${esc(CAT_NAMES[cat] || "")}</div><div class="price-row">`));
 // parametri (piem. "160 W", collas, GB) paliek rindā zem nosaukuma, bet no paša nosaukuma tos izņemam
 const unEsc = (x) => x.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 const itemRx = (t) => {
