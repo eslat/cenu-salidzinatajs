@@ -434,8 +434,6 @@ function nav(active) {
   document.getElementById("drawer-secs").innerHTML = SECTIONS.map((sec) => `<button type="button" data-dsec="${sec.id}" class="${sec.id === pick ? "on" : ""}">${secIcon(sec.id)}<span>${sec.name}</span></button>`).join("");
   document.getElementById("drawer-nav").innerHTML = CATEGORIES.filter((c) => c.sec === pick).map(link).join("");
   // ja pele jau stāv uz sadaļas (piem., pēc "atpakaļ"), saraksts neizkrīt pats – tikai pēc jaunas uzvešanas
-  const under = mouseXY && document.elementFromPoint(mouseXY[0], mouseXY[1])?.closest("#cat-nav .sec");
-  if (under) { under.classList.add("shut"); under.addEventListener("mouseleave", () => under.classList.remove("shut"), { once: true }); }
   updCmpCount();
 }
 function updCmpCount() { const n = (state.ocmp || []).length, cc = document.getElementById("cmp-count"); if (cc) { cc.hidden = !n; cc.textContent = n; } }
@@ -482,13 +480,34 @@ function cleanName(cat, p) {
   if (model.toLowerCase().startsWith(brand.toLowerCase() + " ")) model = model.slice(brand.length + 1);
   return model ? `${brand} ${model}`.replace(/\s+/g, " ").trim() : brand;
 }
-// sadaļas izvēlne: atveras uzvedot peli (CSS) vai uzspiežot (telefonā)
-document.getElementById("cat-nav").addEventListener("click", (e) => {
-  const sec = e.target.closest(".sec"); if (!sec) return;
-  if (e.target.closest(".sec-btn")) { const o = !sec.classList.contains("open"); sec.classList.remove("shut"); sec.classList.toggle("open", o); e.target.closest(".sec-btn").setAttribute("aria-expanded", o); }
-  else if (e.target.closest("a")) { sec.classList.remove("open"); sec.classList.add("shut"); setTimeout(() => sec.classList.remove("shut"), 400); }
-});
-document.addEventListener("click", (e) => { if (!e.target.closest("#cat-nav")) document.querySelectorAll("#cat-nav .sec.open").forEach((x) => x.classList.remove("open")); });
+// sadaļas izvēlne: vienlaikus vaļā tikai viena. Atveras, uzvedot peli vai uzspiežot uz sadaļas;
+// otrs klikšķis to aizver. Saraksts "iziet" no savas pogas kā cilne.
+(() => {
+  const navEl = document.getElementById("cat-nav");
+  let timer = null, last = null;
+  const openSec = (sec, how) => {
+    clearTimeout(timer);
+    navEl.querySelectorAll(".sec").forEach((x) => { const on = x === sec; x.classList.toggle("open", on); x.querySelector(".sec-btn").setAttribute("aria-expanded", on); if (!on) delete x.dataset.how; });
+    if (sec) sec.dataset.how = how;
+  };
+  const closeLater = () => { clearTimeout(timer); timer = setTimeout(() => openSec(null), 250); };
+  navEl.addEventListener("mousemove", (e) => {
+    // pārlūks pēc lapas maiņas "pakustina" peli pats – tādu kustību neskaitām
+    if (last && last[0] === e.clientX && last[1] === e.clientY) return;
+    last = [e.clientX, e.clientY];
+    const sec = e.target.closest(".sec");
+    if (sec) { if (!sec.classList.contains("open")) openSec(sec, "hover"); else clearTimeout(timer); }
+    else closeLater();
+  });
+  navEl.addEventListener("mouseleave", closeLater);
+  navEl.addEventListener("click", (e) => {
+    const sec = e.target.closest(".sec"); if (!sec) return;
+    if (e.target.closest(".sec-btn")) openSec(sec.classList.contains("open") && sec.dataset.how === "click" ? null : sec, "click");
+    else if (e.target.closest("a")) openSec(null);
+  });
+  document.addEventListener("click", (e) => { if (!e.target.closest("#cat-nav")) openSec(null); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") openSec(null); });
+})();
 // ☰ izvēlne: kategoriju saraksts no kreisās puses
 (() => {
   const d = document.getElementById("drawer"), b = document.getElementById("menu-btn");
