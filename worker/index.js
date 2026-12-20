@@ -4,6 +4,8 @@
 // DELETE /api/messages/<id>     – dzēst ziņu (galvenē X-Admin-Key)
 // POST /api/watch               – "Paziņot, kad pieejams" (e-pasts un/vai telefons; glabājas KV ar priedēkli "w:")
 // GET  /api/unwatch?id=&t=      – atteikties no paziņojuma (saite katrā ziņā)
+// GET  /api/vapid               – pārlūka paziņojumu (web push) publiskā atslēga; atslēgu pāri izveido pats un glabā KV
+// GET  /api/push-msgs?e=<hash>  – service worker paņem savas ziņas (push atnāk tukšs, bez šifrēšanas)
 // Sūtīšana notiek cron laikā caur Brevo, ja ir noslēpums BREVO_KEY (+ MAIL_FROM e-pastiem, SMS_SENDER īsziņām). Bez tiem nesūta neko.
 const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 const clip = (v, n) => String(v ?? "").trim().slice(0, n);
@@ -41,12 +43,46 @@ async function contact(req, env) {
 const SITE = "https://cenu-salidzinatajs.cepumstv1.workers.dev";
 const eurTxt = (v) => `${Number(v).toFixed(2).replace(".", ",")} €`;
 
+// ---- web push (VAPID, bez maksas): ziņa tiek nolikta KV, ierīcei aizsūta tukšu "pamodinājumu" ----
+const b64u = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+async function vapid(env) {
+  const v = await env.MSGS.get("vapid");
+  if (v) return JSON.parse(v);
+  const kp = await crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, true, ["sign", "verify"]);
+  const out = { pub: b64u(await crypto.subtle.exportKey("raw", kp.publicKey)), jwk: await crypto.subtle.exportKey("jwk", kp.privateKey) };
+  await env.MSGS.put("vapid", JSON.stringify(out));
+  return out;
+}
+async function sendPush(env, sub, msg) {
+  if (!sub || !sub.endpoint) return false;
+  const k = `pm:${await sha256(sub.endpoint)}`;
+  const q = JSON.parse((await env.MSGS.get(k)) || "[]").slice(-9);
+  q.push(msg);
+  await env.MSGS.put(k, JSON.stringify(q), { expirationTtl: 7 * 86400 });
+  const v = await vapid(env), aud = new URL(sub.endpoint).origin;
+  const enc = (o) => b64u(new TextEncoder().encode(JSON.stringify(o)));
+  const unsigned = `${enc({ typ: "JWT", alg: "ES256" })}.${enc({ aud, exp: Math.floor(Date.now() / 1000) + 12 * 3600, sub: SITE })}`;
+  const key = await crypto.subtle.importKey("jwk", v.jwk, { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
+  const sig = await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, key, new TextEncoder().encode(unsigned));
+  const r = await fetch(sub.endpoint, { method: "POST", headers: { TTL: "86400", Urgency: "normal", Authorization: `vapid t=${unsigned}.${b64u(sig)}, k=${v.pub}`, "Content-Length": "0" } });
+  if (!r.ok) console.log("push failed", r.status);
+  return r.ok ? true : r.status === 404 || r.status === 410 ? "gone" : false;
+}
+async function pushMsgs(url, env) {
+  const e = (url.searchParams.get("e") || "").toLowerCase();
+  if (!/^[0-9a-f]{64}$/.test(e)) return json({ msgs: [] });
+  const k = `pm:${e}`, v = await env.MSGS.get(k);
+  if (v) await env.MSGS.delete(k);
+  return json({ msgs: v ? JSON.parse(v) : [] });
+}
+
 async function watch(req, env) {
   let b;
   try { b = await req.json(); } catch { return json({ error: "Nederīgi dati" }, 400); }
   if (b.website) return json({ ok: true });
   const email = clip(b.email, 150).toLowerCase(), phone = clip(b.phone, 20).replace(/[^\d+]/g, "");
-  if (!email && !phone) return json({ error: "Ieraksti e-pastu vai telefona numuru." }, 400);
+  const push = b.push && typeof b.push.endpoint === "string" && /^https:\/\//.test(b.push.endpoint) && b.push.endpoint.length < 1000 ? { endpoint: b.push.endpoint } : null;
+  if (!email && !phone && !push) return json({ error: "Ieraksti e-pastu vai telefona numuru." }, 400);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json({ error: "E-pasta adrese izskatās nepareiza." }, 400);
   if (phone && !/^\+?\d{8,15}$/.test(phone)) return json({ error: "Telefona numurs izskatās nepareizs." }, 400);
   const url = clip(b.url, 500);
@@ -58,7 +94,9 @@ async function watch(req, env) {
   await env.MSGS.put(rk, String(n + 1), { expirationTtl: 3600 });
   const id = `w:${crypto.randomUUID()}`, tok = crypto.randomUUID().replace(/-/g, "");
   const w = { email, phone: phone ? (phone.startsWith("+") ? phone : phone.length === 8 ? `+371${phone}` : `+${phone}`) : "", url, shop: clip(b.shop, 30), cat: clip(b.cat, 40), key: clip(b.key, 200),
-    name: clip(b.name, 200), price: Number(b.price) || null, at: new Date().toISOString(), tok };
+    name: clip(b.name, 200), price: Number(b.price) || null, at: new Date().toISOString(), tok, push, page: `/#/p/${clip(b.cat, 40)}/${clip(b.key, 200)}` };
+  // viena ierīce vienai precei – tikai viens pieteikums
+  if (push) { w.dk = `wd:${await sha256(push.endpoint + "|" + url)}`; if (await env.MSGS.get(w.dk)) return json({ ok: true, dup: true }); await env.MSGS.put(w.dk, "1", { expirationTtl: 60 * 60 * 24 * 180 }); }
   await env.MSGS.put(id, JSON.stringify(w), { expirationTtl: 60 * 60 * 24 * 180 }); // pusgadu
   return json({ ok: true });
 }
@@ -69,6 +107,7 @@ async function unwatch(url, env) {
   const page = (msg) => new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>CenuRadars</title><body style="font:20px system-ui;padding:40px;max-width:600px;margin:auto"><p>${msg}</p><p><a href="/">Uz CenuRadars</a></p>`, { headers: { "content-type": "text/html; charset=utf-8" } });
   if (!v || JSON.parse(v).tok !== t) return page("Šis paziņojums jau ir atcelts.");
   await env.MSGS.delete(id);
+  const dk = JSON.parse(v).dk; if (dk) await env.MSGS.delete(dk);
   return page("Paziņojums atcelts. Vairs nerakstīsim.");
 }
 
@@ -93,7 +132,6 @@ async function sendSms(env, to, text) {
 
 // salīdzina pieteikumus ar jaunākajām cenām: kad prece kļūst nopērkama – ziņo; ja cena mainījusies – pasaka, par cik
 async function checkWatches(env) {
-  if (!env.BREVO_KEY) return;
   const r = await env.ASSETS.fetch(new Request(`${SITE}/data/offers.json`));
   if (!r.ok) return;
   const data = await r.json(), byUrl = new Map();
@@ -102,9 +140,10 @@ async function checkWatches(env) {
   do {
     const l = await env.MSGS.list({ prefix: "w:", cursor });
     for (const k of l.keys) {
-      if ((await quotaLeft(env)) <= 0) return; // šodienas limits sasniegts – pārējie paliek rindā līdz rītdienai
       const raw = await env.MSGS.get(k.name); if (!raw) continue;
       const w = JSON.parse(raw), o = byUrl.get(w.url);
+      // e-pastam dienas limits; kas nepaspēj šodien, paliek rindā līdz rītdienai (pārlūka paziņojumiem limita nav)
+      if (!w.push && (await quotaLeft(env)) <= 0) continue;
       if (!o) continue;
       const diff = w.price ? Math.round((o.price - w.price) * 100) / 100 : 0;
       const priceTxt = diff > 0 ? `Uzmanību: cena ir PALIELINĀJUSIES par ${eurTxt(diff)} (bija ${eurTxt(w.price)}, tagad ${eurTxt(o.price)}).`
@@ -112,11 +151,14 @@ async function checkWatches(env) {
       const off = `${SITE}/api/unwatch?id=${encodeURIComponent(k.name)}&t=${w.tok}`;
       if (!o.nobuy) {
         const text = `${w.name} tagad ir pieejams internetā (${w.shop}).\n${priceTxt}\n\nUz veikalu: ${o.url}\n\nAtteikties: ${off}`;
-        const ok = (await sendMail(env, w.email, `Pieejams: ${w.name}`, text)) | (await sendSms(env, w.phone, `CenuRadars: ${w.name} ir pieejams. ${priceTxt} ${o.url}`));
-        if (ok) await env.MSGS.delete(k.name);
+        const pu = await sendPush(env, w.push, { title: `Pieejams: ${w.name}`, body: `${w.shop}: tagad var nopirkt internetā. ${priceTxt}`, url: w.page || "/", tag: k.name });
+        const ok = (await sendMail(env, w.email, `Pieejams: ${w.name}`, text)) | (await sendSms(env, w.phone, `CenuRadars: ${w.name} ir pieejams. ${priceTxt} ${o.url}`)) | (pu === true);
+        if (ok || pu === "gone") { await env.MSGS.delete(k.name); if (w.dk) await env.MSGS.delete(w.dk); }
       } else if (diff !== 0) {
         const text = `${w.name} (${w.shop}) vēl nav pieejams internetā, bet tā cena ir mainījusies.\n${priceTxt}\n\nAtteikties: ${off}`;
-        const ok = (await sendMail(env, w.email, `Cena mainījusies: ${w.name}`, text)) | (await sendSms(env, w.phone, `CenuRadars: ${w.name}. ${priceTxt}`));
+        const pu = await sendPush(env, w.push, { title: `Cena mainījusies: ${w.name}`, body: `${w.shop}: vēl nav pieejams internetā. ${priceTxt}`, url: w.page || "/", tag: k.name });
+        if (pu === "gone") { await env.MSGS.delete(k.name); if (w.dk) await env.MSGS.delete(w.dk); continue; }
+        const ok = (await sendMail(env, w.email, `Cena mainījusies: ${w.name}`, text)) | (await sendSms(env, w.phone, `CenuRadars: ${w.name}. ${priceTxt}`)) | (pu === true);
         if (ok) await env.MSGS.put(k.name, JSON.stringify({ ...w, price: o.price }), { expirationTtl: 60 * 60 * 24 * 180 });
       }
     }
@@ -152,6 +194,8 @@ export default {
     if (url.pathname === "/api/contact" && req.method === "POST") return contact(req, env);
     if (url.pathname === "/api/watch" && req.method === "POST") return watch(req, env);
     if (url.pathname === "/api/unwatch" && req.method === "GET") return unwatch(url, env);
+    if (url.pathname === "/api/vapid" && req.method === "GET") return json({ key: (await vapid(env)).pub });
+    if (url.pathname === "/api/push-msgs" && req.method === "GET") return pushMsgs(url, env);
     if (url.pathname === "/api/messages" && req.method === "GET") {
       if (!(await isAdmin(req, env))) return json({ error: "Nepareiza atslēga" }, 401);
       return json({ messages: await list(env) });

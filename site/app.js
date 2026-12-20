@@ -607,41 +607,57 @@ function bindWatch() {
     if (o) openWatch(b.dataset.wcat, p, o);
   }));
 }
+// pārlūka paziņojumi (bez maksas, bez konta). iPhone tos atļauj tikai lapai, kas pievienota sākuma ekrānam.
+const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const isStandalone = () => navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+const pushOk = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+const b64ToU8 = (b) => { const s = atob((b + "===".slice((b.length + 3) % 4)).replace(/-/g, "+").replace(/_/g, "/")); return Uint8Array.from(s, (c) => c.charCodeAt(0)); };
+async function pushSubscribe() {
+  const reg = await navigator.serviceWorker.register("/sw.js");
+  await navigator.serviceWorker.ready;
+  const perm = await Notification.requestPermission();
+  if (perm !== "granted") throw new Error(perm === "denied" ? "Paziņojumi šai lapai ir aizliegti. Atļauj tos pārlūka iestatījumos (slēdzenes ikona pie adreses) un mēģini vēlreiz." : "Lai saņemtu paziņojumu, spied “Atļaut”.");
+  const old = await reg.pushManager.getSubscription();
+  if (old) return old;
+  const { key } = await (await fetch("/api/vapid")).json();
+  return reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToU8(key) });
+}
 function openWatch(cat, p, o) {
+  const nm = shortName({ cat, ...p });
   const dlg = document.createElement("div");
   dlg.className = "modal-bg";
+  const iosHint = isIOS() && !isStandalone();
+  const body = iosHint
+    ? `<div class="ios-hint"><b>iPhone vai iPad:</b> paziņojumi strādā tikai tad, ja CenuRadars ir pievienots sākuma ekrānam.
+        <ol><li>Safari apakšā spied <b>Kopīgot</b> (kvadrāts ar bultiņu uz augšu).</li><li>Izvēlies <b>Pievienot sākuma ekrānam</b> (Add to Home Screen).</li><li>Atver CenuRadars no sākuma ekrāna, atrodi šo preci un spied <b>Paziņot</b> vēlreiz.</li></ol></div>`
+    : pushOk() ? `<p class="muted">Paziņojums atnāks uz šo datoru vai telefonu, arī ja lapa būs aizvērta. Konts nav vajadzīgs, un tas ir bez maksas.</p>`
+    : `<p class="werr">Šis pārlūks paziņojumus neatbalsta. Pamēģini Chrome, Edge vai Firefox.</p>`;
   dlg.innerHTML = `<form class="modal watch" role="dialog" aria-modal="true" aria-labelledby="wtitle">
     <h2 id="wtitle">Paziņot, kad pieejams</h2>
-    <p><b>${esc(shortName({ cat, ...p }))}</b><br>${esc(shopName(o.shop))} · tagad ${eur(o.price)}</p>
-    <p class="muted">Ziņosim, kad šo preci varēs nopirkt internetā. Ja cena mainīsies, ziņā rakstīsim arī, par cik eiro tā kļuvusi lielāka vai mazāka.</p>
-    <label class="wf">E-pasts<input type="email" name="email" autocomplete="email" placeholder="vards@epasts.lv"></label>
-    <label class="wf">Telefons (SMS)<input type="tel" name="phone" autocomplete="tel" placeholder="+371 2xxxxxxx"></label>
-    <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <p class="muted small">Pietiek ar vienu no tiem. Kontaktu izmantosim tikai šim paziņojumam, un katrā ziņā būs saite, lai to atceltu.</p>
+    <p><b>${esc(nm)}</b><br>${esc(shopName(o.shop))} · tagad ${eur(o.price)}</p>
+    <p>Ziņosim, kad šo preci varēs nopirkt internetā. Ja cena pa to laiku mainīsies, paziņojumā būs rakstīts, par cik eiro tā kļuvusi lielāka vai mazāka.</p>
+    ${body}
     <p class="werr" hidden></p>
-    <div class="modal-actions"><button type="button" class="btn ghost" id="w-cancel">Atcelt</button><button class="btn" type="submit">Paziņot man</button></div></form>`;
+    <div class="modal-actions"><button type="button" class="btn ghost" id="w-cancel">Atcelt</button>${!iosHint && pushOk() ? '<button class="btn" type="submit">🔔 Ieslēgt paziņojumu</button>' : ""}</div></form>`;
   const close = () => { dlg.remove(); document.removeEventListener("keydown", onKey); };
   const onKey = (ev) => { if (ev.key === "Escape") close(); };
   dlg.onclick = (ev) => { if (ev.target === dlg) close(); };
   document.body.appendChild(dlg); document.addEventListener("keydown", onKey);
   dlg.querySelector("#w-cancel").onclick = close;
   const f = dlg.querySelector("form"), err = dlg.querySelector(".werr");
-  f.email.focus();
   f.onsubmit = async (ev) => {
     ev.preventDefault();
-    const email = f.email.value.trim(), phone = f.phone.value.replace(/[^\d+]/g, "");
-    if (!email && !phone) { err.hidden = false; err.textContent = "Ieraksti e-pastu vai telefona numuru."; return; }
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.hidden = false; err.textContent = "E-pasta adrese izskatās nepareiza."; return; }
-    if (phone && !/^\+?\d{8,15}$/.test(phone)) { err.hidden = false; err.textContent = "Telefona numurs izskatās nepareizs."; return; }
-    f.querySelector("[type=submit]").disabled = true;
+    const btn = f.querySelector("[type=submit]"); if (!btn) return;
+    btn.disabled = true; err.hidden = true;
     try {
+      const sub = await pushSubscribe();
       const r = await fetch("/api/watch", { method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ email, phone, website: f.website.value, url: o.url, shop: o.shop, cat, key: p.key, name: shortName({ cat, ...p }), price: o.price }) });
+        body: JSON.stringify({ push: sub.toJSON(), url: o.url, shop: shopName(o.shop), cat, key: p.key, name: nm, price: o.price }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(j.error || "Neizdevās. Pamēģini vēlāk.");
-      f.innerHTML = `<h2>Paldies!</h2><p>Kad <b>${esc(shortName({ cat, ...p }))}</b> būs pieejams internetā, mēs tev paziņosim.</p><div class="modal-actions"><button type="button" class="btn" id="w-ok">Labi</button></div>`;
+      f.innerHTML = `<h2>Gatavs!</h2><p>Kad <b>${esc(nm)}</b> būs pieejams internetā, šajā ierīcē atnāks paziņojums.</p><div class="modal-actions"><button type="button" class="btn" id="w-ok">Labi</button></div>`;
       f.querySelector("#w-ok").onclick = close;
-    } catch (e2) { err.hidden = false; err.textContent = e2.message; f.querySelector("[type=submit]").disabled = false; }
+    } catch (e2) { err.hidden = false; err.textContent = e2.message || "Neizdevās. Pamēģini vēlāk."; btn.disabled = false; }
   };
 }
 
