@@ -160,10 +160,12 @@ const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativ
   speles: "Spēle", "spelu-pultis": "Spēļu pults", "spelu-austinas": "Austiņas", "spelu-klaviaturas": "Klaviatūra", "spelu-peles": "Pele", "pelu-paliktni": "Peles paliktnis", "spelu-kresli": "Krēsls", "vr-brilles": "VR brilles",
   monitori: "Monitors", "portativie-datori": "Portatīvais dators", "spelu-datori": "Spēļu dators", ruteri: "Rūteris", "arejie-diski": "Ārējais disks", "usb-zibatmina": "USB zibatmiņa", "web-kameras": "Web kamera", mikrofoni: "Mikrofons", "kabeli-adapteri": "Kabelis / adapteris" };
 // liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
-const placeholder = (cat) => `<span class="ph"><span class="ph-ic">${catIcon(cat)}</span><span class="ph-t">${esc(CAT_NAMES[cat] || "Prece")}</span><span class="ph-s">Bilde nav pieejama</span></span>`;
+const placeholder = () => `<span class="ph"><span class="ph-t">Bilde nav pieejama</span></span>`;
+// veikalu "nav bildes" vietturi (Eltek pelēkie kalni, Multicore "coming soon") – tos nerādām
+const NOIMG = /nofoto|no[-_]?(?:image|photo|foto|picture)|comingsoon|coming[-_]soon|placeholder|default[-_]?image/i;
 // src var būt viens URL vai saraksts; ja bilde neielādējas, mēģina nākamo, beigās rāda kategorijas ikonu
 const imgWell = (src, alt, cls = "", cat = "videokartes") => {
-  const list = [...new Set((Array.isArray(src) ? src : [src]).filter(Boolean).map(safeUrl).filter((u) => u !== "#"))];
+  const list = [...new Set((Array.isArray(src) ? src : [src]).filter(Boolean).map(safeUrl).filter((u) => u !== "#" && !NOIMG.test(u)))];
   if (!list.length) return `<div class="img-well ${cls}">${placeholder(cat)}</div>`;
   return `<div class="img-well ${cls}"><img src="${esc(list[0])}" data-fb="${esc(JSON.stringify(list.slice(1)))}" data-cat="${esc(cat)}" alt="${esc(alt)}" loading="lazy" referrerpolicy="no-referrer" onerror="imgFallback(this)"></div>`;
 };

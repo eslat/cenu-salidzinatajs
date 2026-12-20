@@ -409,3 +409,7 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 .card .name{line-height:1.3}
 .card-body .specline{line-height:1.35}
 .card-body .price-row{margin-top:4px}.card-body{gap:4px}
+
+/* bez bildes: tikai liels, skaidrs teksts */
+.img-well .ph{gap:0;padding:12px}.img-well .ph-t{font-size:24px;font-weight:800;line-height:1.25;color:#3a4660;letter-spacing:0}
+.img-well.sm .ph-t{display:block;font-size:13px;line-height:1.2}.img-well.lg .ph-t{font-size:30px}
