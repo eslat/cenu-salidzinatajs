@@ -593,7 +593,7 @@ function productCard(p) {
   const sp = specFor(p);
   const cs = p.cat === "procesori" && state.cpu[p.key];
   const tr = trend(p.cat, p.hkey || p.key, 30);
-  return `<a class="card" href="${pHref(p)}">
+  return dropKnown(p.name, `<a class="card" href="${pHref(p)}">
     ${imgWell(prodImgs(p), p.name, "", p.cat)}
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
@@ -609,7 +609,16 @@ function productCard(p) {
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
       <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}
         ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}</div>
-    </div></a>`;
+    </div></a>`);
+}
+// parametru rindā nerādām to, kas jau ir nosaukumā (piem. "160 W", ja nosaukumā "160W"); tukšu rindu izmetam
+const normTxt = (x) => x.toLowerCase().replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/(\d),(\d)/g, "$1.$2").replace(/[\s,]+/g, "").replace(/(?:''|”|″|inch(?:es)?|collas)/g, '"');
+function dropKnown(name, html) {
+  const n = normTxt(name);
+  return html.replace(/<div class="specline">(.*?)<\/div>/g, (m, body) => {
+    const keep = body.split(" · ").filter((t) => t.includes("<") || !n.includes(normTxt(t)));
+    return keep.length ? `<div class="specline">${keep.join(" · ")}</div>` : "";
+  });
 }
 
 function viewHome() {
