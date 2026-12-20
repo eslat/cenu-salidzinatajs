@@ -355,7 +355,7 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
         merge_loose(products, cat)
         for p in products.values():
             # nenopērkamie (piem. "Pieejams tikai veikalā") aiz nopērkamajiem un "lētākajā" cenā neskaitās
-            p["offers"].sort(key=lambda o: (bool(o.get("nobuy")), o["price"]))
+            p["offers"].sort(key=lambda o: (bool(o.get("retail_only")), o["price"]))
             p["min_price"] = p["offers"][0]["price"]
             p["shop_count"] = len({o["shop"] for o in p["offers"]})
             p["image"] = next((o["image"] for o in p["offers"] if o.get("image")), None)
@@ -374,7 +374,7 @@ ROTATION = [
     {"monitori", "portativie-datori", "spelu-datori", "ruteri", "arejie-diski", "spelu-austinas", "spelu-kresli"},
     {"usb-zibatmina", "web-kameras", "mikrofoni", "kabeli-adapteri", "spelu-klaviaturas", "spelu-peles", "pelu-paliktni", "speles", "vr-brilles"},
 ]
-_CARRY_KEYS = ("title", "price", "url", "shop_sku", "in_stock", "image", "image_fb", "mpn", "shop", "nobuy")
+_CARRY_KEYS = ("title", "price", "url", "shop_sku", "in_stock", "image", "image_fb", "mpn", "shop", "retail_only")
 
 
 def previous_offers(path: Path = OUT) -> tuple[int, dict]:

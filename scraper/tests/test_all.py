@@ -311,6 +311,7 @@ def test_balticdata_retail_only():
             '<a class="catalog-card-title" href="/lv/a">Videokarte MSI RTX 5080</a>'
             '<button class="catalog-card-cart-button catalog-card-retail-only">Pieejams tikai veikalā</button> 1399.95 €</article>'
             '<article class="product-card" data-product-code="X2" data-product-id="2">'
-            '<a class="catalog-card-title" href="/lv/b">Videokarte Asus RTX 5070 Ti</a><button>Ielikt grozā</button> 1599.95 €</article>')
+            '<a class="catalog-card-title" href="/lv/b">Videokarte Asus RTX 5070 Ti</a><button>Ielikt grozā</button>'
+            '<button class="catalog-card-retail-only" hidden></button> 1599.95 €</article>')
     a, b = BalticData().parse_listing(html)
-    assert a.get("nobuy") is True and "nobuy" not in b
+    assert a.get("retail_only") is True and "retail_only" not in b

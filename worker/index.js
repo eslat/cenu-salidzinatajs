@@ -149,7 +149,7 @@ async function checkWatches(env) {
       const priceTxt = diff > 0 ? `Uzmanību: cena ir PALIELINĀJUSIES par ${eurTxt(diff)} (bija ${eurTxt(w.price)}, tagad ${eurTxt(o.price)}).`
         : diff < 0 ? `Cena ir samazinājusies par ${eurTxt(-diff)} (bija ${eurTxt(w.price)}, tagad ${eurTxt(o.price)}).` : `Cena: ${eurTxt(o.price)}.`;
       const off = `${SITE}/api/unwatch?id=${encodeURIComponent(k.name)}&t=${w.tok}`;
-      if (!o.nobuy) {
+      if (!o.retail_only) {
         const text = `${w.name} tagad ir pieejams internetā (${w.shop}).\n${priceTxt}\n\nUz veikalu: ${o.url}\n\nAtteikties: ${off}`;
         const pu = await sendPush(env, w.push, { title: `Pieejams: ${w.name}`, body: `${w.shop}: tagad var nopirkt internetā. ${priceTxt}`, url: w.page || "/", tag: k.name });
         const ok = (await sendMail(env, w.email, `Pieejams: ${w.name}`, text)) | (await sendSms(env, w.phone, `CenuRadars: ${w.name} ir pieejams. ${priceTxt} ${o.url}`)) | (pu === true);

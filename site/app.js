@@ -356,15 +356,15 @@ async function load() {
   const cutTail = (x) => x.replace(/\s*\((?!\d+\s?x\s?\d|\d+\s?G[Bb])(?=[^)]*\d)(?=[^)]*[A-Z])[A-Z0-9][A-Za-z0-9\-\/._]{4,}\)/g, "").replace(/,\s+\d{1,2}$/, "").trim();
   for (const ps of Object.values(offers.categories)) for (const p of ps) { p.name = cutTail(p.name); for (const o of p.offers) o.title = cutTail(o.title); }
   // internetā nenopērkamie ("Pieejams tikai veikalā") – aiz nopērkamajiem, "lētākajā" cenā neskaitās
-  for (const ps of Object.values(offers.categories)) for (const p of ps) if (p.offers.some((o) => o.nobuy)) {
-    p.offers.sort((a, b) => !!a.nobuy - !!b.nobuy || a.price - b.price); p.min_price = p.offers[0].price; p.nobuy = p.offers.every((o) => o.nobuy);
+  for (const ps of Object.values(offers.categories)) for (const p of ps) if (p.offers.some((o) => o.retail_only)) {
+    p.offers.sort((a, b) => !!a.retail_only - !!b.retail_only || a.price - b.price); p.min_price = p.offers[0].price; p.retail_only = p.offers.every((o) => o.retail_only);
   }
   for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) if (p.name.includes("|")) { p.rawName = p.name; p.name = cleanName(cat, p); }
   for (const ps of Object.values(offers.categories)) for (const p of ps) for (const o of p.offers) if (details[o.url]) o.d = details[o.url];
   // preces cenu vēsturi rēķinām no TAGAD tajā esošajiem piedāvājumiem (katram ir sava vēsture). Tā vecā kopējā vēsture
   // nesatur kļūdaini piešķirtus lētus piedāvājumus, kas vēlāk izņemti (citādi rādās nepatiess "▲78%").
   if (state.ohist && Object.keys(state.ohist).length) for (const [cat, ps] of Object.entries(offers.categories)) for (const p of ps) {
-    const buy = p.offers.filter((o) => !o.nobuy), use = buy.length ? buy : p.offers;
+    const buy = p.offers.filter((o) => !o.retail_only), use = buy.length ? buy : p.offers;
     state.history[`${cat}/${p.key}`] = offersHistory(use);
     for (const v of new Set(use.map((o) => o.vram).filter(Boolean))) state.history[`${cat}/${p.key}@${v}`] = offersHistory(use.filter((o) => o.vram === v));
   }
@@ -693,7 +693,7 @@ function cardRaw(p) {
       <div class="price-row"><div><div class="from">sākot no</div><div class="price">${eur(p.min_price)}</div></div>
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
       <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}
-        ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}${p.nobuy ? ` ${NOBUY_CHIP}` : ""}</div>
+        ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}${p.retail_only ? ` ${NOBUY_CHIP}` : ""}</div>
     </div></a>`);
 }
 // ja parametru nav, rādām vismaz kategoriju – tad visas kartītes rindā ir vienāda auguma
@@ -2069,11 +2069,11 @@ function viewProduct(cat, key, vram = 0) {
       ${imgWell(offerImgs(cat, p, o), o.title, "sm", cat)}
       <div class="o-main"><div class="o-title" title="${esc(o.title)}">${esc(stripSpecs(o.title, oi))}</div>
         <div class="o-meta">
-        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${o.nobuy ? NOBUY_CHIP : i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${o._bundle ? `<span class="chip">${esc(o._bundle)}</span>` : ""}${!o.nobuy && lowPrice(o) ? lowWarn : ""}</div>
+        ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${o.retail_only ? NOBUY_CHIP : i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${o._bundle ? `<span class="chip">${esc(o._bundle)}</span>` : ""}${!o.retail_only && lowPrice(o) ? lowWarn : ""}</div>
         ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
       <div class="o-shop">${shopBadge(o.shop, true)}</div>
       <div class="pr">${eur(o.price)}</div>
-      <div class="o-act">${o.nobuy ? watchBtn(cat, key, o) : ""}<a class="btn${o.nobuy ? " soft" : ""}" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
+      <div class="o-act">${o.retail_only ? watchBtn(cat, key, o) : ""}<a class="btn${o.retail_only ? " soft" : ""}" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
         ${NO_OCMP.has(cat) ? "" : `<button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button>`}</div>
     </div>`;
   };
@@ -2111,8 +2111,8 @@ function viewProduct(cat, key, vram = 0) {
           <div class="best-shop">${shopBadge(best.shop)}<span>${esc(shopName(best.shop))}</span>${pick ? "" : ` · ${pl(shownOffers.length || p.offers.length, "piedāvājums", "piedāvājumi")}`}</div>
           <div class="muted small">${agoTxt}</div>
           ${lowPrice(best) ? `<div class="best-warn">${lowWarn}</div>` : ""}</div>
-          ${best.nobuy ? `<div class="best-warn">${NOBUY_CHIP}</div>` : ""}
-          <div class="best-actions">${best.nobuy ? watchBtn(cat, key, best) : ""}<a class="btn${best.nobuy ? " soft" : ""}" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
+          ${best.retail_only ? `<div class="best-warn">${NOBUY_CHIP}</div>` : ""}
+          <div class="best-actions">${best.retail_only ? watchBtn(cat, key, best) : ""}<a class="btn${best.retail_only ? " soft" : ""}" href="${safeUrl(best.url)}" data-shop="${esc(best.shop)}" target="_blank" rel="nofollow noopener">Pirkt ${esc(shopName(best.shop))} →</a>
 </div></div>
       <div class="p-chart">
         <div class="panel-head"><h3>Cenu vēsture<div class="muted small">${histLbl}</div></h3>

@@ -68,7 +68,8 @@ class BalticData(Shop):
                 "image": self.absolute(img["src"]) if img and img.get("src") else None,
                 "mpn": card.get("data-product-code") or None,
             })
-            # "Pieejams tikai veikalā": groza pogas nav, internetā nopirkt nevar
-            if "catalog-product-card--retail" in (card.get("class") or []) or card.select_one(".catalog-card-retail-only"):
-                out[-1]["nobuy"] = True
+            # "Pieejams tikai veikalā": groza pogas nav, internetā nopirkt nevar.
+            # Skatāmies redzamo tekstu (paslēpta "retail-only" poga ir arī parastajās kartītēs!)
+            if "Pieejams tikai veikalā" in text and "Ielikt grozā" not in text:
+                out[-1]["retail_only"] = True
         return out
