@@ -11,7 +11,7 @@ PL_WORDS = [
     (r"Zasilacz(?=ATX)", "Barošanas bloks "), (r"\bZasilacz\w*", "Barošanas bloks"), (r"z wentylatorem", "ar ventilatoru"), (r"\bWentylator\w*", "Ventilators"),
     (r"Ch[lł]odzenie\w*", "Dzesēšana"), (r"\bObudow\w*", "Korpuss"), (r"\bPami[eę][cć]\w*", "Atmiņa"),
     (r"\bKlawiatur\w*", "Klaviatūra"), (r"\bmechaniczn\w*", "mehāniskā"), (r"\bmembranow\w*", "membrānas"), (r"\bgamingow\w*", "spēļu"),
-    (r"dla graczy", "spēlētājiem"), (r"\bbezprzewodow\w*", "bezvadu"), (r"\bprzewodow\w*", "ar vadu"),
+    (r"dla graczy", "spēlētājiem"), (r"\bbezprzewodow\w*", "bezvadu"), (r"\bprzewodow\w*", "ar vadu"), (r"\bdwupasmow\w*", "divjoslu"), (r"\btrzypasmow\w*", "trīsjoslu"), (r"\bjednopasmow\w*", "vienjoslas"),
     (r"z pod[sś]wietleniem", "ar apgaismojumu"), (r"\bpod[sś]wietl\w*", "ar apgaismojumu"), (r"\bPodk[lł]adk\w*", "peles paliktnis"),
     (r"\bMysz\w*", "Pele"), (r"\bS[lł]uchawk\w*", "Austiņas"), (r"\bFotel\w*", "Krēsls"), (r"\bG[lł]o[sś]nik\w*", "Skaļruņi"),
     (r"\bKamera internetowa", "Web kamera"), (r"\bCzytnik\w*", "Lasītājs"), (r"\bKabel\b", "Kabelis"), (r"\bPrzew[oó]d\w*", "Vads"),

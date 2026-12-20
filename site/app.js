@@ -296,7 +296,7 @@ async function load() {
   for (const ps of Object.values(offers.categories)) for (const p of ps) if (p.name.includes("*IR UZ VIETAS")) p.name = p.name.replace(/\s*\*IR UZ VIETAS!?\*:?\s*/gi, " ").trim();
   // poļu valodas vārdi veikalu nosaukumos – latviski (vai ārā), lai lapā nav poļu teksta
   // tas pats saraksts kā scraper/polish.py (poļu vārdi -> latviski; neiztulkotie vārdi ar poļu burtiem tiek izmesti)
-  const PL_WORDS = [[/Nagrywarka zewn[eę]trzna/gi, "Ārējais DVD rakstītājs"], [/zewn[eę]trzna karta graficzna/gi, "ārējā video uztveršanas karte"], [/Pad termoprzewodz[aą]cy/gi, "Termopaliktnis"], [/termoprzewodz[aą]c\w*/gi, "termo"], [/Nap[eę]d optyczny/gi, "Diskdzinis"], [/dysk optyczny/gi, "optiskais diskdzinis"], [/\boptyczn\w*/gi, "optiskais diskdzinis"], [/Dysk SSD/gi, "SSD disks"], [/\bDysk\w*/gi, "disks"], [/Karta sieciowa/gi, "Tīkla karte"], [/Karta graficzna/gi, "Videokarte"], [/P[lł]yta g[lł][oó]wna/gi, "Mātesplate"], [/Zasilacz(?=ATX)/gi, "Barošanas bloks "], [/\bZasilacz\w*/gi, "Barošanas bloks"], [/z wentylatorem/gi, "ar ventilatoru"], [/\bWentylator\w*/gi, "Ventilators"], [/Ch[lł]odzenie\w*/gi, "Dzesēšana"], [/\bObudow\w*/gi, "Korpuss"], [/\bPami[eę][cć]\w*/gi, "Atmiņa"], [/\bKlawiatur\w*/gi, "Klaviatūra"], [/\bmechaniczn\w*/gi, "mehāniskā"], [/\bmembranow\w*/gi, "membrānas"], [/\bgamingow\w*/gi, "spēļu"], [/dla graczy/gi, "spēlētājiem"], [/\bbezprzewodow\w*/gi, "bezvadu"], [/\bprzewodow\w*/gi, "ar vadu"], [/z pod[sś]wietleniem/gi, "ar apgaismojumu"], [/\bpod[sś]wietl\w*/gi, "ar apgaismojumu"], [/\bPodk[lł]adk\w*/gi, "peles paliktnis"], [/\bMysz\w*/gi, "Pele"], [/\bS[lł]uchawk\w*/gi, "Austiņas"], [/\bFotel\w*/gi, "Krēsls"], [/\bG[lł]o[sś]nik\w*/gi, "Skaļruņi"], [/\bKamera internetowa/gi, "Web kamera"], [/\bCzytnik\w*/gi, "Lasītājs"], [/\bKabel\b/gi, "Kabelis"], [/\bPrzew[oó]d\w*/gi, "Vads"], [/\b[LŁ]adowark\w*/gi, "Lādētājs"], [/\bUchwyt\w*/gi, "Stiprinājums"], [/\bmonitory\b/gi, "monitoriem"], [/\bZestaw\w*/gi, "Komplekts"], [/Stacja dokuj[aą]ca|\bdokuj[aą]c\w*/gi, "dokstacija"], [/\bEtui(?:konsol[eę])?/gi, "Maciņš"], [/Deluxekonsol[eę]/gi, "Deluxe maciņš"], [/szk[lł]o hartowane|\bhartowan\w*/gi, "aizsargstikls"], [/folia ochronna/gi, "aizsargplēve"], [/\bnak[lł]adk\w*/gi, "uzlikas"], [/\bTorba\b/gi, "Soma"], [/\bPokrowiec\b/gi, "Pārvalks"], [/\bFutera[lł]\b/gi, "Futrālis"], [/\bOs[lł]on\w*/gi, "Aizsargs"], [/\bKierownic\w*/gi, "Stūre"], [/\bPeda[lł]y\b/gi, "Pedāļi"], [/\bKontroler\b/gi, "Kontrolieris"], [/z wymienn[aą] bateri[aą]/gi, "ar maināmu akumulatoru"], [/\bBateri\w*/gi, "Akumulators"], [/\bprzeno[sś]n\w*/gi, "portatīvs"], [/\bKONSOLA\b/gi, "Konsole"], [/\bGIER\b/gi, "spēles"], [/\bGry\b/gi, "Spēles"], [/Wisz[aą]cy Stoj[aą]cy Automat|Automat\s?Stoj[aą]c\w* Na/gi, "spēļu automāts"], [/\bpada\b/gi, "pultij"], [/\bdo konsoli\b/gi, "konsolei"], [/\bdo pad[oó]w/gi, "pultīm"], [/\bkonsolę\b/gi, "konsolei"], [/\bpod(?=Nintendo|PS|Xbox)/gi, "priekš "], [/\bz oknem\b/gi, "ar logu"], [/\bdachowy\b/gi, "jumta"], [/\bszaf\b/gi, "skapjiem"], [/\bpasywny\b/gi, "pasīvs"], [/\brejestratora\b/gi, "videoreģistratoram"], [/\bczarno-\w+/gi, "melns"], [/\bczarn\w*/gi, "melns"], [/\bbia[lł][aey]\b|\bbia[lł]y\b/gi, "balts"], [/\bszar[aey]\b|\bszary\b/gi, "pelēks"], [/\bsrebrn\w*-?/gi, "sudraba"], [/\bczerwon\w*/gi, "sarkans"], [/\bniebiesk\w*/gi, "zils"], [/\bzielon\w*/gi, "zaļš"], [/\br[oó][zż]ow\w*/gi, "rozā"], [/\bsza[lł]wiow\w*/gi, "zaļš"], [/\bzewn[eę]trzn\w*/gi, "ārējais"], [/\bwewn[eę]trzn\w*/gi, "iekšējais"], [/\boraz\b/gi, "un"], [/\bdla\b/gi, "priekš"], [/\bdo\b(?= [A-Z0-9])/gi, "priekš"], [/\bNA TV\b/gi, "TV"]];
+  const PL_WORDS = [[/Nagrywarka zewn[eę]trzna/gi, "Ārējais DVD rakstītājs"], [/zewn[eę]trzna karta graficzna/gi, "ārējā video uztveršanas karte"], [/Pad termoprzewodz[aą]cy/gi, "Termopaliktnis"], [/termoprzewodz[aą]c\w*/gi, "termo"], [/Nap[eę]d optyczny/gi, "Diskdzinis"], [/dysk optyczny/gi, "optiskais diskdzinis"], [/\boptyczn\w*/gi, "optiskais diskdzinis"], [/Dysk SSD/gi, "SSD disks"], [/\bDysk\w*/gi, "disks"], [/Karta sieciowa/gi, "Tīkla karte"], [/Karta graficzna/gi, "Videokarte"], [/P[lł]yta g[lł][oó]wna/gi, "Mātesplate"], [/Zasilacz(?=ATX)/gi, "Barošanas bloks "], [/\bZasilacz\w*/gi, "Barošanas bloks"], [/z wentylatorem/gi, "ar ventilatoru"], [/\bWentylator\w*/gi, "Ventilators"], [/Ch[lł]odzenie\w*/gi, "Dzesēšana"], [/\bObudow\w*/gi, "Korpuss"], [/\bPami[eę][cć]\w*/gi, "Atmiņa"], [/\bKlawiatur\w*/gi, "Klaviatūra"], [/\bmechaniczn\w*/gi, "mehāniskā"], [/\bmembranow\w*/gi, "membrānas"], [/\bgamingow\w*/gi, "spēļu"], [/dla graczy/gi, "spēlētājiem"], [/\bbezprzewodow\w*/gi, "bezvadu"], [/\bprzewodow\w*/gi, "ar vadu"], [/z pod[sś]wietleniem/gi, "ar apgaismojumu"], [/\bpod[sś]wietl\w*/gi, "ar apgaismojumu"], [/\bPodk[lł]adk\w*/gi, "peles paliktnis"], [/\bMysz\w*/gi, "Pele"], [/\bS[lł]uchawk\w*/gi, "Austiņas"], [/\bFotel\w*/gi, "Krēsls"], [/\bG[lł]o[sś]nik\w*/gi, "Skaļruņi"], [/\bKamera internetowa/gi, "Web kamera"], [/\bCzytnik\w*/gi, "Lasītājs"], [/\bKabel\b/gi, "Kabelis"], [/\bPrzew[oó]d\w*/gi, "Vads"], [/\b[LŁ]adowark\w*/gi, "Lādētājs"], [/\bUchwyt\w*/gi, "Stiprinājums"], [/\bmonitory\b/gi, "monitoriem"], [/\bZestaw\w*/gi, "Komplekts"], [/Stacja dokuj[aą]ca|\bdokuj[aą]c\w*/gi, "dokstacija"], [/\bEtui(?:konsol[eę])?/gi, "Maciņš"], [/Deluxekonsol[eę]/gi, "Deluxe maciņš"], [/szk[lł]o hartowane|\bhartowan\w*/gi, "aizsargstikls"], [/folia ochronna/gi, "aizsargplēve"], [/\bnak[lł]adk\w*/gi, "uzlikas"], [/\bTorba\b/gi, "Soma"], [/\bPokrowiec\b/gi, "Pārvalks"], [/\bFutera[lł]\b/gi, "Futrālis"], [/\bOs[lł]on\w*/gi, "Aizsargs"], [/\bKierownic\w*/gi, "Stūre"], [/\bPeda[lł]y\b/gi, "Pedāļi"], [/\bKontroler\b/gi, "Kontrolieris"], [/z wymienn[aą] bateri[aą]/gi, "ar maināmu akumulatoru"], [/\bBateri\w*/gi, "Akumulators"], [/\bprzeno[sś]n\w*/gi, "portatīvs"], [/\bKONSOLA\b/gi, "Konsole"], [/\bGIER\b/gi, "spēles"], [/\bGry\b/gi, "Spēles"], [/Wisz[aą]cy Stoj[aą]cy Automat|Automat\s?Stoj[aą]c\w* Na/gi, "spēļu automāts"], [/\bpada\b/gi, "pultij"], [/\bdo konsoli\b/gi, "konsolei"], [/\bdo pad[oó]w/gi, "pultīm"], [/\bkonsolę\b/gi, "konsolei"], [/\bpod(?=Nintendo|PS|Xbox)/gi, "priekš "], [/\bz oknem\b/gi, "ar logu"], [/\bdachowy\b/gi, "jumta"], [/\bszaf\b/gi, "skapjiem"], [/\bpasywny\b/gi, "pasīvs"], [/\brejestratora\b/gi, "videoreģistratoram"], [/\bczarno-\w+/gi, "melns"], [/\bczarn\w*/gi, "melns"], [/\bbia[lł][aey]\b|\bbia[lł]y\b/gi, "balts"], [/\bszar[aey]\b|\bszary\b/gi, "pelēks"], [/\bsrebrn\w*-?/gi, "sudraba"], [/\bczerwon\w*/gi, "sarkans"], [/\bniebiesk\w*/gi, "zils"], [/\bzielon\w*/gi, "zaļš"], [/\br[oó][zż]ow\w*/gi, "rozā"], [/\bsza[lł]wiow\w*/gi, "zaļš"], [/\bzewn[eę]trzn\w*/gi, "ārējais"], [/\bwewn[eę]trzn\w*/gi, "iekšējais"], [/\boraz\b/gi, "un"], [/\bdla\b/gi, "priekš"], [/\bdo\b(?= [A-Z0-9])/gi, "priekš"], [/\bNA TV\b/gi, "TV"], [/\bdwupasmow\w*/gi, "divjoslu"], [/\btrzypasmow\w*/gi, "trīsjoslu"], [/\bjednopasmow\w*/gi, "vienjoslas"]];
   const dePL = (t) => (t ? PL_WORDS.reduce((x, [rx, lv]) => x.replace(rx, lv), t.replace(/\*[^*]{2,40}\*|\bIR UZ VIETAS!?|\bAKCIJA!?|\bJAUNUMS!?|\bTOP PRECE!?/gi, " ")).replace(/\S*[ąćęłńśźżĄĆĘŁŃŚŹŻ]\S*/g, "").replace(/\s{2,}/g, " ").replace(/^[\s,-]+|[\s,-]+$/g, "") : t);
   for (const ps of Object.values(offers.categories)) for (const p of ps) { p.name = dePL(p.name); for (const o of p.offers) o.title = dePL(o.title); }
   for (const cat of ["spelu-austinas", "spelu-klaviaturas", "spelu-peles", "pelu-paliktni", "spelu-kresli", "vr-brilles", "spelu-pultis"]) for (const p of offers.categories[cat] || []) p.name = p.name.replace(GPRE, "").replace(/^\w/, (c) => c.toUpperCase());
@@ -595,11 +595,15 @@ function renderCompareBar() {
 
 // ---------- kartītes ----------
 function productCard(p) {
+  const html = cardRaw(p), nm = shortName(p);
+  return nm === p.name ? html : html.replace(`<div class="name">${esc(p.name)}</div>`, `<div class="name" title="${esc(p.name)}">${esc(nm)}</div>`);
+}
+function cardRaw(p) {
   const hasCode = p.offers.some((o) => couponsFor(o.shop).some((c) => c.code));
   const sp = specFor(p);
   const cs = p.cat === "procesori" && state.cpu[p.key];
   const tr = trend(p.cat, p.hkey || p.key, 30);
-  return dropKnown(p.name, specFallback(p.cat, `<a class="card" href="${pHref(p)}">
+  return specFallback(p.cat, `<a class="card" href="${pHref(p)}">
     ${imgWell(prodImgs(p), p.name, "", p.cat)}
     <div class="card-body">
       <div class="name">${esc(p.name)}</div>
@@ -615,25 +619,45 @@ function productCard(p) {
         ${tr ? `<span class="trend ${tr.pct < 0 ? "down" : tr.pct > 0 ? "up" : ""}">${tr.pct > 0 ? "▲" : tr.pct < 0 ? "▼" : "•"} ${Math.abs(tr.pct).toFixed(1)}%</span>` : ""}</div>
       <div class="shops">${pl(p.offers.length, "piedāvājums", "piedāvājumi")} · ${pl(p.shop_count, "veikals", "veikali")}
         ${hasCode ? ' · <span class="chip code">Ir kods</span>' : ""}</div>
-    </div></a>`));
+    </div></a>`);
 }
 // ja parametru nav, rādām vismaz kategoriju – tad visas kartītes rindā ir vienāda auguma
 const specFallback = (cat, html) => (html.includes('class="specline"') ? html : html.replace('<div class="price-row">', `<div class="specline">${esc(CAT_NAMES[cat] || "")}</div><div class="price-row">`));
 // parametri (piem. "160 W", collas, GB) paliek rindā zem nosaukuma, bet no paša nosaukuma tos izņemam
 const unEsc = (x) => x.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
 const itemRx = (t) => {
-  const body = [...t.trim()].map((ch, k, a) => (/\s/.test(ch) ? "\\s*" : /[.,]/.test(ch) && /\d/.test(a[k - 1] || "") && /\d/.test(a[k + 1] || "") ? "[.,]" : ch === '"' ? `(?:"|”|″|''|\\s?(?:inch(?:es)?|collas))` : ch.replace(/[.*+?^${}()|[\]\\/-]/g, "\\$&"))).join("");
-  return new RegExp(`(?<![\\w.])${body}(?![\\w])`, "i");
+  const body = [...t.trim()].map((ch, k, a) => (/\s/.test(ch) ? "\\s*" : /[.,]/.test(ch) && /\d/.test(a[k - 1] || "") && /\d/.test(a[k + 1] || "") ? "[.,]" : ch === '"' ? `(?:"|”|″|''|\\s?(?:inch(?:es)?|collas|collu))` : ch.replace(/[.*+?^${}()|[\]\\/-]/g, "\\$&"))).join("");
+  return new RegExp(`(?<![\\w.\\-/])${body}(?![\\w])`, "i");
 };
-function dropKnown(name, html) {
-  let nm = name;
-  const items = [...html.matchAll(/<div class="specline">(.*?)<\/div>/g)].flatMap((m) => m[1].split(" · ")).filter((t) => !t.includes("<")).map(unEsc);
-  // "8 GB RAM" → arī "8 GB"; "Intel Core i5-10310U" → arī "i5-10310U"
-  const cands = items.flatMap((t) => [t, (t.match(/^\d[\d.,]*\s?(?:GB|TB|MB|W|Hz|MHz|mm|kg)\b/i) || [])[0], (t.match(/\b(?:i[3579]-\d{4,5}\w*|Ultra [579] \d{3}\w*|Ryzen [3579] \d{4}\w*)/i) || [])[0]]).filter(Boolean);
-  for (const t of cands) if (/\d/.test(t) && t.length <= 24) { try { nm = nm.replace(itemRx(t), " "); } catch (e) { /* nederīgs raksts – izlaižam */ } }
-  nm = nm.replace(/\(\s*\)/g, "").replace(/\s{2,}/g, " ").replace(/\s+([,.)])/g, "$1").replace(/,(?:\s*,)+/g, ",").replace(/,\s*\(/g, " (").replace(/^[\s,;\-–/]+|[\s,;\-–/]+$/g, "").trim();
-  if (nm.length < 4 || nm === name) return html;
-  return html.replace(`<div class="name">${esc(name)}</div>`, `<div class="name" title="${esc(name)}">${esc(nm)}</div>`);
+// kartītes parametri kā saraksts (tie paši, ko rāda zem nosaukuma); viena piedāvājuma parametriem padod {…p, offers:[o]}
+const specItems = (p) => [...cardRaw(p).matchAll(/<div class="specline">(.*?)<\/div>/g)].flatMap((m) => m[1].split(" · ")).filter((t) => !t.includes("<")).map(unEsc).filter((t) => t !== (CAT_NAMES[p.cat] || ""));
+const CPU_RX = /\b(?:(?:Intel\s+)?Core\s+(?:Ultra\s+)?[3579]\s+\w+|(?:Intel\s+)?(?:Core\s+)?i[3579](?:-\w+)?|(?:AMD\s+)?Ryzen\s+(?:AI\s+)?[3579](?:\s+\w*\d\w*)?|(?:Intel\s+)?(?:Celeron|Pentium|Atom)\s+\w*\d\w*|(?:Apple\s+)?M[1-5](?:\s+(?:Pro|Max))?)\b/i;
+function stripSpecs(name, items) {
+  let nm = name.replace(/[®™©]/g, "").replace(/\b(\S+)(?:\s+\1\b)+/gi, "$1");
+  const cands = items.flatMap((t) => {
+    const out = [t, (t.match(/^\d[\d.,]*\s?(?:GB|TB|MB|W|Hz|MHz|mm|kg|")/i) || [])[0]];
+    const mhz = t.match(/^(\d{3,5})\s?MHz$/i); if (mhz) out.push(`${mhz[1]} MT/s`, `${mhz[1]}MT/s`, `${mhz[1]} MHz`);
+    const c = t.match(CPU_RX);
+    if (c) { const m = c[0]; out.push(m, m.replace(/^(?:Intel|AMD|Apple)\s+/i, ""), m.replace(/^(?:Intel\s+)?Core\s+/i, "").replace(/^AMD\s+/i, ""), (m.match(/\b(?:i[3579]-\w+|[A-Z]?\d{4,5}[A-Z]{0,3})$/i) || [])[0]); }
+    return out;
+  }).filter((t) => t && /\d/.test(t) && t.length <= 30 && !/^(?:[ABHXZ]\d{2,3}[A-Z]?|TRX\d+|WRX\d+|W\d{3})$/.test(t)).sort((a, b) => b.length - a.length);
+  let cpuHit = false;
+  for (const t of cands) { try { const r = itemRx(t); if (r.test(nm)) { nm = nm.replace(new RegExp(r.source, "gi"), " "); if (CPU_RX.test(t)) cpuHit = true; } } catch (e) { /* nederīgs raksts – izlaižam */ } }
+  if (cpuHit) nm = nm.replace(/\b(?:Intel\s+Core(?:\s+Ultra)?|AMD\s+Ryzen(?:\s+AI)?|Intel|Core)\b(?=\s*(?:[,/;]|$))/gi, " ").replace(/\b(?:Intel\s+Core(?:\s+Ultra)?|AMD\s+Ryzen)(?=\s+[A-Z][a-z])/g, " ");
+  nm = nm.replace(/\(\s*\)/g, "").replace(/\s{2,}/g, " ").replace(/\s+([,.)])/g, "$1").replace(/,(?:\s*,)+/g, ",").replace(/,\s*\(/g, " (").replace(/,\s*\)/g, ")").replace(/^[\s,;:\-–/]+|[\s,;:\-–/]+$/g, "").trim();
+  return nm.length < 2 ? name : nm;
+}
+// datoriem nosaukumu nogriežam pie pirmā parametra (procesors, ekrāns, RAM…) – tie redzami rindā zem nosaukuma
+const PC_CUT = /\s(?:(?:Intel|AMD|Apple|Qualcomm)\b|Core\s+(?:Ultra\s+)?[3579i]|Core\s*$|Ryzen\b|RyzenAI|Celeron|Pentium|Athlon|Snapdragon|M[1-5]\s+(?:Pro|Max|chip)|i[3579]-\d|\d{2}(?:[.,]\d)?\s?(?:"|”|''|collu|inch)|\d{1,3}\s?GB\b|\d\s?TB\b|klēp\w*|portatīv\w*|W1[01]\w*|Win(?:dows)?\s?1[01]|NoOS|FreeDOS|Ultra\s+[579]\b|(?:GeForce\s+)?RTX\s?\d|GTX\s?\d|Radeon|RX\s?\d{4}|\d{1,2}\s?collu|mikroshēm\w*)/i;
+const PC_PREFIX = /^(?:(?:Mixed\s+)?(?:Black|White|Silver|Gray|Grey)\s+)?(?:Portatīvais dators|Personālais dators|Stacionārais dators|Klēpjdators|Laptop|Notebook|Galddators|Spēļu dators|Datorkomplekts|Dators)\s+/i;
+function shortName(p) {
+  let n = p.name;
+  if (p.cat === "portativie-datori" || p.cat === "spelu-datori") {
+    n = n.replace(/[®™©]/g, "").replace(PC_PREFIX, "");
+    const m = PC_CUT.exec(n);
+    if (m && m.index >= 8) n = n.slice(0, m.index).replace(/[\s,;\-–/(]+$/, "");
+  }
+  return stripSpecs(n, specItems(p));
 }
 
 function viewHome() {
@@ -1128,7 +1152,7 @@ function pcInfoT(t) {
   const ramM = /\b(\d{1,3})\s?GB\s?(?:RAM|DDR|LPDDR|unified|operatīv)|(?:RAM|atmiņa)\s?:?\s?(\d{1,3})\s?GB/i.exec(t);
   const ram = ramM ? +(ramM[1] || ramM[2]) : gbAll.find((x) => [4, 8, 12, 16, 18, 24, 32, 36, 48, 64, 96, 128].includes(x)) || null;
   const disk = tb ? +tb[1] * 1000 : ssd ? +(ssd[1] || ssd[2]) : gbAll.filter((x) => x >= 128 && x !== ram).sort((a, b) => b - a)[0] || null;
-  const g = /\b(RTX|GTX)\s?(?:PRO\s?)?(\d{3,4}\s?(?:Ti|Super)?)|radeon\s?(RX\s?\d{4}\w*)|\barc\s?([AB]\d{3})/i.exec(t);
+  const g = /\b(RTX|GTX)\s?(?:PRO\s?)?(\d{3,4}\s?(?:Ti|Super)?)|(?:radeon\s?)?\b(RX\s?\d{4}\w*)|\barc\s?([AB]\d{3})/i.exec(t);
   const gpu = g ? (g[1] ? `NVIDIA ${g[1].toUpperCase()} ${g[2].replace(/\s+/g, " ")}` : g[3] ? `AMD Radeon ${g[3].toUpperCase()}` : `Intel Arc ${g[4].toUpperCase()}`) : null;
   const os = /windows|win\s?1[01]|\bw1[01]\b/i.test(t) ? "Ar Windows" : /macos|macbook|imac|mac mini/i.test(t) ? "macOS (Apple)" : /chrome ?os|chromebook/i.test(t) ? "ChromeOS" : /no ?os|bez os|bez operētāj|freedos|\bdos\b|linux|ubuntu/i.test(t) ? "Bez Windows" : null;
   return { _lscr: inchOf(t, 10, 19), _lcpu: cpuFam(t), _lram: ram && ram <= 256 ? ram : null, _ldisk: disk && disk <= 16000 ? disk : null,
@@ -1565,7 +1589,7 @@ function bindSidebar(cat, f, rerender0, { pMin, pMax }) {
     const el = act && document.getElementById(act);
     if (el && el.type === "number") el.focus();
   };
-  if (window.matchMedia("(max-width: 860px)").matches && !filtersActive(f)) document.getElementById("fdetails").open = false;
+  if (window.matchMedia("(max-width: 860px)").matches && !filtersActive(f) && document.getElementById("fdetails")) document.getElementById("fdetails").open = false;
   $app.querySelectorAll("[data-facet]").forEach((cb) => (cb.onchange = () => {
     const cur = new Set(f[cb.dataset.facet] || []);
     cb.checked ? cur.add(cb.value) : cur.delete(cb.value);
@@ -1924,6 +1948,9 @@ function viewProduct(cat, key, vram = 0) {
   let p = fp || { cat, ...p0, vram: 0, hkey: p0.key };
   const shownOffers = fp ? fp.offers : [];
   const sb = filterSidebar(p0.offers, f, ["chip"]);
+  // preces lapā filtri vajadzīgi tikai, ja piedāvājumu ir daudz (piem. videokartēm); citādi tie tikai traucē
+  if (p0.offers.length < 8) sb.html = "";
+  const nm = shortName({ cat, ...p0 }), pItems = specItems({ cat, ...p0 });
   // vēsture seko izvēlētajai kartei vai filtriem (piem. tikai Palit); citādi visa modeļa lētākā cena
   const pick0 = state.pick && state.pick.k === `${cat}/${key}` && shownOffers.find((o) => o.url === state.pick.url);
   const histOf = pick0 ? [pick0] : filtersActive(f) && shownOffers.length ? shownOffers : null;
@@ -1954,10 +1981,11 @@ function viewProduct(cat, key, vram = 0) {
   const offerRow = (o, i) => {
     const codes = couponsFor(o.shop).filter((c) => c.code);
     const d = o.d || {};
-    const facts = [o.vram ? `${o.vram} GB` : "", d.boost ? `${d.boost} MHz` : "", d.hdmi != null ? `${d.hdmi}× HDMI` : "", d.dp != null ? `${d.dp}× DP` : "", d.length ? `${d.length} mm` : ""].filter(Boolean);
+    const oi = cat === "videokartes" ? [] : specItems({ cat, ...p0, offers: [o], min_price: o.price });
+    const facts = [...oi, o.vram ? `${o.vram} GB` : "", d.boost ? `${d.boost} MHz` : "", d.hdmi != null ? `${d.hdmi}× HDMI` : "", d.dp != null ? `${d.dp}× DP` : "", d.length ? `${d.length} mm` : ""].filter(Boolean);
     return `<div class="offer ${i === 0 ? "first" : ""} ${pick === o ? "picked" : ""}" data-pick="${esc(o.url)}" title="Uzspied, lai šo karti parādītu augšā">
       ${imgWell(offerImgs(cat, p, o), o.title, "sm", cat)}
-      <div class="o-main"><div class="o-title">${esc(o.title)}</div>
+      <div class="o-main"><div class="o-title" title="${esc(o.title)}">${esc(stripSpecs(o.title, oi))}</div>
         <div class="o-meta">
         ${codes.length ? '<span class="chip code">Ir kods</span>' : ""}${i === 0 ? '<span class="chip best-chip">Lētākais</span>' : ""}${o._bundle ? `<span class="chip">${esc(o._bundle)}</span>` : ""}${lowPrice(o) ? lowWarn : ""}</div>
         ${facts.length ? `<div class="o-facts">${facts.map(esc).join(" · ")}</div>` : ""}</div>
@@ -1988,11 +2016,12 @@ function viewProduct(cat, key, vram = 0) {
     ${[...bmap.entries()].sort((a, b) => a[1].price - b[1].price).map(([b, o]) => `<button class="btile ${selB.length === 1 && selB[0] === b ? "on" : ""}" data-bt="${esc(b)}">${imgWell(offerImgs(cat, p0, o), b, "sm", cat)}<div class="bt-n">${esc(b)}</div><div class="bt-p">no ${eur(o.price)}</div></button>`).join("")}
   </div></div>` : "";
   $app.innerHTML = `
-    <div class="crumbs"><a href="#/">Sākums</a> / <a href="${`#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(p.name)}</div>
+    <div class="crumbs"><a href="#/">Sākums</a> / <a href="${`#/k/${cat}`}">${esc(meta?.name || cat)}</a> / ${esc(nm)}</div>
     <div class="p-head">
       ${imgWell(headImgs, best.title || p.name, "lg", cat)}
       <div class="p-head-info">
-        <h1>${esc(p.name)}</h1>
+        <h1 title="${esc(p.name)}">${esc(nm)}</h1>
+        ${!s && pItems.length ? `<div class="p-specline">${pItems.map(esc).join(" · ")}</div>` : ""}
         ${pick ? `<div class="picked-line">Izvēlēts: <b>${esc(pick.title)}</b> <button class="linkbtn" id="unpick">✕ rādīt lētāko</button></div>` : ""}
         ${s ? `<div class="spec-chips"><span class="chip">${vramTxt(p, s)} ${esc(s.mem)}</span><span class="chip">${s.bus}-bit</span><span class="chip">${s.tdp} W</span><span class="chip">${esc(s.arch)} · ${s.year}</span></div>` : ""}
         ${ex ? `<p class="use">${esc(ex.use)}</p>` : ""}
@@ -2012,7 +2041,7 @@ function viewProduct(cat, key, vram = 0) {
         ${s ? specPanel(p, s, best, !!pick) : EXTRA[cat] ? (() => { const rows = EXTRA[cat].rows.map(([l, fn]) => [l, fn(best) ?? p.offers.map(fn).find((x) => x != null)]).filter(([, v]) => v != null); return rows.length ? `<div class="p-specs"><h3>Specifikācijas</h3><div class="muted small">nolasīts no veikala apraksta</div><table class="spec">${rows.map(([th, td]) => `<tr><th>${esc(th)}</th><td>${esc(td)}</td></tr>`).join("")}</table></div>` : ""; })() : ""}
       </div>
     </div>
-    <div class="cat-layout p-layout">
+    <div class="cat-layout p-layout${sb.html ? "" : " nofilt"}">
     ${sb.html}
     <div class="product${SHOW_COUPONS ? "" : " no-side"}">
       <section>

@@ -416,3 +416,5 @@ img.shop-ic[src*="dateks"]{filter:brightness(2.4) contrast(1.1)}
 /* kartītes rindā vienādas: nosaukums max 2 rindās, cena vienmēr apakšā */
 .card .name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .card-body .price-row{margin-top:auto;padding-top:4px}
+.cat-layout.nofilt{grid-template-columns:minmax(0,1fr)}
+.p-specline{color:var(--muted);font-size:16px;margin:-4px 0 10px}
