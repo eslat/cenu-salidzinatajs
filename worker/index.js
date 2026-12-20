@@ -72,11 +72,15 @@ async function unwatch(url, env) {
   return page("Paziņojums atcelts. Vairs nerakstīsim.");
 }
 
+// dienas limits (Brevo bezmaksas: 300 e-pasti dienā). Kas nepaspēj šodien, paliek rindā un aiziet nākamajā dienā.
+const dayKey = () => `sent:${new Date().toISOString().slice(0, 10)}`;
+async function quotaLeft(env) { return (+(env.DAILY_LIMIT || 290)) - (+(await env.MSGS.get(dayKey())) || 0); }
+async function countSent(env) { const k = dayKey(); await env.MSGS.put(k, String((+(await env.MSGS.get(k)) || 0) + 1), { expirationTtl: 172800 }); }
 async function sendMail(env, to, subject, text) {
-  if (!env.BREVO_KEY || !env.MAIL_FROM || !to) return false;
+  if (!env.BREVO_KEY || !env.MAIL_FROM || !to || (await quotaLeft(env)) <= 0) return false;
   const r = await fetch("https://api.brevo.com/v3/smtp/email", { method: "POST", headers: { "api-key": env.BREVO_KEY, "content-type": "application/json", accept: "application/json" },
     body: JSON.stringify({ sender: { email: env.MAIL_FROM, name: "CenuRadars" }, to: [{ email: to }], subject, textContent: text }) });
-  if (!r.ok) console.log("mail failed", r.status);
+  if (!r.ok) console.log("mail failed", r.status); else await countSent(env);
   return r.ok;
 }
 async function sendSms(env, to, text) {
@@ -98,6 +102,7 @@ async function checkWatches(env) {
   do {
     const l = await env.MSGS.list({ prefix: "w:", cursor });
     for (const k of l.keys) {
+      if ((await quotaLeft(env)) <= 0) return; // šodienas limits sasniegts – pārējie paliek rindā līdz rītdienai
       const raw = await env.MSGS.get(k.name); if (!raw) continue;
       const w = JSON.parse(raw), o = byUrl.get(w.url);
       if (!o) continue;
