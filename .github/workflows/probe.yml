@@ -1,0 +1,35 @@
+name: probe
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r scraper/requirements.txt
+      - run: |
+          python - <<'PY'
+          import re, collections
+          from bs4 import BeautifulSoup
+          from scraper.shops.registry import SHOPS
+          shops = {c().id: c() for c in SHOPS}
+          bd = shops["balticdata"]
+          url = bd.categories["videokartes"]
+          cnt = collections.Counter()
+          for pg in (1, 2, 3):
+              h = bd.fetch(bd.page_url(url, pg))
+              if not h: print("NOHTML", pg); continue
+              soup = BeautifulSoup(h, "html.parser")
+              for card in soup.select("article.product-card"):
+                  t = card.get_text(" ", strip=True)
+                  btns = [ (b.name, " ".join(b.get("class") or []), b.get_text(" ", strip=True)[:30]) for b in card.select("button, a.btn, [class*=cart], [class*=basket]")]
+                  key = re.findall(r"Pieejams[^0-9€]{0,25}|Noliktavā[^0-9€]{0,20}|Nav pieejams|Pasūt\w+[^0-9€]{0,20}|Ielikt grozā", t)
+                  cnt[tuple(sorted(set(key)))] += 1
+                  if "5080 Ventus" in t or "tikai veikal" in t:
+                      print("CARD:", t[:200]); print("  BTNS:", btns[:6]); print("  HTML:", str(card)[:1500].replace("\n"," "))
+          print(cnt)
+          # product page markers
+          for u in ["https://www.balticdata.lv/lv/videokarte-msi-geforce-rtx-5080-ventus-3x-oc"]:
+              pass
+          PY
