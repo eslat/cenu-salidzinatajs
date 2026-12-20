@@ -293,13 +293,9 @@ async function load() {
   const GPRE = /^(?:Spēļu |Bezvadu |Vadu )?(?:Austiņas|Klaviatūra|Klawiatura|Datorpele|Pele|Peles paliktnis|Peļu paliktnis|Datorpeles paliktnis|Datorkrēsls|Spēļu krēsls|Krēsls|VR brilles|Spēļu kontrolieris|Spēļu kontrolieri|Kontrolieris|Spēļu stūre|Stūre)\s+/i;
   for (const ps of Object.values(offers.categories)) for (const p of ps) if (p.name.includes("*IR UZ VIETAS")) p.name = p.name.replace(/\s*\*IR UZ VIETAS!?\*:?\s*/gi, " ").trim();
   // poļu valodas vārdi veikalu nosaukumos – latviski (vai ārā), lai lapā nav poļu teksta
-  const PL_WORDS = [[/Nagrywarka zewn[eę]trzna/gi, "Ārējais DVD rakstītājs"], [/zewn[eę]trzna karta graficzna/gi, "ārējā video uztveršanas karte"], [/Pad termoprzewodz[aą]cy/gi, "Termopaliktnis"],
-    [/Napęd optyczny/gi, "Diskdzinis"], [/\bPami[eę][cć]/gi, "Atmiņa"], [/\bKlawiatura\b/gi, "Klaviatūra"], [/\bgamingowa\b/gi, "spēļu"], [/\bbezprzewodowa\b/gi, "bezvadu"], [/\bprzewodowa\b/gi, "ar vadu"],
-    [/\bmembranowa\b/gi, "membrānas"], [/z pod[sś]wietleniem/gi, "ar apgaismojumu"], [/\bpod[sś]wietlana\b/gi, "ar apgaismojumu"], [/\bPodk[lł]adka\b/gi, "peles paliktnis"], [/z wymienn[aą] bateri[aą]/gi, "ar maināmu akumulatoru"],
-    [/Wisz[aą]cy Stoj[aą]cy Automat/gi, "spēļu automāts"], [/Automat\s?Stoj[aą]ca Na/gi, "spēļu automāts"], [/\bEtui(?:konsol[eę])?/gi, "Maciņš"], [/Deluxekonsol[eę]/gi, "Deluxe maciņš"], [/\bnak[lł]adek\b/gi, "uzlikas"], [/\bpada\b/gi, "pultij"],
-    [/\bdokuj[aą]ca\b/gi, "dokstacija"], [/z wentylatorem/gi, "ar ventilatoru"], [/\bdo konsoli\b/gi, "konsolei"], [/\bdo pad[oó]w/gi, "pultīm"], [/\bdo\b/g, "priekš"], [/\bczarn[aey]\b/gi, "melns"], [/\bbia[lł][aey]\b/gi, "balts"], [/z oknem/gi, "ar logu"], [/\bdachowy\b/gi, "jumta"], [/\bszaf\b/gi, "skapjiem"], [/\bpasywny\b/gi, "pasīvs"], [/\brejestratora\b/gi, "videoreģistratoram"], [/\bsza[lł]wiowe\b/gi, "zaļš"], [/Inkling-Ch[lł]opak/gi, "Inkling zēns"]];
-  const PL_RX = /[ąćęłńśźżĄĆĘŁŃŚŹŻ]|\b(?:gamingow|przewodow|zewn[eę]trzn|podk[lł]adk|klawiatur|pami[eę][cć]|nagrywark|wentylator|zasilacz|obudow|ch[lł]odz|czarn|dachow|pasywn|rejestrator|z oknem)|\bdo (?![a-z]+ing\b)[A-Za-ząćęłńśźż0-9]/i;
-  const dePL = (t) => (PL_RX.test(t) ? PL_WORDS.reduce((x, [rx, lv]) => x.replace(rx, lv), t).replace(/\s{2,}/g, " ").trim() : t);
+  // tas pats saraksts kā scraper/polish.py (poļu vārdi -> latviski; neiztulkotie vārdi ar poļu burtiem tiek izmesti)
+  const PL_WORDS = [[/Nagrywarka zewn[eę]trzna/gi, "Ārējais DVD rakstītājs"], [/zewn[eę]trzna karta graficzna/gi, "ārējā video uztveršanas karte"], [/Pad termoprzewodz[aą]cy/gi, "Termopaliktnis"], [/termoprzewodz[aą]c\w*/gi, "termo"], [/Nap[eę]d optyczny/gi, "Diskdzinis"], [/dysk optyczny/gi, "optiskais diskdzinis"], [/\boptyczn\w*/gi, "optiskais diskdzinis"], [/Dysk SSD/gi, "SSD disks"], [/\bDysk\w*/gi, "disks"], [/Karta sieciowa/gi, "Tīkla karte"], [/Karta graficzna/gi, "Videokarte"], [/P[lł]yta g[lł][oó]wna/gi, "Mātesplate"], [/Zasilacz(?=ATX)/gi, "Barošanas bloks "], [/\bZasilacz\w*/gi, "Barošanas bloks"], [/z wentylatorem/gi, "ar ventilatoru"], [/\bWentylator\w*/gi, "Ventilators"], [/Ch[lł]odzenie\w*/gi, "Dzesēšana"], [/\bObudow\w*/gi, "Korpuss"], [/\bPami[eę][cć]\w*/gi, "Atmiņa"], [/\bKlawiatur\w*/gi, "Klaviatūra"], [/\bmechaniczn\w*/gi, "mehāniskā"], [/\bmembranow\w*/gi, "membrānas"], [/\bgamingow\w*/gi, "spēļu"], [/dla graczy/gi, "spēlētājiem"], [/\bbezprzewodow\w*/gi, "bezvadu"], [/\bprzewodow\w*/gi, "ar vadu"], [/z pod[sś]wietleniem/gi, "ar apgaismojumu"], [/\bpod[sś]wietl\w*/gi, "ar apgaismojumu"], [/\bPodk[lł]adk\w*/gi, "peles paliktnis"], [/\bMysz\w*/gi, "Pele"], [/\bS[lł]uchawk\w*/gi, "Austiņas"], [/\bFotel\w*/gi, "Krēsls"], [/\bG[lł]o[sś]nik\w*/gi, "Skaļruņi"], [/\bKamera internetowa/gi, "Web kamera"], [/\bCzytnik\w*/gi, "Lasītājs"], [/\bKabel\b/gi, "Kabelis"], [/\bPrzew[oó]d\w*/gi, "Vads"], [/\b[LŁ]adowark\w*/gi, "Lādētājs"], [/\bUchwyt\w*/gi, "Stiprinājums"], [/\bmonitory\b/gi, "monitoriem"], [/\bZestaw\w*/gi, "Komplekts"], [/Stacja dokuj[aą]ca|\bdokuj[aą]c\w*/gi, "dokstacija"], [/\bEtui(?:konsol[eę])?/gi, "Maciņš"], [/Deluxekonsol[eę]/gi, "Deluxe maciņš"], [/szk[lł]o hartowane|\bhartowan\w*/gi, "aizsargstikls"], [/folia ochronna/gi, "aizsargplēve"], [/\bnak[lł]adk\w*/gi, "uzlikas"], [/\bTorba\b/gi, "Soma"], [/\bPokrowiec\b/gi, "Pārvalks"], [/\bFutera[lł]\b/gi, "Futrālis"], [/\bOs[lł]on\w*/gi, "Aizsargs"], [/\bKierownic\w*/gi, "Stūre"], [/\bPeda[lł]y\b/gi, "Pedāļi"], [/\bKontroler\b/gi, "Kontrolieris"], [/z wymienn[aą] bateri[aą]/gi, "ar maināmu akumulatoru"], [/\bBateri\w*/gi, "Akumulators"], [/\bprzeno[sś]n\w*/gi, "portatīvs"], [/\bKONSOLA\b/gi, "Konsole"], [/\bGIER\b/gi, "spēles"], [/\bGry\b/gi, "Spēles"], [/Wisz[aą]cy Stoj[aą]cy Automat|Automat\s?Stoj[aą]c\w* Na/gi, "spēļu automāts"], [/\bpada\b/gi, "pultij"], [/\bdo konsoli\b/gi, "konsolei"], [/\bdo pad[oó]w/gi, "pultīm"], [/\bkonsolę\b/gi, "konsolei"], [/\bpod(?=Nintendo|PS|Xbox)/gi, "priekš "], [/\bz oknem\b/gi, "ar logu"], [/\bdachowy\b/gi, "jumta"], [/\bszaf\b/gi, "skapjiem"], [/\bpasywny\b/gi, "pasīvs"], [/\brejestratora\b/gi, "videoreģistratoram"], [/\bczarno-\w+/gi, "melns"], [/\bczarn\w*/gi, "melns"], [/\bbia[lł][aey]\b|\bbia[lł]y\b/gi, "balts"], [/\bszar[aey]\b|\bszary\b/gi, "pelēks"], [/\bsrebrn\w*-?/gi, "sudraba"], [/\bczerwon\w*/gi, "sarkans"], [/\bniebiesk\w*/gi, "zils"], [/\bzielon\w*/gi, "zaļš"], [/\br[oó][zż]ow\w*/gi, "rozā"], [/\bsza[lł]wiow\w*/gi, "zaļš"], [/\bzewn[eę]trzn\w*/gi, "ārējais"], [/\bwewn[eę]trzn\w*/gi, "iekšējais"], [/\boraz\b/gi, "un"], [/\bdla\b/gi, "priekš"], [/\bdo\b(?= [A-Z0-9])/gi, "priekš"], [/\bNA TV\b/gi, "TV"]];
+  const dePL = (t) => (t ? PL_WORDS.reduce((x, [rx, lv]) => x.replace(rx, lv), t).replace(/\S*[ąćęłńśźżĄĆĘŁŃŚŹŻ]\S*/g, "").replace(/\s{2,}/g, " ").replace(/^[\s,-]+|[\s,-]+$/g, "") : t);
   for (const ps of Object.values(offers.categories)) for (const p of ps) { p.name = dePL(p.name); for (const o of p.offers) o.title = dePL(o.title); }
   for (const cat of ["spelu-austinas", "spelu-klaviaturas", "spelu-peles", "pelu-paliktni", "spelu-kresli", "vr-brilles", "spelu-pultis"]) for (const p of offers.categories[cat] || []) p.name = p.name.replace(GPRE, "").replace(/^\w/, (c) => c.toUpperCase());
   // vienādas konsoles (modelis + atmiņa + ar/bez diskdziņa) no dažādiem veikaliem/krāsām – viena prece
@@ -950,7 +946,9 @@ function soundInfo(t) {
   return { _stype: st, _ch: ch, _usbc: /usb-?c|type-?c/i.test(t) ? "Ar USB-C" : null };
 }
 function odInfo(t) {
-  const intl = /internal|iekšēj|5[.,]25|\bsata\b|\bGH\d{2}|\bBH\d{2}|\bWH\d{2}/i.test(t);
+  // "SATA - USB 3.0" ir ārējs diskdzinis (iekšā SATA, pieslēdz ar USB)
+  const usb = /\busb\b|usb-?c|type-?c|external|ārēj|portable/i.test(t);
+  const intl = !usb && /internal|iekšēj|5[.,]25|\bsata\b|\bGH\d{2}|\bBH\d{2}|\bWH\d{2}/i.test(t);
   const ext = !intl && /\bDW\d{3}|usb|external|ārēj|portable|zendrive|\bU[89]M\b|08D2S|08U\d|\bGP\d{2}|DVD-USB|SBC-\d|slim/i.test(t);
   const disc = /blu-?ray|\bBD\b|\bBD-|BDXL|\bSBC-|\b[BW]H\d{2}|\bBP\d{2}/i.test(t) ? "Blu-ray (arī DVD un CD)" : /dvd|sdrw|\bGP\d{2}|\bU[89]M\b|writer|rakstīt|recorder|\bDW\d{3}/i.test(t) ? "DVD un CD" : /\bcd\b/i.test(t) ? "Tikai CD" : null;
   return { _dtype: ext ? "Ārējais (USB)" : intl ? "Iekšējais (SATA)" : null, _disc: disc, _usbc: /usb-?c|type-?c/i.test(t) ? "Ar USB-C" : null };
@@ -1023,11 +1021,11 @@ function resOf(t) {
 }
 const resRank = (v) => (v ? RES_ORDER.length - RES_ORDER.indexOf(v) : null);
 const PANELS = ["OLED", "IPS", "VA", "TN"];
-function monitorInfo(t) {
-  const hz = numIn(/(\d{2,3})\s?Hz\b/gi, t, 50, 600);
+function monitorInfo(t, d = {}) {
+  const hz = numIn(/(\d{2,3})\s?Hz\b/gi, t, 50, 600) || d.hz || null;
   const ms = /(\d(?:[.,]\d{1,2})?)\s?ms\b/i.exec(t);
   const panel = /oled/i.test(t) ? "OLED" : /\bips\b|ahva|\bpls\b|nano ?ips|fast ?ips|rapid ?ips/i.test(t) ? "IPS" : /\bva\b|\bmva\b|\bsva\b/i.test(t) ? "VA" : /\btn\b/i.test(t) ? "TN" : null;
-  return { _inch: inchOf(t, 15, 65), _hz: hz, _res: resOf(t), _panel: panel, _ms: ms ? +ms[1].replace(",", ".") : null,
+  return { _inch: inchOf(t, 15, 65) || (d.inch >= 15 ? d.inch : null), _hz: hz, _res: resOf(t) || (d.res ? resOf(d.res) : null), _panel: panel || d.panel || null, _ms: ms ? +ms[1].replace(",", ".") : d.ms || null,
     _curved: /curved|izliekt|zakrzywion|\b(?:1000|1500|1800|1900|2300|3800)R\b/i.test(t) ? "Izliekts" : null, _color: colorOf(t) };
 }
 // portatīvie un spēļu datori: procesors, atmiņa, disks, videokarte, operētājsistēma
@@ -1042,7 +1040,37 @@ function cpuFam(t) {
   if (/celeron|pentium|\bN[12]00\b|\bN\d{3,4}\b|athlon/i.test(t)) return "Intel / AMD pamata (lēnāks)";
   return null;
 }
-function pcInfo(t) {
+// procesora paaudze un izlaides gads: palīdz saprast, cik jauns ir dators (i5-8365U = 2019, i5-1145G7 = 2020)
+const CPU_MODEL_RX = /\b(i[3579])[- ](\d{4,5})([A-Z]{0,2}\d?)\b|\b(?:Core\s?)?Ultra\s?([3579])\s?(\d)(\d{2})([A-Z]{0,2})\b|\bRyzen\s?(AI\s?)?(?:([3579])\s?)?(?:PRO\s?)?(\d)(\d{2,3})([A-Z]{0,3})\b|\bApple\s?(M[1-5])(?:\s?(Pro|Max|Ultra))?\b|\b(?:Core\s?)([3579])\s?(\d)(\d{2})([A-Z]{0,2})\b|\b(N\d{3,4})\b/i;
+const INTEL_YEAR = { 4: 2014, 5: 2015, 6: 2016, 7: 2017, 8: 2019, 10: 2020, 11: 2021, 12: 2022, 13: 2023, 14: 2024 };
+function cpuModel(t) {
+  const m = CPU_MODEL_RX.exec(t || "");
+  if (!m) return null;
+  if (m[1]) {
+    const n = m[2], gen = n.length === 5 ? +n.slice(0, 2) : +n[0];
+    return { name: `Intel Core ${m[1].toLowerCase()}-${n}${m[3].toUpperCase()}`, gen: `${gen}. paaudze`, year: INTEL_YEAR[gen] || null };
+  }
+  if (m[4]) { const ser = +m[5]; return { name: `Intel Core Ultra ${m[4]} ${m[5]}${m[6]}${m[7].toUpperCase()}`, gen: `${ser}. sērija`, year: { 1: 2024, 2: 2025, 3: 2026 }[ser] || null }; }
+  if (m[10]) {
+    const ai = !!m[8], d1 = +m[10];
+    const year = ai ? 2024 + (d1 >= 4 ? 1 : 0) : { 3: 2019, 4: 2020, 5: 2021, 6: 2022, 7: 2023, 8: 2024, 9: 2025 }[d1] || null;
+    return { name: `AMD Ryzen ${ai ? "AI " : ""}${m[9] ? m[9] + " " : ""}${m[10]}${m[11]}${m[12].toUpperCase()}`, gen: ai ? "AI sērija" : `${d1}000 sērija`, year };
+  }
+  if (m[13]) return { name: `Apple ${m[13].toUpperCase()}${m[14] ? " " + m[14] : ""}`, gen: m[13].toUpperCase(), year: { M1: 2020, M2: 2022, M3: 2023, M4: 2024, M5: 2025 }[m[13].toUpperCase()] || null };
+  if (m[15]) { const ser = +m[16]; return { name: `Intel Core ${m[15]} ${m[16]}${m[17]}${m[18].toUpperCase()}`, gen: `${ser}. sērija`, year: { 1: 2024, 2: 2025, 3: 2026 }[ser] || null }; }
+  return { name: `Intel ${m[19].toUpperCase()}`, gen: "pamata (lēnāks)", year: null };
+}
+const OS_LV = { "Windows 11 Pro": "Ar Windows", "Windows 11": "Ar Windows", "Windows 10": "Ar Windows", macOS: "macOS (Apple)", ChromeOS: "ChromeOS", "Bez Windows": "Bez Windows" };
+function pcInfo(t, d = {}) {
+  const r = pcInfoT(t), cm = cpuModel(t) || cpuModel(d.cpu);
+  return { ...r, _lscr: r._lscr || (d.inch >= 10 && d.inch <= 19 ? d.inch : null), _lcpu: r._lcpu || (d.cpu ? cpuFam(d.cpu) : null), _lcpum: cm ? cm.name : null,
+    _lcpug: cm && cm.year ? `${cm.gen}, ${cm.year}. g.` : cm ? cm.gen : null, _lyear: cm ? cm.year : null,
+    _lram: r._lram || d.ram || null, _ldisk: r._ldisk || (d.disk >= 64 ? d.disk : null), _lgpu: r._lgpu || d.gpu || null, _gpuk: r._gpuk || (d.gpu ? "Ar atsevišķu videokarti (spēlēm)" : null),
+    _los: r._los || OS_LV[d.os] || null, _osx: d.os || null, _res: r._res || (d.res ? resOf(d.res) : null), _hz: r._hz || d.hz || null,
+    _kg: d.weight || null, _warr: d.warranty || null,
+    _cond: /atjaunot|refurb|renew|\bB pakāpe|\bgrade [ab]\b|lietot|\bused\b/i.test(t) ? "Atjaunots (lietots)" : d.cond === "Atjaunots" ? "Atjaunots (lietots)" : d.cond === "Jauns" ? "Jauns" : null };
+}
+function pcInfoT(t) {
   const tb = /(\d)\s?TB\b/i.exec(t);
   const ssd = /(\d{3,4})\s?GB\s?(?:SSD|NVMe|M\.2|PCIe|eMMC|UFS)|(?:SSD|NVMe|storage|disks?)\s?:?\s?(\d{3,4})\s?GB/i.exec(t);
   const gbAll = [...t.matchAll(/\b(\d{1,4})\s?GB\b/gi)].map((m) => +m[1]);
@@ -1056,7 +1084,14 @@ function pcInfo(t) {
     _lgpu: gpu || (/rtx|gtx|radeon rx/i.test(t) ? "Atsevišķa videokarte" : null), _gpuk: gpu ? "Ar atsevišķu videokarti (spēlēm)" : null, _los: os, _res: resOf(t), _hz: numIn(/(\d{2,3})\s?Hz\b/gi, t, 60, 500) };
 }
 // rūteri: WiFi standarts, ātrums, veids
-function routerInfo(t) {
+function routerInfo(t, d = {}) {
+  const r = routerInfoT(t);
+  return { ...r, _wifi: r._wifi || d.wifi || null, _rspeed: r._rspeed || d.speed || null, _bands: d.bands || (/tri-?band/i.test(t) ? 3 : /dual-?band/i.test(t) ? 2 : null),
+    _lan: d.lan || null, _lanspd: d.lanspeed || (/gigabit|\bGbE\b|10\/100\/1000/i.test(t) ? "1 Gbit (Gigabit)" : /fast ethernet/i.test(t) ? "100 Mbit (lēns)" : null),
+    _ant: d.ant || null, _mesh: r._rtype === "Mesh (visai mājai)" || d.mesh || /easymesh|aimesh|onemesh/i.test(t) ? "Jā" : null };
+}
+const LAN_ORDER = ["10 Gbit", "2,5 Gbit", "1 Gbit (Gigabit)", "100 Mbit (lēns)"];
+function routerInfoT(t) {
   const wifi = /wi-?fi\s?7|\bBE\d{3,5}\b|802\.11\s?be/i.test(t) ? "WiFi 7" : /wi-?fi\s?6e|\bAXE\d{3,5}\b|6\s?GHz/i.test(t) ? "WiFi 6E"
     : /wi-?fi\s?6|\bAX\d{3,5}\b|802\.11\s?ax/i.test(t) ? "WiFi 6" : /wi-?fi\s?5|\bAC\d{3,4}\b|802\.11\s?ac/i.test(t) ? "WiFi 5" : /\bN\d{3}\b|802\.11\s?n|wi-?fi\s?4/i.test(t) ? "WiFi 4" : null;
   const sp = /\b(?:BE|AXE|AX|AC|N)(\d{3,5})\b/i.exec(t);
@@ -1139,19 +1174,26 @@ const EXTRA = {
       ["Atjaunošanas biežums", (o) => (o._hz ? `${o._hz} Hz (${o._hz} kadri sekundē)` : null), (o) => o._hz, true],
       ["Matrica (panelis)", (o) => o._panel], ["Reakcijas laiks", (o) => (o._ms ? `${fmt1(o._ms)} ms` : null), (o) => o._ms, false],
       ["Izliekts ekrāns", (o) => o._curved], ["Krāsa", (o) => o._color]] },
-  "portativie-datori": { info: pcInfo, fill: ["_lscr", "_lcpu", "_lram", "_ldisk", "_lgpu", "_gpuk", "_los"],
-    line: (o) => [o._lscr ? `${fmt1(o._lscr)}"` : "", o._lcpu, o._lram ? `${o._lram} GB RAM` : "", o._ldisk ? `${capFmt(o._ldisk)} disks` : "", o._lgpu, o._los],
-    rows: [["Ekrāna izmērs", (o) => (o._lscr ? `${fmt1(o._lscr)} collas` : null)], ["Ekrāna asums", (o) => o._res], ["Ekrāna biežums", (o) => (o._hz ? `${o._hz} Hz` : null), (o) => o._hz, true],
-      ["Procesors", (o) => o._lcpu], ["Operatīvā atmiņa (RAM)", (o) => (o._lram ? `${o._lram} GB` : null), (o) => o._lram, true],
-      ["Disks", (o) => (o._ldisk ? capFmt(o._ldisk) : null), (o) => o._ldisk, true], ["Videokarte", (o) => o._lgpu || "Iebūvētā (ne spēlēm)"], ["Operētājsistēma", (o) => o._los]] },
-  "spelu-datori": { info: pcInfo, fill: ["_lcpu", "_lram", "_ldisk", "_lgpu", "_los"],
-    line: (o) => [o._lcpu, o._lgpu, o._lram ? `${o._lram} GB RAM` : "", o._ldisk ? `${capFmt(o._ldisk)} disks` : "", o._los],
-    rows: [["Procesors", (o) => o._lcpu], ["Videokarte", (o) => o._lgpu], ["Operatīvā atmiņa (RAM)", (o) => (o._lram ? `${o._lram} GB` : null), (o) => o._lram, true],
+  "portativie-datori": { info: pcInfo, fill: ["_lscr", "_lcpu", "_lcpum", "_lcpug", "_lyear", "_lram", "_ldisk", "_lgpu", "_gpuk", "_los", "_osx", "_res", "_hz", "_kg"],
+    line: (o) => [o._cond === "Atjaunots (lietots)" ? "Atjaunots" : "", o._lscr ? `${fmt1(o._lscr)}"` : "", o._lcpum || o._lcpu, o._lram ? `${o._lram} GB RAM` : "", o._ldisk ? `${capFmt(o._ldisk)} disks` : "", o._lgpu, o._los],
+    rows: [["Stāvoklis", (o) => o._cond],
+      ["Procesors", (o) => o._lcpum || o._lcpu], ["Procesora paaudze", (o) => o._lcpug, (o) => o._lyear, true],
+      ["Operatīvā atmiņa (RAM)", (o) => (o._lram ? `${o._lram} GB` : null), (o) => o._lram, true],
+      ["Disks", (o) => (o._ldisk ? capFmt(o._ldisk) : null), (o) => o._ldisk, true], ["Videokarte", (o) => o._lgpu || "Iebūvētā (ne spēlēm)"],
+      ["Ekrāna izmērs", (o) => (o._lscr ? `${fmt1(o._lscr)} collas` : null)], ["Ekrāna asums", (o) => o._res, (o) => resRank(o._res), true], ["Ekrāna biežums", (o) => (o._hz ? `${o._hz} Hz` : null), (o) => o._hz, true],
+      ["Svars", (o) => (o._kg ? `${fmt1(o._kg)} kg` : null), (o) => o._kg, false], ["Operētājsistēma", (o) => o._osx || o._los], ["Garantija", (o) => (o._warr ? `${o._warr} mēn.` : null), (o) => o._warr, true]] },
+  "spelu-datori": { info: pcInfo, fill: ["_lcpu", "_lcpum", "_lcpug", "_lyear", "_lram", "_ldisk", "_lgpu", "_los", "_osx"],
+    line: (o) => [o._lcpum || o._lcpu, o._lgpu, o._lram ? `${o._lram} GB RAM` : "", o._ldisk ? `${capFmt(o._ldisk)} disks` : "", o._los],
+    rows: [["Procesors", (o) => o._lcpum || o._lcpu], ["Procesora paaudze", (o) => o._lcpug, (o) => o._lyear, true], ["Videokarte", (o) => o._lgpu], ["Operatīvā atmiņa (RAM)", (o) => (o._lram ? `${o._lram} GB` : null), (o) => o._lram, true],
       ["Disks", (o) => (o._ldisk ? capFmt(o._ldisk) : null), (o) => o._ldisk, true], ["Operētājsistēma", (o) => o._los]] },
-  ruteri: { info: routerInfo, fill: ["_wifi", "_rspeed", "_rtype"],
-    line: (o) => [o._wifi, o._rtype !== "Parastais rūteris" ? o._rtype : "", o._rspeed ? `līdz ${o._rspeed} Mbit/s` : ""],
-    rows: [["WiFi standarts", (o) => o._wifi, (o) => (o._wifi ? +o._wifi.replace(/\D/g, "") + (/E$/.test(o._wifi) ? 0.5 : 0) : null), true],
-      ["Kopējais ātrums", (o) => (o._rspeed ? `līdz ${o._rspeed.toLocaleString("lv-LV")} Mbit/s` : null), (o) => o._rspeed, true], ["Veids", (o) => o._rtype]] },
+  ruteri: { info: routerInfo, fill: ["_wifi", "_rspeed", "_rtype", "_bands", "_lan", "_lanspd", "_ant", "_mesh"],
+    line: (o) => [o._wifi, o._rtype !== "Parastais rūteris" ? o._rtype : "", o._rspeed ? `līdz ${o._rspeed} Mbit/s` : "", o._lanspd === LAN_ORDER[2] ? "Gigabit" : ""],
+    rows: [["WiFi standarts (jo lielāks cipars, jo jaunāks)", (o) => (o._wifi ? `${o._wifi} ${{ "WiFi 7": "(jaunākais)", "WiFi 6E": "(ļoti jauns)", "WiFi 6": "(mūsdienīgs)", "WiFi 5": "(vecāks)", "WiFi 4": "(vecs, lēns)" }[o._wifi] || ""}` : null), (o) => (o._wifi ? +o._wifi.replace(/\D/g, "") + (/E$/.test(o._wifi) ? 0.5 : 0) : null), true],
+      ["Bezvadu ātrums kopā", (o) => (o._rspeed ? `līdz ${o._rspeed.toLocaleString("lv-LV")} Mbit/s` : null), (o) => o._rspeed, true],
+      ["Joslas", (o) => (o._bands ? { 1: "Viena (2,4 GHz)", 2: "Divas (2,4 un 5 GHz)", 3: "Trīs (2,4, 5 un 6 GHz)" }[o._bands] : null), (o) => o._bands, true],
+      ["Vadu tīkla ātrums (LAN)", (o) => o._lanspd, (o) => (o._lanspd ? LAN_ORDER.length - LAN_ORDER.indexOf(o._lanspd) : null), true],
+      ["LAN porti", (o) => o._lan, (o) => o._lan, true], ["Antenas", (o) => o._ant],
+      ["Mesh (vairāki rūteri vienā tīklā)", (o) => o._mesh], ["Veids", (o) => o._rtype]] },
   "arejie-diski": { info: extInfo, fill: ["_cap", "_gbx", "_xtype", "_xconn"],
     line: (o) => [o._cap ? capFmt(o._cap) : "", o._xtype, o._xconn, o._color],
     rows: [["Apjoms", (o) => (o._cap ? capFmt(o._cap) : null), (o) => o._cap, true], ["Veids", (o) => o._xtype], ["Savienojums", (o) => o._xconn],
@@ -1271,12 +1313,16 @@ const FACETS = [
   { id: "res", label: "Izšķirtspēja (asums)", val: (o) => o._res || o._camres, fmt: (v) => v, sort: bySort([...RES_ORDER, ...CAMRES]) },
   { id: "panel", label: "Matrica (panelis)", val: (o) => o._panel, fmt: (v) => v, sort: bySort(PANELS) },
   { id: "curved", label: "Ekrāna forma", val: (o) => o._curved, fmt: (v) => v, always: true },
+  { id: "cond", label: "Stāvoklis", val: (o) => o._cond, fmt: (v) => v, sort: bySort(["Jauns", "Atjaunots (lietots)"]) },
   { id: "lcpu", label: "Procesors", val: (o) => o._lcpu, fmt: (v) => v, sort: alpha },
+  { id: "lyear", label: "Procesora izlaides gads", val: (o) => o._lyear, fmt: (v) => `${v}. gads`, num: true },
   { id: "lram", label: "Operatīvā atmiņa (RAM)", val: (o) => o._lram, fmt: (v) => `${v} GB`, num: true },
   { id: "ldisk", label: "Diska apjoms", val: (o) => o._ldisk, fmt: capFmt, num: true },
   { id: "gpuk", label: "Videokarte", val: (o) => o._gpuk, fmt: (v) => v, always: true },
   { id: "lgpu", label: "Videokartes modelis", val: (o) => o._lgpu, fmt: (v) => v, sort: (a, b) => b[0].localeCompare(a[0], "lv", { numeric: true }), search: true },
   { id: "los", label: "Operētājsistēma", val: (o) => o._los, fmt: (v) => v, sort: bySort(["Ar Windows", "macOS (Apple)", "ChromeOS", "Bez Windows"]) },
+  { id: "lanspd", label: "Vadu tīkla ātrums", val: (o) => o._lanspd, fmt: (v) => v, sort: bySort(LAN_ORDER) },
+  { id: "mesh", label: "Mesh atbalsts", val: (o) => o._mesh, fmt: () => "Ar mesh atbalstu", always: true },
   { id: "rtype", label: "Rūtera veids", val: (o) => o._rtype, fmt: (v) => v, sort: alpha },
   { id: "xtype", label: "Diska veids", val: (o) => o._xtype, fmt: (v) => v, sort: alpha },
   { id: "xconn", label: "Savienojums", val: (o) => o._xconn, fmt: (v) => v, sort: bySort(["Thunderbolt", "USB-C", "USB 3", "USB 2.0"]) },

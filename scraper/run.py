@@ -9,6 +9,7 @@ from pathlib import Path
 
 from .normalize import _GPU_VRAM, MAX_PRICE, MIN_PRICE, MODEL_FNS, brand_of, is_accessory, is_junk, mpn_model
 from .details import update_details
+from .polish import de_pl
 from .shops.registry import SHOPS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -335,7 +336,8 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             model = (fn(re.sub(r"[™®]", "", src)) if fn else None) or mpn_model(o["title"], o.get("mpn"))
             if not model:
                 continue
-            p = products.setdefault(model["key"], {"key": model["key"], "name": model["name"], "offers": []})
+            o["title"] = de_pl(o["title"])  # poļu vārdi -> latviski (neiztulkotie izmesti)
+            p = products.setdefault(model["key"], {"key": model["key"], "name": de_pl(model["name"]), "offers": []})
             if model.get("vram"):
                 o["vram"] = model["vram"]
             b = brand_of(o["title"], o.get("url"))

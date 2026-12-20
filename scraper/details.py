@@ -301,10 +301,212 @@ def extract_keyboard_specs(html: str) -> dict:
     return _extract_by(KEYB_FIELDS, html, (("kmech", r"(mehānisk\w*|mechanical|membrān\w*|membrane|optical|magnetic|hall effect)", _kmech),))
 
 
-EXTRACTORS = {"videokartes": extract_specs, "dzesetaji": extract_cooler_specs, "spelu-peles": extract_mouse_specs, "spelu-klaviaturas": extract_keyboard_specs}
+# --- monitori un portatīvie datori: ekrāns, Hz, izšķirtspēja, matrica, procesors, svars, garantija ---
+def _inch(v):
+    m = re.search(_NUM + r"\s*(?:\"|”|''|collas|coll|inch|in\b|col)", v, re.I)
+    x = _f(m.group(1)) if m else None
+    if not x:
+        c = re.search(_NUM + r"\s*cm\b", v, re.I)
+        x = round(_f(c.group(1)) / 2.54, 1) if c else None
+    if not x:
+        n = re.fullmatch(r"\s*" + _NUM + r"\s*", v)
+        x = _f(n.group(1)) if n else None
+    return x if x and 10 <= x <= 65 else None
 
 
-def update_details(data: dict, shops: dict, category=("videokartes", "dzesetaji", "spelu-peles", "spelu-klaviaturas"),
+def _refresh(v):
+    xs = [int(x) for x in re.findall(r"(\d{2,3})\s*Hz", v, re.I) if 50 <= int(x) <= 600]
+    return max(xs) if xs else None
+
+
+def _res(v):
+    m = re.search(r"(\d{3,4})\s*[x×*]\s*(\d{3,4})", v)
+    return f"{m.group(1)}x{m.group(2)}" if m and 600 <= int(m.group(1)) <= 8000 else None
+
+
+def _panel(v):
+    if re.search(r"oled", v, re.I):
+        return "OLED"
+    if re.search(r"\bips\b|ahva|\bpls\b", v, re.I):
+        return "IPS"
+    if re.search(r"\bva\b|\bmva\b", v, re.I):
+        return "VA"
+    if re.search(r"\btn\b", v, re.I):
+        return "TN"
+    return None
+
+
+def _ms(v):
+    xs = [_f(x) for x in re.findall(_NUM + r"\s*ms", v, re.I)]
+    xs = [x for x in xs if 0.01 <= x <= 30]
+    return min(xs) if xs else None
+
+
+_CPU_RX = re.compile(r"\b(i[3579][- ]\d{4,5}[A-Z]{0,2}\d?|Core\s?(?:Ultra\s?)?[3579]\s?\d{3}[A-Z]{0,2}|Ultra\s?[3579]\s?\d{3}[A-Z]{0,2}|Ryzen\s?(?:AI\s?)?(?:[3579]\s?)?(?:PRO\s?)?\d{3,4}[A-Z]{0,3}\d?"
+                     r"|Apple\s?M[1-5](?:\s?(?:Pro|Max|Ultra))?|Celeron\s?N?\d{4}|\bN\d{3,4}\b|Pentium\s?\w*\s?\d{4}\w?|Snapdragon\s?X\s?\w*(?:\s?\w+)?|Athlon\s?\w*\s?\d{4}\w?)", re.I)
+
+
+def _cpu(v):
+    m = _CPU_RX.search(v)
+    return re.sub(r"\s+", " ", m.group(1)).strip() if m else None
+
+
+def _kg(v):
+    m = re.search(_NUM + r"\s*(kg|g)\b", v, re.I)
+    if not m:
+        return None
+    x = _f(m.group(1)) / (1000 if m.group(2).lower() == "g" else 1)
+    return round(x, 2) if 0.4 <= x <= 6 else None
+
+
+def _months(v):
+    m = re.search(r"(\d{1,2})\s*(mēn|men|month|mies|gad|year|lat|rok)", v, re.I)
+    if not m:
+        return None
+    n = int(m.group(1)) * (12 if re.match(r"gad|year|lat|rok", m.group(2), re.I) else 1)
+    return n if 3 <= n <= 72 else None
+
+
+def _os(v):
+    if re.search(r"windows\s?11\s?pro|w11p", v, re.I):
+        return "Windows 11 Pro"
+    if re.search(r"windows\s?11|w11", v, re.I):
+        return "Windows 11"
+    if re.search(r"windows\s?10", v, re.I):
+        return "Windows 10"
+    if re.search(r"mac\s?os", v, re.I):
+        return "macOS"
+    if re.search(r"chrome", v, re.I):
+        return "ChromeOS"
+    if re.search(r"bez|nav|no\b|none|free ?dos|\bdos\b|linux|ubuntu", v, re.I):
+        return "Bez Windows"
+    return None
+
+
+def _gb(v):
+    m = re.search(_NUM + r"\s*(TB|GB)", v, re.I)
+    if not m:
+        return None
+    x = _f(m.group(1)) * (1000 if m.group(2).upper() == "TB" else 1)
+    return int(x) if 2 <= x <= 16000 else None
+
+
+def _gpu(v):
+    m = re.search(r"(RTX\s?(?:PRO\s?)?\d{3,4}\s?(?:Ti|Super)?|GTX\s?\d{3,4}\s?(?:Ti)?|Radeon\s?RX\s?\d{3,4}\w*|Arc\s?[AB]\d{3}\w*)", v, re.I)
+    return re.sub(r"\s+", " ", m.group(1)) if m else None
+
+
+def _cond(v):
+    if re.search(r"atjaunot|refurb|renew|lietot|used|\bgrade\b|pakāpe|klase\s?[ab]\b", v, re.I):
+        return "Atjaunots"
+    if re.search(r"\bjauns\b|\bnew\b|nowy", v, re.I):
+        return "Jauns"
+    return None
+
+
+MONITOR_FIELDS = [
+    ("inch", r"ekrāna izmērs|ekrāna diagonāl|diagonāl|screen size|display size|izmērs \(coll|przekątna|bildschirmgr", _inch),
+    ("hz", r"atsvaidz|atjaunošanas|refresh|frekvenc|odświeżania|bildwiederhol|vertikālā", _refresh),
+    ("res", r"izšķirtspēj|resolution|rozdzielczo|auflösung", _res),
+    ("panel", r"matric|paneļa|panel|matryc|ekrāna tips|ekrāna tehnolo|display type|technolog", _panel),
+    ("ms", r"reakcijas|response|czas reakcji|reaktionszeit|atbildes laiks", _ms),
+]
+LAPTOP_FIELDS = MONITOR_FIELDS[:4] + [
+    ("cpu", r"procesor|processor|\bcpu\b|procesora modelis", _cpu),
+    ("weight", r"svars|weight|waga|gewicht|masa", _kg),
+    ("warranty", r"garantij|warranty|gwarancj", _months),
+    ("os", r"operētājsistēm|operating system|system operacyjny|\bos\b", _os),
+    ("ram", r"operatīvā atmiņa|\bram\b|pamięć ram|atmiņas apjoms", _gb),
+    ("disk", r"ssd|cietais disks|disks|storage|dysk|uzglabāšan|ietilpība", _gb),
+    ("gpu", r"videokart|grafik|graphics|\bgpu\b|karta graficzna", _gpu),
+    ("cond", r"stāvoklis|condition|kvalitātes klase|stan\b|grade", _cond),
+]
+
+
+def extract_monitor_specs(html: str) -> dict:
+    return _extract_by(MONITOR_FIELDS, html, (("res", r"(\d{3,4}\s*[x×]\s*\d{3,4})", _res), ("hz", r"(\d{2,3}\s*Hz)", _refresh)))
+
+
+def extract_laptop_specs(html: str) -> dict:
+    return _extract_by(LAPTOP_FIELDS, html, (("cpu", r"(" + _CPU_RX.pattern[3:-1] + r")", _cpu), ("res", r"(\d{3,4}\s*[x×]\s*\d{3,4})", _res)))
+
+
+# --- rūteri: WiFi standarts, ātrums, joslas, LAN porti, antenas, mesh ---
+def _wifi(v):
+    if re.search(r"wi-?fi\s?7|802\.11\s?be|\bbe\d{3,5}", v, re.I):
+        return "WiFi 7"
+    if re.search(r"wi-?fi\s?6e|\baxe\d{3,5}|6\s?ghz", v, re.I):
+        return "WiFi 6E"
+    if re.search(r"wi-?fi\s?6|802\.11\s?ax|\bax\d{3,5}|/ax\b|\bax\b", v, re.I):
+        return "WiFi 6"
+    if re.search(r"wi-?fi\s?5|802\.11\s?ac|\bac\d{3,4}|/ac\b|\bac\b", v, re.I):
+        return "WiFi 5"
+    if re.search(r"wi-?fi\s?4|802\.11\s?n|/n\b|\bn\d{3}\b", v, re.I):
+        return "WiFi 4"
+    return None
+
+
+def _wspeed(v):
+    m = re.search(r"\b(?:BE|AXE|AX|AC|N)\s?(\d{3,5})\b", v, re.I)
+    if m:
+        return int(m.group(1))
+    xs = [int(x) for x in re.findall(r"(\d{3,5})\s*(?:Mbps|Mbit|Mb/s)", v, re.I)]
+    return sum(xs) if 1 < len(xs) <= 4 else (xs[0] if xs else None)
+
+
+def _bands(v):
+    n = sum(bool(re.search(rx, v, re.I)) for rx in (r"2[.,]4\s?GHz", r"\b5\s?GHz", r"\b6\s?GHz"))
+    if re.search(r"tri-?band|trīs", v, re.I):
+        n = max(n, 3)
+    elif re.search(r"dual-?band|divu", v, re.I):
+        n = max(n, 2)
+    return n or None
+
+
+def _ports(v):
+    m = re.search(r"(\d)\s*(?:x|×|gab|ports|porti)", v, re.I) or re.match(r"\s*(\d)\b", v)
+    return int(m.group(1)) if m and 0 < int(m.group(1)) <= 16 else None
+
+
+def _lanspeed(v):
+    if re.search(r"10\s?G(?:bps|be)?\b|10000", v, re.I):
+        return "10 Gbit"
+    if re.search(r"2[.,]5\s?G|2500", v, re.I):
+        return "2,5 Gbit"
+    if re.search(r"gigabit|1000|1\s?Gbps|10/100/1000", v, re.I):
+        return "1 Gbit (Gigabit)"
+    if re.search(r"10/100\b|fast ethernet|100\s?Mbps", v, re.I):
+        return "100 Mbit (lēns)"
+    return None
+
+
+ROUTER_FIELDS = [
+    ("wifi", r"wi-?fi standart|bezvadu standart|wireless standard|wlan standard|standarts|standardy|802\.11", _wifi),
+    ("speed", r"bezvadu ātrums|wi-?fi ātrums|wireless speed|data rate|pārraides ātrums|maksimālais ātrums|prędkość", _wspeed),
+    ("bands", r"frekvenc|frequency|joslas|pasmo|band", _bands),
+    ("lan", r"\blan\b|ethernet port|lan porti|porty lan", _ports),
+    ("lanspeed", r"ethernet|lan .*ātrums|lan speed|lan\b", _lanspeed),
+    ("ant", r"antenu|antena|antenna|anten", _ports),
+]
+
+
+def extract_router_specs(html: str) -> dict:
+    out = _extract_by(ROUTER_FIELDS, html, (("wifi", r"(wi-?fi\s?[4567]e?|802\.11\s?(?:be|ax|ac|n)|\b(?:BE|AXE|AX|AC)\d{3,5}\b)", _wifi),
+                                              ("speed", r"\b((?:BE|AXE|AX|AC|N)\s?\d{3,5})\b", _wspeed),
+                                              ("bands", r"((?:tri|dual)-?band|2[.,]4\s?GHz[^\n]{0,40}5\s?GHz[^\n]{0,20})", _bands),
+                                              ("lanspeed", r"(gigabit|10/100/1000|2[.,]5\s?G(?:bps|bE)?|fast ethernet|10/100\b)", _lanspeed)))
+    soup_text = re.sub(r"<[^>]+>", " ", html)
+    if re.search(r"\b(?:easy\s?mesh|aimesh|onemesh|mesh wi-?fi|mesh tīkl|mesh system|mesh sistēm)", soup_text, re.I):
+        out["mesh"] = True
+    return out
+
+
+EXTRACTORS = {"videokartes": extract_specs, "dzesetaji": extract_cooler_specs, "spelu-peles": extract_mouse_specs, "spelu-klaviaturas": extract_keyboard_specs,
+              "monitori": extract_monitor_specs, "portativie-datori": extract_laptop_specs, "spelu-datori": extract_laptop_specs,
+              "ruteri": extract_router_specs}
+
+
+def update_details(data: dict, shops: dict, category=("videokartes", "dzesetaji", "spelu-peles", "spelu-klaviaturas", "monitori", "portativie-datori", "spelu-datori", "ruteri"),
                    path: Path = DETAILS, limit: int = PER_SHOP_LIMIT) -> dict:
     cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     today = date.today()
