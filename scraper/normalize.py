@@ -376,24 +376,29 @@ _MB_DROP = {"white", "balts", "balta", "black", "melns", "gaming", "edition"}
 
 def mobo_model(title: str) -> dict | None:
     """'MSI MAG B760M MORTAR WIFI II DDR5' un 'Mātesplate MSI MAG B760M MORTAR WIFI II (7D96-...)' -> viens produkts."""
-    title = _strip_specs(title)
+    title = re.sub(r"\bD4\b", "DDR4", _strip_specs(title))  # ASUS "PRIME H610M-E D4-CSM" = DDR4 versija
     brand = brand_of(title)
+    if not brand:  # M79 dažreiz nosaukumā nav ražotāja: "PRO H610M-E", "PRIME H610M-E DDR4 CSM"
+        brand = "ASUS" if re.search(r"\b(?:prime|tuf|rog|strix|proart)\b", title, re.I) else "Gigabyte" if re.search(r"aorus", title, re.I) else None
     m = _MB_CHIP.search(title)
-    if not (brand and m) or brand in ("AMD", "Intel", "NVIDIA"):
+    if not m or brand in ("AMD", "Intel", "NVIDIA"):
         return None
+    brand = brand or ""  # bez ražotāja: "mb--proh610mgddr4", run.py pievieno tādai pašai plates kartītei ar ražotāju
     pre = [w for w in re.findall(r"[A-Za-z]+", title[:m.start()]) if w.lower() in _MB_SERIES]
     rest = title[m.start():]
     stop = _MB_STOP.search(rest, m.end() - m.start())
     rest = rest[:stop.start()] if stop else rest
     words = [w for w in re.split(r"[\s/]+", rest) if w and w.lower() not in _MB_DROP][:6]
     name = " ".join([*(w.upper() for w in pre), *words]).strip()
-    ddr = re.search(r"\bDDR([45])\b", title, re.I)
-    if ddr and not re.search(r"ddr", name, re.I):
-        name += f" DDR{ddr.group(1)}"  # PRO H610M-E DDR4 un DDR5 ir dažādas plates
+    # Intel 600/700 sērijas platēm ir divas versijas: ar DDR4 (nosaukumā "DDR4"/"D4") un ar DDR5 (parasti bez norādes),
+    # tāpēc "MSI PRO H610M-E" un "MSI PRO H610M-E DDR5" ir viena plate, bet "... DDR4" - cita
+    name = re.sub(r"\s*\bDDR5\b", "", name, flags=re.I)
+    if re.search(r"\bDDR4\b", title, re.I) and not re.search(r"ddr4", name, re.I) and re.match(r"[BHZ][67]\d0", m.group(1), re.I):
+        name += " DDR4"
     key = re.sub(r"[^a-z0-9]", "", name.lower())
     if len(key) < 4:
         return None
-    return {"key": "mb-" + slug(brand) + "-" + key, "name": f"{brand} {name}"}
+    return {"key": "mb-" + slug(brand) + "-" + key, "name": f"{brand} {name}".strip()}
 
 
 # ---------- korpusi, dzesētāji u.c.: ražotājs + modeļa nosaukums (bez aprakstiem, krāsām, kodiem iekavās) ----------

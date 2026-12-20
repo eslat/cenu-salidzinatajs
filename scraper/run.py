@@ -119,8 +119,130 @@ def slug_key(p: dict) -> str:
     return slug(p["name"])[:80]
 
 
-def merge_shared_mpn(products: dict) -> None:
-    """Ja divās kartītēs ir piedāvājumi ar vienu un to pašu ražotāja kodu, tā ir viena prece - apvieno (lielākā paliek)."""
+_NOISE = set("""box bulk retail white black balts balta melns melna grey gray pelēks silver sudraba red blue zils sarkans pink green zaļš
+fan ventilators ventilator ventilatoru ventilatora korpusa case dzesētājs dzesētāja cooler cpu procesora procesoram pc datora datoram computer
+monitors monitor monitori portatīvais dators laptop notebook klēpjdators mātesplate pamatplate mainboard motherboard
+ssd hdd disks disk drive cietais ārējais external portable usb zibatmiņa pendrive flash
+rūteris router maršrutētājs mikrofons microphone kamera webcam web camera tīmekļa
+austiņas headset spēļu gaming pele mouse klaviatūra keyboard paliktnis pad krēsls chair vr brilles
+kabelis cable adapteris adapter un and with ar ir for priekš the edition new jauns
+""".split())
+_UNIT = re.compile(r"^\d+(?:[.,]\d+)?(?:mm|cm|v|w|hz|gb|tb|mb|rpm|db|dba|m|ms|in|inch|collas|gab|pcs|pack)$")
+_SPEC = [("cap", re.compile(r"\b(\d+(?:[.,]\d+)?)\s?(TB|GB)\b", re.I)), ("mm", re.compile(r"\b(\d{2,3})\s?mm\b", re.I)),
+         ("w", re.compile(r"\b(\d{2,4})\s?W\b")), ("inch", re.compile(r"\b(\d{2}(?:[.,]\d)?)\s?(?:\"|”|''|collu|inch)", re.I)),
+         ("ddr", re.compile(r"\bDDR([2-5])\b", re.I)), ("pack", re.compile(r"\b([2-9])\s?(?:-?pack|gab\.?|pcs|x\b)|\b(triple|dual|twin)\s?pack", re.I)),
+         ("hz", re.compile(r"\b(\d{2,3})\s?Hz\b", re.I)), ("g", re.compile(r"\b(\d+(?:[.,]\d+)?)\s?g\b(?!b)", re.I)),
+         ("thick", re.compile(r"\b(\d[.,]\d{1,2})\s?mm\b", re.I))]
+
+
+def _loose_key(title, brand, mpn=None):
+    t = re.sub(r"\(.*?\)|\[.*?\]", " ", title)
+    t = re.sub(r"(\d)\s+(mm|cm|v|w|hz|gb|tb|mb|rpm|db|m|ms)\b", r"\1\2", t, flags=re.I)
+    bw = {w.lower() for w in re.findall(r"\w+", brand or "")}
+    toks = set()
+    for w in re.split(r"[\s,|/;:*]+", t.lower()):
+        w = w.strip(".-–—'\"”")
+        if not w or w in _NOISE or w in bw or _UNIT.match(w):
+            continue
+        toks.add(w)
+    if not any(re.search(r"\d", x) and re.search(r"[a-z]", x) for x in toks):
+        return None
+    return frozenset(toks)
+
+
+def _spec_sig(title):
+    out = {}
+    for k, rx in _SPEC:
+        mm = rx.search(title)
+        if mm:
+            v = (mm.group(1) or mm.group(2) or "").lower()
+            if k == "cap":
+                v = str(int(float(v.replace(",", ".")) * (1000 if mm.group(2).upper() == "TB" else 1)))
+            out[k] = v
+    return out
+
+
+_GENERIC_TOK = re.compile(r"^(?:m\.2|ddr\d\w*|pcie\w*|gen\d|usb[\w.-]*|type-?c|\d+x\d*|x\d+|cl\d+|\d+(?:mhz|mt|mts|dpi|cfm|ms|mah)|80\+?plus|wi-?fi\d\w*|w1[01]\w*|win\d+|sas-?\d|sata\w*"
+                          r"|\d+[gk]|v\d|g\d|\d+%|nvme|rgb|argb|\d+(?:\.\d)?|[a-z]\d|\d[a-z]|am\d|lga\d+|s?am\d|\d+-pin|\d+pin\w*|ax\d+|ac\d+|be\d+|\d{4}p|\d+hz|h\d{3}|[abhxz]\d{3}[a-z]?|atx\d*v?|eps\d*v?)$")
+# portatīvajiem un spēļu datoriem viens modelis ir daudzās konfigurācijās (RAM, disks) - tos neapvieno
+LOOSE_SKIP = {"videokartes", "procesori", "konsoles", "speles", "portativie-datori", "spelu-datori"}
+
+
+def merge_loose(products: dict, cat: str) -> None:
+    """Visās kategorijās: viena ražotāja kartītes ar vienādu modeļa nosaukumu (bez krāsām, iepakojuma, kategorijas vārdiem),
+    piem. "Xilence Box XF031", "White Box 40 mm XF031" un "Xilence 12V XF031", apvieno vienā kartītē.
+    Neapvieno, ja atšķiras apjoms, izmērs, jauda, DDR paaudze, gabalu skaits u.c."""
+    if cat in LOOSE_SKIP:
+        return
+    from collections import Counter
+    info = {}
+    df = Counter()
+    for key, p in products.items():
+        brands = Counter(o.get("brand") for o in p["offers"] if o.get("brand"))
+        if not brands:
+            continue
+        b = brands.most_common(1)[0][0]
+        keys = set()
+        for o in p["offers"]:
+            if o["title"].count("|") >= 3 or o["title"].count(" - ") >= 3:
+                continue  # garie tehniskie apraksti (Multicore) – ne modeļa nosaukums
+            k = _loose_key(o["title"], b, o.get("mpn"))
+            if k:
+                keys.add(k)
+        sig: dict[str, set] = {}
+        for o in p["offers"]:
+            for sk, v in _spec_sig(o["title"]).items():
+                sig.setdefault(sk, set()).add(v)
+        info[key] = (b, keys, sig)
+        for t in {t for k in keys for t in k}:
+            df[t] += 1
+    groups: dict = {}
+    for key, (b, keys, _) in info.items():
+        for k in keys:
+            strong = [t for t in k if re.search(r"\d", t) and re.search(r"[a-z]", t) and len(t) >= 4 and not _GENERIC_TOK.match(t) and df[t] <= 8]
+            if strong:
+                groups.setdefault((b, k), []).append(key)
+    parent = {k: k for k in info}
+
+    def find(k):
+        while parent[k] != k:
+            parent[k] = parent[parent[k]]
+            k = parent[k]
+        return k
+    gsig = {k: {sk: set(v) for sk, v in info[k][2].items()} for k in info}
+
+    def clash(a, b):
+        if a.startswith("mb-") and b.startswith("mb-") and a.endswith("ddr4") != b.endswith("ddr4"):
+            return True
+        sa, sb = gsig[a], gsig[b]
+        return any(sk in sb and not (sa[sk] & sb[sk]) for sk in sa)
+    for keys in groups.values():
+        for other in keys[1:]:
+            a, b = find(keys[0]), find(other)
+            if a == b or clash(a, b):
+                continue
+            big, small = (a, b) if len(products[a]["offers"]) >= len(products[b]["offers"]) else (b, a)
+            parent[small] = big
+            for sk, v in gsig[small].items():
+                gsig[big].setdefault(sk, set()).update(v)
+    for key in list(products):
+        if key in parent and find(key) != key:
+            products[find(key)]["offers"].extend(products.pop(key)["offers"])
+
+
+def merge_brandless(products: dict) -> None:
+    """Mātesplate bez ražotāja nosaukumā ("PRO H610M-G DDR4", key "mb--proh610mgddr4") pievienojas tai pašai platei ar ražotāju;
+    ja tādas nav vai ir vairākas, tā paliek savā kartītē."""
+    for key in [k for k in products if k.startswith("mb--")]:
+        tail = key[len("mb--"):]
+        hits = [k for k in products if k.startswith("mb-") and not k.startswith("mb--") and k.split("-", 2)[2] == tail]
+        if len(hits) == 1:
+            products[hits[0]]["offers"].extend(products.pop(key)["offers"])
+
+
+def merge_shared_mpn(products: dict, keep_models: str | None = None) -> None:
+    """Ja divās kartītēs ir piedāvājumi ar vienu un to pašu ražotāja kodu, tā ir viena prece - apvieno (lielākā paliek).
+    keep_models: atpazītu modeļu prefikss (piem. "mb-") - divas atpazītas kartītes neapvieno, ja viena ir DDR4, otra nav."""
     parent = {k: k for k in products}
 
     def find(k):
@@ -136,6 +258,9 @@ def merge_shared_mpn(products: dict) -> None:
                 continue
             if m in seen:
                 a, b = find(seen[m]), find(key)
+                # DDR4 un DDR5 versija ir dažādas plates, pat ja veikals tām ierakstījis vienu kodu
+                if keep_models and a.startswith(keep_models) and b.startswith(keep_models) and a.endswith("ddr4") != b.endswith("ddr4"):
+                    continue
                 if a != b:
                     big, small = (a, b) if len(products[a]["offers"]) >= len(products[b]["offers"]) else (b, a)
                     parent[small] = big
@@ -203,7 +328,11 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             seen_urls.add(o["url"])
             if is_junk(o["title"], cat) or not MIN_PRICE.get(cat, 0) < o["price"] <= MAX_PRICE.get(cat, float("inf")):
                 continue
-            model = (fn(re.sub(r"[™®]", "", o.pop("model_hint", None) or o["title"])) if fn else None) or mpn_model(o["title"], o.get("mpn"))
+            src = o.pop("model_hint", None) or o["title"]
+            # mātesplates: DDR4 versiju dažreiz norāda tikai ražotāja kods (MPN), piem. "PROH610M-GDDR4"
+            if cat == "matesplates" and not re.search(r"ddr|\bD[45]\b", src, re.I) and re.search(r"DDR4|\bD4\b", o.get("mpn") or "", re.I):
+                src += " DDR4"
+            model = (fn(re.sub(r"[™®]", "", src)) if fn else None) or mpn_model(o["title"], o.get("mpn"))
             if not model:
                 continue
             p = products.setdefault(model["key"], {"key": model["key"], "name": model["name"], "offers": []})
@@ -215,10 +344,13 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             if model.get("doubtful"):
                 o["_doubtful"] = True
             p["offers"].append(o)
+        if cat == "matesplates":
+            merge_brandless(products)
         merge_by_title_mpn(products)
         if cat not in ("videokartes", "procesori"):  # tur modeli nosaka nosaukums, kodi mēdz būt kļūdaini
-            merge_shared_mpn(products)
+            merge_shared_mpn(products, "mb-" if cat == "matesplates" else None)
         fix_by_mpn(products)
+        merge_loose(products, cat)
         for p in products.values():
             p["offers"].sort(key=lambda o: o["price"])
             p["min_price"] = p["offers"][0]["price"]
