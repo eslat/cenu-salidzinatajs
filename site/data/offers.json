@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:12:18+00:00",
+ "updated_at": "2026-12-20T23:38:07+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -6289,7 +6289,7 @@
       "price": 1017.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -11314,7 +11314,7 @@
       "url": "https://multicore.lv/product/ne75090s19r5-gb2020g_graphics-card-palit-nvidia-ne75090s19r5-gb2020g",
       "shop_sku": "ne75090s19r5-gb2020g_graphics-card-palit-nvidia-ne75090s19r5-gb2020g",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255500799/42e9d8ee-489c-4d10-bf87-ddaa7521628d.Jpeg",
+      "image": "https://multicore.lv/image/255698005/42e9d8ee-489c-4d10-bf87-ddaa7521628d.Jpeg",
       "mpn": "NE75090S19R5-GB2020G",
       "shop": "multicore",
       "vram": 32,
@@ -13783,7 +13783,7 @@
       "url": "https://multicore.lv/product/vcnrtxpro4000-sb_graphics-card-pny-nvidia-rtx-vcnrtxpro4000-sb",
       "shop_sku": "vcnrtxpro4000-sb_graphics-card-pny-nvidia-rtx-vcnrtxpro4000-sb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255500568/a3fb201b-2015-4d3f-8023-12deb3d2f24f.Jpeg",
+      "image": "https://multicore.lv/image/255697774/a3fb201b-2015-4d3f-8023-12deb3d2f24f.Jpeg",
       "mpn": "VCNRTXPRO4000-SB",
       "shop": "multicore",
       "vram": 24,
@@ -14372,7 +14372,7 @@
       "url": "https://multicore.lv/product/vcnrtxpro6000mq-sb_graphics-card-pny-96-gb-gddr7",
       "shop_sku": "vcnrtxpro6000mq-sb_graphics-card-pny-96-gb-gddr7",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255500830/b3af3dcb-ba58-4c8f-87c1-42b98465d1b7.Jpeg",
+      "image": "https://multicore.lv/image/255698036/b3af3dcb-ba58-4c8f-87c1-42b98465d1b7.Jpeg",
       "mpn": "VCNRTXPRO6000MQ-SB",
       "shop": "multicore",
       "brand": "PNY",
@@ -15594,7 +15594,7 @@
       "url": "https://www.eltek.lv/sapphire-pulse-amd-radeon-rx-7600-gaming-oc-8g-graphics-card.3816626.p",
       "shop_sku": "3816626",
       "in_stock": true,
-      "image": "https://www.eltek.lv/i/sapphire-video-card-amd-radeon-nitro-rx-9070-xt-gaming-oc-16gb-phantomlink-polar-lite.spm.8099462-m1U.jpeg",
+      "image": "https://www.eltek.lv/i/sapphire-video-card-amd-radeon-nitro-rx-9070-xt-gaming-oc-16gb-phantomlink-polar.spm.8099462-m1U.jpeg",
       "brand_hint": "SAPPHIRE",
       "shop": "eltek",
       "vram": 8,
@@ -43997,6 +43997,17 @@
     "name": "G.SKILL Aegis 5 (EXPO + XMP), DDR5, 32GB, 5600MT/s, CL36, Single stick",
     "offers": [
      {
+      "title": "Operatīvā atmiņa G.Skill Aegis 5 32GB Black",
+      "price": 687.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-aegis-5-32gb-black-f5-5600j3636d32gx1-is",
+      "shop_sku": "124282",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124282_1.webp",
+      "mpn": "F5-5600J3636D32GX1-IS",
+      "shop": "balticdata",
+      "brand": "G.Skill"
+     },
+     {
       "title": "G.SKILL Aegis 5 (EXPO + XMP), DDR5, 32GB, 5600MT/s, CL36, Single stick",
       "price": 724.6,
       "url": "https://www.dateks.lv/cenas/atmina-ram/1191979-g-skill-aegis-5-expo-xmp-ddr5-32gb-5600mt-s-cl36-single-stick",
@@ -44008,9 +44019,9 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 724.6,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/348/1880.jpg"
+    "min_price": 687.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124282_1.webp"
    },
    {
     "key": "mpn-f56000j3636f16gx2is",
@@ -60961,37 +60972,6 @@
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr4-64-gb-3600mhz-cl18-kf436c18bbk2-64.spm.3376241-m1f.jpeg"
    },
    {
-    "key": "mpn-kf552c40bbk264",
-    "name": "Kingston Fury Beast 2 x 32 GB Black",
-    "offers": [
-     {
-      "title": "Kingston Fury Beast 2 x 32 GB Black",
-      "price": 1544.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-2-32-gb-black-kf552c40bbk2-64",
-      "shop_sku": "90499",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg",
-      "mpn": "KF552C40BBK2-64",
-      "shop": "balticdata",
-      "brand": "Kingston"
-     },
-     {
-      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
-      "price": 1575.22,
-      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
-      "shop_sku": "3487290",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
-      "brand_hint": "Urmet",
-      "shop": "eltek",
-      "brand": "Kingston"
-     }
-    ],
-    "min_price": 1544.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg"
-   },
-   {
     "key": "mpn-kf436c18bb32",
     "name": "Kingston Fury Beast 32GB Black",
     "offers": [
@@ -61784,6 +61764,26 @@
     "min_price": 808.04,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-32-gb-6000mhz-cl30-kf560c30bwek2-32.spm.5886715-m1B.jpeg"
+   },
+   {
+    "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64",
+    "name": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
+    "offers": [
+     {
+      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
+      "price": 1575.22,
+      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
+      "shop_sku": "3487290",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
+      "brand_hint": "Urmet",
+      "shop": "eltek",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 1575.22,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg"
    },
    {
     "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk4-64",
@@ -66728,6 +66728,26 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109282_1.jpg"
    },
    {
+    "key": "mpn-f55600s4040a16gx1rs",
+    "name": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
+    "offers": [
+     {
+      "title": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
+      "price": 328.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-ripjaws-16gb-f5-5600s4040a16gx1-rs",
+      "shop_sku": "118735",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_118735_1.jpg",
+      "mpn": "F5-5600S4040A16GX1-RS",
+      "shop": "balticdata",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 328.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_118735_1.jpg"
+   },
+   {
     "key": "mpn-f54800s3434a16gx1rs",
     "name": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
     "offers": [
@@ -69345,26 +69365,6 @@
     "min_price": 1470.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125939_1.jpg"
-   },
-   {
-    "key": "mpn-kf552c40bwk264",
-    "name": "Operatīvā atmiņa Kingston Fury Beast 64GB White",
-    "offers": [
-     {
-      "title": "Operatīvā atmiņa Kingston Fury Beast 64GB White",
-      "price": 2863.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-64gb-white-kf552c40bwk2-64",
-      "shop_sku": "107377",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_107377_1.jpg",
-      "mpn": "KF552C40BWK2-64",
-      "shop": "balticdata",
-      "brand": "Kingston"
-     }
-    ],
-    "min_price": 2863.95,
-    "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_107377_1.jpg"
    },
    {
     "key": "mpn-kf552c40bbak216",
@@ -90482,7 +90482,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -192162,13 +192162,13 @@
     "name": "Cougar MX600",
     "offers": [
      {
-      "title": "Cougar MX600 ARGB (CGR-57C9B-RGB)",
-      "price": 112.65,
-      "url": "https://www.eltek.lv/o-cougar-mx600-argb-cgr-57c9b-rgb.3919588.p",
+      "title": "COUGAR GAMING COUGAR MX600 PC Case, Full Tower, Black",
+      "price": 107.34,
+      "url": "https://www.eltek.lv/cougar-gaming-cougar-mx600-pc-case-full-tower-black.3919588.p",
       "shop_sku": "3919588",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/cougar-mx600-pc-case-full-tower-black.spm.7597885-m1X.jpeg",
-      "brand_hint": "COUGAR",
+      "brand_hint": "COUGAR GAMING",
       "shop": "eltek",
       "brand": "Cougar"
      },
@@ -192195,7 +192195,7 @@
       "brand": "Cougar"
      }
     ],
-    "min_price": 112.65,
+    "min_price": 107.34,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/cougar-mx600-pc-case-full-tower-black.spm.7597885-m1X.jpeg"
    },
@@ -195725,7 +195725,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/667547/Datoru+korpusi/GENESIS/NPC-2172",
       "shop_sku": "667547",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2172_6675470.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2172_6675470.webp",
       "mpn": "NPC-2172",
@@ -203087,7 +203087,7 @@
     "offers": [
      {
       "title": "Interstellar Black",
-      "price": 124.0,
+      "price": 116.0,
       "url": "https://www.m79.lv/p/products/720161/Datoru+korpusi/Aerocool/INTERSTELLAR-G-BK-V1",
       "shop_sku": "720161",
       "in_stock": false,
@@ -203098,7 +203098,7 @@
       "brand": "Aerocool"
      }
     ],
-    "min_price": 124.0,
+    "min_price": 116.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolINTERSTELLAR-G-BK-V1_7201610.webp"
    },
@@ -206171,7 +206171,7 @@
       "price": 262.0,
       "url": "https://www.m79.lv/p/products/714854/Datoru+korpusi/Lian+Li/O11DEXL-W",
       "shop_sku": "714854",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiO11DEXL-W_7148540.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiO11DEXL-W_7148540.webp",
       "mpn": "O11DEXL-W",
