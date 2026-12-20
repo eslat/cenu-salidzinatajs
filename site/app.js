@@ -264,6 +264,21 @@ async function load() {
       return true;
     });
   }
+  // VR brilles: viens modelis + atmiņa = viena kartīte (veikali raksta "Meta Oculus Quest 3S 256GB White" un "Oculus Meta Quest 3S, 256GB")
+  if (offers.categories["vr-brilles"]) {
+    const VR = [["Meta Quest 3S", /quest\s?3\s?s\b/i], ["Meta Quest 3", /quest\s?3\b/i], ["Meta Quest 2", /quest\s?2\b/i], ["PlayStation VR2", /(?:playstation|ps)\s?vr\s?2|\bvr2\b/i],
+      ["HTC Vive Focus Vision", /vive focus vision/i], ["ASUS ROG XREAL R1 AR brilles", /xreal r1/i], ["Pico 4 Ultra", /pico\s?4\s?ultra/i]];
+    const byKey = new Map();
+    for (const p of offers.categories["vr-brilles"]) {
+      const t = p.offers[0].title, m = VR.find(([, rx]) => rx.test(t)), gb = /\b(64|128|256|512)\s?GB\b/i.exec(t);
+      const name = m ? m[0] + (gb ? ` ${gb[1]} GB` : "") : null, k = name || p.key;
+      const q = byKey.get(k);
+      if (!q) { if (name) { p.name = name; p.key = "vr-" + name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); } byKey.set(k, p); continue; }
+      q.offers.push(...p.offers.filter((o) => !q.offers.some((x) => x.url === o.url)));
+      q.offers.sort((x, y) => x.price - y.price); q.min_price = q.offers[0].price; q.shop_count = new Set(q.offers.map((o) => o.shop)).size; q.image = q.image || p.image;
+    }
+    offers.categories["vr-brilles"] = [...byKey.values()];
+  }
   // mātesplates bez mikroshēmas un ligzdas (nesaprotami nosaukumi) un klēpjdatoru plates – ārā
   if (offers.categories.matesplates) offers.categories.matesplates = offers.categories.matesplates.filter((p) => {
     if (/\bxps\b|klēpj|laptop|notebook|thinkpad|elitebook|latitude|ideapad|vivobook|zenbook|macbook|\bBRZ\b|\|\s*atjau/i.test(p.name)) return false;
