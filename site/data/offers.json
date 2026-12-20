@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T01:29:43+00:00",
+ "updated_at": "2026-12-20T01:58:14+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -21410,7 +21410,7 @@
       "price": 145.0,
       "url": "https://www.m79.lv/p/products/149280/Procesori/AMD/100-100000927BOX",
       "shop_sku": "149280",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD100-100000927BOX_1492800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/AMD100-100000927BOX_1492800.webp",
       "mpn": "100-100000927BOX",
@@ -51552,28 +51552,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/G.SkillF3-1600C9D-16GRSL_1081040.webp"
    },
    {
-    "key": "mpn-f31600c9s8grsl",
-    "name": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-    "offers": [
-     {
-      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-      "model_hint": "Iekšējās atmiņas tips: DDR3 Atmiņas formas standarts: 204-pin SO-DIMM Komponente: Portatīvais dators Iekšējā atmiņa: 8 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 8 GB | G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-      "price": 49.0,
-      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
-      "shop_sku": "116356",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "mpn": "F3-1600C9S-8GRSL",
-      "shop": "m79",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 49.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp"
-   },
-   {
     "key": "mpn-f42400c16s8grs",
     "name": "G.Skill Ripjaws F4-2400C16S-8GRS atmiņas moduli",
     "offers": [
@@ -51660,7 +51638,7 @@
       "price": 74.0,
       "url": "https://www.m79.lv/p/products/124319/Operativa+atmina+(RAM)/G.Skill/F4-3200C22S-8GRS",
       "shop_sku": "124319",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF4-3200C22S-8GRS_1243190.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF4-3200C22S-8GRS_1243190.webp",
       "mpn": "F4-3200C22S-8GRS",
@@ -53158,6 +53136,39 @@
     "min_price": 92.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_70998_1.jpg"
+   },
+   {
+    "key": "mpn-f31600c9s8grsl",
+    "name": "G.skill Ripjaws 8GB 1600 MHz",
+    "offers": [
+     {
+      "title": "G.skill Ripjaws 8GB 1600 MHz",
+      "price": 48.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-ripjaws-8gb-1600-mhz",
+      "shop_sku": "83341",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83341_1.png",
+      "mpn": "F3-1600C9S-8GRSL",
+      "shop": "balticdata",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+      "model_hint": "Iekšējās atmiņas tips: DDR3 Atmiņas formas standarts: 204-pin SO-DIMM Komponente: Portatīvais dators Iekšējā atmiņa: 8 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 8 GB | G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+      "price": 49.0,
+      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
+      "shop_sku": "116356",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "mpn": "F3-1600C9S-8GRSL",
+      "shop": "m79",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 48.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83341_1.png"
    },
    {
     "key": "mpn-f43600c18q128gvk",
@@ -75252,7 +75263,7 @@
    },
    {
     "key": "mpn-sp008gbsfu266x02",
-    "name": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
+    "name": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
     "offers": [
      {
       "title": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
@@ -75266,21 +75277,10 @@
       "mpn": "SP008GBSFU266X02",
       "shop": "m79",
       "brand": "Silicon Power"
-     },
-     {
-      "title": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
-      "price": 68.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/silicon-power-sp008gbsfu266x02-8gb-2666-mhz",
-      "shop_sku": "83148",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83148_1.png",
-      "mpn": "SP008GBSFU266X02",
-      "shop": "balticdata",
-      "brand": "Silicon Power"
      }
     ],
     "min_price": 65.0,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP008GBSFU266X02_1192000.webp"
    },
    {
@@ -113160,7 +113160,7 @@
       "price": 102.0,
       "url": "https://www.m79.lv/p/products/401641268/Matesplates/Asrock/A620AM+PRO-A",
       "shop_sku": "401641268",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "mpn": "A620AM PRO-A",
@@ -131703,7 +131703,7 @@
       "price": 169.0,
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
@@ -199712,6 +199712,26 @@
     "image": "https://multicore.lv/image/255194621/original.jpg"
    },
    {
+    "key": "m-fractal-design-meshify3ambienceproclear",
+    "name": "Fractal Design Meshify 3 Ambience Pro Clear",
+    "offers": [
+     {
+      "title": "Fractal Design Meshify 3 Ambience Pro ARGB Clear Tint (FD-C-MES3A-05)",
+      "price": 283.9,
+      "url": "https://www.eltek.lv/o-fractal-design-meshify-3-ambience-pro-argb-clear-tint-fd-c-mes3a-05.4437797.p",
+      "shop_sku": "4437797",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg",
+      "brand_hint": "FRACTAL DESIGN",
+      "shop": "eltek",
+      "brand": "Fractal Design"
+     }
+    ],
+    "min_price": 283.9,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg"
+   },
+   {
     "key": "m-fractal-design-meshify3solid",
     "name": "Fractal Design Meshify 3 Solid",
     "offers": [
@@ -200524,17 +200544,6 @@
     "name": "Fractal Design Pop Silent Solid",
     "offers": [
      {
-      "title": "Fractal Design Case Pop Silent Black Solid",
-      "price": 89.34,
-      "url": "https://www.eltek.lv/fractal-design-case-pop-silent-black-solid.4184063.p",
-      "shop_sku": "4184063",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/case-pop-silent-black-solid.spm.4614961-m1Z.jpeg",
-      "brand_hint": "FRACTAL DESIGN",
-      "shop": "eltek",
-      "brand": "Fractal Design"
-     },
-     {
       "title": "Datora korpuss Fractal Design Pop Silent Black Solid",
       "price": 105.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-fractal-design-pop-silent-black-solid",
@@ -200546,9 +200555,9 @@
       "brand": "Fractal Design"
      }
     ],
-    "min_price": 89.34,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/case-pop-silent-black-solid.spm.4614961-m1Z.jpeg"
+    "min_price": 105.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_111869_1.jpg"
    },
    {
     "key": "m-fractal-design-popsilenttgclear",
@@ -201645,6 +201654,17 @@
     "name": "Gembird Fornax K300",
     "offers": [
      {
+      "title": "Gembird Fornax K300 (CCC-FC-K300)",
+      "price": 16.42,
+      "url": "https://www.eltek.lv/o-gembird-fornax-k300-ccc-fc-k300.3714965.p",
+      "shop_sku": "3714965",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/gembird-mini-tower-computer-case-fornax-k300-micro-atx-2x-usb-3-0-2x-usb-2-0-black.spm.6534946-m1f.jpeg",
+      "brand_hint": "GEMBIRD",
+      "shop": "eltek",
+      "brand": "Gembird"
+     },
+     {
       "title": "Datora korpuss Gembird Fornax 300 Black",
       "price": 18.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-gembird-fornax-300-black",
@@ -201667,9 +201687,9 @@
       "brand": "Gembird"
      }
     ],
-    "min_price": 18.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_101712_1.png"
+    "min_price": 16.42,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/gembird-mini-tower-computer-case-fornax-k300-micro-atx-2x-usb-3-0-2x-usb-2-0-black.spm.6534946-m1f.jpeg"
    },
    {
     "key": "m-gembird-fornaxm100b",
@@ -210366,29 +210386,20 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AerocoolMIRAGEBK_4607520.webp"
    },
    {
-    "key": "m-modecom-breezeflow30x20gab",
-    "name": "Modecom BREEZE Flow 3.0 X 2 (0 gab.)",
+    "key": "m-modecom-breezeflow",
+    "name": "Modecom Breeze Flow",
     "offers": [
      {
-      "title": "MODECOM BREEZE ARGB Flow MIDI USB 3.0 X 2 CYPE-C computer case",
-      "price": 64.61,
-      "url": "https://www.eltek.lv/modecom-breeze-argb-flow-midi-usb-3-0-x-2-cype-c-computer-case.3939321.p",
+      "title": "MODECOM PC case Breeze ARGB FLOW Midi black",
+      "price": 64.41,
+      "url": "https://www.eltek.lv/modecom-pc-case-breeze-argb-flow-midi-black.3939321.p",
       "shop_sku": "3939321",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/pc-case-breeze-argb-flow-midi-black.spm.6906186-m1O.jpeg",
       "brand_hint": "MODECOM",
       "shop": "eltek",
       "brand": "Modecom"
-     }
-    ],
-    "min_price": 64.61,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pc-case-breeze-argb-flow-midi-black.spm.6906186-m1O.jpeg"
-   },
-   {
-    "key": "m-modecom-breezeflow",
-    "name": "Modecom Breeze Flow",
-    "offers": [
+     },
      {
       "title": "MODECOM PC case Breeze ARGB FLOW Midi white",
       "price": 64.41,
@@ -210425,7 +210436,7 @@
     ],
     "min_price": 64.41,
     "shop_count": 2,
-    "image": "https://www.eltek.lv/i/pc-case-breeze-argb-flow-midi-white.spm.5789129-m1C.jpeg"
+    "image": "https://www.eltek.lv/i/pc-case-breeze-argb-flow-midi-black.spm.6906186-m1O.jpeg"
    },
    {
     "key": "m-modecom-expanses",
@@ -210686,6 +210697,26 @@
     "image": "https://www.eltek.lv/i/modecom-pc-case-stellar-nf-argb-10-blac.spm.6795333-m1X.jpeg"
    },
    {
+    "key": "m-modecom-stellarnf20whit",
+    "name": "Modecom STELLAR NF 20 WHIT",
+    "offers": [
+     {
+      "title": "MODECOM PC CASE STELLAR NF ARGB 20 WHIT",
+      "price": 64.41,
+      "url": "https://www.eltek.lv/modecom-pc-case-stellar-nf-argb-20-whit.4424453.p",
+      "shop_sku": "4424453",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/modecom-pc-case-stellar-nf-argb-20-whit.spm.6795334-m1U.jpeg",
+      "brand_hint": "MODECOM",
+      "shop": "eltek",
+      "brand": "Modecom"
+     }
+    ],
+    "min_price": 64.41,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/modecom-pc-case-stellar-nf-argb-20-whit.spm.6795334-m1U.jpeg"
+   },
+   {
     "key": "m-modecom-stellar",
     "name": "Modecom Stellar",
     "offers": [
@@ -210747,26 +210778,6 @@
     "min_price": 83.43,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/modecom-volcano-amirani-argb-wt.spm.5517102-m1X.jpeg"
-   },
-   {
-    "key": "m-modecom-volcanostellar",
-    "name": "Modecom VOLCANO STELLAR",
-    "offers": [
-     {
-      "title": "MODECOM VOLCANO STELLAR MIDI WHITE",
-      "price": 64.61,
-      "url": "https://www.eltek.lv/modecom-volcano-stellar-midi-white.4424453.p",
-      "shop_sku": "4424453",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/modecom-pc-case-stellar-nf-argb-20-whit.spm.6795334-m1U.jpeg",
-      "brand_hint": "MODECOM",
-      "shop": "eltek",
-      "brand": "Modecom"
-     }
-    ],
-    "min_price": 64.61,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/modecom-pc-case-stellar-nf-argb-20-whit.spm.6795334-m1U.jpeg"
    },
    {
     "key": "m-modecom-volcanostellar8f",
@@ -210912,9 +210923,9 @@
     "name": "Modecom Volcano Panorama",
     "offers": [
      {
-      "title": "MODECOM Volcano Panorama Midi",
-      "price": 64.61,
-      "url": "https://www.eltek.lv/modecom-volcano-panorama-midi.3950660.p",
+      "title": "MODECOM Computer case Volcano Panorama Midi white",
+      "price": 64.41,
+      "url": "https://www.eltek.lv/modecom-computer-case-volcano-panorama-midi-white.3950660.p",
       "shop_sku": "3950660",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/computer-case-volcano-panorama-midi-white.spm.5823957-m1X.jpeg",
@@ -210923,7 +210934,7 @@
       "brand": "Modecom"
      }
     ],
-    "min_price": 64.61,
+    "min_price": 64.41,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/computer-case-volcano-panorama-midi-white.spm.5823957-m1X.jpeg"
    },
@@ -213579,7 +213590,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/151567/Datoru+korpusi/Lian+Li/O11DERGBW",
       "shop_sku": "151567",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiPC-O11DERGBW_1515670.webp",
       "mpn": "O11DERGBW",
@@ -270221,7 +270232,7 @@
       "price": 28.0,
       "url": "https://www.m79.lv/p/products/402944343/Datoru+dzesetaji/Thermalright/Assassin+X+120+Refined+SE",
       "shop_sku": "402944343",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Thermalright_419038_M814256003773_0_thermalright_assassin_x_120_refined_se_processor_air_cooler_.webp",
       "mpn": "Assassin X 120 Refined SE",
@@ -270304,7 +270315,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -288590,6 +288601,46 @@
     "image": "https://www.eltek.lv/i/dysk-seagate-firecuda-hdd-8tb-3-5-sata-iii-st8000dxa01.spm.7863880-m1c.jpeg"
    },
    {
+    "key": "st-seagate-hard-20000",
+    "name": "Seagate Hard 20 TB",
+    "offers": [
+     {
+      "title": "Seagate Hard drive SkyHawk AI 20TB 3,5 512MB ST20000VE004",
+      "price": 979.18,
+      "url": "https://www.eltek.lv/seagate-hard-drive-skyhawk-ai-20tb-3-5-512mb-st20000ve004.4634806.p",
+      "shop_sku": "4634806",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/seagate-skyhawk-ai-internal-hard-drive-20-tb-7200-rpm-512-mb-3-5-serial-ata-iii-st20000ve004.spm.8053349-m1f.jpeg",
+      "brand_hint": "SEAGATE",
+      "shop": "eltek",
+      "brand": "Seagate"
+     }
+    ],
+    "min_price": 979.18,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/seagate-skyhawk-ai-internal-hard-drive-20-tb-7200-rpm-512-mb-3-5-serial-ata-iii-st20000ve004.spm.8053349-m1f.jpeg"
+   },
+   {
+    "key": "st-seagate-ironwolf3-12000",
+    "name": "Seagate Iron Wolf 3 12 TB",
+    "offers": [
+     {
+      "title": "Seagate Iron Wolf 12TB 3,5 ST12000VN0008",
+      "price": 552.54,
+      "url": "https://www.eltek.lv/seagate-iron-wolf-12tb-3-5-st12000vn0008.2362735.p",
+      "shop_sku": "2362735",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/seagate-ironwolf-st12000vn0008-hdd-12tb-256mb-3-5-sata3.spm.7937039-m1O.jpeg",
+      "brand_hint": "SEAGATE",
+      "shop": "eltek",
+      "brand": "Seagate"
+     }
+    ],
+    "min_price": 552.54,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/seagate-ironwolf-st12000vn0008-hdd-12tb-256mb-3-5-sata3.spm.7937039-m1O.jpeg"
+   },
+   {
     "key": "st-seagate-ironwolf-10000",
     "name": "Seagate IronWolf 10 TB",
     "offers": [
@@ -288682,26 +288733,6 @@
     "min_price": 571.48,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/drive-ironwolf-10tb-3-5-256mb-st10000vn000.spm.8000432-m1Z.jpeg"
-   },
-   {
-    "key": "st-seagate-ironwolf35-12000",
-    "name": "Seagate IronWolf 3.5\" 12 TB",
-    "offers": [
-     {
-      "title": "Seagate IronWolf 12TB 3.5'' SATA III (6 Gb/s) (ST12000VN0008) (serverim)",
-      "price": 580.88,
-      "url": "https://www.eltek.lv/dysk-serwerowy-seagate-ironwolf-12tb-3-5-sata-iii-6-gb-s-st12000vn0008.2362735.p",
-      "shop_sku": "2362735",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/seagate-ironwolf-st12000vn0008-hdd-12tb-256mb-3-5-sata3.spm.7937039-m1O.jpeg",
-      "brand_hint": "SEAGATE",
-      "shop": "eltek",
-      "brand": "Seagate"
-     }
-    ],
-    "min_price": 580.88,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/seagate-ironwolf-st12000vn0008-hdd-12tb-256mb-3-5-sata3.spm.7937039-m1O.jpeg"
    },
    {
     "key": "st-seagate-ironwolf35-2000",
@@ -290470,9 +290501,20 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SynologyHAT3300-6T_1511470.webp"
    },
    {
-    "key": "st-synology-hat3310-12000",
-    "name": "Synology HAT3310 12 TB",
+    "key": "st-synology-hat331012t-12000",
+    "name": "Synology HAT3310-12T 12 TB",
     "offers": [
+     {
+      "title": "Synology HDD 12TB HAT3310-12T SATA 3,5 512e 7,2k",
+      "price": 633.12,
+      "url": "https://www.eltek.lv/synology-hdd-12tb-hat3310-12t-sata-3-5-512e-7-2k.3925146.p",
+      "shop_sku": "3925146",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7051982-m1V.jpeg",
+      "brand_hint": "SYNOLOGY",
+      "shop": "eltek",
+      "brand": "Synology"
+     },
      {
       "title": "Synology HAT3310-12T iekšējais cietais disks 12",
       "price": 643.0,
@@ -290506,22 +290548,11 @@
       "mpn": "HAT3310-12T",
       "shop": "dateks",
       "brand": "Synology"
-     },
-     {
-      "title": "Synology HAT3310 12TB 3.5'' SATA III (6 Gb/s) (HAT3310-12T) (serverim)",
-      "price": 706.48,
-      "url": "https://www.eltek.lv/dysk-serwerowy-synology-hat3310-12tb-3-5-sata-iii-6-gb-s-hat3310-12t.3925146.p",
-      "shop_sku": "3925146",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/.spm.7051982-m1V.jpeg",
-      "brand_hint": "SYNOLOGY",
-      "shop": "eltek",
-      "brand": "Synology"
      }
     ],
-    "min_price": 643.0,
+    "min_price": 633.12,
     "shop_count": 4,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/SynologyHAT3310-12T_1565090.webp"
+    "image": "https://www.eltek.lv/i/.spm.7051982-m1V.jpeg"
    },
    {
     "key": "st-synology-hat331016t-16000",
@@ -308857,7 +308888,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
@@ -349646,26 +349677,6 @@
     "image": "https://www.dateks.lv/images/pic/400/400/910/2222.jpg"
    },
    {
-    "key": "asus-proart-pa348cgv-86-4-cm-34-3440-x-1440-pixels-ultrawide-quad-hd-black",
-    "name": "ASUS ProArt PA348CGV 86.4 cm (34\") 3440 x 1440 pixels UltraWide Quad HD Black",
-    "offers": [
-     {
-      "title": "ASUS ProArt PA348CGV 86.4 cm (34\") 3440 x 1440 pixels UltraWide Quad HD Black",
-      "price": 745.18,
-      "url": "https://www.eltek.lv/asus-proart-pa348cgv-86-4-cm-34-3440-x-1440-pixels-ultrawide-quad-hd-black.3658232.p",
-      "shop_sku": "3658232",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/asus-proart-pa348cgv-86-4-cm-34-3440-x-1440-pixels-ultrawide-quad-hd-black.pp.3658232-m1f.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     }
-    ],
-    "min_price": 745.18,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/asus-proart-pa348cgv-86-4-cm-34-3440-x-1440-pixels-ultrawide-quad-hd-black.pp.3658232-m1f.jpeg"
-   },
-   {
     "key": "mpn-90lm0c90b01171",
     "name": "ASUS ROG Strix XG27ACMES, 27\"",
     "offers": [
@@ -355333,6 +355344,26 @@
     "min_price": 2342.71,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/.spm.7061977-m1e.jpeg"
+   },
+   {
+    "key": "monitor-asus-proart-pa348cgv-90lm07z0-b01370",
+    "name": "Monitor Asus ProArt PA348CGV (90LM07Z0-B01370)",
+    "offers": [
+     {
+      "title": "Monitor Asus ProArt PA348CGV (90LM07Z0-B01370)",
+      "price": 744.8,
+      "url": "https://www.eltek.lv/monitor-asus-proart-pa348cgv-90lm07z0-b01370.3658232.p",
+      "shop_sku": "3658232",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/monitor-asus-proart-pa348cgv-90lm07z0-b01370.pp.3658232-m1f.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     }
+    ],
+    "min_price": 744.8,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/monitor-asus-proart-pa348cgv-90lm07z0-b01370.pp.3658232-m1f.jpeg"
    },
    {
     "key": "monitor-asus-proart-pa34vcnv-90lm04a0-b02370",
