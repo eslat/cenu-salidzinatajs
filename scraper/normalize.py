@@ -171,7 +171,7 @@ _MUST_RE = {
     "spelu-austinas": re.compile(r"(?:gaming|gamer|spēļu|spelu|\bgame\b|esport|\bG\s?PRO\b|\bG\d{3}\b|hyperx|steelseries|razer|corsair|roccat|turtle ?beach|\bastro\b|\bepos\b|\brog\b|\btuf\b|\bgxt|genesis|redragon|marvo|endorfy|\bfury\b|white shark|krux|mad ?catz|glorious|zowie|cooler master|\bmsi\b|legion|alienware|arctis|kraken|\bcloud\b|quantum|inzone|pulse 3d|deathadder|viper|basilisk|naga|blackwidow|huntsman|\bapex\b|\brival\b|aerox|pulsefire|alloy|lamzu|pulsar|wooting|ducky|keychron|varmilo|akko|mehānisk|mechanical|\brgb\b)", re.I),
     "spelu-klaviaturas": re.compile(r"(?:gaming|gamer|spēļu|spelu|\bgame\b|esport|\bG\s?PRO\b|\bG\d{3}\b|hyperx|steelseries|razer|corsair|roccat|turtle ?beach|\bastro\b|\bepos\b|\brog\b|\btuf\b|\bgxt|genesis|redragon|marvo|endorfy|\bfury\b|white shark|krux|mad ?catz|glorious|zowie|cooler master|\bmsi\b|legion|alienware|arctis|kraken|quantum|inzone|pulse 3d|deathadder|viper|basilisk|naga|blackwidow|huntsman|\bapex\b|\brival\b|aerox|pulsefire|alloy|lamzu|pulsar|wooting|ducky|keychron|varmilo|akko|mehānisk|mechanical|\brgb\b)", re.I),
     "spelu-peles": re.compile(r"(?:gaming|gamer|spēļu|spelu|\bgame\b|esport|\bG\s?PRO\b|\bG\d{3}\b|hyperx|steelseries|razer|corsair|roccat|turtle ?beach|\bastro\b|\bepos\b|\brog\b|\btuf\b|\bgxt|genesis|redragon|marvo|endorfy|\bfury\b|white shark|krux|mad ?catz|glorious|zowie|cooler master|\bmsi\b|legion|alienware|arctis|kraken|quantum|inzone|pulse 3d|deathadder|viper|basilisk|naga|blackwidow|huntsman|\bapex\b|\brival\b|aerox|pulsefire|alloy|lamzu|pulsar|wooting|ducky|keychron|varmilo|akko|mehānisk|mechanical|\brgb\b)", re.I),
-    "vr-brilles": re.compile(r"\bvr\b|virtu|quest|vive|pico|index|meta|reality|realitāt|brilles", re.I),
+    "vr-brilles": re.compile(r"\bvr\b|virtu|quest|vive|pico|index|meta|reality|realitāt|brilles|\bar glasses|xreal", re.I),
     "spelu-pultis": re.compile(r"controller|kontrolier|gamepad|pults|pultis|\bpad\b|joy-?con|dualsense|dualshock|joystick|stūre|wheel|\bpedāļ|pedal|arcade|fight ?stick|flight|hotas|throttle|racing", re.I),
     # datori un perifērija
     "monitori": re.compile(r"monitor|\b\d{2}(?:[.,]\d)?\s?(?:\"|”|''|collu|coll|inch|in\b)|\b\d{2,3}\s?hz\b|\bips\b|\bva\b|oled|\bfhd\b|\bqhd\b|uhd|wqhd|\b4k\b|1920\s?x|2560\s?x|3440\s?x|3840\s?x|displej|display|ekrān", re.I),
@@ -482,6 +482,7 @@ _VR_MODELS = [
     ("Meta Quest 3S", r"quest\s?3\s?s\b"), ("Meta Quest 3", r"quest\s?3\b"), ("Meta Quest Pro", r"quest\s?pro"), ("Meta Quest 2", r"quest\s?2\b"),
     ("PlayStation VR2", r"(?:playstation|ps)\s?vr\s?2|\bvr2\b"), ("HTC Vive Focus Vision", r"vive focus vision"), ("HTC Vive Focus 3", r"vive focus 3"),
     ("HTC Vive XR Elite", r"vive xr elite"), ("HTC Vive Pro 2", r"vive pro 2"), ("HTC Vive Pro", r"vive pro\b"), ("HTC Vive Cosmos", r"vive cosmos"),
+    ("ASUS ROG XREAL R1 AR brilles", r"xreal r1"), ("XREAL One Pro", r"xreal one pro"), ("XREAL One", r"xreal one\b"),
     ("Pico 4 Ultra", r"pico\s?4\s?ultra"), ("Pico 4", r"pico\s?4\b"), ("Valve Index", r"valve index"), ("Apple Vision Pro", r"vision pro"),
 ]
 _VR_RE = [(n, re.compile(rx, re.I)) for n, rx in _VR_MODELS]
