@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T10:45:19+00:00",
+ "updated_at": "2026-12-20T11:17:52+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -1326,7 +1326,7 @@
       "url": "https://multicore.lv/product/vn1055xf41_graphics-card-biostar-nvidia-1",
       "shop_sku": "vn1055xf41_graphics-card-biostar-nvidia-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255219055/23d2920e-2fe1-4a07-a774-102e59692400.Jpeg",
+      "image": "https://multicore.lv/image/255431976/23d2920e-2fe1-4a07-a774-102e59692400.Jpeg",
       "mpn": "VN1055XF41",
       "shop": "multicore",
       "vram": 4,
@@ -1399,7 +1399,7 @@
       "url": "https://multicore.lv/product/vn1055tf41_graphics-card-biostar-nvidia-vn1055tf41-2",
       "shop_sku": "vn1055tf41_graphics-card-biostar-nvidia-vn1055tf41-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224347/9f06a09e-aa1d-4141-b5bf-d4ab8ff551bc.Jpeg",
+      "image": "https://multicore.lv/image/255437587/9f06a09e-aa1d-4141-b5bf-d4ab8ff551bc.Jpeg",
       "mpn": "VN1055TF41",
       "shop": "multicore",
       "vram": 4,
@@ -3376,7 +3376,7 @@
       "url": "https://multicore.lv/product/90yv0n12-m0na00_asus-dual-rtx-5060-oc-8gb",
       "shop_sku": "90yv0n12-m0na00_asus-dual-rtx-5060-oc-8gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213243/original.png",
+      "image": "https://multicore.lv/image/255432865/original.png",
       "mpn": "90YV0N12-M0NA00",
       "shop": "multicore",
       "vram": 8,
@@ -4178,7 +4178,7 @@
       "url": "https://multicore.lv/product/gv-n5060oc-8gl_graphics-card-gigabyte-nvidia-gv-n5060oc-8gl",
       "shop_sku": "gv-n5060oc-8gl_graphics-card-gigabyte-nvidia-gv-n5060oc-8gl",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213733/original.jpg",
+      "image": "https://multicore.lv/image/255433359/original.jpg",
       "mpn": "GV-N5060OC-8GL",
       "shop": "multicore",
       "vram": 8,
@@ -4214,7 +4214,7 @@
       "url": "https://multicore.lv/product/gv-n5060eagleoc-ice-8gd_graphics-card-gigabyte-nvidia-gv-n5060eagleoc-ice-8gd",
       "shop_sku": "gv-n5060eagleoc-ice-8gd_graphics-card-gigabyte-nvidia-gv-n5060eagleoc-ice-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213724/original.jpg",
+      "image": "https://multicore.lv/image/255433349/original.jpg",
       "mpn": "GV-N5060EAGLEOC-ICE-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -4250,7 +4250,7 @@
       "url": "https://multicore.lv/product/gv-n5060gaming-oc-8gd_graphics-card-gigabyte-nvidia-gv-n5060gaming-oc-8gd",
       "shop_sku": "gv-n5060gaming-oc-8gd_graphics-card-gigabyte-nvidia-gv-n5060gaming-oc-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255209764/original.png",
+      "image": "https://multicore.lv/image/255429430/original.png",
       "mpn": "GV-N5060GAMING-OC-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -4444,7 +4444,7 @@
       "url": "https://multicore.lv/product/4x61u02753_lenovo-nvidia-8-gb-geforce",
       "shop_sku": "4x61u02753_lenovo-nvidia-8-gb-geforce",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255385826/4X61U02753.jpg",
+      "image": "https://multicore.lv/image/255439194/original.png",
       "mpn": "4X61U02753",
       "shop": "multicore",
       "vram": 8,
@@ -5411,7 +5411,7 @@
       "url": "https://multicore.lv/product/gv-n506tgaming-oc-8gd_graphics-card-gigabyte-nvidia-gv-n506tgaming-oc-8gd",
       "shop_sku": "gv-n506tgaming-oc-8gd_graphics-card-gigabyte-nvidia-gv-n506tgaming-oc-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255209626/original.png",
+      "image": "https://multicore.lv/image/255429293/original.png",
       "mpn": "GV-N506TGAMING-OC-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -5423,7 +5423,7 @@
       "url": "https://multicore.lv/product/gv-n506teagleoc-ice-8gd_graphics-card-gigabyte-nvidia-gv-n506teagleoc-ice-8gd",
       "shop_sku": "gv-n506teagleoc-ice-8gd_graphics-card-gigabyte-nvidia-gv-n506teagleoc-ice-8gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255209683/original.png",
+      "image": "https://multicore.lv/image/255429349/original.png",
       "mpn": "GV-N506TEAGLEOC-ICE-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -5435,7 +5435,7 @@
       "url": "https://multicore.lv/product/90yv0mp2-m0na00_asus-dual-rtx-5060-ti-oc-8gb",
       "shop_sku": "90yv0mp2-m0na00_asus-dual-rtx-5060-ti-oc-8gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255212942/original.jpg",
+      "image": "https://multicore.lv/image/255432561/original.jpg",
       "mpn": "90YV0MP2-M0NA00",
       "shop": "multicore",
       "vram": 8,
@@ -5459,7 +5459,7 @@
       "url": "https://multicore.lv/product/gv-n506twf2oc-8gd_gigabyte-geforce-rtx-5060-ti-5",
       "shop_sku": "gv-n506twf2oc-8gd_gigabyte-geforce-rtx-5060-ti-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255209730/original.png",
+      "image": "https://multicore.lv/image/255429396/original.png",
       "mpn": "GV-N506TWF2OC-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -6301,7 +6301,7 @@
       "price": 1017.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -6558,7 +6558,7 @@
       "url": "https://multicore.lv/product/gv-n506teaglemax-oc-16gd_graphics-card-gigabyte-nvidia-gv-n506teaglemax-oc-16gd",
       "shop_sku": "gv-n506teaglemax-oc-16gd_graphics-card-gigabyte-nvidia-gv-n506teaglemax-oc-16gd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213712/original.png",
+      "image": "https://multicore.lv/image/255433337/original.png",
       "mpn": "GV-N506TEAGLEMAX-OC-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -6582,7 +6582,7 @@
       "url": "https://multicore.lv/product/gv-n506twf2max-oc-16gd_gigabyte-geforce-rtx-5060-ti-gv-n506twf2max-oc-16gd-2",
       "shop_sku": "gv-n506twf2max-oc-16gd_gigabyte-geforce-rtx-5060-ti-gv-n506twf2max-oc-16gd-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255219633/original.png",
+      "image": "https://multicore.lv/image/255439233/original.png",
       "mpn": "GV-N506TWF2MAX-OC-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -6607,7 +6607,7 @@
       "url": "https://multicore.lv/product/gv-n506taero-oc-16gd_gigabyte-geforce-rtx5060ti",
       "shop_sku": "gv-n506taero-oc-16gd_gigabyte-geforce-rtx5060ti",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213691/original.png",
+      "image": "https://multicore.lv/image/255433315/original.png",
       "mpn": "GV-N506TAERO-OC-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -6631,7 +6631,7 @@
       "url": "https://multicore.lv/product/gv-n506tgaming-oc-16gd_gigabyte-geforce-rtx5060ti-1",
       "shop_sku": "gv-n506tgaming-oc-16gd_gigabyte-geforce-rtx5060ti-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213703/original.jpg",
+      "image": "https://multicore.lv/image/255433327/original.jpg",
       "mpn": "GV-N506TGAMING-OC-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -8113,7 +8113,7 @@
       "url": "https://multicore.lv/product/4x61u02754_lenovo-graphics-card-nvidia-1",
       "shop_sku": "4x61u02754_lenovo-graphics-card-nvidia-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255385828/4X61U02754.jpg",
+      "image": "https://multicore.lv/image/255439196/original.png",
       "mpn": "4X61U02754",
       "shop": "multicore",
       "vram": 12,
@@ -10022,7 +10022,7 @@
       "url": "https://multicore.lv/product/4x61u02755_lenovo-graphics-card-nvidia-2",
       "shop_sku": "4x61u02755_lenovo-graphics-card-nvidia-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255385831/4X61U02755.jpg",
+      "image": "https://multicore.lv/image/255439197/original.png",
       "mpn": "4X61U02755",
       "shop": "multicore",
       "vram": 16,
@@ -15339,7 +15339,7 @@
       "url": "https://multicore.lv/product/va5815rf82_graphics-card-biostar-amd-3",
       "shop_sku": "va5815rf82_graphics-card-biostar-amd-3",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255225702/517c7ec7-106c-4494-9538-11aa4670b9ae.Jpeg",
+      "image": "https://multicore.lv/image/255438973/517c7ec7-106c-4494-9538-11aa4670b9ae.Jpeg",
       "mpn": "VA5815RF82",
       "shop": "multicore",
       "vram": 8,
@@ -15351,7 +15351,7 @@
       "url": "https://multicore.lv/product/va5825rq82_graphics-card-biostar-amd",
       "shop_sku": "va5825rq82_graphics-card-biostar-amd",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255227078/0dfa6f37-b77d-4540-a9b6-c01af834f411.Jpeg",
+      "image": "https://multicore.lv/image/255440145/0dfa6f37-b77d-4540-a9b6-c01af834f411.Jpeg",
       "mpn": "VA5825RQ82",
       "shop": "multicore",
       "vram": 8,
@@ -15997,7 +15997,7 @@
       "url": "https://multicore.lv/product/90yv0lf1-m0na00_asus-prime-rx9060xt-o16g-amd",
       "shop_sku": "90yv0lf1-m0na00_asus-prime-rx9060xt-o16g-amd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255212920/original.jpg",
+      "image": "https://multicore.lv/image/255432538/original.jpg",
       "mpn": "90YV0LF1-M0NA00",
       "shop": "multicore",
       "vram": 16,
@@ -16009,7 +16009,7 @@
       "url": "https://multicore.lv/product/gv-r9060xtgaming-oc-8gd_graphics-card-gigabyte-amd-1",
       "shop_sku": "gv-r9060xtgaming-oc-8gd_graphics-card-gigabyte-amd-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255209817/original.png",
+      "image": "https://multicore.lv/image/255429486/original.png",
       "mpn": "GV-R9060XTGAMING-OC-8GD",
       "shop": "multicore",
       "vram": 8,
@@ -16684,7 +16684,7 @@
       "url": "https://multicore.lv/product/gv-r9060xtgaming-oc-16gd_graphics-card-gigabyte-amd-5",
       "shop_sku": "gv-r9060xtgaming-oc-16gd_graphics-card-gigabyte-amd-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255209805/original.png",
+      "image": "https://multicore.lv/image/255429473/original.png",
       "mpn": "GV-R9060XTGAMING-OC-16GD",
       "shop": "multicore",
       "vram": 16,
@@ -23024,7 +23024,7 @@
       "url": "https://multicore.lv/product/100-000001405_amd-ryzen-5-9600x-5-4ghz-am5-1",
       "shop_sku": "100-000001405_amd-ryzen-5-9600x-5-4ghz-am5-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255218712/23c26add-7a0d-4807-a393-e561c98f159d.Jpeg",
+      "image": "https://multicore.lv/image/255431546/23c26add-7a0d-4807-a393-e561c98f159d.Jpeg",
       "mpn": "100-000001405",
       "shop": "multicore",
       "brand": "AMD"
@@ -24359,7 +24359,7 @@
       "url": "https://multicore.lv/product/100-000001404_amd-ryzen-7-9700x-5-5ghz-am5-1",
       "shop_sku": "100-000001404_amd-ryzen-7-9700x-5-5ghz-am5-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255229886/f06c8133-ef6e-438a-9c90-d27c73651b71.Jpeg",
+      "image": "https://multicore.lv/image/255443088/f06c8133-ef6e-438a-9c90-d27c73651b71.Jpeg",
       "mpn": "100-000001404",
       "shop": "multicore",
       "brand": "AMD"
@@ -24548,7 +24548,7 @@
       "url": "https://multicore.lv/product/100-100001084wof_cpu-amd-desktop-ryzen-7-r7-2",
       "shop_sku": "100-100001084wof_cpu-amd-desktop-ryzen-7-r7-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255211598/original.png",
+      "image": "https://multicore.lv/image/255431231/original.png",
       "mpn": "100-100001084WOF",
       "shop": "multicore",
       "brand": "AMD"
@@ -25292,7 +25292,7 @@
       "url": "https://multicore.lv/product/100-100001368wof_cpu-amd-desktop-ryzen-9-1",
       "shop_sku": "100-100001368wof_cpu-amd-desktop-ryzen-9-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255215254/original.jpg",
+      "image": "https://multicore.lv/image/255434872/original.jpg",
       "mpn": "100-100001368WOF",
       "shop": "multicore",
       "brand": "AMD"
@@ -27144,7 +27144,7 @@
       "url": "https://multicore.lv/product/bx8071512600kf-s-rl4u_cpu-intel-desktop-core-i5-i5-1",
       "shop_sku": "bx8071512600kf-s-rl4u_cpu-intel-desktop-core-i5-i5-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221534/e117d798-6026-4ac7-a3fd-bb1bfa74d9fe.Jpeg",
+      "image": "https://multicore.lv/image/255433692/e117d798-6026-4ac7-a3fd-bb1bfa74d9fe.Jpeg",
       "mpn": "BX8071512600KF-S-RL4U",
       "shop": "multicore",
       "brand": "Intel"
@@ -27152,7 +27152,7 @@
     ],
     "min_price": 225.18,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255221534/e117d798-6026-4ac7-a3fd-bb1bfa74d9fe.Jpeg"
+    "image": "https://multicore.lv/image/255433692/e117d798-6026-4ac7-a3fd-bb1bfa74d9fe.Jpeg"
    },
    {
     "key": "mpn-bx8071512700kfsrl4p",
@@ -27164,7 +27164,7 @@
       "url": "https://multicore.lv/product/bx8071512700kfsrl4p_cpu-intel-desktop-core-i7-i7",
       "shop_sku": "bx8071512700kfsrl4p_cpu-intel-desktop-core-i7-i7",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228686/cddf35ac-3e62-4cbf-9a52-d97bcc7e9f31.Jpeg",
+      "image": "https://multicore.lv/image/255442314/cddf35ac-3e62-4cbf-9a52-d97bcc7e9f31.Jpeg",
       "mpn": "BX8071512700KFSRL4P",
       "shop": "multicore",
       "brand": "Intel"
@@ -27172,7 +27172,7 @@
     ],
     "min_price": 278.42,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255228686/cddf35ac-3e62-4cbf-9a52-d97bcc7e9f31.Jpeg"
+    "image": "https://multicore.lv/image/255442314/cddf35ac-3e62-4cbf-9a52-d97bcc7e9f31.Jpeg"
    },
    {
     "key": "mpn-bx8071512900kfsrl4j",
@@ -28696,7 +28696,7 @@
       "url": "https://multicore.lv/product/bx80768225f-s-rqd2_cpu-intel-desktop-intel-core-2",
       "shop_sku": "bx80768225f-s-rqd2_cpu-intel-desktop-intel-core-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255219090/b6a4ba6c-5212-4899-950d-e11b915a78e6.Jpeg",
+      "image": "https://multicore.lv/image/255432007/b6a4ba6c-5212-4899-950d-e11b915a78e6.Jpeg",
       "mpn": "BX80768225F-S-RQD2",
       "shop": "multicore",
       "brand": "Intel"
@@ -28878,7 +28878,7 @@
       "url": "https://multicore.lv/product/bx80768245k-s-rqct_cpu-intel-desktop-core-ultra-1",
       "shop_sku": "bx80768245k-s-rqct_cpu-intel-desktop-core-ultra-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255226638/7b5000fe-bb08-42f7-a137-07bb8b5fc375.Jpeg",
+      "image": "https://multicore.lv/image/255439819/7b5000fe-bb08-42f7-a137-07bb8b5fc375.Jpeg",
       "mpn": "BX80768245K-S-RQCT",
       "shop": "multicore",
       "brand": "Intel"
@@ -30653,7 +30653,7 @@
       "url": "https://multicore.lv/product/bx8071512400-s-rl5y_cpu-intel-desktop-core-i5-i5-2",
       "shop_sku": "bx8071512400-s-rl5y_cpu-intel-desktop-core-i5-i5-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255217448/9a52a8a0-fcfd-4e54-bd56-06791c3115fd.Jpeg",
+      "image": "https://multicore.lv/image/255430329/9a52a8a0-fcfd-4e54-bd56-06791c3115fd.Jpeg",
       "mpn": "BX8071512400-S-RL5Y",
       "shop": "multicore",
       "brand": "Intel"
@@ -31100,7 +31100,7 @@
       "url": "https://multicore.lv/product/bx8071512600k-s-rl4t_cpu-intel-desktop-core-i5-i5",
       "shop_sku": "bx8071512600k-s-rl4t_cpu-intel-desktop-core-i5-i5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225971/d01ff220-f09c-4344-b15b-370278ee1249.Jpeg",
+      "image": "https://multicore.lv/image/255439396/d01ff220-f09c-4344-b15b-370278ee1249.Jpeg",
       "mpn": "BX8071512600K-S-RL4T",
       "shop": "multicore",
       "brand": "Intel"
@@ -31573,7 +31573,7 @@
       "url": "https://multicore.lv/product/bx8071514400-s-rn46_intel-core-i5-14400-2-5ghz-2",
       "shop_sku": "bx8071514400-s-rn46_intel-core-i5-14400-2-5ghz-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221256/0d1af724-5ea2-499b-8486-891e90a53ce9.Jpeg",
+      "image": "https://multicore.lv/image/255433466/0d1af724-5ea2-499b-8486-891e90a53ce9.Jpeg",
       "mpn": "BX8071514400-S-RN46",
       "shop": "multicore",
       "brand": "Intel"
@@ -31584,7 +31584,7 @@
       "url": "https://multicore.lv/product/bx8071514400-s-rn3q_intel-core-i5-14400-2-5ghz-3",
       "shop_sku": "bx8071514400-s-rn3q_intel-core-i5-14400-2-5ghz-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221233/00a304cd-6568-4570-8fa3-0f4aca7f2d7a.Jpeg",
+      "image": "https://multicore.lv/image/255433456/00a304cd-6568-4570-8fa3-0f4aca7f2d7a.Jpeg",
       "mpn": "BX8071514400-S-RN3Q",
       "shop": "multicore",
       "brand": "Intel"
@@ -32281,7 +32281,7 @@
       "url": "https://multicore.lv/product/bx8071514600kf-s-rn42_cpu-intel-desktop-core-i5-i5-3",
       "shop_sku": "bx8071514600kf-s-rn42_cpu-intel-desktop-core-i5-i5-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255232970/cc605ad0-ff52-4ef5-b032-61bd797a3f92.Jpeg",
+      "image": "https://multicore.lv/image/255446089/cc605ad0-ff52-4ef5-b032-61bd797a3f92.Jpeg",
       "mpn": "BX8071514600KF-S-RN42",
       "shop": "multicore",
       "brand": "Intel"
@@ -41138,7 +41138,7 @@
       "url": "https://multicore.lv/product/cmk16gx4m1a2400c16_corsair-16gb-ddr4-2400hmz-16",
       "shop_sku": "cmk16gx4m1a2400c16_corsair-16gb-ddr4-2400hmz-16",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255217063/ecb834ca-16da-4365-a259-a726376bc56b.Jpeg",
+      "image": "https://multicore.lv/image/255429967/ecb834ca-16da-4365-a259-a726376bc56b.Jpeg",
       "mpn": "CMK16GX4M1A2400C16",
       "shop": "multicore",
       "brand": "Corsair"
@@ -41343,7 +41343,7 @@
       "url": "https://multicore.lv/product/cmk16gx4m1e3200c16_corsair-vengeance-16gb-ddr4",
       "shop_sku": "cmk16gx4m1e3200c16_corsair-vengeance-16gb-ddr4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255217055/dbd9cae4-bc84-45ed-aa6f-436851b44cd3.Jpeg",
+      "image": "https://multicore.lv/image/255429963/dbd9cae4-bc84-45ed-aa6f-436851b44cd3.Jpeg",
       "mpn": "CMK16GX4M1E3200C16",
       "shop": "multicore",
       "brand": "Corsair"
@@ -41631,7 +41631,7 @@
       "url": "https://multicore.lv/product/cmh16gx4m2e3200c16w_corsair-ddr4-16gb-2x8gb-2",
       "shop_sku": "cmh16gx4m2e3200c16w_corsair-ddr4-16gb-2x8gb-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255223012/e4873fb4-34c4-41df-a89e-78c8c0d36d6d.Jpeg",
+      "image": "https://multicore.lv/image/255435306/e4873fb4-34c4-41df-a89e-78c8c0d36d6d.Jpeg",
       "mpn": "CMH16GX4M2E3200C16W",
       "shop": "multicore",
       "brand": "Corsair"
@@ -41715,7 +41715,7 @@
       "url": "https://multicore.lv/product/cmh16gx4m2e3200c16_corsair-ddr4-16gb-2x8gb-3",
       "shop_sku": "cmh16gx4m2e3200c16_corsair-ddr4-16gb-2x8gb-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255223008/d00f6d7f-5638-4005-b03f-0386f67f4713.Jpeg",
+      "image": "https://multicore.lv/image/255435299/d00f6d7f-5638-4005-b03f-0386f67f4713.Jpeg",
       "mpn": "CMH16GX4M2E3200C16",
       "shop": "multicore",
       "brand": "Corsair"
@@ -41799,7 +41799,7 @@
       "url": "https://multicore.lv/product/cmg16gx4m2e3200c16_corsair-vengeance-rgb-rs-ddr4",
       "shop_sku": "cmg16gx4m2e3200c16_corsair-vengeance-rgb-rs-ddr4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222908/b85a6972-2dfa-4075-91e7-880e6d9bc91c.Jpeg",
+      "image": "https://multicore.lv/image/255435140/b85a6972-2dfa-4075-91e7-880e6d9bc91c.Jpeg",
       "mpn": "CMG16GX4M2E3200C16",
       "shop": "multicore",
       "brand": "Corsair"
@@ -44064,7 +44064,7 @@
       "url": "https://multicore.lv/product/f5-6000j3636f16gx2-is_memory-dimm-32gb-ddr5-6000-k2-f5-6000j3636f16gx2-is",
       "shop_sku": "f5-6000j3636f16gx2-is_memory-dimm-32gb-ddr5-6000-k2-f5-6000j3636f16gx2-is",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255226943/original.png",
+      "image": "https://multicore.lv/image/255446500/original.png",
       "mpn": "F5-6000J3636F16GX2-IS",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -69123,27 +69123,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_104273_1.jpg"
    },
    {
-    "key": "mpn-wmem3200e4d816g",
-    "name": "Operatīvā atmiņa Goodram 16GB W-MEM3200E4D816G",
-    "offers": [
-     {
-      "title": "Operatīvā atmiņa Goodram 16GB W-MEM3200E4D816G",
-      "price": 205.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-goodram-16gb-w-mem3200e4d816g",
-      "shop_sku": "104273",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_104273_1.jpg",
-      "mpn": "W-MEM3200E4D816G",
-      "nobuy": true,
-      "shop": "balticdata",
-      "brand": "Goodram"
-     }
-    ],
-    "min_price": 205.95,
-    "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_104273_1.jpg"
-   },
-   {
     "key": "mpn-gr3200s464l2232g",
     "name": "Operatīvā atmiņa Goodram 32GB GR3200S464L22/ 32G",
     "offers": [
@@ -79255,7 +79234,7 @@
       "url": "https://multicore.lv/product/aleg-710-2tcs_ssd-adata-legend-710-2tb-m-2",
       "shop_sku": "aleg-710-2tcs_ssd-adata-legend-710-2tb-m-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255231499/0c8dba5c-9000-481f-a7da-4615df4af305.Jpeg",
+      "image": "https://multicore.lv/image/255444579/0c8dba5c-9000-481f-a7da-4615df4af305.Jpeg",
       "mpn": "ALEG-710-2TCS",
       "shop": "multicore",
       "brand": "ADATA"
@@ -81302,7 +81281,7 @@
       "url": "https://multicore.lv/product/agi1t0g43ai818-cb_ssd-agi-600xtbw-rating-mtbf",
       "shop_sku": "agi1t0g43ai818-cb_ssd-agi-600xtbw-rating-mtbf",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222668/797385bd-0e8a-4091-a65c-b5b7986eb0ab.Jpeg",
+      "image": "https://multicore.lv/image/255434609/797385bd-0e8a-4091-a65c-b5b7986eb0ab.Jpeg",
       "mpn": "AGI1T0G43AI818-CB",
       "shop": "multicore",
       "brand": "AGI"
@@ -81333,7 +81312,7 @@
       "url": "https://multicore.lv/product/agi1t0g4lai828-cb_ssd-pcie-g4-m-2-nvme-1tb-1",
       "shop_sku": "agi1t0g4lai828-cb_ssd-pcie-g4-m-2-nvme-1tb-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221004/db083fdb-9e84-457d-a632-d7e8b128b403.Jpeg",
+      "image": "https://multicore.lv/image/255433241/db083fdb-9e84-457d-a632-d7e8b128b403.Jpeg",
       "mpn": "AGI1T0G4LAI828-CB",
       "shop": "multicore",
       "brand": "AGI"
@@ -81355,7 +81334,7 @@
       "url": "https://multicore.lv/product/agi1t0g44ai828-cb_ssd-agi-750xtbw-rating-mtbf",
       "shop_sku": "agi1t0g44ai828-cb_ssd-agi-750xtbw-rating-mtbf",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225575/8401dba3-3c6a-4c16-97c6-7fe589262ea1.Jpeg",
+      "image": "https://multicore.lv/image/255438731/8401dba3-3c6a-4c16-97c6-7fe589262ea1.Jpeg",
       "mpn": "AGI1T0G44AI828-CB",
       "shop": "multicore",
       "brand": "AGI"
@@ -84454,7 +84433,7 @@
       "url": "https://multicore.lv/product/ct1000t710ssd5_ssd-crucial-t710-1tb-m-2-pcie",
       "shop_sku": "ct1000t710ssd5_ssd-crucial-t710-1tb-m-2-pcie",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255232605/9c16b133-52b0-4bc2-b4fd-a1fcec8e996a.Jpeg",
+      "image": "https://multicore.lv/image/255445407/9c16b133-52b0-4bc2-b4fd-a1fcec8e996a.Jpeg",
       "mpn": "CT1000T710SSD5",
       "shop": "multicore",
       "brand": "Crucial"
@@ -90480,7 +90459,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -90771,7 +90750,7 @@
       "url": "https://multicore.lv/product/sedc600me-1920g_ssd-kingston-1920-gb-serial",
       "shop_sku": "sedc600me-1920g_ssd-kingston-1920-gb-serial",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227648/original.jpg",
+      "image": "https://multicore.lv/image/255447200/original.jpg",
       "mpn": "SEDC600ME-1920G",
       "shop": "multicore",
       "brand": "Kingston"
@@ -94509,7 +94488,7 @@
       "url": "https://multicore.lv/product/lnq100x001t-rnnng_lexar-1tb-nq100-2-5-sata-6gb",
       "shop_sku": "lnq100x001t-rnnng_lexar-1tb-nq100-2-5-sata-6gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255212602/original.jpg",
+      "image": "https://multicore.lv/image/255432229/original.jpg",
       "mpn": "LNQ100X001T-RNNNG",
       "shop": "multicore",
       "brand": "Lexar"
@@ -94562,7 +94541,7 @@
       "url": "https://multicore.lv/product/lnq100x002t-rnnng_lexar-2tb-nq100-2-5-sata-6gb",
       "shop_sku": "lnq100x002t-rnnng_lexar-2tb-nq100-2-5-sata-6gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255212609/original.jpg",
+      "image": "https://multicore.lv/image/255432235/original.jpg",
       "mpn": "LNQ100X002T-RNNNG",
       "shop": "multicore",
       "brand": "Lexar"
@@ -99413,7 +99392,7 @@
       "url": "https://multicore.lv/product/p410p1tbm28h_patriot-p410-1tb-pcie-gen-4",
       "shop_sku": "p410p1tbm28h_patriot-p410-1tb-pcie-gen-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255218930/93bfed13-2df4-4969-9749-d39acc0f5b55.Jpeg",
+      "image": "https://multicore.lv/image/255431866/93bfed13-2df4-4969-9749-d39acc0f5b55.Jpeg",
       "mpn": "P410P1TBM28H",
       "shop": "multicore",
       "brand": "Patriot"
@@ -100573,7 +100552,7 @@
       "url": "https://multicore.lv/product/3812470_ssd-intenso-2000-gb-serial-1",
       "shop_sku": "3812470_ssd-intenso-2000-gb-serial-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227952/ada42efc-addc-486b-83a1-bc8230d33598.Jpeg",
+      "image": "https://multicore.lv/image/255441155/ada42efc-addc-486b-83a1-bc8230d33598.Jpeg",
       "mpn": "3812470",
       "shop": "multicore",
       "brand": "Intenso"
@@ -100581,7 +100560,7 @@
     ],
     "min_price": 289.59,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255227952/ada42efc-addc-486b-83a1-bc8230d33598.Jpeg"
+    "image": "https://multicore.lv/image/255441155/ada42efc-addc-486b-83a1-bc8230d33598.Jpeg"
    },
    {
     "key": "mpn-3812440",
@@ -100699,7 +100678,7 @@
       "url": "https://multicore.lv/product/3836470_ssd-intenso-mi500-2tb-m-2-1",
       "shop_sku": "3836470_ssd-intenso-mi500-2tb-m-2-1",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255228694/9e1623a4-bf3b-4e70-86ab-91bd0156743f.Jpeg",
+      "image": "https://multicore.lv/image/255442341/9e1623a4-bf3b-4e70-86ab-91bd0156743f.Jpeg",
       "mpn": "3836470",
       "shop": "multicore",
       "brand": "Intenso"
@@ -101179,7 +101158,7 @@
       "price": 190.0,
       "url": "https://www.m79.lv/p/products/103302/SSD+diski/Samsung/MZ-77E500B=EU",
       "shop_sku": "103302",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-77E500B_EU_1033020.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SamsungMZ-77E500B_EU_1033020.webp",
       "mpn": "MZ-77E500B/EU",
@@ -103107,7 +103086,7 @@
       "url": "https://multicore.lv/product/mz-vap8t0cw_ssd-samsung-9100-pro-8tb-m-2-1",
       "shop_sku": "mz-vap8t0cw_ssd-samsung-9100-pro-8tb-m-2-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225333/original.jpg",
+      "image": "https://multicore.lv/image/255444890/original.jpg",
       "mpn": "MZ-VAP8T0CW",
       "shop": "multicore",
       "brand": "Samsung"
@@ -103129,7 +103108,7 @@
       "url": "https://multicore.lv/product/mz-vap8t0bw_ssd-samsung-9100-pro-8tb-m-2",
       "shop_sku": "mz-vap8t0bw_ssd-samsung-9100-pro-8tb-m-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222000/original.png",
+      "image": "https://multicore.lv/image/255441584/original.png",
       "mpn": "MZ-VAP8T0BW",
       "shop": "multicore",
       "brand": "Samsung"
@@ -112519,7 +112498,7 @@
       "price": 102.0,
       "url": "https://www.m79.lv/p/products/401641268/Matesplates/Asrock/A620AM+PRO-A",
       "shop_sku": "401641268",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "mpn": "A620AM PRO-A",
@@ -116960,7 +116939,7 @@
       "url": "https://multicore.lv/product/x870-challenger-wifi_mb-amd-x870-sam5-atx-x870",
       "shop_sku": "x870-challenger-wifi_mb-amd-x870-sam5-atx-x870",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228775/72e4fab9-96ec-4c38-b4db-360d760b611f.Jpeg",
+      "image": "https://multicore.lv/image/255442434/72e4fab9-96ec-4c38-b4db-360d760b611f.Jpeg",
       "mpn": "X870-CHALLENGER-WIFI",
       "shop": "multicore",
       "brand": "ASRock"
@@ -117217,7 +117196,7 @@
       "url": "https://multicore.lv/product/x870-pro-a-wifi_mainboard-asrock-amd-x870-1",
       "shop_sku": "x870-pro-a-wifi_mainboard-asrock-amd-x870-1",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255223925/190c32be-3edf-4fd6-92a8-2048d96c493d.Jpeg",
+      "image": "https://multicore.lv/image/255437147/190c32be-3edf-4fd6-92a8-2048d96c493d.Jpeg",
       "mpn": "X870-PRO-A-WIFI",
       "shop": "multicore",
       "brand": "ASRock"
@@ -122177,7 +122156,7 @@
       "url": "https://multicore.lv/product/primez790-pwifi_mainboard-asus-intel-z790-1",
       "shop_sku": "primez790-pwifi_mainboard-asus-intel-z790-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222553/805f8029-9b16-4082-9e00-de0bae38e01d.Jpeg",
+      "image": "https://multicore.lv/image/255434440/805f8029-9b16-4082-9e00-de0bae38e01d.Jpeg",
       "mpn": "PRIMEZ790-PWIFI",
       "shop": "multicore",
       "brand": "ASUS"
@@ -124288,7 +124267,7 @@
       "url": "https://multicore.lv/product/rogstrixb550-fgaming_mainboard-asus-amd-b550-sam4-rogstrixb550-fgaming",
       "shop_sku": "rogstrixb550-fgaming_mainboard-asus-amd-b550-sam4-rogstrixb550-fgaming",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255218761/f0e74295-b891-4389-9c0e-6ce4b48eacb6.Jpeg",
+      "image": "https://multicore.lv/image/255431633/f0e74295-b891-4389-9c0e-6ce4b48eacb6.Jpeg",
       "mpn": "ROGSTRIXB550-FGAMING",
       "shop": "multicore",
       "brand": "ASUS"
@@ -124364,7 +124343,7 @@
       "url": "https://multicore.lv/product/strixb550-fgamwifiii_mainboard-asus-amd-b550-sam4-5",
       "shop_sku": "strixb550-fgamwifiii_mainboard-asus-amd-b550-sam4-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255219109/bfd8b3ff-df33-4e79-bfa8-3d0488de3e14.Jpeg",
+      "image": "https://multicore.lv/image/255432017/bfd8b3ff-df33-4e79-bfa8-3d0488de3e14.Jpeg",
       "mpn": "STRIXB550-FGAMWIFIII",
       "shop": "multicore",
       "brand": "ASUS"
@@ -126509,7 +126488,7 @@
       "url": "https://multicore.lv/product/tufgamingb650-pluswifi_mainboard-asus-amd-b650-sam5-tufgamingb650-pluswifi-2",
       "shop_sku": "tufgamingb650-pluswifi_mainboard-asus-amd-b650-sam5-tufgamingb650-pluswifi-2",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255222572/cd9ea508-3a62-48a0-b02e-02d6324b24e2.Jpeg",
+      "image": "https://multicore.lv/image/255434465/cd9ea508-3a62-48a0-b02e-02d6324b24e2.Jpeg",
       "mpn": "TUFGAMINGB650-PLUSWIFI",
       "shop": "multicore",
       "brand": "ASUS"
@@ -127112,7 +127091,7 @@
       "url": "https://multicore.lv/product/tuf-gaming-b850m-e-wifi_mainboard-asus-amd-b850-sam5-tuf-gaming-b850m-e-wifi",
       "shop_sku": "tuf-gaming-b850m-e-wifi_mainboard-asus-amd-b850-sam5-tuf-gaming-b850m-e-wifi",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255223249/768f0731-80ba-4a5b-b7a7-a9b89f43911f.Jpeg",
+      "image": "https://multicore.lv/image/255435810/768f0731-80ba-4a5b-b7a7-a9b89f43911f.Jpeg",
       "mpn": "TUF-GAMING-B850M-E-WIFI",
       "shop": "multicore",
       "brand": "ASUS"
@@ -127145,7 +127124,7 @@
       "url": "https://multicore.lv/product/tuf-gaming-b850-e-wifi_mainboard-asus-amd-b850-sam5",
       "shop_sku": "tuf-gaming-b850-e-wifi_mainboard-asus-amd-b850-sam5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255231120/5e9271cc-1af0-4840-bca0-5c0159d0ee77.Jpeg",
+      "image": "https://multicore.lv/image/255444085/5e9271cc-1af0-4840-bca0-5c0159d0ee77.Jpeg",
       "mpn": "TUF-GAMING-B850-E-WIFI",
       "shop": "multicore",
       "brand": "ASUS"
@@ -127221,7 +127200,7 @@
       "url": "https://multicore.lv/product/tuf-gaming-b850-plus-wifi_mainboard-asus-amd-b850-sam5-tuf-gaming-b850-plus-wifi",
       "shop_sku": "tuf-gaming-b850-plus-wifi_mainboard-asus-amd-b850-sam5-tuf-gaming-b850-plus-wifi",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255227846/ecd1195b-f3bc-4dfd-b93f-617de1b85ffc.Jpeg",
+      "image": "https://multicore.lv/image/255441112/ecd1195b-f3bc-4dfd-b93f-617de1b85ffc.Jpeg",
       "mpn": "TUF-GAMING-B850-PLUS-WIFI",
       "shop": "multicore",
       "brand": "ASUS"
@@ -127651,7 +127630,7 @@
       "url": "https://multicore.lv/product/prime-b860-plus-csm_mainboard-asus-intel-b860-4",
       "shop_sku": "prime-b860-plus-csm_mainboard-asus-intel-b860-4",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255219540/b4d79bf6-0474-43a1-92a6-d96654b66ad6.Jpeg",
+      "image": "https://multicore.lv/image/255432270/b4d79bf6-0474-43a1-92a6-d96654b66ad6.Jpeg",
       "mpn": "PRIME-B860-PLUS-CSM",
       "shop": "multicore",
       "brand": "ASUS"
@@ -127662,7 +127641,7 @@
       "url": "https://multicore.lv/product/tuf-gaming-b860-plus-wifi_mainboard-asus-intel-b860-5",
       "shop_sku": "tuf-gaming-b860-plus-wifi_mainboard-asus-intel-b860-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221169/1e91206b-4363-4673-ad73-fea62b060139.Jpeg",
+      "image": "https://multicore.lv/image/255433376/1e91206b-4363-4673-ad73-fea62b060139.Jpeg",
       "mpn": "TUF-GAMING-B860-PLUS-WIFI",
       "shop": "multicore",
       "brand": "ASUS"
@@ -131127,7 +131106,7 @@
       "url": "https://multicore.lv/product/b650m-aorus-elite-1-3_mainboard-gigabyte-amd-b650-b650m-aorus-elite-1-3",
       "shop_sku": "b650m-aorus-elite-1-3_mainboard-gigabyte-amd-b650-b650m-aorus-elite-1-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227028/original.png",
+      "image": "https://multicore.lv/image/255446582/original.png",
       "mpn": "B650M-AORUS-ELITE-1-3",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -131448,7 +131427,7 @@
       "url": "https://multicore.lv/product/b760-ds3h-gen5_mainboard-gigabyte-intel-b760-2",
       "shop_sku": "b760-ds3h-gen5_mainboard-gigabyte-intel-b760-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222681/original.jpg",
+      "image": "https://multicore.lv/image/255442263/original.jpg",
       "mpn": "B760-DS3H-GEN5",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -131596,7 +131575,7 @@
       "url": "https://multicore.lv/product/b760-g-x-wf6e-gen5_mainboard-gigabyte-intel-b760-b760-g-x-wf6e-gen5",
       "shop_sku": "b760-g-x-wf6e-gen5_mainboard-gigabyte-intel-b760-b760-g-x-wf6e-gen5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227948/original.png",
+      "image": "https://multicore.lv/image/255447501/original.png",
       "mpn": "B760-G-X-WF6E-GEN5",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -131726,7 +131705,7 @@
       "url": "https://multicore.lv/product/b760-gaming-x-gen5_mainboard-gigabyte-intel-b760-b760-gaming-x-gen5",
       "shop_sku": "b760-gaming-x-gen5_mainboard-gigabyte-intel-b760-b760-gaming-x-gen5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227956/original.png",
+      "image": "https://multicore.lv/image/255447509/original.png",
       "mpn": "B760-GAMING-X-GEN5",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -133094,7 +133073,7 @@
       "url": "https://multicore.lv/product/b850-a-elite-wf7-1-1_mainboard-gigabyte-amd-b850-b850-a-elite-wf7-1-1",
       "shop_sku": "b850-a-elite-wf7-1-1_mainboard-gigabyte-amd-b850-b850-a-elite-wf7-1-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224767/313bafc8-68a3-49d4-a98e-06c2012c6a61.Jpeg",
+      "image": "https://multicore.lv/image/255438135/313bafc8-68a3-49d4-a98e-06c2012c6a61.Jpeg",
       "mpn": "B850-A-ELITE-WF7-1-1",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -133102,7 +133081,7 @@
     ],
     "min_price": 251.26,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255224767/313bafc8-68a3-49d4-a98e-06c2012c6a61.Jpeg"
+    "image": "https://multicore.lv/image/255438135/313bafc8-68a3-49d4-a98e-06c2012c6a61.Jpeg"
    },
    {
     "key": "mb-gigabyte-b850aelitewf7",
@@ -133937,7 +133916,7 @@
       "url": "https://multicore.lv/product/b850m-a-elt-wf6e-1-1_mainboard-gigabyte-amd-b850-b850m-a-elt-wf6e-1-1",
       "shop_sku": "b850m-a-elt-wf6e-1-1_mainboard-gigabyte-amd-b850-b850m-a-elt-wf6e-1-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255223169/4e02ea51-c0df-47d0-88e0-a3760c5c598c.Jpeg",
+      "image": "https://multicore.lv/image/255435726/4e02ea51-c0df-47d0-88e0-a3760c5c598c.Jpeg",
       "mpn": "B850M-A-ELT-WF6E-1-1",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -133945,7 +133924,7 @@
     ],
     "min_price": 236.22,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255223169/4e02ea51-c0df-47d0-88e0-a3760c5c598c.Jpeg"
+    "image": "https://multicore.lv/image/255435726/4e02ea51-c0df-47d0-88e0-a3760c5c598c.Jpeg"
    },
    {
     "key": "mb-gigabyte-b850md3hp",
@@ -134195,7 +134174,7 @@
       "url": "https://multicore.lv/product/b850m-eagle-wf6e-ice_mainboard-gigabyte-amd-b850-4",
       "shop_sku": "b850m-eagle-wf6e-ice_mainboard-gigabyte-amd-b850-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213157/original.png",
+      "image": "https://multicore.lv/image/255432779/original.png",
       "mpn": "B850M-EAGLE-WF6E-ICE",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -134280,7 +134259,7 @@
       "url": "https://multicore.lv/product/b850m-force_mainboard-gigabyte-amd-b850-1",
       "shop_sku": "b850m-force_mainboard-gigabyte-amd-b850-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221946/original.png",
+      "image": "https://multicore.lv/image/255441532/original.png",
       "mpn": "B850M-FORCE",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -134345,7 +134324,7 @@
       "url": "https://multicore.lv/product/b850m-force-wf6e_mainboard-gigabyte-amd-b850-3",
       "shop_sku": "b850m-force-wf6e_mainboard-gigabyte-amd-b850-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221892/original.png",
+      "image": "https://multicore.lv/image/255441481/original.png",
       "mpn": "B850M-FORCE-WF6E",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -134607,7 +134586,7 @@
       "url": "https://multicore.lv/product/b860-gaming-x-wifi6e-1-0_mainboard-gigabyte-intel-b860-b860-gaming-x-wifi6e-1-0-2",
       "shop_sku": "b860-gaming-x-wifi6e-1-0_mainboard-gigabyte-intel-b860-b860-gaming-x-wifi6e-1-0-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255223189/119402bb-4145-4eae-81b4-90426d8e8dba.Jpeg",
+      "image": "https://multicore.lv/image/255435751/119402bb-4145-4eae-81b4-90426d8e8dba.Jpeg",
       "mpn": "B860-GAMING-X-WIFI6E-1-0",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -136827,7 +136806,7 @@
       "url": "https://multicore.lv/product/x870-gaming-wf6_gigabyte-x870-gaming-wf6-am5",
       "shop_sku": "x870-gaming-wf6_gigabyte-x870-gaming-wf6-am5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225853/original.png",
+      "image": "https://multicore.lv/image/255445403/original.png",
       "mpn": "X870-GAMING-WF6",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -139766,7 +139745,7 @@
       "url": "https://multicore.lv/product/b850-gaming-plus-wifi6e_msi-b850-gaming-plus-wifi6e",
       "shop_sku": "b850-gaming-plus-wifi6e_msi-b850-gaming-plus-wifi6e",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255213457/original.png",
+      "image": "https://multicore.lv/image/255433083/original.png",
       "mpn": "B850-GAMING-PLUS-WIFI6E",
       "shop": "multicore",
       "brand": "MSI"
@@ -140501,7 +140480,7 @@
      },
      {
       "title": "MSI MAG X870E TOMAHAWK MAX WIFI PZ, mātesplate",
-      "price": 416.0,
+      "price": 428.0,
       "url": "https://www.m79.lv/p/products/401893940/Matesplates/MSI/MAG+X870E+TOMAHAWK+MAX+WIFI+PZ",
       "shop_sku": "401893940",
       "in_stock": false,
@@ -140602,7 +140581,7 @@
       "url": "https://multicore.lv/product/magz790tomahawkwifi_mainboard-msi-intel-z790-3",
       "shop_sku": "magz790tomahawkwifi_mainboard-msi-intel-z790-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222653/cc9d5934-836a-4452-a020-e1ac611c494a.Jpeg",
+      "image": "https://multicore.lv/image/255434580/cc9d5934-836a-4452-a020-e1ac611c494a.Jpeg",
       "mpn": "MAGZ790TOMAHAWKWIFI",
       "shop": "multicore",
       "brand": "MSI"
@@ -140966,7 +140945,7 @@
       "url": "https://multicore.lv/product/mpg-b850i-edge-ti-wifi_msi-mpg-b850i-edge-ti-wifi",
       "shop_sku": "mpg-b850i-edge-ti-wifi_msi-mpg-b850i-edge-ti-wifi",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213466/original.png",
+      "image": "https://multicore.lv/image/255433092/original.png",
       "mpn": "MPG-B850I-EDGE-TI-WIFI",
       "shop": "multicore",
       "brand": "MSI"
@@ -141986,7 +141965,7 @@
       "url": "https://multicore.lv/product/pro-b840m-b_msi-pro-b840m-b-am5-ddr5-matx",
       "shop_sku": "pro-b840m-b_msi-pro-b840m-b-am5-ddr5-matx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213454/original.png",
+      "image": "https://multicore.lv/image/255433079/original.png",
       "mpn": "PRO-B840M-B",
       "shop": "multicore",
       "brand": "MSI"
@@ -142730,7 +142709,7 @@
       "url": "https://multicore.lv/product/pro-h810m-b_msi-pro-h810m-b-lga1851-matx",
       "shop_sku": "pro-h810m-b_msi-pro-h810m-b-lga1851-matx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213443/original.png",
+      "image": "https://multicore.lv/image/255433066/original.png",
       "mpn": "PRO-H810M-B",
       "shop": "multicore",
       "brand": "MSI"
@@ -143660,7 +143639,7 @@
       "url": "https://multicore.lv/product/b850-a-elite-wf7-ice-1-1_mainboard-gigabyte-amd-b850-b850-a-elite-wf7-ice-1-1-2",
       "shop_sku": "b850-a-elite-wf7-ice-1-1_mainboard-gigabyte-amd-b850-b850-a-elite-wf7-ice-1-1-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224807/74703d66-ac08-4cf6-a63a-d12607b593f2.Jpeg",
+      "image": "https://multicore.lv/image/255438195/74703d66-ac08-4cf6-a63a-d12607b593f2.Jpeg",
       "mpn": "B850-A-ELITE-WF7-ICE-1-1",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -143668,7 +143647,7 @@
     ],
     "min_price": 251.26,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255224807/74703d66-ac08-4cf6-a63a-d12607b593f2.Jpeg"
+    "image": "https://multicore.lv/image/255438195/74703d66-ac08-4cf6-a63a-d12607b593f2.Jpeg"
    },
    {
     "key": "mpn-b850maeltwf6eice11",
@@ -143680,7 +143659,7 @@
       "url": "https://multicore.lv/product/b850m-a-elt-wf6e-ice-1-1_mainboard-gigabyte-amd-b850-b850m-a-elt-wf6e-ice-1-1-2",
       "shop_sku": "b850m-a-elt-wf6e-ice-1-1_mainboard-gigabyte-amd-b850-b850m-a-elt-wf6e-ice-1-1-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255223161/cdd39f72-e23b-4ab8-b679-bd4fbf61d13a.Jpeg",
+      "image": "https://multicore.lv/image/255435707/cdd39f72-e23b-4ab8-b679-bd4fbf61d13a.Jpeg",
       "mpn": "B850M-A-ELT-WF6E-ICE-1-1",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -143688,7 +143667,7 @@
     ],
     "min_price": 236.22,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255223161/cdd39f72-e23b-4ab8-b679-bd4fbf61d13a.Jpeg"
+    "image": "https://multicore.lv/image/255435707/cdd39f72-e23b-4ab8-b679-bd4fbf61d13a.Jpeg"
    },
    {
     "key": "mpn-b850md3hp12",
@@ -143740,7 +143719,7 @@
       "url": "https://multicore.lv/product/x870-a-elite-wf7-ice-1-1_mainboard-gigabyte-amd-x870-1",
       "shop_sku": "x870-a-elite-wf7-ice-1-1_mainboard-gigabyte-amd-x870-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255229358/4b76d6bb-f6b5-4d35-8dd4-b1227837cd87.Jpeg",
+      "image": "https://multicore.lv/image/255442856/4b76d6bb-f6b5-4d35-8dd4-b1227837cd87.Jpeg",
       "mpn": "X870-A-ELITE-WF7-ICE-1-1",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -143748,7 +143727,7 @@
     ],
     "min_price": 349.3,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255229358/4b76d6bb-f6b5-4d35-8dd4-b1227837cd87.Jpeg"
+    "image": "https://multicore.lv/image/255442856/4b76d6bb-f6b5-4d35-8dd4-b1227837cd87.Jpeg"
    },
    {
     "key": "mpn-b860mds3hwifi6e22",
@@ -143800,7 +143779,7 @@
       "url": "https://multicore.lv/product/z890-a-elite-wifi7-1-0_mainboard-gigabyte-intel-z890-3",
       "shop_sku": "z890-a-elite-wifi7-1-0_mainboard-gigabyte-intel-z890-3",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255234356/681ac9c6-26cb-4722-acef-92ae330a6d11.Jpeg",
+      "image": "https://multicore.lv/image/255447992/681ac9c6-26cb-4722-acef-92ae330a6d11.Jpeg",
       "mpn": "Z890-A-ELITE-WIFI7-1-0",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -143808,7 +143787,7 @@
     ],
     "min_price": 325.87,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255234356/681ac9c6-26cb-4722-acef-92ae330a6d11.Jpeg"
+    "image": "https://multicore.lv/image/255447992/681ac9c6-26cb-4722-acef-92ae330a6d11.Jpeg"
    },
    {
     "key": "mpn-proa520mwifi6e",
@@ -154481,7 +154460,7 @@
       "url": "https://multicore.lv/product/cp-9020265-eu_corsair-icue-link-hx1000i",
       "shop_sku": "cp-9020265-eu_corsair-icue-link-hx1000i",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255234334/056a6dea-c877-471b-a3c6-0750a98374eb.Jpeg",
+      "image": "https://multicore.lv/image/255447971/056a6dea-c877-471b-a3c6-0750a98374eb.Jpeg",
       "mpn": "CP-9020265-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -154512,7 +154491,7 @@
       "url": "https://multicore.lv/product/cp-9020309-eu_corsair-hxi-series-hx1500i-80",
       "shop_sku": "cp-9020309-eu_corsair-hxi-series-hx1500i-80",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255234197/42e8e759-1a58-4df1-87cb-7c9290240160.Jpeg",
+      "image": "https://multicore.lv/image/255447827/42e8e759-1a58-4df1-87cb-7c9290240160.Jpeg",
       "mpn": "CP-9020309-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -154520,7 +154499,7 @@
     ],
     "min_price": 322.34,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255234197/42e8e759-1a58-4df1-87cb-7c9290240160.Jpeg"
+    "image": "https://multicore.lv/image/255447827/42e8e759-1a58-4df1-87cb-7c9290240160.Jpeg"
    },
    {
     "key": "psu-corsair-hx850",
@@ -154609,7 +154588,7 @@
       "url": "https://multicore.lv/product/cp-9020337-eu_corsair-rme-series-3rd-gen-1",
       "shop_sku": "cp-9020337-eu_corsair-rme-series-3rd-gen-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255220668/c3a1da92-4f4b-4914-880b-630464bf45f0.Jpeg",
+      "image": "https://multicore.lv/image/255433161/c3a1da92-4f4b-4914-880b-630464bf45f0.Jpeg",
       "mpn": "CP-9020337-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -154620,7 +154599,7 @@
       "url": "https://multicore.lv/product/cp-9020339-eu_corsair-rme-white-series-3rd",
       "shop_sku": "cp-9020339-eu_corsair-rme-white-series-3rd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255220715/de3bdc02-229a-4c87-bfbf-58946865d2db.Jpeg",
+      "image": "https://multicore.lv/image/255433166/de3bdc02-229a-4c87-bfbf-58946865d2db.Jpeg",
       "mpn": "CP-9020339-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -154717,7 +154696,7 @@
       "url": "https://multicore.lv/product/cp-9020317-eu_corsair-rme-white-series",
       "shop_sku": "cp-9020317-eu_corsair-rme-white-series",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224996/d388354c-5f5b-4768-8612-cf53a6727cab.Jpeg",
+      "image": "https://multicore.lv/image/255438300/d388354c-5f5b-4768-8612-cf53a6727cab.Jpeg",
       "mpn": "CP-9020317-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -154728,7 +154707,7 @@
       "url": "https://multicore.lv/product/cp-9020316-eu_corsair-rme-series-rm1200e-1",
       "shop_sku": "cp-9020316-eu_corsair-rme-series-rm1200e-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224990/92cd3b25-3008-4b5a-a2fe-2a2d1be5c312.Jpeg",
+      "image": "https://multicore.lv/image/255438285/92cd3b25-3008-4b5a-a2fe-2a2d1be5c312.Jpeg",
       "mpn": "CP-9020316-EU",
       "shop": "multicore",
       "brand": "Corsair"
@@ -154736,7 +154715,7 @@
     ],
     "min_price": 237.15,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255224996/d388354c-5f5b-4768-8612-cf53a6727cab.Jpeg"
+    "image": "https://multicore.lv/image/255438300/d388354c-5f5b-4768-8612-cf53a6727cab.Jpeg"
    },
    {
     "key": "psu-corsair-rm650e",
@@ -155924,7 +155903,7 @@
       "url": "https://multicore.lv/product/r-pf500x-hd0b-jgeu_deepcool-80-plus-standard-psu-4",
       "shop_sku": "r-pf500x-hd0b-jgeu_deepcool-80-plus-standard-psu-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213210/original.png",
+      "image": "https://multicore.lv/image/255432834/original.png",
       "mpn": "R-PF500X-HD0B-JGEU",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -156155,7 +156134,7 @@
       "url": "https://multicore.lv/product/r-pf700x-hd0b-jgeu_deepcool-80-plus-standard-psu-r-pf700x-hd0b-jgeu",
       "shop_sku": "r-pf700x-hd0b-jgeu_deepcool-80-plus-standard-psu-r-pf700x-hd0b-jgeu",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255213490/original.png",
+      "image": "https://multicore.lv/image/255433116/original.png",
       "mpn": "R-PF700X-HD0B-JGEU",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -159492,7 +159471,7 @@
       "url": "https://multicore.lv/product/hyper-80-pro450-bkb_fsp-power-supply-hyper-80-2",
       "shop_sku": "hyper-80-pro450-bkb_fsp-power-supply-hyper-80-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224373/original.jpg",
+      "image": "https://multicore.lv/image/255443930/original.jpg",
       "mpn": "HYPER-80-PRO450-BKB",
       "shop": "multicore",
       "brand": "FSP"
@@ -159500,7 +159479,7 @@
     ],
     "min_price": 52.6,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255224373/original.jpg"
+    "image": "https://multicore.lv/image/255443930/original.jpg"
    },
    {
     "key": "psu-fsp-pro550",
@@ -159512,7 +159491,7 @@
       "url": "https://multicore.lv/product/hyper-80-pro550-bkb_fsp-power-supply-hyper-80-3",
       "shop_sku": "hyper-80-pro550-bkb_fsp-power-supply-hyper-80-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224380/original.jpg",
+      "image": "https://multicore.lv/image/255443937/original.jpg",
       "mpn": "HYPER-80-PRO550-BKB",
       "shop": "multicore",
       "brand": "FSP"
@@ -159520,7 +159499,7 @@
     ],
     "min_price": 57.17,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255224380/original.jpg"
+    "image": "https://multicore.lv/image/255443937/original.jpg"
    },
    {
     "key": "psu-fsp-pro-bronze-450",
@@ -159584,7 +159563,7 @@
       "url": "https://multicore.lv/product/vita-750bd-b_fsp-power-supply-80-plus-vita",
       "shop_sku": "vita-750bd-b_fsp-power-supply-80-plus-vita",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224361/original.jpg",
+      "image": "https://multicore.lv/image/255443917/original.jpg",
       "mpn": "VITA-750BD-B",
       "shop": "multicore",
       "brand": "FSP"
@@ -159592,7 +159571,7 @@
     ],
     "min_price": 67.84,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255224361/original.jpg"
+    "image": "https://multicore.lv/image/255443917/original.jpg"
    },
    {
     "key": "psu-fsp-vita850bdb",
@@ -159604,7 +159583,7 @@
       "url": "https://multicore.lv/product/vita-850bd-b_fsp-power-supply-80-plus-vita-1",
       "shop_sku": "vita-850bd-b_fsp-power-supply-80-plus-vita-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224367/original.jpg",
+      "image": "https://multicore.lv/image/255443924/original.jpg",
       "mpn": "VITA-850BD-B",
       "shop": "multicore",
       "brand": "FSP"
@@ -159612,7 +159591,7 @@
     ],
     "min_price": 83.09,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255224367/original.jpg"
+    "image": "https://multicore.lv/image/255443924/original.jpg"
    },
    {
     "key": "psu-fsp-vic-bd-550",
@@ -159716,7 +159695,7 @@
       "url": "https://multicore.lv/product/vita-550bd_fsp-power-supply-80-plus-vita-3",
       "shop_sku": "vita-550bd_fsp-power-supply-80-plus-vita-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224341/original.jpg",
+      "image": "https://multicore.lv/image/255443898/original.jpg",
       "mpn": "VITA-550BD",
       "shop": "multicore",
       "brand": "FSP"
@@ -159746,7 +159725,7 @@
     ],
     "min_price": 52.6,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255224341/original.jpg"
+    "image": "https://multicore.lv/image/255443898/original.jpg"
    },
    {
     "key": "psu-fsp-vita-bd-750",
@@ -159769,7 +159748,7 @@
       "url": "https://multicore.lv/product/vita-750bd_fsp-80-plus-atx-3-1-gen-5-1",
       "shop_sku": "vita-750bd_fsp-80-plus-atx-3-1-gen-5-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255215738/original.jpg",
+      "image": "https://multicore.lv/image/255435355/original.jpg",
       "mpn": "VITA-750BD",
       "shop": "multicore",
       "brand": "FSP"
@@ -159800,7 +159779,7 @@
       "url": "https://multicore.lv/product/vita-850bd_fsp-power-supply-80-plus-vita-4",
       "shop_sku": "vita-850bd_fsp-power-supply-80-plus-vita-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224348/original.jpg",
+      "image": "https://multicore.lv/image/255443905/original.jpg",
       "mpn": "VITA-850BD",
       "shop": "multicore",
       "brand": "FSP"
@@ -159886,7 +159865,7 @@
       "url": "https://multicore.lv/product/vita-650gm_fsp-power-supply-80-plus-vita-vita-650gm-2",
       "shop_sku": "vita-650gm_fsp-power-supply-80-plus-vita-vita-650gm-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224354/original.jpg",
+      "image": "https://multicore.lv/image/255443911/original.jpg",
       "mpn": "VITA-650GM",
       "shop": "multicore",
       "brand": "FSP"
@@ -160102,7 +160081,7 @@
       "url": "https://multicore.lv/product/fd-p-ia3g-750-eu_fractal-design-power-supply-2",
       "shop_sku": "fd-p-ia3g-750-eu_fractal-design-power-supply-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227807/original.png",
+      "image": "https://multicore.lv/image/255447361/original.png",
       "mpn": "FD-P-IA3G-750-EU",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -162533,7 +162512,7 @@
       "url": "https://multicore.lv/product/gp-ud1000gm-pg5-v2_gigabyte-gp-ud1000gm-pg5-v2",
       "shop_sku": "gp-ud1000gm-pg5-v2_gigabyte-gp-ud1000gm-pg5-v2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227970/original.png",
+      "image": "https://multicore.lv/image/255447522/original.png",
       "mpn": "GP-UD1000GM-PG5-V2",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -162544,7 +162523,7 @@
       "url": "https://multicore.lv/product/gp-ud1000gm-pg5-ice_gigabyte-gp-ud1000gm-pg5-ice",
       "shop_sku": "gp-ud1000gm-pg5-ice_gigabyte-gp-ud1000gm-pg5-ice",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228946/original.png",
+      "image": "https://multicore.lv/image/255448490/original.png",
       "mpn": "GP-UD1000GM-PG5-ICE",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -162727,7 +162706,7 @@
       "url": "https://multicore.lv/product/gp-ud750gm-pg5-ice_gigabyte-gp-ud750gm-pg5-ice",
       "shop_sku": "gp-ud750gm-pg5-ice_gigabyte-gp-ud750gm-pg5-ice",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228952/original.jpg",
+      "image": "https://multicore.lv/image/255448497/original.jpg",
       "mpn": "GP-UD750GM-PG5-ICE",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -162738,7 +162717,7 @@
       "url": "https://multicore.lv/product/gp-ud750gm-pg5-v2_gigabyte-gp-ud750gm-pg5-v2",
       "shop_sku": "gp-ud750gm-pg5-v2_gigabyte-gp-ud750gm-pg5-v2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228960/original.png",
+      "image": "https://multicore.lv/image/255448505/original.png",
       "mpn": "GP-UD750GM-PG5-V2",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -166023,7 +166002,7 @@
       "url": "https://multicore.lv/product/mag-a1000pls-pcie5_msi-mag-a1000pls-pcie5-eu",
       "shop_sku": "mag-a1000pls-pcie5_msi-mag-a1000pls-pcie5-eu",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255221747/7bc8af8d-ac6d-4d99-92fa-044aecb31039.Jpeg",
+      "image": "https://multicore.lv/image/255433798/7bc8af8d-ac6d-4d99-92fa-044aecb31039.Jpeg",
       "mpn": "MAG-A1000PLS-PCIE5",
       "shop": "multicore",
       "brand": "MSI"
@@ -170391,7 +170370,7 @@
       "url": "https://multicore.lv/product/focus-gx-1000-v4_power-supply-seasonic-focus-1",
       "shop_sku": "focus-gx-1000-v4_power-supply-seasonic-focus-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222617/9001fe3e-c0fc-41ac-be5b-ea13411b78f2.Jpeg",
+      "image": "https://multicore.lv/image/255434520/9001fe3e-c0fc-41ac-be5b-ea13411b78f2.Jpeg",
       "mpn": "FOCUS-GX-1000-V4",
       "shop": "multicore",
       "brand": "Seasonic"
@@ -171120,7 +171099,7 @@
       "url": "https://multicore.lv/product/prime-tx-700_power-supply-seasonic-prime-3",
       "shop_sku": "prime-tx-700_power-supply-seasonic-prime-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255233901/332883be-e830-4b11-a687-786366f2848e.Jpeg",
+      "image": "https://multicore.lv/image/255447335/332883be-e830-4b11-a687-786366f2848e.Jpeg",
       "mpn": "PRIME-TX-700",
       "shop": "multicore",
       "brand": "Seasonic"
@@ -171128,7 +171107,7 @@
     ],
     "min_price": 318.41,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255233901/332883be-e830-4b11-a687-786366f2848e.Jpeg"
+    "image": "https://multicore.lv/image/255447335/332883be-e830-4b11-a687-786366f2848e.Jpeg"
    },
    {
     "key": "psu-seasonic-sgx650",
@@ -177665,7 +177644,7 @@
       "url": "https://multicore.lv/product/xn178_power-supply-xilence-1250-1",
       "shop_sku": "xn178_power-supply-xilence-1250-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222409/9f8a9311-de85-427f-9f6d-85231361a696.Jpeg",
+      "image": "https://multicore.lv/image/255434347/9f8a9311-de85-427f-9f6d-85231361a696.Jpeg",
       "mpn": "XN178",
       "shop": "multicore",
       "brand": "Xilence"
@@ -177673,7 +177652,7 @@
     ],
     "min_price": 230.06,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255222409/9f8a9311-de85-427f-9f6d-85231361a696.Jpeg"
+    "image": "https://multicore.lv/image/255434347/9f8a9311-de85-427f-9f6d-85231361a696.Jpeg"
    },
    {
     "key": "psu-xilence-watts-efficiency-80-450",
@@ -180325,7 +180304,7 @@
       "url": "https://multicore.lv/product/bp020eu_power-supply-be-quiet-atx-pc-5",
       "shop_sku": "bp020eu_power-supply-be-quiet-atx-pc-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255234618/15d30b78-3ae6-44cf-bad7-da565482b1e2.Jpeg",
+      "image": "https://multicore.lv/image/255448239/15d30b78-3ae6-44cf-bad7-da565482b1e2.Jpeg",
       "mpn": "BP020EU",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -180418,7 +180397,7 @@
       "url": "https://multicore.lv/product/bp019eu_power-supply-be-quiet-atx-pc-4",
       "shop_sku": "bp019eu_power-supply-be-quiet-atx-pc-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227487/aefa55cd-1f2f-4b73-a61a-55a45c4cfb49.Jpeg",
+      "image": "https://multicore.lv/image/255440697/aefa55cd-1f2f-4b73-a61a-55a45c4cfb49.Jpeg",
       "mpn": "BP019EU",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -185863,7 +185842,7 @@
       "url": "https://multicore.lv/product/proartpa602tgargbblk_case-asus-pa602-miditower-1",
       "shop_sku": "proartpa602tgargbblk_case-asus-pa602-miditower-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228861/2b3846ac-196e-4e63-96b9-7c1f0f2a52ee.Jpeg",
+      "image": "https://multicore.lv/image/255442510/2b3846ac-196e-4e63-96b9-7c1f0f2a52ee.Jpeg",
       "mpn": "PROARTPA602TGARGBBLK",
       "shop": "multicore",
       "brand": "ASUS"
@@ -185871,7 +185850,7 @@
     ],
     "min_price": 280.07,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255228861/2b3846ac-196e-4e63-96b9-7c1f0f2a52ee.Jpeg"
+    "image": "https://multicore.lv/image/255442510/2b3846ac-196e-4e63-96b9-7c1f0f2a52ee.Jpeg"
    },
    {
     "key": "mpn-tufgaminggt502horizonwhite",
@@ -185894,7 +185873,7 @@
       "url": "https://multicore.lv/product/tuf-gaming-gt502-horizon-white_case-asus-tuf-gaming-gt502-3",
       "shop_sku": "tuf-gaming-gt502-horizon-white_case-asus-tuf-gaming-gt502-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222036/c91ac129-6071-4cf7-944f-e21c12b46ab4.Jpeg",
+      "image": "https://multicore.lv/image/255434050/c91ac129-6071-4cf7-944f-e21c12b46ab4.Jpeg",
       "mpn": "TUF-GAMING-GT502-HORIZON-WHITE",
       "shop": "multicore",
       "brand": "ASUS"
@@ -186082,7 +186061,7 @@
       "url": "https://multicore.lv/product/bgw67_case-be-quiet-light-base-600-1",
       "shop_sku": "bgw67_case-be-quiet-light-base-600-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222732/a4183e7c-ae39-4937-9075-e603fbc8c421.Jpeg",
+      "image": "https://multicore.lv/image/255434776/a4183e7c-ae39-4937-9075-e603fbc8c421.Jpeg",
       "mpn": "BGW67",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -186114,7 +186093,7 @@
       "url": "https://multicore.lv/product/bgw68_case-be-quiet-light-base-600-3",
       "shop_sku": "bgw68_case-be-quiet-light-base-600-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224444/e35cd863-42d9-4c62-a589-a2e5bf71afec.Jpeg",
+      "image": "https://multicore.lv/image/255437718/e35cd863-42d9-4c62-a589-a2e5bf71afec.Jpeg",
       "mpn": "BGW68",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -186178,7 +186157,7 @@
       "url": "https://multicore.lv/product/bgw71_case-be-quiet-light-base-900-1",
       "shop_sku": "bgw71_case-be-quiet-light-base-900-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255230564/d7425193-4c74-4500-8714-89976896c618.Jpeg",
+      "image": "https://multicore.lv/image/255443609/d7425193-4c74-4500-8714-89976896c618.Jpeg",
       "mpn": "BGW71",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -186210,7 +186189,7 @@
       "url": "https://multicore.lv/product/bgw72_case-be-quiet-light-base-900-2",
       "shop_sku": "bgw72_case-be-quiet-light-base-900-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255232950/27b93f03-f3ce-4ee9-9624-08d450929abc.Jpeg",
+      "image": "https://multicore.lv/image/255445994/27b93f03-f3ce-4ee9-9624-08d450929abc.Jpeg",
       "mpn": "BGW72",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -186398,7 +186377,7 @@
       "url": "https://multicore.lv/product/bgw39_case-be-quiet-silent-base-802-2",
       "shop_sku": "bgw39_case-be-quiet-silent-base-802-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255224569/dad3fd38-2a93-4727-a5af-c42a25a4475c.Jpeg",
+      "image": "https://multicore.lv/image/255437928/dad3fd38-2a93-4727-a5af-c42a25a4475c.Jpeg",
       "mpn": "BGW39",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -186950,7 +186929,7 @@
       "url": "https://multicore.lv/product/g99-o11dexl-w-00_case-lian-li-o11-dynamic-evo-1",
       "shop_sku": "g99-o11dexl-w-00_case-lian-li-o11-dynamic-evo-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255234049/1c224771-8efa-49a1-8ab6-0dc9dc9888d9.Jpeg",
+      "image": "https://multicore.lv/image/255447632/1c224771-8efa-49a1-8ab6-0dc9dc9888d9.Jpeg",
       "mpn": "G99-O11DEXL-W-00",
       "shop": "multicore",
       "brand": "Lian Li"
@@ -186958,7 +186937,7 @@
     ],
     "min_price": 319.79,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255234049/1c224771-8efa-49a1-8ab6-0dc9dc9888d9.Jpeg"
+    "image": "https://multicore.lv/image/255447632/1c224771-8efa-49a1-8ab6-0dc9dc9888d9.Jpeg"
    },
    {
     "key": "mpn-g99lan207rw00",
@@ -186990,7 +186969,7 @@
       "url": "https://multicore.lv/product/g99-o11dexl-x-00_case-lian-li-o11-dynamic-evo-2",
       "shop_sku": "g99-o11dexl-x-00_case-lian-li-o11-dynamic-evo-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255232874/64fde5ec-a6e4-429b-a970-9d924120ca4f.Jpeg",
+      "image": "https://multicore.lv/image/255445700/64fde5ec-a6e4-429b-a970-9d924120ca4f.Jpeg",
       "mpn": "G99-O11DEXL-X-00",
       "shop": "multicore",
       "brand": "Lian Li"
@@ -186998,7 +186977,7 @@
     ],
     "min_price": 309.45,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255232874/64fde5ec-a6e4-429b-a970-9d924120ca4f.Jpeg"
+    "image": "https://multicore.lv/image/255445700/64fde5ec-a6e4-429b-a970-9d924120ca4f.Jpeg"
    },
    {
     "key": "mpn-g99o11dergbw00",
@@ -193718,7 +193697,7 @@
       "url": "https://multicore.lv/product/r-cg580-whada4-g-2_deepcool-case-cg580-4f-v2-wh",
       "shop_sku": "r-cg580-whada4-g-2_deepcool-case-cg580-4f-v2-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225468/original.jpg",
+      "image": "https://multicore.lv/image/255445025/original.jpg",
       "mpn": "R-CG580-WHADA4-G-2",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -193875,7 +193854,7 @@
       "url": "https://multicore.lv/product/r-ch160-bkngm0-g_deepcool-case-ch160-plus",
       "shop_sku": "r-ch160-bkngm0-g_deepcool-case-ch160-plus",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225217/original.jpg",
+      "image": "https://multicore.lv/image/255444774/original.jpg",
       "mpn": "R-CH160-BKNGM0-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -194060,7 +194039,7 @@
       "url": "https://multicore.lv/product/r-ch170-bkngm0-g_deepcool-case-ch170-plus-mid",
       "shop_sku": "r-ch170-bkngm0-g_deepcool-case-ch170-plus-mid",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225227/original.jpg",
+      "image": "https://multicore.lv/image/255444785/original.jpg",
       "mpn": "R-CH170-BKNGM0-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -196838,7 +196817,7 @@
       "url": "https://multicore.lv/product/m220-ba_fsp-case-m220-ba-black-mid",
       "shop_sku": "m220-ba_fsp-case-m220-ba-black-mid",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228687/original.jpg",
+      "image": "https://multicore.lv/image/255448235/original.jpg",
       "mpn": "M220-BA",
       "shop": "multicore",
       "brand": "FSP"
@@ -196846,7 +196825,7 @@
     ],
     "min_price": 49.14,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255228687/original.jpg"
+    "image": "https://multicore.lv/image/255448235/original.jpg"
    },
    {
     "key": "m-fsp-m221",
@@ -196929,7 +196908,7 @@
       "url": "https://multicore.lv/product/m340-ba_fsp-case-m340-ba-black-mid",
       "shop_sku": "m340-ba_fsp-case-m340-ba-black-mid",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228691/original.jpg",
+      "image": "https://multicore.lv/image/255448240/original.jpg",
       "mpn": "M340-BA",
       "shop": "multicore",
       "brand": "FSP"
@@ -196937,7 +196916,7 @@
     ],
     "min_price": 61.75,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255228691/original.jpg"
+    "image": "https://multicore.lv/image/255448240/original.jpg"
    },
    {
     "key": "m-fsp-s110b",
@@ -196949,7 +196928,7 @@
       "url": "https://multicore.lv/product/s110-b_fsp-case-s110-b-black-m-atx",
       "shop_sku": "s110-b_fsp-case-s110-b-black-m-atx",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255215744/original.jpg",
+      "image": "https://multicore.lv/image/255435361/original.jpg",
       "mpn": "S110-B",
       "shop": "multicore",
       "brand": "FSP"
@@ -196957,7 +196936,7 @@
     ],
     "min_price": 36.65,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255215744/original.jpg"
+    "image": "https://multicore.lv/image/255435361/original.jpg"
    },
    {
     "key": "m-fsp-s120",
@@ -196989,7 +196968,7 @@
       "url": "https://multicore.lv/product/s380-ba_fsp-case-s380-black-mid-tower",
       "shop_sku": "s380-ba_fsp-case-s380-black-mid-tower",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228678/original.jpg",
+      "image": "https://multicore.lv/image/255448227/original.jpg",
       "mpn": "S380-BA",
       "shop": "multicore",
       "brand": "FSP"
@@ -197000,7 +196979,7 @@
       "url": "https://multicore.lv/product/s380-wa_fsp-case-s380-white-mid-tower",
       "shop_sku": "s380-wa_fsp-case-s380-white-mid-tower",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228682/original.jpg",
+      "image": "https://multicore.lv/image/255448231/original.jpg",
       "mpn": "S380-WA",
       "shop": "multicore",
       "brand": "FSP"
@@ -197030,7 +197009,7 @@
     ],
     "min_price": 75.47,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255228678/original.jpg"
+    "image": "https://multicore.lv/image/255448227/original.jpg"
    },
    {
     "key": "mpn-cgr5ka1brgb",
@@ -197464,7 +197443,7 @@
       "url": "https://multicore.lv/product/fd-c-epo1a-03_fractal-design-epoch-white-tg",
       "shop_sku": "fd-c-epo1a-03_fractal-design-epoch-white-tg",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255217619/original.jpg",
+      "image": "https://multicore.lv/image/255437210/original.jpg",
       "mpn": "FD-C-EPO1A-03",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -197486,7 +197465,7 @@
       "url": "https://multicore.lv/product/fd-c-epo1a-05_fractal-design-epoch-white-tg-1",
       "shop_sku": "fd-c-epo1a-05_fractal-design-epoch-white-tg-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255217645/original.jpg",
+      "image": "https://multicore.lv/image/255437235/original.jpg",
       "mpn": "FD-C-EPO1A-05",
       "shop": "multicore",
       "brand": "Fractal Design"
@@ -197527,7 +197506,7 @@
     ],
     "min_price": 75.92,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255217619/original.jpg"
+    "image": "https://multicore.lv/image/255437210/original.jpg"
    },
    {
     "key": "m-fractal-design-epochxl",
@@ -206839,17 +206818,6 @@
       "brand": "Logic"
      },
      {
-      "title": "Logic Dart Pro ARGB Mini Black",
-      "price": 73.29,
-      "url": "https://www.dateks.lv/cenas/korpusi/1189827-logic-dart-pro-argb-mini-black",
-      "shop_sku": "1189827",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/555/1878.jpg",
-      "mpn": "AM-DART-PRO-ARGB-10",
-      "shop": "dateks",
-      "brand": "Logic"
-     },
-     {
       "title": "Logic Dart Pro Mini, Black",
       "price": 73.29,
       "url": "https://www.dateks.lv/cenas/korpusi/1450023-logic-dart-pro-mini-black",
@@ -206857,6 +206825,17 @@
       "in_stock": false,
       "image": "https://www.dateks.lv/images/pic/400/400/280/2463.jpg",
       "mpn": "AM-DART-PRO-0000-10",
+      "shop": "dateks",
+      "brand": "Logic"
+     },
+     {
+      "title": "Logic Dart Pro ARGB Mini Black",
+      "price": 73.29,
+      "url": "https://www.dateks.lv/cenas/korpusi/1189827-logic-dart-pro-argb-mini-black",
+      "shop_sku": "1189827",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/555/1878.jpg",
+      "mpn": "AM-DART-PRO-ARGB-10",
       "shop": "dateks",
       "brand": "Logic"
      }
@@ -208826,17 +208805,6 @@
       "image": "https://www.eltek.lv/i/pc-case-breeze-argb-flow-midi-white.spm.5789129-m1C.jpeg",
       "brand_hint": "MODECOM",
       "shop": "eltek",
-      "brand": "Modecom"
-     },
-     {
-      "title": "Modecom Breeze ARGB Flow, Tempered Glass, Black",
-      "price": 83.86,
-      "url": "https://www.dateks.lv/cenas/korpusi/1083533-modecom-breeze-argb-flow-tempered-glass-black",
-      "shop_sku": "1083533",
-      "in_stock": false,
-      "image": "https://www.dateks.lv/images/pic/400/400/485/1652.jpg",
-      "mpn": "AT-BREEZE-MG-ARGB-10-000000-0002",
-      "shop": "dateks",
       "brand": "Modecom"
      },
      {
@@ -211323,7 +211291,7 @@
       "url": "https://multicore.lv/product/cm-h92fb-r1_nzxt-pc-case-h9-flow-rgb-2025",
       "shop_sku": "cm-h92fb-r1_nzxt-pc-case-h9-flow-rgb-2025",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222136/92152cec-c794-4c71-92b3-d446184ee955.Jpeg",
+      "image": "https://multicore.lv/image/255434137/92152cec-c794-4c71-92b3-d446184ee955.Jpeg",
       "mpn": "CM-H92FB-R1",
       "shop": "multicore",
       "brand": "NZXT"
@@ -211334,7 +211302,7 @@
       "url": "https://multicore.lv/product/cm-h92fw-r1_nzxt-pc-case-h9-flow-rgb-2025-1",
       "shop_sku": "cm-h92fw-r1_nzxt-pc-case-h9-flow-rgb-2025-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222137/0dc33840-2263-42ca-8395-256096bbaca6.Jpeg",
+      "image": "https://multicore.lv/image/255434145/0dc33840-2263-42ca-8395-256096bbaca6.Jpeg",
       "mpn": "CM-H92FW-R1",
       "shop": "multicore",
       "brand": "NZXT"
@@ -232626,7 +232594,7 @@
       "url": "https://multicore.lv/product/g89-ghs2lcd36tfb-00_cpu-cooler-s-multi-g89-g89-ghs2lcd36tfb-00",
       "shop_sku": "g89-ghs2lcd36tfb-00_cpu-cooler-s-multi-g89-g89-ghs2lcd36tfb-00",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225838/4628ea29-5194-4154-99bd-1300850b813a.Jpeg",
+      "image": "https://multicore.lv/image/255439195/4628ea29-5194-4154-99bd-1300850b813a.Jpeg",
       "mpn": "G89-GHS2LCD36TFB-00",
       "shop": "multicore",
       "brand": "Lian Li"
@@ -232634,7 +232602,7 @@
     ],
     "min_price": 258.81,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255225838/4628ea29-5194-4154-99bd-1300850b813a.Jpeg"
+    "image": "https://multicore.lv/image/255439195/4628ea29-5194-4154-99bd-1300850b813a.Jpeg"
    },
    {
     "key": "cpu-dynatron-q5",
@@ -235175,7 +235143,7 @@
       "url": "https://multicore.lv/product/cw-9061045-ww_cpu-cooler-corsair-icue-link-2",
       "shop_sku": "cw-9061045-ww_cpu-cooler-corsair-icue-link-2",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255231576/5eb7e565-7166-4c45-ba8e-6c9e1db32fdb.Jpeg",
+      "image": "https://multicore.lv/image/255444678/5eb7e565-7166-4c45-ba8e-6c9e1db32fdb.Jpeg",
       "mpn": "CW-9061045-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -235186,7 +235154,7 @@
       "url": "https://multicore.lv/product/cw-9061046-ww_cpu-cooler-corsair-icue-link-3",
       "shop_sku": "cw-9061046-ww_cpu-cooler-corsair-icue-link-3",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255231589/8b0efeb0-44d0-444e-ad18-49ea905e2f88.Jpeg",
+      "image": "https://multicore.lv/image/255444690/8b0efeb0-44d0-444e-ad18-49ea905e2f88.Jpeg",
       "mpn": "CW-9061046-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -235280,7 +235248,7 @@
       "url": "https://multicore.lv/product/cw-9061026-ww_corsair-icue-link-titan-360-3",
       "shop_sku": "cw-9061026-ww_corsair-icue-link-titan-360-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228237/original.jpg",
+      "image": "https://multicore.lv/image/255447789/original.jpg",
       "mpn": "CW-9061026-WW",
       "shop": "multicore",
       "brand": "Corsair"
@@ -235310,7 +235278,7 @@
     ],
     "min_price": 230.02,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255228237/original.jpg"
+    "image": "https://multicore.lv/image/255447789/original.jpg"
    },
    {
     "key": "m-cougar-apolar120",
@@ -236967,7 +236935,7 @@
       "url": "https://multicore.lv/product/r-asn4-whnvnn-gjd_deepcool-cpu-cooler-assassin",
       "shop_sku": "r-asn4-whnvnn-gjd_deepcool-cpu-cooler-assassin",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225446/original.jpg",
+      "image": "https://multicore.lv/image/255445003/original.jpg",
       "mpn": "R-ASN4-WHNVNN-GJD",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -236998,7 +236966,7 @@
       "url": "https://multicore.lv/product/r-ak400-whadmn-gjd_deepcool-cpu-air-cooler-ak400-3",
       "shop_sku": "r-ak400-whadmn-gjd_deepcool-cpu-air-cooler-ak400-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225407/original.jpg",
+      "image": "https://multicore.lv/image/255444965/original.jpg",
       "mpn": "R-AK400-WHADMN-GJD",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -237429,7 +237397,7 @@
       "url": "https://multicore.lv/product/r-ak620-bkadmn-gjd_deepcool-cpu-air-cooler-ak620-2",
       "shop_sku": "r-ak620-bkadmn-gjd_deepcool-cpu-air-cooler-ak620-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225435/original.png",
+      "image": "https://multicore.lv/image/255444993/original.png",
       "mpn": "R-AK620-BKADMN-GJD",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -238009,7 +237977,7 @@
       "url": "https://multicore.lv/product/r-fl12se-bkapn3-g_deepcool-fan-fl12-se-3in1",
       "shop_sku": "r-fl12se-bkapn3-g_deepcool-fan-fl12-se-3in1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225495/original.jpg",
+      "image": "https://multicore.lv/image/255445051/original.jpg",
       "mpn": "R-FL12SE-BKAPN3-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -238020,7 +237988,7 @@
       "url": "https://multicore.lv/product/r-fl12se-whapn3-g_deepcool-fan-fl12-se-wh-3in1",
       "shop_sku": "r-fl12se-whapn3-g_deepcool-fan-fl12-se-wh-3in1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225501/original.jpg",
+      "image": "https://multicore.lv/image/255445058/original.jpg",
       "mpn": "R-FL12SE-WHAPN3-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -238062,7 +238030,7 @@
       "url": "https://multicore.lv/product/r-fl12-whapn3-g_deepcool-fan-fl12-wh-3-1-white",
       "shop_sku": "r-fl12-whapn3-g_deepcool-fan-fl12-wh-3-1-white",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225481/original.jpg",
+      "image": "https://multicore.lv/image/255445038/original.jpg",
       "mpn": "R-FL12-WHAPN3-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -238092,7 +238060,7 @@
     ],
     "min_price": 30.87,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/255225481/original.jpg"
+    "image": "https://multicore.lv/image/255445038/original.jpg"
    },
    {
     "key": "m-deepcool-fl12r",
@@ -238125,7 +238093,7 @@
       "url": "https://multicore.lv/product/r-fl12r-whapn3-g_deepcool-fan-fl12r-wh-3-1",
       "shop_sku": "r-fl12r-whapn3-g_deepcool-fan-fl12r-wh-3-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225517/original.jpg",
+      "image": "https://multicore.lv/image/255445073/original.jpg",
       "mpn": "R-FL12R-WHAPN3-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -238158,7 +238126,7 @@
       "url": "https://multicore.lv/product/r-fl12r-bkapn3-g_deepcool-fan-fl12r-3-1-black-1",
       "shop_sku": "r-fl12r-bkapn3-g_deepcool-fan-fl12r-3-1-black-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225509/original.jpg",
+      "image": "https://multicore.lv/image/255445065/original.jpg",
       "mpn": "R-FL12R-BKAPN3-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -238177,7 +238145,7 @@
     ],
     "min_price": 30.87,
     "shop_count": 3,
-    "image": "https://multicore.lv/image/255225517/original.jpg"
+    "image": "https://multicore.lv/image/255445073/original.jpg"
    },
    {
     "key": "m-deepcool-fl12rse3in13gab",
@@ -239409,7 +239377,7 @@
       "url": "https://multicore.lv/product/r-lm240-whdmmc-1_deepcool-liquid-cpu-cooler",
       "shop_sku": "r-lm240-whdmmc-1_deepcool-liquid-cpu-cooler",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225531/original.jpg",
+      "image": "https://multicore.lv/image/255445087/original.jpg",
       "mpn": "R-LM240-WHDMMC-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -239431,7 +239399,7 @@
       "url": "https://multicore.lv/product/r-lm240-bkdmmc-1_deepcool-liquid-cpu-cooler-r-lm240-bkdmmc-1",
       "shop_sku": "r-lm240-bkdmmc-1_deepcool-liquid-cpu-cooler-r-lm240-bkdmmc-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225524/original.jpg",
+      "image": "https://multicore.lv/image/255445081/original.jpg",
       "mpn": "R-LM240-BKDMMC-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -239519,7 +239487,7 @@
       "url": "https://multicore.lv/product/r-lm360-whdmmc-1_deepcool-liquid-cpu-cooler-2",
       "shop_sku": "r-lm360-whdmmc-1_deepcool-liquid-cpu-cooler-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225545/original.jpg",
+      "image": "https://multicore.lv/image/255445100/original.jpg",
       "mpn": "R-LM360-WHDMMC-1",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -249063,7 +249031,7 @@
       "url": "https://multicore.lv/product/g89-ghs2lcd36tfw-00_cpu-cooler-s-multi-g89-g89-ghs2lcd36tfw-00",
       "shop_sku": "g89-ghs2lcd36tfw-00_cpu-cooler-s-multi-g89-g89-ghs2lcd36tfw-00",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225846/7409ba2a-1e08-473d-ac7c-a738ba6d973b.Jpeg",
+      "image": "https://multicore.lv/image/255439198/7409ba2a-1e08-473d-ac7c-a738ba6d973b.Jpeg",
       "mpn": "G89-GHS2LCD36TFW-00",
       "shop": "multicore",
       "brand": "Lian Li"
@@ -249147,7 +249115,7 @@
       "url": "https://multicore.lv/product/g89-ghs2lcds36tfb-00_cpu-cooler-s-multi-g89-g89-ghs2lcds36tfb-00",
       "shop_sku": "g89-ghs2lcds36tfb-00_cpu-cooler-s-multi-g89-g89-ghs2lcds36tfb-00",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255226239/e5ece395-7c94-4354-815d-7ed3e0e51c6b.Jpeg",
+      "image": "https://multicore.lv/image/255439640/e5ece395-7c94-4354-815d-7ed3e0e51c6b.Jpeg",
       "mpn": "G89-GHS2LCDS36TFB-00",
       "shop": "multicore",
       "brand": "Lian Li"
@@ -249158,7 +249126,7 @@
       "url": "https://multicore.lv/product/g89-ghs2lcds36tfw-00_cpu-cooler-s-multi-g89-g89-ghs2lcds36tfw-00",
       "shop_sku": "g89-ghs2lcds36tfw-00_cpu-cooler-s-multi-g89-g89-ghs2lcds36tfw-00",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255226285/592f82a1-f5a9-44aa-80c2-db2dae33481c.Jpeg",
+      "image": "https://multicore.lv/image/255439650/592f82a1-f5a9-44aa-80c2-db2dae33481c.Jpeg",
       "mpn": "G89-GHS2LCDS36TFW-00",
       "shop": "multicore",
       "brand": "Lian Li"
@@ -249211,7 +249179,7 @@
       "url": "https://multicore.lv/product/g89-ghs2oldc36pb-00_cpu-cooler-s-multi-g89-g89-ghs2oldc36pb-00",
       "shop_sku": "g89-ghs2oldc36pb-00_cpu-cooler-s-multi-g89-g89-ghs2oldc36pb-00",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255235259/af67bab5-9db2-4bb6-8c19-c3f3607f10c8.Jpeg",
+      "image": "https://multicore.lv/image/255448588/af67bab5-9db2-4bb6-8c19-c3f3607f10c8.Jpeg",
       "mpn": "G89-GHS2OLDC36PB-00",
       "shop": "multicore",
       "brand": "Lian Li"
@@ -255697,7 +255665,7 @@
       "url": "https://multicore.lv/product/rl-kr24e-w1_cpu-cooler-multi-socket-rl-kr24e-w1-2",
       "shop_sku": "rl-kr24e-w1_cpu-cooler-multi-socket-rl-kr24e-w1-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255228500/382baa0f-a04d-42ed-9b93-441c767dfb4f.Jpeg",
+      "image": "https://multicore.lv/image/255441973/382baa0f-a04d-42ed-9b93-441c767dfb4f.Jpeg",
       "mpn": "RL-KR24E-W1",
       "shop": "multicore",
       "brand": "NZXT"
@@ -256046,7 +256014,7 @@
       "url": "https://multicore.lv/product/rl-kr28e-b2_nzxt-water-cooling-kraken",
       "shop_sku": "rl-kr28e-b2_nzxt-water-cooling-kraken",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255233841/0a6f212a-df43-458e-9c43-81dff47c4ef5.Jpeg",
+      "image": "https://multicore.lv/image/255447223/0a6f212a-df43-458e-9c43-81dff47c4ef5.Jpeg",
       "mpn": "RL-KR28E-B2",
       "shop": "multicore",
       "brand": "NZXT"
@@ -256057,7 +256025,7 @@
       "url": "https://multicore.lv/product/rl-kr28e-w2_nzxt-water-cooling-kraken-2",
       "shop_sku": "rl-kr28e-w2_nzxt-water-cooling-kraken-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255233850/986a240a-4116-4c35-bb4d-7fcde786883b.Jpeg",
+      "image": "https://multicore.lv/image/255447244/986a240a-4116-4c35-bb4d-7fcde786883b.Jpeg",
       "mpn": "RL-KR28E-W2",
       "shop": "multicore",
       "brand": "NZXT"
@@ -268282,7 +268250,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -278845,7 +278813,7 @@
       "url": "https://multicore.lv/product/bw032_cpu-cooler-s-multi-light-loop-2",
       "shop_sku": "bw032_cpu-cooler-s-multi-light-loop-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255226706/41d21ace-1f5f-4d82-997e-bd28c211e6dd.Jpeg",
+      "image": "https://multicore.lv/image/255439875/41d21ace-1f5f-4d82-997e-bd28c211e6dd.Jpeg",
       "mpn": "BW032",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -278853,7 +278821,7 @@
     ],
     "min_price": 262.39,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255226706/41d21ace-1f5f-4d82-997e-bd28c211e6dd.Jpeg"
+    "image": "https://multicore.lv/image/255439875/41d21ace-1f5f-4d82-997e-bd28c211e6dd.Jpeg"
    },
    {
     "key": "m-be-quiet-smultilightloopiobw033",
@@ -278865,7 +278833,7 @@
       "url": "https://multicore.lv/product/bw033_cpu-cooler-s-multi-light-loop-3",
       "shop_sku": "bw033_cpu-cooler-s-multi-light-loop-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227626/7006582a-2ced-4226-9776-2edf3d036d2d.Jpeg",
+      "image": "https://multicore.lv/image/255440866/7006582a-2ced-4226-9776-2edf3d036d2d.Jpeg",
       "mpn": "BW033",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -278873,7 +278841,7 @@
     ],
     "min_price": 268.58,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255227626/7006582a-2ced-4226-9776-2edf3d036d2d.Jpeg"
+    "image": "https://multicore.lv/image/255440866/7006582a-2ced-4226-9776-2edf3d036d2d.Jpeg"
    },
    {
     "key": "m-be-quiet-smultilightloopiobw034",
@@ -278905,7 +278873,7 @@
       "url": "https://multicore.lv/product/bw035_cpu-cooler-s-multi-light-loop-1",
       "shop_sku": "bw035_cpu-cooler-s-multi-light-loop-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255223566/eb873944-eed8-4ff0-b940-856e37c303b4.Jpeg",
+      "image": "https://multicore.lv/image/255436304/eb873944-eed8-4ff0-b940-856e37c303b4.Jpeg",
       "mpn": "BW035",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -278913,7 +278881,7 @@
     ],
     "min_price": 239.28,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255223566/eb873944-eed8-4ff0-b940-856e37c303b4.Jpeg"
+    "image": "https://multicore.lv/image/255436304/eb873944-eed8-4ff0-b940-856e37c303b4.Jpeg"
    },
    {
     "key": "m-be-quiet-smultipureloop3bw027eu",
@@ -290879,7 +290847,7 @@
       "url": "https://multicore.lv/product/wd20earz_wd-blue-2tb-sata-6gb-s-hdd",
       "shop_sku": "wd20earz_wd-blue-2tb-sata-6gb-s-hdd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255225312/2320b2e4-a5b2-456c-9db6-ed3cec8561f8.Jpeg",
+      "image": "https://multicore.lv/image/255438465/2320b2e4-a5b2-456c-9db6-ed3cec8561f8.Jpeg",
       "mpn": "WD20EARZ",
       "shop": "multicore",
       "brand": "Western Digital"
@@ -293506,7 +293474,7 @@
       "url": "https://multicore.lv/product/wd4006ffbx_wd-red-pro-4tb-6gb-s-sata-hdd-1",
       "shop_sku": "wd4006ffbx_wd-red-pro-4tb-6gb-s-sata-hdd-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255236806/35dd0b07-b19d-4eea-a5de-f869fc21d52f.Jpeg",
+      "image": "https://multicore.lv/image/255451131/35dd0b07-b19d-4eea-a5de-f869fc21d52f.Jpeg",
       "mpn": "WD4006FFBX",
       "shop": "multicore",
       "brand": "Western Digital"
@@ -298289,7 +298257,7 @@
       "url": "https://multicore.lv/product/dvd-usb-031_gembird-external-usb-dvd-3",
       "shop_sku": "dvd-usb-031_gembird-external-usb-dvd-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255219537/original.jpg",
+      "image": "https://multicore.lv/image/255439135/original.jpg",
       "mpn": "DVD-USB-031",
       "shop": "multicore",
       "brand": "Gembird"
@@ -298354,7 +298322,7 @@
       "url": "https://multicore.lv/product/dvd-usb-021-sv_gembird-external-usb-dvd",
       "shop_sku": "dvd-usb-021-sv_gembird-external-usb-dvd",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255227433/original.jpg",
+      "image": "https://multicore.lv/image/255446983/original.jpg",
       "mpn": "DVD-USB-021-SV",
       "shop": "multicore",
       "brand": "Gembird"
@@ -303581,7 +303549,7 @@
       "price": 4.8,
       "url": "https://www.m79.lv/p/products/154048/Termopasta+datoram/Gembird/TG-G3.0-01",
       "shop_sku": "154048",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GembirdTG-G30-01_1540480.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GembirdTG-G30-01_1540480.webp",
       "mpn": "TG-G3.0-01",
@@ -306454,7 +306422,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
@@ -316368,7 +316336,7 @@
       "url": "https://multicore.lv/product/force-gc200-white_gamepad-wired-force-white",
       "shop_sku": "force-gc200-white_gamepad-wired-force-white",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222307/original.png",
+      "image": "https://multicore.lv/image/255441887/original.png",
       "mpn": "FORCE-GC200-WHITE",
       "shop": "multicore",
       "brand": "MSI"
@@ -316379,7 +316347,7 @@
       "url": "https://multicore.lv/product/force-gc200_gamepad-wired-force-gc200",
       "shop_sku": "force-gc200_gamepad-wired-force-gc200",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255222301/original.png",
+      "image": "https://multicore.lv/image/255441881/original.png",
       "mpn": "FORCE-GC200",
       "shop": "multicore",
       "brand": "MSI"
@@ -316409,7 +316377,7 @@
     ],
     "min_price": 34.62,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255222307/original.png"
+    "image": "https://multicore.lv/image/255441887/original.png"
    },
    {
     "key": "mpn-forcegc300wwhite",
@@ -317877,7 +317845,7 @@
       "url": "https://multicore.lv/product/941-000158_steering-wheel-g923-racing-pc",
       "shop_sku": "941-000158_steering-wheel-g923-racing-pc",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255295091/941-000158_1.jpg",
+      "image": "https://multicore.lv/image/255441139/5fc3b779-3fa6-41fe-b2ab-ff205256b3d7.Jpeg",
       "mpn": "941-000158",
       "shop": "multicore",
       "brand": "Logitech"
@@ -317908,7 +317876,7 @@
       "url": "https://multicore.lv/product/941-000149_steering-wheel-g923-941",
       "shop_sku": "941-000149_steering-wheel-g923-941",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255284444/941-000149_1.jpg",
+      "image": "https://multicore.lv/image/255440210/6b695cd5-7333-4a64-b5f8-9e844fe40e69.Jpeg",
       "mpn": "941-000149",
       "shop": "multicore",
       "brand": "Logitech"
@@ -327105,6 +327073,25 @@
     "min_price": 48.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_129884_1.png"
+   },
+   {
+    "key": "klaviat-ra-genesis-rhod-300-rgb-nkg-1528",
+    "name": "Klaviatūra GENESIS Rhod 300 RGB (NKG-1528)",
+    "offers": [
+     {
+      "title": "Klaviatūra GENESIS Rhod 300 RGB (NKG-1528)",
+      "price": 22.11,
+      "url": "https://www.eltek.lv/klawiatura-genesis-rhod-300-rgb-nkg-1528.3213641.p",
+      "shop_sku": "3213641",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/gaming-keyboard-genesis-rhod-300-rgb.spm.6933185-m1a.jpeg",
+      "shop": "eltek",
+      "brand": "Genesis"
+     }
+    ],
+    "min_price": 22.11,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/gaming-keyboard-genesis-rhod-300-rgb.spm.6933185-m1a.jpeg"
    },
    {
     "key": "klaviat-ra-genesis-rhod-300-rgb-nkg-1817",
@@ -382285,6 +382272,7 @@
       "shop_sku": "957119",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/adata-hd710-pro-external-hard-drive-5-tb-black.spm.2889095-m1M.jpeg",
+      "brand_hint": "ADATA",
       "shop": "eltek",
       "brand": "ADATA"
      }
@@ -382983,6 +382971,7 @@
       "shop_sku": "934510",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/adata-hd710-pro-external-hard-drive-1-tb-2-5-micro-usb-b-3-2-gen-1-3-1-gen-1-black-yellow.spm.2884787-m1P.jpeg",
+      "brand_hint": "ADATA",
       "shop": "eltek",
       "brand": "ADATA"
      },
@@ -395009,22 +394998,22 @@
       "brand": "SanDisk"
      },
      {
-      "title": "SanDisk Ultra Dual Drive USB Zibatmiņa 128GB",
-      "price": 38.77,
-      "url": "https://www.eltek.lv/sandisk-ultra-dual-drive-usb-zibatmina-128gb.2653421.p",
-      "shop_sku": "2653421",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/sandisk-ultra-dual-drive-usb-zibatmina-128gb.spm.7757264-m1C.jpeg",
-      "shop": "eltek",
-      "brand": "SanDisk"
-     },
-     {
       "title": "SanDisk Ultra Dual Drive Luxe 128GB USB 3.1 Type-C Zibatmiņa",
       "price": 39.4,
       "url": "https://www.eltek.lv/sandisk-ultra-dual-drive-luxe-128gb-usb-3-1-type-c-zibatmina.2845725.p",
       "shop_sku": "2845725",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/sandisk-ultra-dual-drive-luxe-usb-type-c-128gb-150mb-s-usb-3-1-gen-1.spm.2845725-m1e.jpeg",
+      "shop": "eltek",
+      "brand": "SanDisk"
+     },
+     {
+      "title": "SanDisk Ultra Dual Drive USB Zibatmiņa 128GB",
+      "price": 43.81,
+      "url": "https://www.eltek.lv/sandisk-ultra-dual-drive-usb-zibatmina-128gb.2653421.p",
+      "shop_sku": "2653421",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/sandisk-ultra-dual-drive-usb-zibatmina-128gb.spm.7757264-m1C.jpeg",
       "shop": "eltek",
       "brand": "SanDisk"
      }
