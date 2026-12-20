@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T03:22:11+00:00",
+ "updated_at": "2026-12-20T03:50:13+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -6301,7 +6301,7 @@
       "price": 1017.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -19537,7 +19537,7 @@
     "offers": [
      {
       "title": "AMD EPYC 48 kodolu modeļa 9455P paplāte",
-      "price": 3960.0,
+      "price": 3959.0,
       "url": "https://www.m79.lv/p/products/402491561/Procesori/AMD/100-000001563",
       "shop_sku": "402491561",
       "in_stock": false,
@@ -19548,7 +19548,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 3960.0,
+    "min_price": 3959.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD_100-000001563_14828183_0_14828183_0_f.webp"
    },
@@ -21422,7 +21422,7 @@
       "price": 145.0,
       "url": "https://www.m79.lv/p/products/149280/Procesori/AMD/100-100000927BOX",
       "shop_sku": "149280",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD100-100000927BOX_1492800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/AMD100-100000927BOX_1492800.webp",
       "mpn": "100-100000927BOX",
@@ -23954,18 +23954,6 @@
     "name": "AMD Ryzen 7 7745",
     "offers": [
      {
-      "title": "AMD Ryzen 7 PRO 7745 processor 3.8 GHz",
-      "price": 363.0,
-      "url": "https://www.m79.lv/p/products/370296/Procesori/AMD/100-000000599",
-      "shop_sku": "370296",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD100-000000599_3702960.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AMD100-000000599_3702960.webp",
-      "mpn": "100-000000599",
-      "shop": "m79",
-      "brand": "AMD"
-     },
-     {
       "title": "AMD Ryzen 7 PRO 7745 (8C/16T, 3.80 GHz, 32MB Cache, 65W), TRAY",
       "price": 372.08,
       "url": "https://www.dateks.lv/cenas/procesori-amd/1438295-amd-ryzen-7-pro-7745-8c-16t-3-80-ghz-32mb-cache-65w-tray",
@@ -23977,9 +23965,9 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 363.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD100-000000599_3702960.webp"
+    "min_price": 372.08,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/787/2419.jpg"
    },
    {
     "key": "ryzen-7-7800x3d",
@@ -25678,7 +25666,7 @@
     "offers": [
      {
       "title": "Ryzen Threadripper 7960X 100-000001352 Tray",
-      "price": 1721.0,
+      "price": 1757.0,
       "url": "https://www.m79.lv/p/products/402270417/Procesori/AMD/100-000001352",
       "shop_sku": "402270417",
       "in_stock": false,
@@ -25700,7 +25688,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 1721.0,
+    "min_price": 1757.0,
     "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD_100-000001352_13145947_0_13145947_0_f.webp"
    },
@@ -26207,18 +26195,6 @@
     "name": "AMD Ryzen Threadripper PRO 5965WX (24C/48T, 3.8 GHz, 128MB Cache, 280W)",
     "offers": [
      {
-      "title": "AMD Ryzen Threadripper PRO 5965WX procesors - i",
-      "price": 2641.0,
-      "url": "https://www.m79.lv/p/products/402638441/Procesori/AMD/100-100000446WOF",
-      "shop_sku": "402638441",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_AMD_100-100000446WOF_383126_0_19081412.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_AMD_100-100000446WOF_383126_0_19081412.webp",
-      "mpn": "100-100000446WOF",
-      "shop": "m79",
-      "brand": "AMD"
-     },
-     {
       "title": "Procesors AMD Ryzen Threadripper Pro 5965WX",
       "price": 2733.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/procesori/procesors-amd-ryzen-threadripper-pro-5965wx",
@@ -26241,9 +26217,9 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 2641.0,
-    "shop_count": 3,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_AMD_100-100000446WOF_383126_0_19081412.webp"
+    "min_price": 2733.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_97304_1.jpg"
    },
    {
     "key": "mpn-100000000446",
@@ -35142,27 +35118,6 @@
     "min_price": 1633.37,
     "shop_count": 2,
     "image": "https://www.eltek.lv/i/procesor-serwerowy-intel-xeon-gold-6334-3-6-ghz-18-mb-oem-cd8068904657601.spm.5580825-m1V.jpeg"
-   },
-   {
-    "key": "mpn-pk8072205559500",
-    "name": "Intel Xeon Gold 6526Y (5. paaudze) centrālais p",
-    "offers": [
-     {
-      "title": "Intel Xeon Gold 6526Y (5. paaudze) centrālais p",
-      "price": 2061.0,
-      "url": "https://www.m79.lv/p/products/402754000/Procesori/Intel/PK8072205559500",
-      "shop_sku": "402754000",
-      "in_stock": false,
-      "image": null,
-      "image_fb": null,
-      "mpn": "PK8072205559500",
-      "shop": "m79",
-      "brand": "Intel"
-     }
-    ],
-    "min_price": 2061.0,
-    "shop_count": 1,
-    "image": null
    },
    {
     "key": "mpn-cd8068904655303",
@@ -81129,7 +81084,7 @@
       "price": 75.0,
       "url": "https://www.m79.lv/p/products/402926043/SSD+diski/ADATA/ASU650SS-512GT-R",
       "shop_sku": "402926043",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_A-Data_ASU650SS-512GT-R_385256_0_91316690_8477977853.webp",
       "mpn": "ASU650SS-512GT-R",
@@ -113208,7 +113163,7 @@
       "price": 102.0,
       "url": "https://www.m79.lv/p/products/401641268/Matesplates/Asrock/A620AM+PRO-A",
       "shop_sku": "401641268",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "mpn": "A620AM PRO-A",
@@ -131760,7 +131715,7 @@
       "price": 169.0,
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
@@ -161437,26 +161392,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/FSP9PA7200503_6577990.webp"
    },
    {
-    "key": "psu-ftx1200a",
-    "name": "FTX-1200-A",
-    "offers": [
-     {
-      "title": "FTX-1200-A Armor 1200W",
-      "price": 256.0,
-      "url": "https://www.m79.lv/p/products/469188/Barosanas+bloki+(PSU)/Inter-Tech/88882197",
-      "shop_sku": "469188",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88882197_4691880.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88882197_4691880.webp",
-      "mpn": "88882197",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 256.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88882197_4691880.webp"
-   },
-   {
     "key": "psu-fx600",
     "name": "FX600",
     "offers": [
@@ -168471,6 +168406,27 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Mars_GamingMPB1000PSI_15675360.webp"
    },
    {
+    "key": "psu-mars-gaming-mpb1000psiw",
+    "name": "Mars Gaming MPB1000PSIW",
+    "offers": [
+     {
+      "title": "Mars Gaming MPB1000PSIW barošanas bloks 1000 W",
+      "price": 112.0,
+      "url": "https://www.m79.lv/p/products/1592744/Barosanas+bloki+(PSU)/Mars+Gaming/MPB1000PSIW",
+      "shop_sku": "1592744",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Mars_GamingMPB1000PSIW_15927440.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Mars_GamingMPB1000PSIW_15927440.webp",
+      "mpn": "MPB1000PSIW",
+      "shop": "m79",
+      "brand": "Mars Gaming"
+     }
+    ],
+    "min_price": 112.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Mars_GamingMPB1000PSIW_15927440.webp"
+   },
+   {
     "key": "psu-mars-gaming-mpb550si",
     "name": "Mars Gaming MPB550SI",
     "offers": [
@@ -173699,7 +173655,7 @@
     "offers": [
      {
       "title": "Straight Power 12 BN336 750W",
-      "price": 166.0,
+      "price": 187.0,
       "url": "https://www.m79.lv/p/products/152476/Barosanas+bloki+(PSU)/be+quiet!/BN336",
       "shop_sku": "152476",
       "in_stock": false,
@@ -173710,7 +173666,7 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 166.0,
+    "min_price": 187.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BN336_1524760.webp"
    },
@@ -253474,7 +253430,7 @@
     "offers": [
      {
       "title": "Light Wings LX 3-Pack 120 mm Case Fan BL121",
-      "price": 48.0,
+      "price": 49.0,
       "url": "https://www.m79.lv/p/products/149614/Datoru+dzesetaji/be+quiet!/BL121",
       "shop_sku": "149614",
       "in_stock": false,
@@ -253485,7 +253441,7 @@
       "brand": "be quiet!"
      }
     ],
-    "min_price": 48.0,
+    "min_price": 49.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/be_quiet!BL121_1496140.webp"
    },
@@ -254185,27 +254141,6 @@
     "min_price": 241.33,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/120/1598.jpg"
-   },
-   {
-    "key": "mpn-rlx360whdsnmpg1",
-    "name": "MYSTIQUE 360 white",
-    "offers": [
-     {
-      "title": "MYSTIQUE 360 white",
-      "price": 354.0,
-      "url": "https://www.m79.lv/p/products/154384/Datoru+dzesetaji/DeepCool/R-LX360-WHDSNMP-G-1",
-      "shop_sku": "154384",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-LX360-WHDSNMP-G-1_1543840.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/DeepCoolR-LX360-WHDSNMP-G-1_1543840.webp",
-      "mpn": "R-LX360-WHDSNMP-G-1",
-      "shop": "m79",
-      "brand": "DeepCool"
-     }
-    ],
-    "min_price": 354.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/DeepCoolR-LX360-WHDSNMP-G-1_1543840.webp"
    },
    {
     "key": "m-mars-gaming-mcpuvr",
@@ -355404,6 +355339,7 @@
       "shop_sku": "3658232",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/monitor-asus-proart-pa348cgv-90lm07z0-b01370.pp.3658232-m1f.jpeg",
+      "brand_hint": "ASUS",
       "shop": "eltek",
       "brand": "ASUS"
      }
@@ -365039,7 +364975,7 @@
      {
       "title": "Acer Aspire A16 AI A16-61M-R194 16GB/512GBSSD/",
       "model_hint": "Acer Aspire A16 AI A16-61M-R194 16GB/512GBSSD/",
-      "price": 807.0,
+      "price": 874.0,
       "url": "https://www.m79.lv/p/products/1884934/Laptopi=portativie+datori/Acer/NX.JLLEG.001",
       "shop_sku": "1884934",
       "in_stock": false,
@@ -365050,7 +364986,7 @@
       "brand": "Acer"
      }
     ],
-    "min_price": 807.0,
+    "min_price": 874.0,
     "shop_count": 1,
     "image": null
    },
@@ -365695,7 +365631,7 @@
      {
       "title": "Acer klēpjdators Travelmate P4 TMP414-55-TCO-51",
       "model_hint": "Acer klēpjdators Travelmate P4 TMP414-55-TCO-51",
-      "price": 1273.0,
+      "price": 1340.0,
       "url": "https://www.m79.lv/p/products/1576488/Laptopi=portativie+datori/Acer/NX.BFEEG.001",
       "shop_sku": "1576488",
       "in_stock": false,
@@ -365706,7 +365642,7 @@
       "brand": "Acer"
      }
     ],
-    "min_price": 1273.0,
+    "min_price": 1340.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Acer_NX_BFEEG_001_535790_0_24765f4e921691ca4f73bba4f77f3f4e872958bd.webp"
    },
@@ -366000,7 +365936,7 @@
      {
       "title": "DELL Pro 16 Plus PB16250 Copilot+ klēpjdators a",
       "model_hint": "Procesora modelis: 266V Svars: 1.84 kg Formas faktors: Gliemežvāks Displeja diagonāle: 16 \" Cipartastatūra: Jā Procesora ražotājs: Intel Optiskās diskierīces tips: Nē AC adaperis komplektā: Jā Maksimālā iekšējā atmiņa: 16 GB Ekrāna izšķirtspēja: 1920 x 1200 pikseļi Produkta krāsa: Alumīnijs | DELL Pro 16 Plus PB16250 Copilot+ klēpjdators a",
-      "price": 1898.0,
+      "price": 1871.0,
       "url": "https://www.m79.lv/p/products/1633637/Laptopi=portativie+datori/DELL/14RDR",
       "shop_sku": "1633637",
       "in_stock": false,
@@ -366011,7 +365947,7 @@
       "brand": "Dell"
      }
     ],
-    "min_price": 1898.0,
+    "min_price": 1871.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/DELL14RDR_16336370.webp"
    },
@@ -366084,7 +366020,7 @@
      {
       "title": "HP 250 G10 Intel® Core™ i7-1355U klēpjdators 39",
       "model_hint": "HP 250 G10 Intel® Core™ i7-1355U klēpjdators 39",
-      "price": 827.0,
+      "price": 826.0,
       "url": "https://www.m79.lv/p/products/1697146/Laptopi=portativie+datori/HP/B2MM8ESABD",
       "shop_sku": "1697146",
       "in_stock": false,
@@ -366095,7 +366031,7 @@
       "brand": "HP"
      }
     ],
-    "min_price": 827.0,
+    "min_price": 826.0,
     "shop_count": 1,
     "image": null
    },
@@ -366348,7 +366284,7 @@
      {
       "title": "HP EliteBook 6 G1i 14 collu klēpjdators ar māks",
       "model_hint": "Procesora modelis: 255U Svars: 1.4 kg Formas faktors: Clamshell Displeja diagonāle: 14 \" Cipartastatūra: No Procesora ražotājs: Intel Optiskās diskierīces tips: No Maksimālā iekšējā atmiņa: 64 GB Ekrāna izšķirtspēja: 1920 x 1200 pikseļi Produkta krāsa: Silver Procesora tips: Intel Core Ultra 7 | HP EliteBook 6 G1i 14 collu klēpjdators ar māks",
-      "price": 2364.0,
+      "price": 2350.0,
       "url": "https://www.m79.lv/p/products/1253628/Laptopi=portativie+datori/HP/AD3L1ETABD",
       "shop_sku": "1253628",
       "in_stock": false,
@@ -366359,7 +366295,7 @@
       "brand": "HP"
      }
     ],
-    "min_price": 2364.0,
+    "min_price": 2350.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/HPAD3L1ET_12536286.webp"
    },
@@ -367536,7 +367472,7 @@
      {
       "title": "HP ProBook 4 G1iR klēpjdators - Intel Core i5 i",
       "model_hint": "HP ProBook 4 G1iR klēpjdators - Intel Core i5 i",
-      "price": 1166.0,
+      "price": 1162.0,
       "url": "https://www.m79.lv/p/products/1709866/Laptopi=portativie+datori/HP/AD2P6ETABD",
       "shop_sku": "1709866",
       "in_stock": false,
@@ -367547,7 +367483,7 @@
       "brand": "HP"
      }
     ],
-    "min_price": 1166.0,
+    "min_price": 1162.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_HP_Inc_AD2P6ET_ABD_546758_0_cee6d1a29a5d5f090219fa311ca7d88bb7fdaf76.webp"
    },
@@ -370901,7 +370837,7 @@
      {
       "title": "Lenovo ThinkPad L13 2-in-1 Gen 6 (Intel) Intel",
       "model_hint": "Procesora modelis: 225U Svars: 1.3 kg Formas faktors: Konvertējams (Folder) Displeja diagonāle: 13 \" Cipartastatūra: Nē Procesora ražotājs: Intel Optiskās diskierīces tips: Nē AC adaperis komplektā: Jā Maksimālā iekšējā atmiņa: 16 GB Ekrāna izšķirtspēja: 1920 x 1200 pikseļi Produkta krāsa: Pelēks | Lenovo ThinkPad L13 2-in-1 Gen 6 (Intel) Intel",
-      "price": 1790.0,
+      "price": 1773.0,
       "url": "https://www.m79.lv/p/products/1565846/Laptopi=portativie+datori/Lenovo/21R7000DGE",
       "shop_sku": "1565846",
       "in_stock": false,
@@ -370912,7 +370848,7 @@
       "brand": "Lenovo"
      }
     ],
-    "min_price": 1790.0,
+    "min_price": 1773.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo21R7000DGE_15658460.webp"
    },
@@ -379684,7 +379620,7 @@
      {
       "title": "SAMSUNG Galaxy Book5 CU7 256V/32GB/512GBSSD/W11",
       "model_hint": "SAMSUNG Galaxy Book5 CU7 256V/32GB/512GBSSD/W11",
-      "price": 1392.0,
+      "price": 1363.0,
       "url": "https://www.m79.lv/p/products/1901585/Laptopi=portativie+datori/SAMSUNG/NP754XHD-KD3DE",
       "shop_sku": "1901585",
       "in_stock": false,
@@ -379695,7 +379631,7 @@
       "brand": "Samsung"
      }
     ],
-    "min_price": 1392.0,
+    "min_price": 1363.0,
     "shop_count": 1,
     "image": null
    },
