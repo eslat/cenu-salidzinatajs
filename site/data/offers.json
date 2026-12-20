@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T02:26:04+00:00",
+ "updated_at": "2026-12-20T02:54:09+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -51571,6 +51571,28 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/G.SkillF3-1600C9D-16GRSL_1081040.webp"
    },
    {
+    "key": "mpn-f31600c9s8grsl",
+    "name": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+    "offers": [
+     {
+      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+      "model_hint": "Iekšējās atmiņas tips: DDR3 Atmiņas formas standarts: 204-pin SO-DIMM Komponente: Portatīvais dators Iekšējā atmiņa: 8 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 8 GB | G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+      "price": 49.0,
+      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
+      "shop_sku": "116356",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "mpn": "F3-1600C9S-8GRSL",
+      "shop": "m79",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 49.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp"
+   },
+   {
     "key": "mpn-f42400c16s8grs",
     "name": "G.Skill Ripjaws F4-2400C16S-8GRS atmiņas moduli",
     "offers": [
@@ -53155,39 +53177,6 @@
     "min_price": 92.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_70998_1.jpg"
-   },
-   {
-    "key": "mpn-f31600c9s8grsl",
-    "name": "G.skill Ripjaws 8GB 1600 MHz",
-    "offers": [
-     {
-      "title": "G.skill Ripjaws 8GB 1600 MHz",
-      "price": 48.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-ripjaws-8gb-1600-mhz",
-      "shop_sku": "83341",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83341_1.png",
-      "mpn": "F3-1600C9S-8GRSL",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     },
-     {
-      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-      "model_hint": "Iekšējās atmiņas tips: DDR3 Atmiņas formas standarts: 204-pin SO-DIMM Komponente: Portatīvais dators Iekšējā atmiņa: 8 GB Atmiņas izkārtojums (moduļi x izmērs): 1 x 8 GB | G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-      "price": 49.0,
-      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
-      "shop_sku": "116356",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "mpn": "F3-1600C9S-8GRSL",
-      "shop": "m79",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 48.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83341_1.png"
    },
    {
     "key": "mpn-f43600c18q128gvk",
@@ -75282,7 +75271,7 @@
    },
    {
     "key": "mpn-sp008gbsfu266x02",
-    "name": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
+    "name": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
     "offers": [
      {
       "title": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
@@ -75296,10 +75285,21 @@
       "mpn": "SP008GBSFU266X02",
       "shop": "m79",
       "brand": "Silicon Power"
+     },
+     {
+      "title": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
+      "price": 68.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/silicon-power-sp008gbsfu266x02-8gb-2666-mhz",
+      "shop_sku": "83148",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83148_1.png",
+      "mpn": "SP008GBSFU266X02",
+      "shop": "balticdata",
+      "brand": "Silicon Power"
      }
     ],
     "min_price": 65.0,
-    "shop_count": 1,
+    "shop_count": 2,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP008GBSFU266X02_1192000.webp"
    },
    {
@@ -80403,6 +80403,26 @@
     "min_price": 175.42,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/external-sc740-1tb-u3-2c-1050-1000-mb-s-blue.spm.6370610-m1O.jpeg"
+   },
+   {
+    "key": "st-adata-sd620-1000",
+    "name": "ADATA SD620 1 TB",
+    "offers": [
+     {
+      "title": "SSD Adata SD620 1TB (SD620-1TCRD)",
+      "price": 144.98,
+      "url": "https://www.eltek.lv/dysk-ssd-adata-sd620-1tb-sd620-1tcrd.3906970.p",
+      "shop_sku": "3906970",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/external-ssd-sd620-1tb-u3-2a-520-460-mb-s-red.spm.5643487-m1N.jpeg",
+      "brand_hint": "ADATA",
+      "shop": "eltek",
+      "brand": "ADATA"
+     }
+    ],
+    "min_price": 144.98,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/external-ssd-sd620-1tb-u3-2a-520-460-mb-s-red.spm.5643487-m1N.jpeg"
    },
    {
     "key": "st-adata-sd620-2000",
@@ -91082,7 +91102,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -100113,6 +100133,26 @@
     "min_price": 103.02,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/ssd-patriot-viper-p410-m-2-pci-ex4-nvme-1-4-500gb-5gb-s-p410p500gm28h.spm.8003056-m1a.jpeg"
+   },
+   {
+    "key": "st-patriot-viperp320-512",
+    "name": "Patriot VIPER P320 512 GB",
+    "offers": [
+     {
+      "title": "SSD PATRIOT VIPER P320 M.2 PCI-Ex4 NVMe 512GB 3GB/S (P320P512GM28)",
+      "price": 90.55,
+      "url": "https://www.eltek.lv/ssd-patriot-viper-p320-m-2-pci-ex4-nvme-512gb-3gb-s-p320p512gm28.3984872.p",
+      "shop_sku": "3984872",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/ssd-patriot-viper-p320-m-2-pci-ex4-nvme-512gb-3gb-s-p320p512gm28.spm.5845806-m1X.jpeg",
+      "brand_hint": "Patriot Memory",
+      "shop": "eltek",
+      "brand": "Patriot"
+     }
+    ],
+    "min_price": 90.55,
+    "shop_count": 1,
+    "image": "https://www.eltek.lv/i/ssd-patriot-viper-p320-m-2-pci-ex4-nvme-512gb-3gb-s-p320p512gm28.spm.5845806-m1X.jpeg"
    },
    {
     "key": "st-patriot-viperpv593-1000",
@@ -113199,7 +113239,7 @@
       "price": 102.0,
       "url": "https://www.m79.lv/p/products/401641268/Matesplates/Asrock/A620AM+PRO-A",
       "shop_sku": "401641268",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "mpn": "A620AM PRO-A",
@@ -130972,7 +131012,7 @@
       "price": 105.0,
       "url": "https://www.m79.lv/p/products/402403870/Matesplates/GIGABYTE/B550M+K+WF6E",
       "shop_sku": "402403870",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B550M_K_WF6E_M4719331880811_0_gigabyte_b550m_k_wifi6e_motherboard-amd_ryzen_5000_cpus_up_t.webp",
       "mpn": "B550M K WF6E",
@@ -131751,7 +131791,7 @@
       "price": 169.0,
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
@@ -199760,26 +199800,6 @@
     "image": "https://multicore.lv/image/255194621/original.jpg"
    },
    {
-    "key": "m-fractal-design-meshify3ambienceproclear",
-    "name": "Fractal Design Meshify 3 Ambience Pro Clear",
-    "offers": [
-     {
-      "title": "Fractal Design Meshify 3 Ambience Pro ARGB Clear Tint (FD-C-MES3A-05)",
-      "price": 283.9,
-      "url": "https://www.eltek.lv/o-fractal-design-meshify-3-ambience-pro-argb-clear-tint-fd-c-mes3a-05.4437797.p",
-      "shop_sku": "4437797",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg",
-      "brand_hint": "FRACTAL DESIGN",
-      "shop": "eltek",
-      "brand": "Fractal Design"
-     }
-    ],
-    "min_price": 283.9,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/.spm.7058030-m1N.jpeg"
-   },
-   {
     "key": "m-fractal-design-meshify3solid",
     "name": "Fractal Design Meshify 3 Solid",
     "offers": [
@@ -213649,7 +213669,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/151567/Datoru+korpusi/Lian+Li/O11DERGBW",
       "shop_sku": "151567",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Lian_LiPC-O11DERGBW_1515670.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Lian_LiPC-O11DERGBW_1515670.webp",
       "mpn": "O11DERGBW",
@@ -355476,7 +355496,6 @@
       "shop_sku": "3658232",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/monitor-asus-proart-pa348cgv-90lm07z0-b01370.pp.3658232-m1f.jpeg",
-      "brand_hint": "ASUS",
       "shop": "eltek",
       "brand": "ASUS"
      }
