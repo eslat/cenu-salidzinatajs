@@ -1124,6 +1124,8 @@ function cableInfo(t) {
     _kconn: ends.length === 2 ? `${ends[0]} → ${ends[1]}` : ends[0] || null, _klen: m && m > 0 && m <= 30 ? m : null, _kver: v };
 }
 const lenFmt = (v) => `${String(v).replace(".", ",")} m`;
+// kategorijas, kur salīdzināšanai nav jēgas (parametri neko nepalīdz izvēlēties) – tikai filtri
+const NO_OCMP = new Set(["konsolu-aksesuari", "kabeli-adapteri", "spelu-pultis", "skanas-kartes"]);
 // katras jaunās kategorijas apraksts: info funkcija, lauki, kartiņas rinda, salīdzināšanas rindas
 const EXTRA = {
   dzesetaji: { info: coolerInfo, fill: ["_ctype", "_rad", "_fsize", "_rgb", "_color", "_noise", "_nlbl", "_cfm", "_press", "_rpmx", "_pipes", "_cscore", "_tdp"],
@@ -1161,7 +1163,9 @@ const EXTRA = {
   "spelu-klaviaturas": { info: keyboardInfo, fill: ["_kmech", "_kswitch", "_ksize", "_conn"],
     line: (o) => [o._kmech, o._ksize, o._conn],
     rows: [["Tips", (o) => o._kmech], ["Slēdži", (o) => o._kswitch], ["Izmērs", (o) => o._ksize], ["Savienojums", (o) => o._conn], ["Apgaismojums (RGB)", (o) => o._rgb]] },
-  "spelu-pultis": { info: (t) => ({ _plat: consoleInfo(t)._plat, _color: colorOf(t) }), fill: ["_plat"],
+  "spelu-pultis": { info: (t) => ({ _plat: consoleInfo(t)._plat, _color: colorOf(t),
+      _conn: /wireless|bezvadu|bezprzewod|bluetooth|\b2[.,]4\s?G|dualsense|dualshock|joy-?con|pro controller|xbox wireless/i.test(t) ? "Bezvadu" : /wired|ar vadu|przewodow|\busb\b|cable|kabel/i.test(t) ? "Ar vadu" : null,
+      _batt: /akumul|battery|bateri|\bmAh\b|rechargeable|uzlādējam|dualsense|dualshock/i.test(t) ? "Ar iebūvētu akumulatoru" : null }), fill: ["_plat", "_conn"],
     line: (o) => [o._plat !== CON_PLAT[4] ? o._plat : "", o._color],
     rows: [["Konsolei", (o) => (o._plat !== CON_PLAT[4] ? o._plat : null)], ["Krāsa", (o) => o._color]] },
   konsoles: { info: consoleInfo, fill: ["_plat", "_cmodel", "_cap", "_gbx", "_cdisc"],
@@ -1307,6 +1311,7 @@ const FACETS = [
   { id: "bundle", label: "Komplektā", val: (o) => o._bundle, fmt: (v) => v, always: true },
   { id: "kmech", label: "Klaviatūras tips", val: (o) => o._kmech, fmt: (v) => v, sort: bySort(KB_TYPES) },
   { id: "ksize", label: "Izmērs", val: (o) => o._ksize, fmt: (v) => v, sort: bySort(["Pilna izmēra", "96% (kompakta)", "TKL (bez ciparu bloka)", "75%", "65%", "60% (mazā)"]) },
+  { id: "batt", label: "Akumulators", val: (o) => o._batt, fmt: (v) => v, always: true },
   { id: "conn", label: "Savienojums", val: (o) => o._conn, fmt: (v) => v, sort: alpha },
   { id: "hz", label: "Atjaunošanas biežums", val: (o) => o._hz, fmt: (v) => `${v} Hz`, num: true },
   { id: "inch", label: "Ekrāna izmērs", val: (o) => o._inch || o._lscr, fmt: (v) => `${fmt1(v)} collas`, num: true },
@@ -1884,7 +1889,7 @@ function viewProduct(cat, key, vram = 0) {
       <div class="o-shop">${shopBadge(o.shop, true)}</div>
       <div class="pr">${eur(o.price)}</div>
       <div class="o-act"><a class="btn" href="${safeUrl(o.url)}" data-shop="${esc(o.shop)}" target="_blank" rel="nofollow noopener">Uz veikalu →</a>
-        ${cat === "konsolu-aksesuari" || cat === "kabeli-adapteri" ? "" : `<button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button>`}</div>
+        ${NO_OCMP.has(cat) ? "" : `<button class="ocmp-btn" data-ocmp="${esc(oid(cat, key, o))}"></button>`}</div>
     </div>`;
   };
   const couponHtml = shops.map((sh) => {
