@@ -17,16 +17,17 @@ jobs:
           bd = shops["balticdata"]
           url = bd.categories["videokartes"]
           cnt = collections.Counter()
-          for pg in (1, 2, 3):
+          for pg in range(1, 25):
               h = bd.fetch(bd.page_url(url, pg))
-              if not h: print("NOHTML", pg); continue
+              if not h: print("NOHTML", pg); break
               soup = BeautifulSoup(h, "html.parser")
+              if not soup.select("article.product-card"): print("EMPTY", pg); break
               for card in soup.select("article.product-card"):
                   t = card.get_text(" ", strip=True)
                   btns = [ (b.name, " ".join(b.get("class") or []), b.get_text(" ", strip=True)[:30]) for b in card.select("button, a.btn, [class*=cart], [class*=basket]")]
                   key = re.findall(r"Pieejams[^0-9€]{0,25}|Noliktavā[^0-9€]{0,20}|Nav pieejams|Pasūt\w+[^0-9€]{0,20}|Ielikt grozā", t)
                   cnt[tuple(sorted(set(key)))] += 1
-                  if "5080 Ventus" in t or "tikai veikal" in t:
+                  if "5080 Ventus" in t or "tikai veikal" in t or "Ielikt grozā" not in t:
                       print("CARD:", t[:200]); print("  BTNS:", btns[:6]); print("  HTML:", str(card)[:1500].replace("\n"," "))
           print(cnt)
           # product page markers
