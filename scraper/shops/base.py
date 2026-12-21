@@ -7,7 +7,9 @@ import requests
 USER_AGENT = "LVCenuSalidzinatajsBot/0.1 (+https://github.com/; cenu salidzinasanas projekts)"
 # lieliem vispārīgiem sarakstiem (visas peles, austiņas, spēles) ņem tikai pirmās lapas, lai skrāpēšana nekļūst pārāk gara
 CAT_MAX_PAGES = {"monitori": 15, "portativie-datori": 15, "spelu-datori": 10, "ruteri": 8, "arejie-diski": 10, "usb-zibatmina": 8, "web-kameras": 5, "mikrofoni": 6, "kabeli-adapteri": 12,
-                 "spelu-austinas": 40, "spelu-klaviaturas": 10, "spelu-peles": 10, "speles": 10, "spelu-kresli": 8, "pelu-paliktni": 8}
+                 "spelu-austinas": 40, "spelu-klaviaturas": 10, "spelu-peles": 10, "speles": 10, "spelu-kresli": 8, "pelu-paliktni": 8,
+                 "telefoni": 25, "plansetdatori": 15, "televizori": 20, "viedpulksteni": 15, "austinas": 40, "skalruni": 15,
+                 "printeri": 12, "fotokameras": 10, "power-bank": 10}
 DELAY_SECONDS = 3.0  # pieklājīga pauze starp pieprasījumiem
 
 

@@ -31,10 +31,19 @@ const CATEGORIES = [
   { id: "web-kameras", name: "Web kameras", sec: "periph" },
   { id: "mikrofoni", name: "Mikrofoni", sec: "periph" },
   { id: "kabeli-adapteri", name: "Kabeļi un adapteri (HDMI, DP, USB-C)", sec: "periph" },
+  { id: "telefoni", name: "Mobilie telefoni", sec: "elec" },
+  { id: "plansetdatori", name: "Planšetdatori", sec: "elec" },
+  { id: "televizori", name: "Televizori", sec: "elec" },
+  { id: "viedpulksteni", name: "Viedpulksteņi un aproces", sec: "elec" },
+  { id: "austinas", name: "Austiņas", sec: "elec" },
+  { id: "skalruni", name: "Skaļruņi un skaņas joslas", sec: "elec" },
+  { id: "printeri", name: "Printeri", sec: "elec" },
+  { id: "fotokameras", name: "Fotokameras", sec: "elec" },
+  { id: "power-bank", name: "Ārējās baterijas (power bank)", sec: "elec" },
 ];
 // galvenās sadaļas augšējā joslā (katrai sava ikona)
-const SECTIONS = [{ id: "pc", name: "Datoru komponentes" }, { id: "periph", name: "Datori un perifērija" }, { id: "games", name: "Spēļu zona" }];
-const secIcon = (id) => (id === "games" ? padIcon() : id === "periph" ? lapIcon() : gpuIcon());
+const SECTIONS = [{ id: "pc", name: "Datoru komponentes" }, { id: "periph", name: "Datori un perifērija" }, { id: "games", name: "Spēļu zona" }, { id: "elec", name: "Elektronika" }];
+const secIcon = (id) => (id === "games" ? padIcon() : id === "periph" ? lapIcon() : id === "elec" ? phoneIcon() : gpuIcon());
 const MAX_COMPARE = 3;
 // Atlaižu kodu panelis pagaidām izslēgts; kad būs kodi, ieliec true
 const SHOW_COUPONS = false;
@@ -155,10 +164,28 @@ Object.assign(PH_ICONS, {
   "vr-brilles": PH(`<path d="M8 22h48c3 0 5 2 5 5v14c0 3-2 5-5 5H42l-5-6h-10l-5 6H8c-3 0-5-2-5-5V27c0-3 2-5 5-5z" fill="#e9edf2"/>
     <rect x="9" y="27" width="18" height="11" rx="3" fill="#3a3f47"/><rect x="37" y="27" width="18" height="11" rx="3" fill="#3a3f47"/><path d="M14 22l4-6h28l4 6" fill="#c9d1db"/>`),
 });
+Object.assign(PH_ICONS, {
+  telefoni: PH(`<rect x="18" y="3" width="28" height="58" rx="5" fill="#3a3f47"/><rect x="21" y="9" width="22" height="44" rx="1.5" fill="#64b5f6"/><path d="M28 6h8" fill="none" stroke="#9aa5b1" stroke-width="1.6"/>
+    ${[[24, 13], [32, 13], [24, 22], [32, 22], [24, 31], [32, 31]].map(([x, y], i) => `<rect x="${x}" y="${y}" width="6" height="6" rx="1.6" fill="${["#f2c14e", "#7ed957", "#f2665e", "#fff", "#b388ff", "#f2c14e"][i]}" stroke-width="1"/>`).join("")}<circle cx="32" cy="57" r="1.6" fill="#9aa5b1" stroke="none"/>`),
+  plansetdatori: PH(`<rect x="6" y="8" width="52" height="46" rx="5" fill="#3a3f47"/><rect x="11" y="13" width="42" height="36" rx="1.5" fill="#8fd3fe"/><path d="M15 42l10-11 7 7 5-4 12 8z" fill="#2e8b57" stroke-width="1.6"/><circle cx="44" cy="21" r="3.4" fill="#f2c14e" stroke-width="1.4"/>`),
+  televizori: PH(`<rect x="2" y="8" width="60" height="38" rx="2.5" fill="#1d2330"/><rect x="5" y="11" width="54" height="32" rx="1" fill="#4a7fd4"/><path d="M5 34q14-10 27-2t27-4v15H5z" fill="#2e8b57" stroke="none"/><circle cx="16" cy="20" r="4" fill="#f2c14e" stroke="none"/>
+    <path d="M14 46l-4 9M50 46l4 9" fill="none" stroke-width="3"/>`),
+  viedpulksteni: PH(`<path d="M22 4h20l-2 12H24zM24 48h16l2 12H22z" fill="#3a3f47"/><rect x="14" y="14" width="36" height="36" rx="9" fill="#3a3f47"/><rect x="18" y="18" width="28" height="28" rx="6" fill="#1d2330"/>
+    <path d="M24 33h4l3-7 4 13 3-6h4" fill="none" stroke="#7ed957" stroke-width="2.2"/><rect x="50" y="26" width="4" height="9" rx="1.5" fill="#9aa5b1"/>`),
+  austinas: PH(`<path d="M12 38v-8a20 20 0 0 1 40 0v8" fill="none" stroke-width="4"/><rect x="6" y="34" width="14" height="22" rx="6" fill="#4a7fd4"/><rect x="44" y="34" width="14" height="22" rx="6" fill="#4a7fd4"/>
+    <rect x="10" y="38" width="6" height="14" rx="3" fill="#8fd3fe" stroke-width="1.2"/><rect x="48" y="38" width="6" height="14" rx="3" fill="#8fd3fe" stroke-width="1.2"/>`),
+  skalruni: PH(`<rect x="14" y="4" width="36" height="56" rx="5" fill="#3a3f47"/><circle cx="32" cy="18" r="7" fill="#c9d1db"/><circle cx="32" cy="18" r="2.5" fill="#1d2330"/><circle cx="32" cy="42" r="12" fill="#c9d1db"/><circle cx="32" cy="42" r="5" fill="#1d2330"/>`),
+  printeri: PH(`<rect x="16" y="4" width="32" height="16" rx="1" fill="#fff"/><path d="M6 20h52c2 0 4 2 4 4v20H2V24c0-2 2-4 4-4z" fill="#c9d1db"/><rect x="14" y="38" width="36" height="22" rx="1" fill="#fff"/>
+    <path d="M20 45h24M20 50h24M20 55h16" fill="none" stroke="#4a7fd4" stroke-width="2"/><circle cx="52" cy="28" r="2.4" fill="#7ed957" stroke-width="1"/>`),
+  fotokameras: PH(`<path d="M4 20c0-3 2-5 5-5h10l4-6h18l4 6h10c3 0 5 2 5 5v30c0 3-2 5-5 5H9c-3 0-5-2-5-5z" fill="#3a3f47"/><circle cx="32" cy="34" r="14" fill="#c9d1db"/><circle cx="32" cy="34" r="8" fill="#4a7fd4"/><circle cx="35" cy="31" r="2" fill="#fff" stroke="none"/>
+    <rect x="48" y="20" width="7" height="4" rx="1" fill="#f2c14e" stroke-width="1"/>`),
+  "power-bank": PH(`<rect x="14" y="4" width="36" height="56" rx="6" fill="#3a3f47"/><path d="M35 14l-9 17h8l-4 15 11-20h-8l3-12z" fill="#f2c14e" stroke-width="1.6"/>${[0, 1, 2, 3].map((i) => `<rect x="${21 + i * 6}" y="52" width="4" height="3" rx="1" fill="${i < 3 ? "#7ed957" : "#9aa5b1"}" stroke="none"/>`).join("")}`),
+});
 const catIcon = (cat) => PH_ICONS[cat] || CAT_ICONS[cat] || CAT_ICONS.procesori;
 const CAT_NAMES = { videokartes: "Videokarte", procesori: "Procesors", "operativa-atmina": "Operatīvā atmiņa", ssd: "SSD disks", matesplates: "Mātesplate", "barosanas-bloki": "Barošanas bloks", korpusi: "Datora korpuss", dzesetaji: "Dzesētājs", hdd: "Cietais disks", "skanas-kartes": "Skaņas karte", diskdzini: "Diskdzinis", termopasta: "Termopasta", konsoles: "Spēļu konsole", "konsolu-aksesuari": "Konsoles aksesuārs",
   speles: "Spēle", "spelu-pultis": "Spēļu pults", "spelu-austinas": "Austiņas", "spelu-klaviaturas": "Klaviatūra", "spelu-peles": "Pele", "pelu-paliktni": "Peles paliktnis", "spelu-kresli": "Krēsls", "vr-brilles": "VR brilles",
-  monitori: "Monitors", "portativie-datori": "Portatīvais dators", "spelu-datori": "Spēļu dators", ruteri: "Rūteris", "arejie-diski": "Ārējais disks", "usb-zibatmina": "USB zibatmiņa", "web-kameras": "Web kamera", mikrofoni: "Mikrofons", "kabeli-adapteri": "Kabelis / adapteris" };
+  monitori: "Monitors", "portativie-datori": "Portatīvais dators", "spelu-datori": "Spēļu dators", ruteri: "Rūteris", "arejie-diski": "Ārējais disks", "usb-zibatmina": "USB zibatmiņa", "web-kameras": "Web kamera", mikrofoni: "Mikrofons", "kabeli-adapteri": "Kabelis / adapteris",
+  telefoni: "Mobilais telefons", plansetdatori: "Planšetdators", televizori: "Televizors", viedpulksteni: "Viedpulkstenis", austinas: "Austiņas", skalruni: "Skaļrunis", printeri: "Printeris", fotokameras: "Fotokamera", "power-bank": "Ārējā baterija" };
 // liels, saprotams vietturis, ja bildes nav: ikona + kategorijas nosaukums
 const placeholder = () => `<span class="ph"><span class="ph-t">Bilde nav pieejama</span></span>`;
 // veikalu "nav bildes" vietturi (Eltek pelēkie kalni, Multicore "coming soon") – tos nerādām
@@ -406,6 +433,13 @@ function lapIcon() {
   return `<svg class="lap-ic" viewBox="0 0 68 48" width="68" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
     <rect x="12" y="5" width="44" height="30" rx="3"/><path d="M3 39h62l-3 5H6z"/><path d="M29 39v1.5h10V39"/>
     <path class="ln l1" d="M18 13h18"/><path class="ln l2" d="M18 19h28"/><path class="ln l3" d="M18 25h22"/></svg>`;
+}
+// "Elektronika": viedtālrunis; uzvedot peli, ekrānā parādās signāla viļņi
+function phoneIcon() {
+  return `<svg class="phone-ic" viewBox="0 0 68 48" width="68" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="22" y="3" width="24" height="42" rx="4"/><path d="M30 7.5h8"/><circle cx="34" cy="40" r="1.6"/>
+    <path class="wv w1" d="M50 17a9 9 0 0 1 0 12"/><path class="wv w2" d="M55 13a15 15 0 0 1 0 20"/>
+    <path class="wv w1" d="M18 17a9 9 0 0 0 0 12"/><path class="wv w2" d="M13 13a15 15 0 0 0 0 20"/></svg>`;
 }
 function padIcon() {
   return `<svg class="pad-ic" viewBox="0 0 68 48" width="68" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><g class="pad">

@@ -139,7 +139,7 @@ def mpn_model(title: str, mpn: str | None = None) -> dict | None:
 
 # Preces, kas veikala kategorijā iemaldījušās, bet nav komponentes (piem. durvju zvans videokartēs)
 _JUNK_RE = re.compile(
-    r"door\s?bell|\bchime\b|modular\s+cable|\bcable-|kabelis|top\s?load|atjaunots|refurb|backpack|mugursoma|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
+    r"door\s?bell|\bchime\b|modular\s+cable|\bcable-|kabelis|top\s?load|atjaunots|refurb|open-?box|atv\.\s?iepak|backpack|mugursoma|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
     re.I,
 )
 
@@ -194,6 +194,15 @@ _MUST_RE = {
     "hdd": re.compile(r"\bhdd\b|hard|cietais|disk|drive|\d+\s?[GT]B|\brpm\b|barracuda|ironwolf|skyhawk|exos|ultrastar|\bwd\b|toshiba", re.I),
     "operativa-atmina": re.compile(r"ddr|dimm|\bram\b|memory|atmiņ|pamięć|\b\d+\s?GB\b|\d+G[BX]?\d|\bKVR|\bKF\d|\bKCP|\bCT\d|\bF[345]-", re.I),
     "ssd": re.compile(r"ssd|nvme|sata|m\.2|cietviel|legend|internal|iekšēj|cietais disk|solid|\bSAS\b|\bU\.[23]\b|pci|\d+\s*[GT]B?\b|\d+T\d", re.I),
+    # elektronika
+    "telefoni": re.compile(r"phone|tālrun|talrun|telefon|viedtālr|iphone|galaxy|redmi|xiaomi|poco|pixel|motorola|\bmoto\b|nokia|\bhmd\b|realme|oneplus|honor|oppo|vivo|nothing|myphone|maxcom|blackview|doogee|ulefone|oukitel|\bcat\b|zte|tcl|xperia|huawei|fairphone|kx-tu|estar|sencor|emporia|beafon|alcatel|mescomp|dual sim|\b[45]g\b|\d+\s?GB", re.I),
+    "plansetdatori": re.compile(r"tablet|planšet|plansetd|\bipad|\btab\b|\btab\s?[a-z]?\d|tab\d|\bpad\b|\bpad\s?\d|matepad|megapad|kidstab|\bpad\d|\d+\s?GB|fire hd|iconia", re.I),
+    "televizori": re.compile(r"\btv\b|televiz|telewiz|\bqled|\boled|\bqned|nanocell|\b\d{2,3}\s?(?:\"|”|''|collu|colla|coll|inch)|\b\d{2}[A-Z]{2,4}\d{3,5}", re.I),
+    "_viedpulksteni": re.compile(r"watch|pulksten|aproce|\bband\b|smart ?band|\bfit\b|fitnes|tracker|gredzen|\bring\b|forerunner|fenix|f[eē]nix|venu|instinct|vivoactive|vivomove|amazfit|garmin|polar|suunto|coros|\bsw-\d|\bfw\d|psmart|oromed|\bactive\b", re.I),
+    "_austinas": re.compile(r"austiņ|austin|headphone|headset|earphone|earbud|\bbuds?\b|buds\d|airpods|earpods|in-?ear|over-?ear|on-?ear|\btws\b|true wireless|słuchawk|kopfhörer|\bmdr-|\bwh-|\bwf-|jabra|tune|evolve|freebuds|soundcore|\bcloud\b|kraken|blackshark|arctis|\bg pro\b|savi|\beh\d{3}|\bmhs-|sennheiser|beyerdynamic|audio-technica|\bath-", re.I),
+    "printeri": re.compile(r"print|drukā|drua|drukark|daudzfunkc|\bmfp|\bmfc|\bdcp|\bhl-|laserjet|deskjet|officejet|envy|smart ?tank|pixma|ecotank|workforce|i-?sensys|maxify|selphy|pantum|xerox|workcentre|versalink|\blbp|\bmf\s?\d|kyocera|ecosys|lexmark|ricoh|\boki\b|zebra|all-in-one|\baio\b|label|uzlīmju|\bpt-|\bql-|laser|expression|\bxp-\d|instax link|\bet-\d", re.I),
+    "fotokameras": re.compile(r"kamera|camera|\bcam\b|fotoaparāt|\beos\b|lumix|\balpha\b|\ba\d{4}\b|\bzv-|x-t\d|x-s\d|x-m\d|x100|instax|pixpro|realishot|realikids|kiddypix|kidizoom|gopro|hero\s?\d|osmo|insta360|\bdc\d{4}|coolpix|nikon|canon|sony|fujifilm|panasonic|olympus|om system|ricoh|pentax|leica|kodak|polaroid|agfa|holga|lustrzank|bezspoguļ|mirrorless|dslr|\bmilc\b|kompakt|videokamer|camcorder|handycam|printomatic|goxtreme|aquapix|ilford|black\d{3}", re.I),
+    "power-bank": re.compile(r"power ?bank|powerbank|akumulator|enerģijas krātuv|energijas kratuv|ārējā baterij|\d[\d\s]*mah\b|portable charger|magsafe battery|ārēj|\bpower\b|qi2", re.I),
 }
 
 # preces, kas noteikti nepieder kategorijai, pat ja nosaukumā ir kāds atļautais vārds
@@ -252,6 +261,16 @@ _DENY_RE = {"videokartes": re.compile(
         re.I),
     # klēpjdatoru somas, maciņi u.c.
     "korpusi": re.compile(r"maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ|zewnętrzn|pioneer|darbvirsma", re.I),
+    # elektronika: piederumi, kas iemaldās veikalu sadaļās
+    "telefoni": re.compile(r"vāciņ|maciņ|\bcover\b|aizsargstikl|ekrāna aizsarg|screen protector|tempered|\bglass\b|lādētāj|charger|kabelis|\bcable\b|turētāj|holder|\bstand\b|statīv|siksniņ|\bstrap\b|selfie|power ?bank|adapter|sim kart|atmiņas kart|memory card|austiņ|earbuds|airpods|\bwatch\b|pulkstenis|tablet|planšet|\bpad\b|galaxy tab|\btab\b", re.I),
+    "plansetdatori": re.compile(r"\bstand\b|statīv|holder|turētāj|halterung|riser|charger|lādēt|\bglass\b|stikl|vāciņ|maciņ|\bcover\b|^(?!.*(?:planšetdator|tablet|\bpad\b)).*(?:keyboard|klaviatūr|\bpen\b|pencil|pildspalv|stylus)|adapter|\bhub\b|replikator|\bkit\b|tape|\blto\b|charger box|mount|soma|\bbag\b|sleeve|futlār|grafikas|graphic|wacom|xp-pen|huion|kabelis|\bcable\b|aizsarg|etui|targus|rakstīšanai|writing", re.I),
+    "televizori": re.compile(r"mount|stiprin|kronšt|bracket|wall|statīv|\bstand\b|pults|remote|kabelis|\bcable\b|antena|antenna|tv ?box|android box|uztvērēj|receiver|dekoder|\bstick\b|chromecast|fire tv|apple tv|projektor|projector|^(?!.*\btv\b).*monitor", re.I),
+    "viedpulksteni": re.compile(r"^(?:siksn|strap|band for|watch band)|siksniņa|replacement (?:strap|band)|rezerves|lādētāj|charger|kabelis|\bcable\b|aizsargstikl|screen protector|protective (?:case|film)|aizsargplēv|\bdock\b|turētāj|holder", re.I),
+    "austinas": re.compile(r"ausu spilven|ear ?pads?|spilventiņ|\bstand\b|statīv|turētāj|hanger|kabelis|\bcable\b|adapter|lādēt|charger|case for|maciņ|vāciņ|\btips\b|uzgaļ", re.I),
+    "skalruni": re.compile(r"car speaker|automašīn|auto skaļ|\bkfc-|\bts-[a-z]\d|\bcs-[a-z]{2}\d|kabelis|\bcable\b|stiprin|mount|bracket|statīv|\bstand\b|turētāj|pults|remote|adapter|lādēt|charger|maciņ|\bcase\b|\bcover\b|vāciņ|microphone|mikrofons\b", re.I),
+    "printeri": re.compile(r"^(?:tinte(?!s printer)|toner|kārtridž|cartridge|ink\b|papīr|paper|uzlīmes|labels?\b)|tonera kasete|tintes kasetne|ink cartridge|photo paper|fotopapīr|ribbon|\btze-|\bdk-\d|maintenance box|apkopes|drum unit|fuser|kabelis|\bcable\b|\btray\b|paplāt|\bstand\b|statīv|tape drive", re.I),
+    "fotokameras": re.compile(r"backup camera|atpakaļgaitas|dashcam|videoreģistr|\bip\b|novērošan|surveillance|web ?cam|webkamer|\bpaper\b|papīr|(?<!\+ )\bfilm\b|filma|kasetne|cartridge|^objektīv|^lens|soma|\bbag\b|statīv|tripod|stiprin|mount|akumulator|battery|lādēt|charger|kabelis|\bcable\b|atmiņas karte|memory card|siksn|\bstrap\b|filtr|\bcase\b|futlār|vāciņ|time-?lapse|timelapse|časosběr", re.I),
+    "power-bank": re.compile(r"solar panel|saules panel|^(?!.*mah).*(?:lādētājs|charger|kabelis|\bcable\b)|adapter\b|vāciņ|maciņ|\bcase\b", re.I),
 }
 
 
@@ -264,11 +283,15 @@ MAX_PRICE = {"korpusi": 3000, "barosanas-bloki": 3000, "matesplates": 5000, "ope
              "dzesetaji": 2000, "hdd": 10000, "skanas-kartes": 3000, "diskdzini": 1000, "termopasta": 300, "konsoles": 3000, "konsolu-aksesuari": 1000,
              "speles": 200, "spelu-pultis": 2500, "spelu-austinas": 1000, "spelu-klaviaturas": 800, "spelu-peles": 500, "pelu-paliktni": 300, "spelu-kresli": 2000, "vr-brilles": 3000,
              "monitori": 5000, "portativie-datori": 8000, "spelu-datori": 10000, "ruteri": 1500, "arejie-diski": 3000,
-             "usb-zibatmina": 500, "web-kameras": 500, "mikrofoni": 1500, "kabeli-adapteri": 200}
+             "usb-zibatmina": 500, "web-kameras": 500, "mikrofoni": 1500, "kabeli-adapteri": 200,
+             "telefoni": 3000, "plansetdatori": 3000, "televizori": 15000, "viedpulksteni": 2500, "austinas": 1500,
+             "skalruni": 3000, "printeri": 5000, "fotokameras": 10000, "power-bank": 1000}
 
 
 # pārāk lēti, lai būtu īsta prece (lādētāji, rezerves daļas u.c. veikala datoru sadaļās)
-MIN_PRICE = {"portativie-datori": 150, "spelu-datori": 350, "monitori": 50}
+MIN_PRICE = {"portativie-datori": 150, "spelu-datori": 350, "monitori": 50,
+             "telefoni": 15, "plansetdatori": 40, "televizori": 60, "viedpulksteni": 12, "austinas": 5, "skalruni": 5,
+             "printeri": 25, "fotokameras": 15, "power-bank": 5}
 
 
 def is_accessory(title: str) -> bool:
@@ -295,7 +318,8 @@ def is_junk(title: str, category: str | None = None) -> bool:
     if j and not (category == "termopasta" and re.search(r"paste|termopast", j.group(0), re.I)) \
             and not (category == "konsolu-aksesuari" and re.search(r"charging|dock|kabelis|cable", j.group(0), re.I)) \
             and not (category == "kabeli-adapteri" and re.search(r"cable|kabelis|riser", j.group(0), re.I)) \
-            and not (category in ("portativie-datori", "monitori", "spelu-datori", "web-kameras", "ruteri") and re.search(r"charging|dock|\bcable-", j.group(0), re.I)):
+            and not (category in ("portativie-datori", "monitori", "spelu-datori", "web-kameras", "ruteri", "telefoni", "plansetdatori", "viedpulksteni", "austinas", "skalruni", "fotokameras") and re.search(r"charging|dock|\bcable-", j.group(0), re.I)) \
+            and not (category == "power-bank" and re.search(r"charging|kabelis|\bcable-", j.group(0), re.I)):
         return True
     must = _MUST_RE.get(category or "")
     if must and not must.search(t):

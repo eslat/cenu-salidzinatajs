@@ -384,6 +384,8 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
 ROTATION = [
     {"monitori", "portativie-datori", "spelu-datori", "ruteri", "arejie-diski", "spelu-austinas", "spelu-kresli"},
     {"usb-zibatmina", "web-kameras", "mikrofoni", "kabeli-adapteri", "spelu-klaviaturas", "spelu-peles", "pelu-paliktni", "speles", "vr-brilles"},
+    # elektronika atsevišķā grupā, lai katrs palaidiens paliek < 30 min
+    {"telefoni", "plansetdatori", "televizori", "viedpulksteni", "austinas", "skalruni", "printeri", "fotokameras", "power-bank"},
 ]
 _CARRY_KEYS = ("title", "price", "url", "shop_sku", "in_stock", "image", "image_fb", "mpn", "shop", "retail_only")
 

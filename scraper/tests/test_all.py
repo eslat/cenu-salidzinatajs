@@ -326,3 +326,18 @@ def test_game_merge():
     merge_platformless(prods)
     assert list(prods) == [b["key"]] and prods[b["key"]]["offers"] == [2, 1]
     assert game_model('EA SPORTS "UFC 3" Xbox One')["name"] == "UFC 3 (Xbox)"
+
+
+def test_electronics_filters():
+    from scraper.normalize import is_junk
+    assert not is_junk("Samsung Galaxy A37 5G 6GB RAM 128GB", "telefoni")
+    assert is_junk("Xiaomi | Redmi Pad SE | Vāciņš | Melns", "plansetdatori")
+    assert not is_junk("Planšetdators Xiaomi Redmi Pad 2 WiFi Gray 4GB/128GB", "plansetdatori")
+    assert is_junk("StarTech SECURE TABLET STAND", "plansetdatori")
+    assert not is_junk("Televizors LG QNED AI Mini-LED QNED70 43\" 4K", "televizori")
+    assert is_junk("StarTech FHA-TV-WALL-MOUNT do telewizorów 139,7 cm (55\")", "televizori")
+    assert not is_junk("Tintes printeris Canon IX6850", "printeri")
+    assert not is_junk("Fujifilm Instax Square SQ1, glacier blue + film", "fotokameras")
+    assert is_junk("PIONEER TS-G1320F Automašīnas skaļrunis", "skalruni")
+    assert not is_junk("Xiaomi 33W Power Bank (integrēts kabelis) 20000mAh", "power-bank")
+    assert is_junk("Philips 32PFS6050/12, 32\", Openbox", "televizori")

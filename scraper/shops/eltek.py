@@ -70,7 +70,7 @@ class Eltek(Shop):
         "televizori": "https://www.eltek.lv/televizori-led-tv.523.g",
         "viedpulksteni": "https://www.eltek.lv/viedie-pulksteni-aproces-viedie-gredzeni.320.g",
         "austinas": "https://www.eltek.lv/austinas.379.g",
-        "skalruni": ["https://www.eltek.lv/skalruni.1161.g", "https://www.eltek.lv/datoru-skalruni.380.g"],
+        "skalruni": "https://www.eltek.lv/datoru-skalruni.380.g",
         "printeri": ["https://www.eltek.lv/daudzfunkciju-printeri.394.g", "https://www.eltek.lv/lazerprinteri.395.g", "https://www.eltek.lv/tintes-printeri.396.g"],
         "fotokameras": ["https://www.eltek.lv/digitalas-kameras.1324.g", "https://www.eltek.lv/hibridkameras.1325.g", "https://www.eltek.lv/videokameras-action-cameras.1327.g"],
     }
