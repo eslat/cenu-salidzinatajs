@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:52:17+00:00",
+ "updated_at": "2026-12-21T01:16:53+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -101249,7 +101249,7 @@
       "price": 190.0,
       "url": "https://www.m79.lv/p/products/103302/SSD+diski/Samsung/MZ-77E500B=EU",
       "shop_sku": "103302",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-77E500B_EU_1033020.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SamsungMZ-77E500B_EU_1033020.webp",
       "mpn": "MZ-77E500B/EU",
@@ -268296,7 +268296,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -361848,6 +361848,27 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AcerNXJ02EG01C_6611210.webp"
    },
    {
+    "key": "mpn-nxjd9eg00e",
+    "name": "Acer Aspire Go 15 (AG15-71P-518V) 15,6 collu Fu",
+    "offers": [
+     {
+      "title": "Acer Aspire Go 15 (AG15-71P-518V) 15,6 collu Fu",
+      "price": 554.0,
+      "url": "https://www.m79.lv/p/products/1835936/Laptopi=portativie+datori/Acer/NX.JD9EG.00E",
+      "shop_sku": "1835936",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "NX.JD9EG.00E",
+      "shop": "m79",
+      "brand": "Acer"
+     }
+    ],
+    "min_price": 554.0,
+    "shop_count": 1,
+    "image": null
+   },
+   {
     "key": "mpn-nxjtref00z",
     "name": "Acer Aspire Go 15 AG15-72P-51PY Intel Core 5 12",
     "offers": [
@@ -363192,7 +363213,7 @@
     "offers": [
      {
       "title": "HP EliteBook 845 G9 9M438AT 14 collu WUXGA IPS",
-      "price": 859.0,
+      "price": 904.0,
       "url": "https://www.m79.lv/p/products/1394590/Laptopi=portativie+datori/HP/9M438ATABD",
       "shop_sku": "1394590",
       "in_stock": false,
@@ -363203,7 +363224,7 @@
       "brand": "HP"
      }
     ],
-    "min_price": 859.0,
+    "min_price": 904.0,
     "shop_count": 1,
     "image": null
    },
