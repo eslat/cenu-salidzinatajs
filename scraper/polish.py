@@ -27,6 +27,7 @@ PL_WORDS = [
     (r"\bczarno-\w+", "melns"), (r"\bczarn\w*", "melns"), (r"\bbia[lł][aey]\b|\bbia[lł]y\b", "balts"), (r"\bszar[aey]\b|\bszary\b", "pelēks"),
     (r"\bsrebrn\w*-?", "sudraba"), (r"\bczerwon\w*", "sarkans"), (r"\bniebiesk\w*", "zils"), (r"\bzielon\w*", "zaļš"), (r"\br[oó][zż]ow\w*", "rozā"),
     (r"\bsza[lł]wiow\w*", "zaļš"), (r"\bzewn[eę]trzn\w*", "ārējais"), (r"\bwewn[eę]trzn\w*", "iekšējais"), (r"\boraz\b", "un"),
+    (r"^i komputerow\w*", "Datora skaļruņi"), (r"^i sufitow\w*", "Griestu skaļruņi"), (r"\bkomputerow\w*", "datora"), (r"\bsufitow\w*", "griestu skaļrunis"), (r"\bkom[oó]rkow\w*", "Mobilais telefons"), (r"\bstacjonarn\w*", "Galda telefons"), (r"\banalogow\w*", "analogā"), (r"\bnatychowy\b|\bnatychmiastow\w*", "Momentfoto kamera"), (r"\bDru(?:k|karka)? laserow\w*|\bDrua laserow\w*", "Lāzerprinteris"), (r"\bDru(?:k|karka)? atramentow\w*|\bDrua atramentow\w*", "Tintes printeris"), (r"\bTelewizor\w*", "Televizors"),
     (r"\bdla\b", "priekš"), (r"\bdo\b(?= [A-Z0-9])", "priekš"), (r"\bNA TV\b", "TV"),
 ]
 _PL = [(re.compile(rx, re.I), lv) for rx, lv in PL_WORDS]
