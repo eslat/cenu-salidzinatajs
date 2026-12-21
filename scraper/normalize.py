@@ -502,10 +502,34 @@ def vr_model(title: str) -> dict | None:
     return {"key": "vr-" + slug(full), "name": full}
 
 
+# ---------- spēles: viena spēle vienai platformai = viena kartīte (izdevējs nosaukumā netraucē) ----------
+_GAME_PLAT = [("PS5", r"\bps\s?5\b|playstation\s?5"), ("PS4", r"\bps\s?4\b|playstation\s?4"),
+              ("Switch 2", r"switch\s?2\b"), ("Switch", r"\bswitch\b|\bnsw\b"),
+              ("Xbox", r"xbox\s?(?:series\s?[xs](?:\s?\|?\s?[xs])?|one)?"), ("PC", r"\bpc\b")]
+_GAME_PUB = re.compile(r"^(?:(?:sony|rockstar(?: games)?|take[- ]?two|2k(?: games)?|nintendo|microsoft|xbox game studios|ubisoft|electronic arts|ea sports|ea|"
+                       r"bandai namco|sega|square enix|activision|blizzard|warner bros\.?(?: games)?|capcom|konami|cd projekt(?: red)?|bethesda|"
+                       r"deep silver|thq nordic|plaion|koch media|nacon|milestone|focus(?: entertainment)?|devolver|annapurna|"
+                       r"spēle|videospēle|game|spele)\s+)+", re.I)
+
+
+def game_model(title: str) -> dict | None:
+    t = re.sub(r"[™®]", "", title)
+    plat = next((n for n, rx in _GAME_PLAT if re.search(rx, t, re.I)), None)
+    for _, rx in _GAME_PLAT:
+        t = re.sub(rx, " ", t, flags=re.I)
+    t = re.sub(r"\b(?:nintendo|playstation|sony)\b|\bgame\b|\bspēle\b|\(\s*\)|[\[\]|]", " ", t, flags=re.I)
+    t = _GAME_PUB.sub("", re.sub(r"\s+", " ", t).strip(" -,:"))
+    t = re.sub(r"\s+", " ", t.replace('"', "")).strip(" -,:")
+    if len(t) < 3:
+        return None
+    name = f"{t} ({plat})" if plat else t
+    return {"key": "game-" + slug(t) + ("--" + slug(plat) if plat else ""), "name": name}
+
+
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model,
              "korpusi": generic_model, "dzesetaji": generic_model, "skanas-kartes": generic_model,
              "ssd": storage_model, "hdd": storage_model, "arejie-diski": storage_model, "usb-zibatmina": storage_model,
-             "vr-brilles": vr_model}
+             "vr-brilles": vr_model, "speles": game_model}
 
 
 # ---------- ražotājs (zīmols) ----------

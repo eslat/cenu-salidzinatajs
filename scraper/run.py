@@ -231,6 +231,15 @@ def merge_loose(products: dict, cat: str) -> None:
             products[find(key)]["offers"].extend(products.pop(key)["offers"])
 
 
+def merge_platformless(products: dict) -> None:
+    """Spēle bez platformas nosaukumā ("Rockstar Games Grand Theft Auto VI") pievienojas tai pašai spēlei ar platformu,
+    ja tāda ir tieši viena (citādi nevar zināt, PS5 vai Xbox – paliek atsevišķi)."""
+    for key in [k for k in products if k.startswith("game-") and "--" not in k]:
+        hits = [k for k in products if k.startswith(key + "--")]
+        if len(hits) == 1:
+            products[hits[0]]["offers"].extend(products.pop(key)["offers"])
+
+
 def merge_brandless(products: dict) -> None:
     """Mātesplate bez ražotāja nosaukumā ("PRO H610M-G DDR4", key "mb--proh610mgddr4") pievienojas tai pašai platei ar ražotāju;
     ja tādas nav vai ir vairākas, tā paliek savā kartītē."""
@@ -348,6 +357,8 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             p["offers"].append(o)
         if cat == "matesplates":
             merge_brandless(products)
+        if cat == "speles":
+            merge_platformless(products)
         merge_by_title_mpn(products)
         if cat not in ("videokartes", "procesori"):  # tur modeli nosaka nosaukums, kodi mēdz būt kļūdaini
             merge_shared_mpn(products, "mb-" if cat == "matesplates" else None)

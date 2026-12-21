@@ -315,3 +315,14 @@ def test_balticdata_retail_only():
             '<button class="catalog-card-retail-only" hidden></button> 1599.95 €</article>')
     a, b = BalticData().parse_listing(html)
     assert a.get("retail_only") is True and "retail_only" not in b
+
+
+def test_game_merge():
+    from scraper.normalize import game_model
+    from scraper.run import merge_platformless
+    a, b = game_model("Rockstar Games Grand Theft Auto VI"), game_model("Sony PS5 Grand Theft Auto VI")
+    assert b["key"] == a["key"] + "--ps5" and b["name"] == "Grand Theft Auto VI (PS5)"
+    prods = {a["key"]: {"offers": [1]}, b["key"]: {"offers": [2]}}
+    merge_platformless(prods)
+    assert list(prods) == [b["key"]] and prods[b["key"]]["offers"] == [2, 1]
+    assert game_model('EA SPORTS "UFC 3" Xbox One')["name"] == "UFC 3 (Xbox)"
