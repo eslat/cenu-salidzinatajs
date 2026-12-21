@@ -26,6 +26,7 @@ class Multicore(Shop):
         "diskdzini": "https://multicore.lv/catalog/Optical_Disk_Drives",
         "konsolu-aksesuari": "https://multicore.lv/catalog/Gaming_Accessories",
         "spelu-pultis": "https://multicore.lv/catalog/Gaming_Controllers",
+        "printeri": ["https://multicore.lv/catalog/Inkjet_Printers", "https://multicore.lv/catalog/Laser_Printers"],
     }
 
     def page_url(self, first_url: str, page: int) -> str:

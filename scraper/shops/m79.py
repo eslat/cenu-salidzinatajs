@@ -28,6 +28,13 @@ class M79(Shop):
         "diskdzini": "https://www.m79.lv/c/category/Diskdzini+(Blu-Ray,+CD,+DVD)",
         "termopasta": "https://www.m79.lv/c/category/Termopasta+datoram",
         "portativie-datori": "https://www.m79.lv/c/category/Laptopi=portativie+datori",
+        "telefoni": "https://www.m79.lv/c/category/Viedtalruni",
+        "plansetdatori": "https://www.m79.lv/c/category/Plansetdatori",
+        "televizori": "https://www.m79.lv/c/category/Televizori",
+        "viedpulksteni": "https://www.m79.lv/c/category/Viedpulksteni+un+sporta+pulksteni",
+        "austinas": "https://www.m79.lv/c/category/Austinas+un+brivroku+komplekti",
+        "fotokameras": "https://www.m79.lv/c/category/Digitalas+kameras",
+        "power-bank": "https://www.m79.lv/c/category/Arejie+akumulatori",
     }
 
     def page_url(self, first_url: str, page: int) -> str:

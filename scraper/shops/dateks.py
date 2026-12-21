@@ -44,6 +44,15 @@ class Dateks(Shop):
         "web-kameras": "https://www.dateks.lv/cenas/webkameras",
         "mikrofoni": "https://www.dateks.lv/cenas/mikrofoni",
         "kabeli-adapteri": ["https://www.dateks.lv/cenas/kabeli", "https://www.dateks.lv/cenas/adapteri"],
+        "telefoni": "https://www.dateks.lv/cenas/viedtalruni",
+        "plansetdatori": "https://www.dateks.lv/cenas/plansetdatori",
+        "televizori": "https://www.dateks.lv/cenas/televizori",
+        "viedpulksteni": "https://www.dateks.lv/cenas/fitnesa-pulksteni-un-aproces",
+        "austinas": "https://www.dateks.lv/cenas/austinas",
+        "skalruni": "https://www.dateks.lv/cenas/skalruni",
+        "printeri": "https://www.dateks.lv/cenas/tintes-un-lazera-printeri",
+        "fotokameras": "https://www.dateks.lv/cenas/digitalas-kameras",
+        "power-bank": "https://www.dateks.lv/cenas/power-bank",
     }
 
     def page_url(self, first_url: str, page: int) -> str:

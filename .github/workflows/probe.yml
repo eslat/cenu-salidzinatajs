@@ -10,23 +10,17 @@ jobs:
       - run: pip install -q -r scraper/requirements.txt
       - run: |
           python - <<'PY'
-          import re
-          from bs4 import BeautifulSoup
           from scraper.shops.registry import SHOPS
-          shops = {c().id: c() for c in SHOPS}
-          KW = re.compile(r"telefon|viedt[aā]lr|mobil|smartphone|plan[sš]et|tablet|televiz|\btv\b|viedpulk|smart ?watch|pulkste|austi[nņ]|headphone|sk[aā]ļru|skalru|speaker|printer|printeri|foto|kamera|camera|power ?bank|ārējie akumul|nas\b|projektor|e-gr[aā]mat|navig", re.I)
-          starts = {"balticdata": ["https://www.balticdata.lv/lv/mobilie_telefoni_un_viedtalruni", "https://www.balticdata.lv/lv/televizori-un-tv-piederumi", "https://www.balticdata.lv/lv/audio-foto-video", "https://www.balticdata.lv/lv/biroja-tehnika", "https://www.balticdata.lv/lv/datortehnika"],
-                    "m79": ["https://www.m79.lv/c/category/TV,+audio+un+video", "https://www.m79.lv/c/category/Telefoni,+viedpulksteni+un+navigacija", "https://www.m79.lv/c/category/Datori", "https://www.m79.lv/c/category/Biroja+tehnika", "https://www.m79.lv/c/category/Foto+un+video"],
-                    "multicore": ["https://multicore.lv/catalog/Printers_and_scanners", "https://multicore.lv/catalog/Audio_and_Video"]}
-          for sid, urls in starts.items():
-              sh = shops.get(sid)
-              if not sh: print("NO SHOP", sid); continue
-              seen = set()
-              for u in urls:
-                  h = sh.fetch(u)
-                  if not h: print(sid, "NOHTML", u); continue
-                  for a in BeautifulSoup(h, "html.parser").find_all("a", href=True):
-                      t = " ".join(a.get_text(" ", strip=True).split())[:60]; href = sh.absolute(a["href"])
-                      if (KW.search(t) or KW.search(href)) and href not in seen and len(href) < 160 and "/p/products/" not in href and href.count("/") < 7:
-                          seen.add(href); print(sid, "|", t, "|", href)
+          NEW = ["telefoni", "plansetdatori", "televizori", "viedpulksteni", "austinas", "skalruni", "printeri", "fotokameras", "power-bank"]
+          for c in SHOPS:
+              sh = c()
+              for cat in NEW:
+                  urls = sh.categories.get(cat)
+                  if not urls: continue
+                  for u in ([urls] if isinstance(urls, str) else urls):
+                      h = sh.fetch(u)
+                      if not h: print(sh.id, cat, "NOHTML", u); continue
+                      items = sh.parse_listing(h)
+                      print(f"== {sh.id} {cat} {len(items)} {u}")
+                      for it in items[:25]: print("   ", it.get("price"), "|", (it.get("title") or "")[:110])
           PY

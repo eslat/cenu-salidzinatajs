@@ -65,6 +65,14 @@ class Eltek(Shop):
         "ruteri": "https://www.eltek.lv/ruteri-ruteri-marsrutetaji-marsrutetaji-ruteri.486.g",
         "arejie-diski": "https://www.eltek.lv/arejie-cietie-diski.375.g",
         "usb-zibatmina": "https://www.eltek.lv/usb-atminas-kartes-usb-gadgets.374.g",
+        "telefoni": "https://www.eltek.lv/mobilie-telefoni-un-viedtalruni.319.g",
+        "plansetdatori": "https://www.eltek.lv/plansetdatori-grafikas-plansetes.335.g",
+        "televizori": "https://www.eltek.lv/televizori-led-tv.523.g",
+        "viedpulksteni": "https://www.eltek.lv/viedie-pulksteni-aproces-viedie-gredzeni.320.g",
+        "austinas": "https://www.eltek.lv/austinas.379.g",
+        "skalruni": ["https://www.eltek.lv/skalruni.1161.g", "https://www.eltek.lv/datoru-skalruni.380.g"],
+        "printeri": ["https://www.eltek.lv/daudzfunkciju-printeri.394.g", "https://www.eltek.lv/lazerprinteri.395.g", "https://www.eltek.lv/tintes-printeri.396.g"],
+        "fotokameras": ["https://www.eltek.lv/digitalas-kameras.1324.g", "https://www.eltek.lv/hibridkameras.1325.g", "https://www.eltek.lv/videokameras-action-cameras.1327.g"],
     }
 
     def fetch(self, url: str) -> str | None:

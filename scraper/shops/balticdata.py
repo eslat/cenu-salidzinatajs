@@ -39,6 +39,15 @@ class BalticData(Shop):
         "portativie-datori": ["https://www.balticdata.lv/lv/spelu-zona/portativie-datori-spelem", "https://www.balticdata.lv/lv/datortehnika/portativie-datori"],
         "spelu-datori": "https://www.balticdata.lv/lv/spelu-zona/personalie-datori-spelem",
         "kabeli-adapteri": "https://www.balticdata.lv/lv/kabeli-un-adapteri",
+        "telefoni": "https://www.balticdata.lv/lv/mobilie_telefoni_un_viedtalruni/mobilie-telefoni-viedtalruni",
+        "plansetdatori": "https://www.balticdata.lv/lv/datortehnika/plansetdatori",
+        "televizori": "https://www.balticdata.lv/lv/televizori-un-tv-piederumi/televizori",
+        "viedpulksteni": "https://www.balticdata.lv/lv/mobilie_telefoni_un_viedtalruni/viedpulksteni-aproces",
+        "austinas": ["https://www.balticdata.lv/lv/mobilie_telefoni_un_viedtalruni/austinas-telefoniem", "https://www.balticdata.lv/lv/audio-foto-video/audio"],
+        "skalruni": ["https://www.balticdata.lv/lv/audio-foto-video/audio", "https://www.balticdata.lv/lv/televizori-un-tv-piederumi/soundbars"],
+        "printeri": ["https://www.balticdata.lv/lv/biroja-tehnika/lazerprinteri", "https://www.balticdata.lv/lv/biroja-tehnika/tintes-printeri", "https://www.balticdata.lv/lv/biroja-tehnika/multifunkcionalie-printeri"],
+        "fotokameras": "https://www.balticdata.lv/lv/audio-foto-video/foto-sporta-kameras",
+        "power-bank": "https://www.balticdata.lv/lv/mobilie_telefoni_un_viedtalruni/energijas-kratuves-power-banks",
     }
 
     def page_url(self, first_url: str, page: int) -> str:
