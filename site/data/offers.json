@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T10:58:15+00:00",
+ "updated_at": "2026-12-21T11:23:28+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -2799,7 +2799,7 @@
       "url": "https://multicore.lv/product/ne63060u19k9-pg190l_graphics-card-palit-nvidia",
       "shop_sku": "ne63060u19k9-pg190l_graphics-card-palit-nvidia",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255685347/b1581cbc-ef19-4413-a4ed-e365b4b4bb45.Jpeg",
+      "image": "https://multicore.lv/image/255883354/b1581cbc-ef19-4413-a4ed-e365b4b4bb45.Jpeg",
       "mpn": "NE63060U19K9-PG190L",
       "shop": "multicore",
       "vram": 12,
@@ -2896,7 +2896,7 @@
       "url": "https://multicore.lv/product/gv-n3060wf2oc-12gd2-0_graphics-card-gigabyte-nvidia-gv-n3060wf2oc-12gd2-0",
       "shop_sku": "gv-n3060wf2oc-12gd2-0_graphics-card-gigabyte-nvidia-gv-n3060wf2oc-12gd2-0",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255687515/b9341fbc-79fa-4807-99c3-02ac1d3a7cb2.Jpeg",
+      "image": "https://multicore.lv/image/255885787/b9341fbc-79fa-4807-99c3-02ac1d3a7cb2.Jpeg",
       "mpn": "GV-N3060WF2OC-12GD2-0",
       "shop": "multicore",
       "vram": 12,
@@ -2995,7 +2995,7 @@
       "url": "https://multicore.lv/product/vn3606tm82_graphics-card-biostar-nvidia-4",
       "shop_sku": "vn3606tm82_graphics-card-biostar-nvidia-4",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255684931/ff0aac35-5770-4811-bbf6-a62b5e32355c.Jpeg",
+      "image": "https://multicore.lv/image/255882989/ff0aac35-5770-4811-bbf6-a62b5e32355c.Jpeg",
       "mpn": "VN3606TM82",
       "shop": "multicore",
       "vram": 8,
@@ -3080,7 +3080,7 @@
       "url": "https://multicore.lv/product/vn3716rm82_vga-pcie16-rtx3070-8gb-gddr6",
       "shop_sku": "vn3716rm82_vga-pcie16-rtx3070-8gb-gddr6",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255687183/3c9fee26-1d27-4d5a-9600-1339a73420c7.Jpeg",
+      "image": "https://multicore.lv/image/255884846/3c9fee26-1d27-4d5a-9600-1339a73420c7.Jpeg",
       "mpn": "VN3716RM82",
       "shop": "multicore",
       "vram": 8,
@@ -3092,7 +3092,7 @@
       "url": "https://multicore.lv/product/vn3706rm82_graphics-card-biostar-nvidia-vn3706rm82",
       "shop_sku": "vn3706rm82_graphics-card-biostar-nvidia-vn3706rm82",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255687229/c57c5bfd-334e-4669-9059-c88563714a20.Jpeg",
+      "image": "https://multicore.lv/image/255884899/c57c5bfd-334e-4669-9059-c88563714a20.Jpeg",
       "mpn": "VN3706RM82",
       "shop": "multicore",
       "vram": 8,
@@ -10868,18 +10868,6 @@
       "brand": "MSI"
      },
      {
-      "title": "Gigabyte GeForce RTX 5090 Gaming OC 32GB GDDR7",
-      "price": 9325.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-gigabyte-geforce-rtx-5090-gaming-oc-32gb-gddr7",
-      "shop_sku": "125148",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125148_1.png",
-      "mpn": "GV-N5090GAMING OC-32GD",
-      "shop": "balticdata",
-      "vram": 32,
-      "brand": "Gigabyte"
-     },
-     {
       "title": "ASUS ROG -ASTRAL-RTX5090-O32G-BTF-GAMING NVIDIA GeForce RTX 5090 32 GB GDDR7",
       "price": 9332.82,
       "url": "https://www.eltek.lv/asus-rog-astral-rtx5090-o32g-btf-gaming-nvidia-geforce-rtx-5090-32-gb-gddr7.4602357.p",
@@ -15556,7 +15544,7 @@
       "url": "https://multicore.lv/product/va76s6rm81_graphics-card-biostar-amd-5",
       "shop_sku": "va76s6rm81_graphics-card-biostar-amd-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255682100/1ce71eb0-8f2a-480f-94ab-4e839183f957.Jpeg",
+      "image": "https://multicore.lv/image/255879254/1ce71eb0-8f2a-480f-94ab-4e839183f957.Jpeg",
       "mpn": "VA76S6RM81",
       "shop": "multicore",
       "vram": 8,
@@ -20916,14 +20904,14 @@
       "brand": "AMD"
      },
      {
-      "title": "AMD Ryzen 5 Tray 5500 procesors 3,6 GHz MAX Boo",
-      "price": 102.0,
-      "url": "https://www.m79.lv/p/products/402111568/Procesori/AMD/100-000000457",
-      "shop_sku": "402111568",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD_100-000000457_31324306_0_procesorius-amd-ryzen-5-tray-5500-36ghz-65516db56e.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/AMD_100-000000457_31324306_0_procesorius-amd-ryzen-5-tray-5500-36ghz-65516db56e.webp",
-      "mpn": "100-000000457",
+      "title": "AMD Ryzen 5 5500, procesors - ligzda AM4 - iepa",
+      "price": 105.0,
+      "url": "https://www.m79.lv/p/products/402945313/Procesori/AMD/100-100000457BOX",
+      "shop_sku": "402945313",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_AMD_PRAMX100000457BOX_730143314121_0_0730143314121_R01.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_AMD_PRAMX100000457BOX_730143314121_0_0730143314121_R01.webp",
+      "mpn": "100-100000457BOX",
       "shop": "m79",
       "brand": "AMD"
      },
@@ -22329,7 +22317,7 @@
      },
      {
       "title": "Amd Ryzen 5 8400F procesors 4,2 GHz / AM5",
-      "price": 107.0,
+      "price": 106.0,
       "url": "https://www.m79.lv/p/products/401645557/Procesori/AMD/100-000001591",
       "shop_sku": "401645557",
       "in_stock": true,
@@ -24662,7 +24650,7 @@
       "url": "https://multicore.lv/product/100-100001973wof_amd-ryzen-7-9850x3d-8c-16t-5",
       "shop_sku": "100-100001973wof_amd-ryzen-7-9850x3d-8c-16t-5",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255664840/original.png",
+      "image": "https://multicore.lv/image/255885733/original.png",
       "mpn": "100-100001973WOF",
       "shop": "multicore",
       "brand": "AMD"
@@ -25234,7 +25222,7 @@
     "offers": [
      {
       "title": "AMD Ryzen 9 9900X3D - ligzda AM5 (kastes versija)",
-      "price": 491.0,
+      "price": 500.0,
       "url": "https://www.m79.lv/p/products/402926178/Procesori/AMD/100-100001368WOF",
       "shop_sku": "402926178",
       "in_stock": true,
@@ -25334,7 +25322,7 @@
       "brand": "AMD"
      }
     ],
-    "min_price": 491.0,
+    "min_price": 500.0,
     "shop_count": 5,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/AMD_100-100001368WOF_HPAM-302_0_HPAM-302_fae6b013e79086b3dd69e8c8d4d208d77e2f3814.webp"
    },
@@ -32174,7 +32162,7 @@
       "url": "https://multicore.lv/product/bx8071514900k-s-rn48_cpu-intel-desktop-core-i9-i9-3",
       "shop_sku": "bx8071514900k-s-rn48_cpu-intel-desktop-core-i9-i9-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255686274/9bf2931e-3dd6-4a04-a29d-7052bda5096d.Jpeg",
+      "image": "https://multicore.lv/image/255884059/9bf2931e-3dd6-4a04-a29d-7052bda5096d.Jpeg",
       "mpn": "BX8071514900K-S-RN48",
       "shop": "multicore",
       "brand": "Intel"
@@ -34171,7 +34159,7 @@
       "url": "https://multicore.lv/product/bx8071514900kf-s-rn49_cpu-intel-desktop-core-i9-i9-2",
       "shop_sku": "bx8071514900kf-s-rn49_cpu-intel-desktop-core-i9-i9-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255684671/13aa9394-1606-48c3-b6a4-58f086902f3a.Jpeg",
+      "image": "https://multicore.lv/image/255882464/13aa9394-1606-48c3-b6a4-58f086902f3a.Jpeg",
       "mpn": "BX8071514900KF-S-RN49",
       "shop": "multicore",
       "brand": "Intel"
@@ -36405,6 +36393,911 @@
   ],
   "operativa-atmina": [
    {
+    "key": "mpn-664692001moq16",
+    "name": "16 GB 2Rx4 PC3L-10600R-9 komplekts",
+    "offers": [
+     {
+      "title": "16 GB 2Rx4 PC3L-10600R-9 komplekts",
+      "price": 158.0,
+      "url": "https://www.m79.lv/p/products/235921/Operativa+atmina+(RAM)/HPE/664692-001-MOQ-16",
+      "shop_sku": "235921",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_664692-001-MOQ-16_664692-001-MOQ-16_0_Img_36670935.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_664692-001-MOQ-16_664692-001-MOQ-16_0_Img_36670935.webp",
+      "mpn": "664692-001-MOQ-16",
+      "shop": "m79",
+      "brand": "HP"
+     }
+    ],
+    "min_price": 158.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_664692-001-MOQ-16_664692-001-MOQ-16_0_Img_36670935.webp"
+   },
+   {
+    "key": "mpn-rp001229270",
+    "name": "16 GB 2Rx4 PC3L-10600R-9 komplekts",
+    "offers": [
+     {
+      "title": "16 GB 2Rx4 PC3L-10600R-9 komplekts",
+      "price": 44.0,
+      "url": "https://www.m79.lv/p/products/688543/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001229270",
+      "shop_sku": "688543",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001229270_RP001229270_0_Img_9337970.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001229270_RP001229270_0_Img_9337970.webp",
+      "mpn": "RP001229270",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 44.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001229270_RP001229270_0_Img_9337970.webp"
+   },
+   {
+    "key": "mpn-rp001230570",
+    "name": "16 GB 2Rx4 PC3L-10600R-9 komplekts",
+    "offers": [
+     {
+      "title": "16 GB 2Rx4 PC3L-10600R-9 komplekts",
+      "price": 68.0,
+      "url": "https://www.m79.lv/p/products/698568/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001230570",
+      "shop_sku": "698568",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001230570_RP001230570_0_Img_9356211.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001230570_RP001230570_0_Img_9356211.webp",
+      "mpn": "RP001230570",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 68.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001230570_RP001230570_0_Img_9356211.webp"
+   },
+   {
+    "key": "mpn-5m30z71713",
+    "name": "16 GB DDR4 SO-DIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SO-DIMM atmiņa",
+      "price": 231.0,
+      "url": "https://www.m79.lv/p/products/689402/Operativa+atmina+(RAM)/Lenovo/5M30Z71713",
+      "shop_sku": "689402",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30Z71713_W126388841_0_Img_32569422.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_5M30Z71713_W126388841_0_Img_32569422.webp",
+      "mpn": "5M30Z71713",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 231.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30Z71713_W126388841_0_Img_32569422.webp"
+   },
+   {
+    "key": "mpn-5m30v06803",
+    "name": "16 GB DDR4 SO-DIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SO-DIMM atmiņa",
+      "price": 228.0,
+      "url": "https://www.m79.lv/p/products/697647/Operativa+atmina+(RAM)/Lenovo/5M30V06803",
+      "shop_sku": "697647",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30V06803_W125791801_0_Img_30570050.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_5M30V06803_W125791801_0_Img_30570050.webp",
+      "mpn": "5M30V06803",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 228.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30V06803_W125791801_0_Img_30570050.webp"
+   },
+   {
+    "key": "mpn-5m30z71691",
+    "name": "16 GB DDR4 SODIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SODIMM atmiņa",
+      "price": 231.0,
+      "url": "https://www.m79.lv/p/products/282877/Operativa+atmina+(RAM)/Lenovo/5M30Z71691",
+      "shop_sku": "282877",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GB_DDR4_3200_Micron_13113509_0_13113509_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Lenovo_SODIMM_16GB_DDR4_3200_Micron_13113509_0_13113509_0_f.webp",
+      "mpn": "5M30Z71691",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 231.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GB_DDR4_3200_Micron_13113509_0_13113509_0_f.webp"
+   },
+   {
+    "key": "mpn-fru01ag877",
+    "name": "16 GB DDR4 SODIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SODIMM atmiņa",
+      "price": 230.0,
+      "url": "https://www.m79.lv/p/products/686060/Operativa+atmina+(RAM)/Lenovo/FRU01AG877",
+      "shop_sku": "686060",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GBDDR43200_MICRO_13113511_0_13113511_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Lenovo_SODIMM_16GBDDR43200_MICRO_13113511_0_13113511_0_f.webp",
+      "mpn": "FRU01AG877",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 230.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GBDDR43200_MICRO_13113511_0_13113511_0_f.webp"
+   },
+   {
+    "key": "mpn-5m31k03115",
+    "name": "16 GB DDR4 SODIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SODIMM atmiņa",
+      "price": 228.0,
+      "url": "https://www.m79.lv/p/products/688047/Operativa+atmina+(RAM)/Lenovo/5M31K03115",
+      "shop_sku": "688047",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GB_DDR4_3200_13865533_0_13865533_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Lenovo_SODIMM_16GB_DDR4_3200_13865533_0_13865533_0_f.webp",
+      "mpn": "5M31K03115",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 228.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GB_DDR4_3200_13865533_0_13865533_0_f.webp"
+   },
+   {
+    "key": "mpn-1cxp8",
+    "name": "16 GB DDR4 SODIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SODIMM atmiņa",
+      "price": 275.0,
+      "url": "https://www.m79.lv/p/products/698790/Operativa+atmina+(RAM)/Dell/1CXP8",
+      "shop_sku": "698790",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_1CXP8_W126280979_0_Img_29422756.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Dell_1CXP8_W126280979_0_Img_29422756.webp",
+      "mpn": "1CXP8",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 275.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_1CXP8_W126280979_0_Img_29422756.webp"
+   },
+   {
+    "key": "mpn-01ag877",
+    "name": "16 GB DDR4 SODIMM atmiņas modulis",
+    "offers": [
+     {
+      "title": "16 GB DDR4 SODIMM atmiņas modulis",
+      "price": 228.0,
+      "url": "https://www.m79.lv/p/products/691846/Operativa+atmina+(RAM)/Lenovo/01AG877",
+      "shop_sku": "691846",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GB_DDR4_3200_MICRO_13113508_0_13113508_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Lenovo_SODIMM_16GB_DDR4_3200_MICRO_13113508_0_13113508_0_f.webp",
+      "mpn": "01AG877",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 228.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Lenovo_SODIMM_16GB_DDR4_3200_MICRO_13113508_0_13113508_0_f.webp"
+   },
+   {
+    "key": "mpn-l67710001",
+    "name": "16 GB DDR4-3200 SO-DIMM atmiņa",
+    "offers": [
+     {
+      "title": "16 GB DDR4-3200 SO-DIMM atmiņa",
+      "price": 410.0,
+      "url": "https://www.m79.lv/p/products/693624/Operativa+atmina+(RAM)/HP/L67710-001",
+      "shop_sku": "693624",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_HP_L67710-001_W125892742_0_Img_36695885.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_HP_L67710-001_W125892742_0_Img_36695885.webp",
+      "mpn": "L67710-001",
+      "shop": "m79",
+      "brand": "HP"
+     }
+    ],
+    "min_price": 410.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_HP_L67710-001_W125892742_0_Img_36695885.webp"
+   },
+   {
+    "key": "mpn-l67710002",
+    "name": "16 GB DDR4-3200 atmiņas modulis",
+    "offers": [
+     {
+      "title": "16 GB DDR4-3200 atmiņas modulis",
+      "price": 417.0,
+      "url": "https://www.m79.lv/p/products/687412/Operativa+atmina+(RAM)/HP/L67710-002",
+      "shop_sku": "687412",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_HP_MEM_16GB_DDR4-3200_1_2v_SHARED_13864477_0_13864477_0_f.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/f790405f_HP_MEM_16GB_DDR4-3200_1_2v_SHARED_13864477_0_13864477_0_f.webp",
+      "mpn": "L67710-002",
+      "shop": "m79",
+      "brand": "HP"
+     }
+    ],
+    "min_price": 417.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_HP_MEM_16GB_DDR4-3200_1_2v_SHARED_13864477_0_13864477_0_f.webp"
+   },
+   {
+    "key": "mpn-jmc1p",
+    "name": "16 GB atmiņas modulis — 2RX4",
+    "offers": [
+     {
+      "title": "16 GB atmiņas modulis — 2RX4",
+      "price": 234.0,
+      "url": "https://www.m79.lv/p/products/690108/Operativa+atmina+(RAM)/Dell/JMC1P",
+      "shop_sku": "690108",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_JMC1P_JMC1P_0_Img_25361357.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Dell_JMC1P_JMC1P_0_Img_25361357.webp",
+      "mpn": "JMC1P",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 234.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_JMC1P_JMC1P_0_Img_25361357.webp"
+   },
+   {
+    "key": "mpn-rp001230898",
+    "name": "16 GB, PC3-12800R-11, divkāršs rangs",
+    "offers": [
+     {
+      "title": "16 GB, PC3-12800R-11, divkāršs rangs",
+      "price": 50.0,
+      "url": "https://www.m79.lv/p/products/698563/Operativa+atmina+(RAM)/Hewlett+Packard+Ente/RP001230898",
+      "shop_sku": "698563",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001230898_RP001230898_0_Img_9395533.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001230898_RP001230898_0_Img_9395533.webp",
+      "mpn": "RP001230898",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 50.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001230898_RP001230898_0_Img_9395533.webp"
+   },
+   {
+    "key": "mpn-psd416g24002s",
+    "name": "16GB 2400MHz SO-DIMM DDR4 PSD416G24002S",
+    "offers": [
+     {
+      "title": "16GB 2400MHz SO-DIMM DDR4 PSD416G24002S",
+      "price": 111.0,
+      "url": "https://www.m79.lv/p/products/104033/Operativa+atmina+(RAM)/Patriot+Memory/PSD416G24002S",
+      "shop_sku": "104033",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Patriot_MemoryPSD416G24002S_1040330.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Patriot_MemoryPSD416G24002S_1040330.webp",
+      "mpn": "PSD416G24002S",
+      "shop": "m79",
+      "brand": "Patriot"
+     }
+    ],
+    "min_price": 111.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Patriot_MemoryPSD416G24002S_1040330.webp"
+   },
+   {
+    "key": "mpn-om16g43200so2rx8ne12",
+    "name": "16GB 3200MHz SODIMM 2RX8 Non-ECC 1.2V",
+    "offers": [
+     {
+      "title": "16GB 3200MHz SODIMM 2RX8 Non-ECC 1.2V",
+      "price": 195.0,
+      "url": "https://www.m79.lv/p/products/499619/Operativa+atmina+(RAM)/Origin+Storage/OM16G43200SO2RX8NE12",
+      "shop_sku": "499619",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Origin_StorageOM16G43200SO2RX8NE12_4996190.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Origin_StorageOM16G43200SO2RX8NE12_4996190.webp",
+      "mpn": "OM16G43200SO2RX8NE12",
+      "shop": "m79",
+      "brand": "Origin Storage"
+     }
+    ],
+    "min_price": 195.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Origin_StorageOM16G43200SO2RX8NE12_4996190.webp"
+   },
+   {
+    "key": "mpn-ktdpe432d816g",
+    "name": "16GB DDR4 3200MHz DIMM KTD-PE432D8/16G",
+    "offers": [
+     {
+      "title": "16GB DDR4 3200MHz DIMM KTD-PE432D8/16G",
+      "price": 779.0,
+      "url": "https://www.m79.lv/p/products/170725/Operativa+atmina+(RAM)/Kingston+Technology/KTD-PE432D8=16G",
+      "shop_sku": "170725",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Kingston_TechnologyKTD-PE432D8_16G_1707250.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Kingston_TechnologyKTD-PE432D8_16G_1707250.webp",
+      "mpn": "KTD-PE432D8/16G",
+      "shop": "m79",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 779.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Kingston_TechnologyKTD-PE432D8_16G_1707250.webp"
+   },
+   {
+    "key": "mpn-rp001231495",
+    "name": "32 GB (1 x 32 GB) četrpakāpju atmiņa x4",
+    "offers": [
+     {
+      "title": "32 GB (1 x 32 GB) četrpakāpju atmiņa x4",
+      "price": 72.0,
+      "url": "https://www.m79.lv/p/products/692679/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001231495",
+      "shop_sku": "692679",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001231495_RP001231495_0_Img_9180553.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001231495_RP001231495_0_Img_9180553.webp",
+      "mpn": "RP001231495",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 72.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001231495_RP001231495_0_Img_9180553.webp"
+   },
+   {
+    "key": "mpn-rp001231398",
+    "name": "32 GB (1 x 32 GB) četrpakāpju atmiņa x4",
+    "offers": [
+     {
+      "title": "32 GB (1 x 32 GB) četrpakāpju atmiņa x4",
+      "price": 72.0,
+      "url": "https://www.m79.lv/p/products/695116/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001231398",
+      "shop_sku": "695116",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001231398_RP001231398_0_Img_9180553.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001231398_RP001231398_0_Img_9180553.webp",
+      "mpn": "RP001231398",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 72.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001231398_RP001231398_0_Img_9180553.webp"
+   },
+   {
+    "key": "mpn-rp001230572",
+    "name": "32 GB 4Rx4 PC3L-10600L-9",
+    "offers": [
+     {
+      "title": "32 GB 4Rx4 PC3L-10600L-9",
+      "price": 91.0,
+      "url": "https://www.m79.lv/p/products/687980/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001230572",
+      "shop_sku": "687980",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "RP001230572",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 91.0,
+    "shop_count": 1,
+    "image": null
+   },
+   {
+    "key": "mpn-p6fh5",
+    "name": "32 GB, SODIMM, nebuferēts",
+    "offers": [
+     {
+      "title": "32 GB, SODIMM, nebuferēts",
+      "price": 662.0,
+      "url": "https://www.m79.lv/p/products/694555/Operativa+atmina+(RAM)/Dell/P6FH5",
+      "shop_sku": "694555",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_P6FH5_W125717687_0_Img_25715841.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Dell_P6FH5_W125717687_0_Img_25715841.webp",
+      "mpn": "P6FH5",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 662.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_P6FH5_W125717687_0_Img_25715841.webp"
+   },
+   {
+    "key": "mpn-p64634001",
+    "name": "32GB HPE MEM 2Rx8 4800MHz UDIMM",
+    "offers": [
+     {
+      "title": "32GB HPE MEM 2Rx8 4800MHz UDIMM",
+      "price": 1743.0,
+      "url": "https://www.m79.lv/p/products/606134/Operativa+atmina+(RAM)/HPE/P64634-001",
+      "shop_sku": "606134",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/HPEP64634-001_6061340.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/HPEP64634-001_6061340.webp",
+      "mpn": "P64634-001",
+      "shop": "m79",
+      "brand": "HP"
+     }
+    ],
+    "min_price": 1743.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/HPEP64634-001_6061340.webp"
+   },
+   {
+    "key": "mpn-rp001231439",
+    "name": "4 GB 1RX4 PC3L12800R11 atmiņa",
+    "offers": [
+     {
+      "title": "4 GB 1RX4 PC3L12800R11 atmiņa",
+      "price": 22.0,
+      "url": "https://www.m79.lv/p/products/688503/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001231439",
+      "shop_sku": "688503",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "RP001231439",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 22.0,
+    "shop_count": 1,
+    "image": null
+   },
+   {
+    "key": "mpn-1wt39",
+    "name": "4 GB DDR3L DIMM atmiņas modulis",
+    "offers": [
+     {
+      "title": "4 GB DDR3L DIMM atmiņas modulis",
+      "price": 52.0,
+      "url": "https://www.m79.lv/p/products/691360/Operativa+atmina+(RAM)/Dell/1WT39",
+      "shop_sku": "691360",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/default/Dell1WT39_6913600.webp",
+      "image_fb": null,
+      "mpn": "1WT39",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 52.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/default/Dell1WT39_6913600.webp"
+   },
+   {
+    "key": "mpn-1100670",
+    "name": "4 GB DDR3L SODIMM atmiņa",
+    "offers": [
+     {
+      "title": "4 GB DDR3L SODIMM atmiņa",
+      "price": 78.0,
+      "url": "https://www.m79.lv/p/products/691013/Operativa+atmina+(RAM)/Lenovo/1100670",
+      "shop_sku": "691013",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Lenovo_MEMORY_Mic_R_D9PFJ_4GB_D3-1600_13317550_0_13317550_0_i1064.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/f790405f_Lenovo_MEMORY_Mic_R_D9PFJ_4GB_D3-1600_13317550_0_13317550_0_i1064.webp",
+      "mpn": "1100670",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 78.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Lenovo_MEMORY_Mic_R_D9PFJ_4GB_D3-1600_13317550_0_13317550_0_i1064.webp"
+   },
+   {
+    "key": "mpn-rp001224784",
+    "name": "4 GB FBD PC2-5300 2x2 GB komplekts iekšējais",
+    "offers": [
+     {
+      "title": "4 GB FBD PC2-5300 2x2 GB komplekts iekšējais",
+      "price": 13.5,
+      "url": "https://www.m79.lv/p/products/692918/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001224784",
+      "shop_sku": "692918",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001224784_RP001224784_0_Img_9539551.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001224784_RP001224784_0_Img_9539551.webp",
+      "mpn": "RP001224784",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 13.5,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001224784_RP001224784_0_Img_9539551.webp"
+   },
+   {
+    "key": "mpn-rp000121079",
+    "name": "4 GB PC3-10600 (DDR3-1333)",
+    "offers": [
+     {
+      "title": "4 GB PC3-10600 (DDR3-1333)",
+      "price": 22.0,
+      "url": "https://www.m79.lv/p/products/689006/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP000121079",
+      "shop_sku": "689006",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP000121079_RP000121079_0_Img_9109634.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP000121079_RP000121079_0_Img_9109634.webp",
+      "mpn": "RP000121079",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 22.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP000121079_RP000121079_0_Img_9109634.webp"
+   },
+   {
+    "key": "mpn-rp000124870",
+    "name": "4 GB PC3-10600, CL9 bez ECC",
+    "offers": [
+     {
+      "title": "4 GB PC3-10600, CL9 bez ECC",
+      "price": 54.0,
+      "url": "https://www.m79.lv/p/products/688263/Operativa+atmina+(RAM)/HP/RP000124870",
+      "shop_sku": "688263",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_HP_RP000124870_RP000124870_0_Img_24926723.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_HP_RP000124870_RP000124870_0_Img_24926723.webp",
+      "mpn": "RP000124870",
+      "shop": "m79",
+      "brand": "HP"
+     }
+    ],
+    "min_price": 54.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_HP_RP000124870_RP000124870_0_Img_24926723.webp"
+   },
+   {
+    "key": "mpn-rp001229428",
+    "name": "5112 MB DDR3 244 kontaktu atmiņa",
+    "offers": [
+     {
+      "title": "5112 MB DDR3 244 kontaktu atmiņa",
+      "price": 21.0,
+      "url": "https://www.m79.lv/p/products/695388/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001229428",
+      "shop_sku": "695388",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001229428_RP001229428_0_Img_24924913.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001229428_RP001229428_0_Img_24924913.webp",
+      "mpn": "RP001229428",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 21.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001229428_RP001229428_0_Img_24924913.webp"
+   },
+   {
+    "key": "mpn-1100943",
+    "name": "8 GB 1600 nādijs mm atmiņa",
+    "offers": [
+     {
+      "title": "8 GB 1600 nādijs mm atmiņa",
+      "price": 143.0,
+      "url": "https://www.m79.lv/p/products/698696/Operativa+atmina+(RAM)/Lenovo/1100943",
+      "shop_sku": "698696",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_1100943_1100943_0_Img_7852640.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_1100943_1100943_0_Img_7852640.webp",
+      "mpn": "1100943",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 143.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_1100943_1100943_0_Img_7852640.webp"
+   },
+   {
+    "key": "mpn-5m30l20981",
+    "name": "8 GB DDR3L 1600 (PCS12800)",
+    "offers": [
+     {
+      "title": "8 GB DDR3L 1600 (PCS12800)",
+      "price": 143.0,
+      "url": "https://www.m79.lv/p/products/686725/Operativa+atmina+(RAM)/Lenovo/5M30L20981",
+      "shop_sku": "686725",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30L20981_5M30L20981_0_Img_7852640.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_5M30L20981_5M30L20981_0_Img_7852640.webp",
+      "mpn": "5M30L20981",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 143.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30L20981_5M30L20981_0_Img_7852640.webp"
+   },
+   {
+    "key": "mpn-sm30f31418",
+    "name": "8 GB DDR3L 1600 (PCS12800)",
+    "offers": [
+     {
+      "title": "8 GB DDR3L 1600 (PCS12800)",
+      "price": 143.0,
+      "url": "https://www.m79.lv/p/products/688475/Operativa+atmina+(RAM)/Lenovo/SM30F31418",
+      "shop_sku": "688475",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_SM30F31418_SM30F31418_0_Img_7852640.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_SM30F31418_SM30F31418_0_Img_7852640.webp",
+      "mpn": "SM30F31418",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 143.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_SM30F31418_SM30F31418_0_Img_7852640.webp"
+   },
+   {
+    "key": "mpn-5m30k59785",
+    "name": "8 GB DDR3L 1600 (PCS12800)",
+    "offers": [
+     {
+      "title": "8 GB DDR3L 1600 (PCS12800)",
+      "price": 143.0,
+      "url": "https://www.m79.lv/p/products/693184/Operativa+atmina+(RAM)/Lenovo/5M30K59785",
+      "shop_sku": "693184",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30K59785_5M30K59785_0_Img_7852640.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_5M30K59785_5M30K59785_0_Img_7852640.webp",
+      "mpn": "5M30K59785",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 143.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30K59785_5M30K59785_0_Img_7852640.webp"
+   },
+   {
+    "key": "mpn-5m30k59783",
+    "name": "8 GB DDR3L 1600 (PCS12800)",
+    "offers": [
+     {
+      "title": "8 GB DDR3L 1600 (PCS12800)",
+      "price": 144.0,
+      "url": "https://www.m79.lv/p/products/693504/Operativa+atmina+(RAM)/Lenovo/5M30K59783",
+      "shop_sku": "693504",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30K59783_5M30K59783_0_Img_7852640.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Lenovo_5M30K59783_5M30K59783_0_Img_7852640.webp",
+      "mpn": "5M30K59783",
+      "shop": "m79",
+      "brand": "Lenovo"
+     }
+    ],
+    "min_price": 144.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Lenovo_5M30K59783_5M30K59783_0_Img_7852640.webp"
+   },
+   {
+    "key": "mpn-krvfx",
+    "name": "8 GB DDR4 UDIMM atmiņas modulis",
+    "offers": [
+     {
+      "title": "8 GB DDR4 UDIMM atmiņas modulis",
+      "price": 253.0,
+      "url": "https://www.m79.lv/p/products/696418/Operativa+atmina+(RAM)/Dell/KRVFX",
+      "shop_sku": "696418",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_KRVFX_W126334980_0_Img_37204836.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Dell_KRVFX_W126334980_0_Img_37204836.webp",
+      "mpn": "KRVFX",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 253.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_KRVFX_W126334980_0_Img_37204836.webp"
+   },
+   {
+    "key": "mpn-rp001226827",
+    "name": "8 GB FBD PC2-5300 2x4 GB LP komplekts",
+    "offers": [
+     {
+      "title": "8 GB FBD PC2-5300 2x4 GB LP komplekts",
+      "price": 42.0,
+      "url": "https://www.m79.lv/p/products/695712/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001226827",
+      "shop_sku": "695712",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001226827_RP001226827_0_Img_9539554.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001226827_RP001226827_0_Img_9539554.webp",
+      "mpn": "RP001226827",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 42.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001226827_RP001226827_0_Img_9539554.webp"
+   },
+   {
+    "key": "mpn-rp001224786",
+    "name": "8 GB FBD PC2-5300 2x4 GB komplekts",
+    "offers": [
+     {
+      "title": "8 GB FBD PC2-5300 2x4 GB komplekts",
+      "price": 42.0,
+      "url": "https://www.m79.lv/p/products/695373/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001224786",
+      "shop_sku": "695373",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001224786_RP001224786_0_Img_9539554.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001224786_RP001224786_0_Img_9539554.webp",
+      "mpn": "RP001224786",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 42.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001224786_RP001224786_0_Img_9539554.webp"
+   },
+   {
+    "key": "mpn-rp001224785",
+    "name": "8 GB FBD PC2-5300 2x4 GB komplekts",
+    "offers": [
+     {
+      "title": "8 GB FBD PC2-5300 2x4 GB komplekts",
+      "price": 42.0,
+      "url": "https://www.m79.lv/p/products/695696/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001224785",
+      "shop_sku": "695696",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001224785_RP001224785_0_Img_9539554.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001224785_RP001224785_0_Img_9539554.webp",
+      "mpn": "RP001224785",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 42.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001224785_RP001224785_0_Img_9539554.webp"
+   },
+   {
+    "key": "mpn-rp001231177",
+    "name": "8 GB PC3 12800R 512 x 4 IPL",
+    "offers": [
+     {
+      "title": "8 GB PC3 12800R 512 x 4 IPL",
+      "price": 22.0,
+      "url": "https://www.m79.lv/p/products/695103/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001231177",
+      "shop_sku": "695103",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001231177_RP001231177_0_Img_24927459.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001231177_RP001231177_0_Img_24927459.webp",
+      "mpn": "RP001231177",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 22.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001231177_RP001231177_0_Img_24927459.webp"
+   },
+   {
+    "key": "mpn-rp001228987",
+    "name": "8 GB divkāršā ranga",
+    "offers": [
+     {
+      "title": "8 GB divkāršā ranga",
+      "price": 40.0,
+      "url": "https://www.m79.lv/p/products/695200/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001228987",
+      "shop_sku": "695200",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001228987_RP001228987_0_Img_9250012.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001228987_RP001228987_0_Img_9250012.webp",
+      "mpn": "RP001228987",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 40.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001228987_RP001228987_0_Img_9250012.webp"
+   },
+   {
+    "key": "mpn-rp001228981",
+    "name": "8 GB divkāršā ranga",
+    "offers": [
+     {
+      "title": "8 GB divkāršā ranga",
+      "price": 40.0,
+      "url": "https://www.m79.lv/p/products/695570/Operativa+atmina+(RAM)/Hewlett+Packard+Ente/RP001228981",
+      "shop_sku": "695570",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001228981_RP001228981_0_Img_9250012.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP001228981_RP001228981_0_Img_9250012.webp",
+      "mpn": "RP001228981",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 40.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP001228981_RP001228981_0_Img_9250012.webp"
+   },
+   {
+    "key": "mpn-rp000125601",
+    "name": "8 GB divpakāpju PC3-10600 reģistrators",
+    "offers": [
+     {
+      "title": "8 GB divpakāpju PC3-10600 reģistrators",
+      "price": 25.0,
+      "url": "https://www.m79.lv/p/products/692434/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP000125601",
+      "shop_sku": "692434",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP000125601_RP000125601_0_Img_9466129.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_Hewlett_Packard_Enterprise_RP000125601_RP000125601_0_Img_9466129.webp",
+      "mpn": "RP000125601",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 25.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Hewlett_Packard_Enterprise_RP000125601_RP000125601_0_Img_9466129.webp"
+   },
+   {
+    "key": "mpn-rp001230568",
+    "name": "8 GB, PC3L-10600R-9, divkāršs rangs",
+    "offers": [
+     {
+      "title": "8 GB, PC3L-10600R-9, divkāršs rangs",
+      "price": 26.0,
+      "url": "https://www.m79.lv/p/products/694562/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001230568",
+      "shop_sku": "694562",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "RP001230568",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 26.0,
+    "shop_count": 1,
+    "image": null
+   },
+   {
+    "key": "mpn-rp001229949",
+    "name": "8GB 2RX8 PC3L10600E9 komplekts",
+    "offers": [
+     {
+      "title": "8GB 2RX8 PC3L10600E9 komplekts",
+      "price": 84.0,
+      "url": "https://www.m79.lv/p/products/694568/Operativa+atmina+(RAM)/Hewlett+Packard+Enterprise/RP001229949",
+      "shop_sku": "694568",
+      "in_stock": false,
+      "image": null,
+      "image_fb": null,
+      "mpn": "RP001229949",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 84.0,
+    "shop_count": 1,
+    "image": null
+   },
+   {
     "key": "mpn-ad5s560016gs",
     "name": "ADATA 16GB DDR5 5600MHz SO-DIMM",
     "offers": [
@@ -38039,6 +38932,1759 @@
     "min_price": 645.82,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/crucial-pro-32gb-ddr5-5600-udimm-cl46-16gbit.spm.8107597-m1Z.jpeg"
+   },
+   {
+    "key": "mpn-00d4970mm",
+    "name": "CoreParts 00D4970-MM atmiņas modulis 16 GB 1 x",
+    "offers": [
+     {
+      "title": "CoreParts 00D4970-MM atmiņas modulis 16 GB 1 x",
+      "price": 76.0,
+      "url": "https://www.m79.lv/p/products/487960/Operativa+atmina+(RAM)/CoreParts/00D4970-MM",
+      "shop_sku": "487960",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_00D4970-MM_00D4970-MM_0_Img_26568550.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_00D4970-MM_00D4970-MM_0_Img_26568550.webp",
+      "mpn": "00D4970-MM",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 76.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_00D4970-MM_00D4970-MM_0_Img_26568550.webp"
+   },
+   {
+    "key": "mpn-46c7538mm",
+    "name": "CoreParts 46C7538-MM atmiņas modulis 8 GB 2 x 4",
+    "offers": [
+     {
+      "title": "CoreParts 46C7538-MM atmiņas modulis 8 GB 2 x 4",
+      "price": 43.0,
+      "url": "https://www.m79.lv/p/products/671860/Operativa+atmina+(RAM)/CoreParts/46C7538-MM",
+      "shop_sku": "671860",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CoreParts46C7538-MM_6718600.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CoreParts46C7538-MM_6718600.webp",
+      "mpn": "46C7538-MM",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 43.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CoreParts46C7538-MM_6718600.webp"
+   },
+   {
+    "key": "mpn-fru03t6808mm",
+    "name": "CoreParts FRU03T6808-MM atmiņas modulis 8 GB 1",
+    "offers": [
+     {
+      "title": "CoreParts FRU03T6808-MM atmiņas modulis 8 GB 1",
+      "price": 64.0,
+      "url": "https://www.m79.lv/p/products/600740/Operativa+atmina+(RAM)/CoreParts/FRU03T6808-MM",
+      "shop_sku": "600740",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_FRU03T6808-MM_FRU03T6808-MM_0_Img_26303497.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_FRU03T6808-MM_FRU03T6808-MM_0_Img_26303497.webp",
+      "mpn": "FRU03T6808-MM",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 64.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_FRU03T6808-MM_FRU03T6808-MM_0_Img_26303497.webp"
+   },
+   {
+    "key": "mpn-mma10738gb",
+    "name": "CoreParts MMA1073/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMA1073/8GB atmiņas modulis 1 x 8 GB",
+      "price": 77.0,
+      "url": "https://www.m79.lv/p/products/695968/Operativa+atmina+(RAM)/CoreParts/MMA1073=8GB",
+      "shop_sku": "695968",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMA1073_8GB_MMA1073_8GB_0_Img_26571485.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMA1073_8GB_MMA1073_8GB_0_Img_26571485.webp",
+      "mpn": "MMA1073/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 77.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMA1073_8GB_MMA1073_8GB_0_Img_26571485.webp"
+   },
+   {
+    "key": "mpn-mmd18371024",
+    "name": "CoreParts MMD1837/1024 atmiņas modulis 1 GB 1 x",
+    "offers": [
+     {
+      "title": "CoreParts MMD1837/1024 atmiņas modulis 1 GB 1 x",
+      "price": 19.7,
+      "url": "https://www.m79.lv/p/products/689790/Operativa+atmina+(RAM)/CoreParts/MMD1837=1024",
+      "shop_sku": "689790",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD1837_1024_6897900.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMD1837_1024_6897900.webp",
+      "mpn": "MMD1837/1024",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 19.7,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD1837_1024_6897900.webp"
+   },
+   {
+    "key": "mpn-mmd26044gb",
+    "name": "CoreParts MMD2604/4GB atmiņas modulis DDR3 1600",
+    "offers": [
+     {
+      "title": "CoreParts MMD2604/4GB atmiņas modulis DDR3 1600",
+      "price": 25.0,
+      "url": "https://www.m79.lv/p/products/694125/Operativa+atmina+(RAM)/CoreParts/MMD2604=4GB",
+      "shop_sku": "694125",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD2604_4GB_6941250.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMD2604_4GB_6941250.webp",
+      "mpn": "MMD2604/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 25.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD2604_4GB_6941250.webp"
+   },
+   {
+    "key": "mpn-mmd26228gb",
+    "name": "CoreParts MMD2622/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMD2622/8GB atmiņas modulis 1 x 8 GB",
+      "price": 55.0,
+      "url": "https://www.m79.lv/p/products/694123/Operativa+atmina+(RAM)/CoreParts/MMD2622=8GB",
+      "shop_sku": "694123",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD2622_8GB_6941230.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMD2622_8GB_6941230.webp",
+      "mpn": "MMD2622/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 55.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD2622_8GB_6941230.webp"
+   },
+   {
+    "key": "mpn-mmd26292gb",
+    "name": "CoreParts MMD2629/2GB atmiņas modulis 2 x 1 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMD2629/2GB atmiņas modulis 2 x 1 GB",
+      "price": 27.0,
+      "url": "https://www.m79.lv/p/products/696199/Operativa+atmina+(RAM)/CoreParts/MMD2629=2GB",
+      "shop_sku": "696199",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD2629_2GB_6961990.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMD2629_2GB_6961990.webp",
+      "mpn": "MMD2629/2GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 27.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD2629_2GB_6961990.webp"
+   },
+   {
+    "key": "mpn-mmd87804gb",
+    "name": "CoreParts MMD8780/4GB atmiņas modulis DDR2 667",
+    "offers": [
+     {
+      "title": "CoreParts MMD8780/4GB atmiņas modulis DDR2 667",
+      "price": 30.0,
+      "url": "https://www.m79.lv/p/products/627083/Operativa+atmina+(RAM)/CoreParts/MMD8780=4GB",
+      "shop_sku": "627083",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD8780_4GB_6270830.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMD8780_4GB_6270830.webp",
+      "mpn": "MMD8780/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 30.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMD8780_4GB_6270830.webp"
+   },
+   {
+    "key": "mpn-mmd880416gb",
+    "name": "CoreParts MMD8804/16GB atmiņas modulis DDR3L 16",
+    "offers": [
+     {
+      "title": "CoreParts MMD8804/16GB atmiņas modulis DDR3L 16",
+      "price": 75.0,
+      "url": "https://www.m79.lv/p/products/487279/Operativa+atmina+(RAM)/CoreParts/MMD8804=16GB",
+      "shop_sku": "487279",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMD8804_16GB_MMD8804_16GB_0_Img_26568550.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMD8804_16GB_MMD8804_16GB_0_Img_26568550.webp",
+      "mpn": "MMD8804/16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 75.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMD8804_16GB_MMD8804_16GB_0_Img_26568550.webp"
+   },
+   {
+    "key": "mpn-mmde00216gb",
+    "name": "CoreParts MMDE002-16 GB atmiņas modulis 1 x 16",
+    "offers": [
+     {
+      "title": "CoreParts MMDE002-16 GB atmiņas modulis 1 x 16",
+      "price": 76.0,
+      "url": "https://www.m79.lv/p/products/392280/Operativa+atmina+(RAM)/CoreParts/MMDE002-16GB",
+      "shop_sku": "392280",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMDE002-16GB_MMDE002-16GB_0_Img_26300981.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMDE002-16GB_MMDE002-16GB_0_Img_26300981.webp",
+      "mpn": "MMDE002-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 76.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMDE002-16GB_MMDE002-16GB_0_Img_26300981.webp"
+   },
+   {
+    "key": "mpn-mmde0198gb",
+    "name": "CoreParts MMDE019-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMDE019-8GB atmiņas modulis 1 x 8 GB",
+      "price": 53.0,
+      "url": "https://www.m79.lv/p/products/392264/Operativa+atmina+(RAM)/CoreParts/MMDE019-8GB",
+      "shop_sku": "392264",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMDE019-8GB_MMDE019-8GB_0_Img_26571584.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMDE019-8GB_MMDE019-8GB_0_Img_26571584.webp",
+      "mpn": "MMDE019-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 53.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMDE019-8GB_MMDE019-8GB_0_Img_26571584.webp"
+   },
+   {
+    "key": "mpn-mmde02016gb",
+    "name": "CoreParts MMDE020-16 GB atmiņas modulis 1 x 16",
+    "offers": [
+     {
+      "title": "CoreParts MMDE020-16 GB atmiņas modulis 1 x 16",
+      "price": 168.0,
+      "url": "https://www.m79.lv/p/products/483700/Operativa+atmina+(RAM)/CoreParts/MMDE020-16GB",
+      "shop_sku": "483700",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE020-16GB_4837000.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMDE020-16GB_4837000.webp",
+      "mpn": "MMDE020-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 168.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE020-16GB_4837000.webp"
+   },
+   {
+    "key": "mpn-mmde0368gb",
+    "name": "CoreParts MMDE036-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMDE036-8GB atmiņas modulis 1 x 8 GB",
+      "price": 102.0,
+      "url": "https://www.m79.lv/p/products/598586/Operativa+atmina+(RAM)/CoreParts/MMDE036-8GB",
+      "shop_sku": "598586",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE036-8GB_5985860.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMDE036-8GB_5985860.webp",
+      "mpn": "MMDE036-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 102.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE036-8GB_5985860.webp"
+   },
+   {
+    "key": "mpn-mmde0424gb",
+    "name": "CoreParts MMDE042-4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMDE042-4GB atmiņas modulis 1 x 4 GB",
+      "price": 63.0,
+      "url": "https://www.m79.lv/p/products/689458/Operativa+atmina+(RAM)/CoreParts/MMDE042-4GB",
+      "shop_sku": "689458",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE042-4GB_6894580.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMDE042-4GB_6894580.webp",
+      "mpn": "MMDE042-4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 63.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE042-4GB_6894580.webp"
+   },
+   {
+    "key": "mpn-mmde04332gb",
+    "name": "CoreParts MMDE043-32GB atmiņas modulis 1 x 32 G",
+    "offers": [
+     {
+      "title": "CoreParts MMDE043-32GB atmiņas modulis 1 x 32 G",
+      "price": 338.0,
+      "url": "https://www.m79.lv/p/products/395958/Operativa+atmina+(RAM)/CoreParts/MMDE043-32GB",
+      "shop_sku": "395958",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE043-32GB_3959580.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMDE043-32GB_3959580.webp",
+      "mpn": "MMDE043-32GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 338.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE043-32GB_3959580.webp"
+   },
+   {
+    "key": "mpn-mmde05232gb",
+    "name": "CoreParts MMDE052-32 GB atmiņas modulis 1 x 32",
+    "offers": [
+     {
+      "title": "CoreParts MMDE052-32 GB atmiņas modulis 1 x 32",
+      "price": 421.0,
+      "url": "https://www.m79.lv/p/products/488164/Operativa+atmina+(RAM)/CoreParts/MMDE052-32GB",
+      "shop_sku": "488164",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE052-32GB_4881640.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMDE052-32GB_4881640.webp",
+      "mpn": "MMDE052-32GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 421.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE052-32GB_4881640.webp"
+   },
+   {
+    "key": "mpn-mmde05516gb",
+    "name": "CoreParts MMDE055/16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMDE055/16GB atmiņas modulis 1 x 16 G",
+      "price": 230.0,
+      "url": "https://www.m79.lv/p/products/496341/Operativa+atmina+(RAM)/CoreParts/MMDE055=16GB",
+      "shop_sku": "496341",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE055_16GB_4963410.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMDE055_16GB_4963410.webp",
+      "mpn": "MMDE055/16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 230.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMDE055_16GB_4963410.webp"
+   },
+   {
+    "key": "mpn-mmde06132gb",
+    "name": "CoreParts MMDE061-32GB atmiņas modulis 1 x 32 G",
+    "offers": [
+     {
+      "title": "CoreParts MMDE061-32GB atmiņas modulis 1 x 32 G",
+      "price": 339.0,
+      "url": "https://www.m79.lv/p/products/512098/Operativa+atmina+(RAM)/CoreParts/MMDE061-32GB",
+      "shop_sku": "512098",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMDE061-32GB_W128433070_0_Img_26300999.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMDE061-32GB_W128433070_0_Img_26300999.webp",
+      "mpn": "MMDE061-32GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 339.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMDE061-32GB_W128433070_0_Img_26300999.webp"
+   },
+   {
+    "key": "mpn-mmg10652g",
+    "name": "CoreParts MMG1065/2G atmiņas modulis 2 GB 2 x 1",
+    "offers": [
+     {
+      "title": "CoreParts MMG1065/2G atmiņas modulis 2 GB 2 x 1",
+      "price": 27.0,
+      "url": "https://www.m79.lv/p/products/534883/Operativa+atmina+(RAM)/CoreParts/MMG1065=2G",
+      "shop_sku": "534883",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG1065_2G_5348830.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMG1065_2G_5348830.webp",
+      "mpn": "MMG1065/2G",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 27.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG1065_2G_5348830.webp"
+   },
+   {
+    "key": "mpn-mmg23598gb",
+    "name": "CoreParts MMG2359/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMG2359/8GB atmiņas modulis 1 x 8 GB",
+      "price": 25.0,
+      "url": "https://www.m79.lv/p/products/506414/Operativa+atmina+(RAM)/CoreParts/MMG2359=8GB",
+      "shop_sku": "506414",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMG2359_8GB_MMG2359_8GB_0_Img_26568550.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMG2359_8GB_MMG2359_8GB_0_Img_26568550.webp",
+      "mpn": "MMG2359/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 25.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMG2359_8GB_MMG2359_8GB_0_Img_26568550.webp"
+   },
+   {
+    "key": "mpn-mmg24568gb",
+    "name": "CoreParts MMG2456/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMG2456/8GB atmiņas modulis 1 x 8 GB",
+      "price": 55.0,
+      "url": "https://www.m79.lv/p/products/400159/Operativa+atmina+(RAM)/CoreParts/MMG2456=8GB",
+      "shop_sku": "400159",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG2456_8GB_4001590.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMG2456_8GB_4001590.webp",
+      "mpn": "MMG2456/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 55.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG2456_8GB_4001590.webp"
+   },
+   {
+    "key": "mpn-mmg24958gb",
+    "name": "CoreParts MMG2495/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMG2495/8GB atmiņas modulis 1 x 8 GB",
+      "price": 36.0,
+      "url": "https://www.m79.lv/p/products/297394/Operativa+atmina+(RAM)/CoreParts/MMG2495=8GB",
+      "shop_sku": "297394",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG2495_8GB_2973940.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMG2495_8GB_2973940.webp",
+      "mpn": "MMG2495/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 36.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG2495_8GB_2973940.webp"
+   },
+   {
+    "key": "mpn-mmg38604gb",
+    "name": "CoreParts MMG3860/4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMG3860/4GB atmiņas modulis 1 x 4 GB",
+      "price": 72.0,
+      "url": "https://www.m79.lv/p/products/500602/Operativa+atmina+(RAM)/CoreParts/MMG3860=4GB",
+      "shop_sku": "500602",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG3860_4GB_5006020.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMG3860_4GB_5006020.webp",
+      "mpn": "MMG3860/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 72.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG3860_4GB_5006020.webp"
+   },
+   {
+    "key": "mpn-mmg38634gb",
+    "name": "CoreParts MMG3863/4GB atmiņas modulis DDR2 800 MHz",
+    "offers": [
+     {
+      "title": "CoreParts MMG3863/4GB atmiņas modulis DDR2 800 MHz",
+      "price": 36.0,
+      "url": "https://www.m79.lv/p/products/299059/Operativa+atmina+(RAM)/CoreParts/MMG3863=4GB",
+      "shop_sku": "299059",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG3863_4GB_2990590.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMG3863_4GB_2990590.webp",
+      "mpn": "MMG3863/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 36.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMG3863_4GB_2990590.webp"
+   },
+   {
+    "key": "mpn-mmh00438gb",
+    "name": "CoreParts MMH0043/8GB atmiņas modulis 2 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMH0043/8GB atmiņas modulis 2 x 4 GB",
+      "price": 38.0,
+      "url": "https://www.m79.lv/p/products/323681/Operativa+atmina+(RAM)/CoreParts/MMH0043=8GB",
+      "shop_sku": "323681",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH0043_8GB_3236810.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH0043_8GB_3236810.webp",
+      "mpn": "MMH0043/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     },
+     {
+      "title": "dedykowana MicroMemory DDR2, 8 GB, 667 MHz, CL5 (MMH0043/8GB)",
+      "price": 49.99,
+      "url": "https://www.eltek.lv/pamiec-dedykowana-micromemory-ddr2-8-gb-667-mhz-cl5-mmh0043-8gb.3968244.p",
+      "shop_sku": "3968244",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pamiec-dedykowana-micromemory-ddr2-8-gb-667-mhz-cl5-mmh0043-8gb.spm.5771653-m1C.jpeg",
+      "brand_hint": "MICROMEMORY",
+      "shop": "eltek"
+     }
+    ],
+    "min_price": 38.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH0043_8GB_3236810.webp"
+   },
+   {
+    "key": "mpn-mmh10514gb",
+    "name": "CoreParts MMH1051/4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMH1051/4GB atmiņas modulis 1 x 4 GB",
+      "price": 53.0,
+      "url": "https://www.m79.lv/p/products/203374/Operativa+atmina+(RAM)/CoreParts/MMH1051=4GB",
+      "shop_sku": "203374",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH1051_4GB_2033740.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH1051_4GB_2033740.webp",
+      "mpn": "MMH1051/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 53.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH1051_4GB_2033740.webp"
+   },
+   {
+    "key": "mpn-mmh38238gb",
+    "name": "CoreParts MMH3823/8GB atmiņas modulis 4 x 2 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMH3823/8GB atmiņas modulis 4 x 2 GB",
+      "price": 116.0,
+      "url": "https://www.m79.lv/p/products/585870/Operativa+atmina+(RAM)/CoreParts/MMH3823=8GB",
+      "shop_sku": "585870",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH3823_8GB_5858700.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH3823_8GB_5858700.webp",
+      "mpn": "MMH3823/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 116.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH3823_8GB_5858700.webp"
+   },
+   {
+    "key": "mpn-mmh878616gb",
+    "name": "CoreParts MMH8786/16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMH8786/16GB atmiņas modulis 1 x 16 G",
+      "price": 168.0,
+      "url": "https://www.m79.lv/p/products/689360/Operativa+atmina+(RAM)/CoreParts/MMH8786=16GB",
+      "shop_sku": "689360",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH8786_16GB_6893600.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH8786_16GB_6893600.webp",
+      "mpn": "MMH8786/16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 168.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH8786_16GB_6893600.webp"
+   },
+   {
+    "key": "mpn-mmh97138gb",
+    "name": "CoreParts MMH9713/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMH9713/8GB atmiņas modulis 1 x 8 GB",
+      "price": 37.0,
+      "url": "https://www.m79.lv/p/products/390178/Operativa+atmina+(RAM)/CoreParts/MMH9713=8GB",
+      "shop_sku": "390178",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9713_8GB_3901780.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH9713_8GB_3901780.webp",
+      "mpn": "MMH9713/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 37.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9713_8GB_3901780.webp"
+   },
+   {
+    "key": "mpn-mmh97164gb",
+    "name": "CoreParts MMH9716/4GB atmiņas modulis DDR3 1600",
+    "offers": [
+     {
+      "title": "CoreParts MMH9716/4GB atmiņas modulis DDR3 1600",
+      "price": 62.0,
+      "url": "https://www.m79.lv/p/products/505269/Operativa+atmina+(RAM)/CoreParts/MMH9716=4GB",
+      "shop_sku": "505269",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9716_4GB_5052690.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH9716_4GB_5052690.webp",
+      "mpn": "MMH9716/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 62.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9716_4GB_5052690.webp"
+   },
+   {
+    "key": "mpn-mmh97188gb",
+    "name": "CoreParts MMH9718/8GB atmiņas modulis DDR3L 160",
+    "offers": [
+     {
+      "title": "CoreParts MMH9718/8GB atmiņas modulis DDR3L 160",
+      "price": 52.0,
+      "url": "https://www.m79.lv/p/products/593120/Operativa+atmina+(RAM)/CoreParts/MMH9718=8GB",
+      "shop_sku": "593120",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9718_8GB_5931200.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH9718_8GB_5931200.webp",
+      "mpn": "MMH9718/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 52.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9718_8GB_5931200.webp"
+   },
+   {
+    "key": "mpn-mmh97434gb",
+    "name": "CoreParts MMH9743/4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMH9743/4GB atmiņas modulis 1 x 4 GB",
+      "price": 31.0,
+      "url": "https://www.m79.lv/p/products/383786/Operativa+atmina+(RAM)/CoreParts/MMH9743=4GB",
+      "shop_sku": "383786",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9743_4GB_3837860.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH9743_4GB_3837860.webp",
+      "mpn": "MMH9743/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 31.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9743_4GB_3837860.webp"
+   },
+   {
+    "key": "mpn-mmh97448gb",
+    "name": "CoreParts MMH9744/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMH9744/8GB atmiņas modulis 1 x 8 GB",
+      "price": 40.0,
+      "url": "https://www.m79.lv/p/products/305208/Operativa+atmina+(RAM)/CoreParts/MMH9744=8GB",
+      "shop_sku": "305208",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9744_8GB_3052080.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH9744_8GB_3052080.webp",
+      "mpn": "MMH9744/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 40.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9744_8GB_3052080.webp"
+   },
+   {
+    "key": "mpn-mmh976016gb",
+    "name": "CoreParts MMH9760/16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMH9760/16GB atmiņas modulis 1 x 16 G",
+      "price": 230.0,
+      "url": "https://www.m79.lv/p/products/296761/Operativa+atmina+(RAM)/CoreParts/MMH9760=16GB",
+      "shop_sku": "296761",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9760_16GB_2967610.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH9760_16GB_2967610.webp",
+      "mpn": "MMH9760/16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 230.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9760_16GB_2967610.webp"
+   },
+   {
+    "key": "mpn-mmh97628gb",
+    "name": "CoreParts MMH9762/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMH9762/8GB atmiņas modulis 1 x 8 GB",
+      "price": 97.0,
+      "url": "https://www.m79.lv/p/products/696113/Operativa+atmina+(RAM)/CoreParts/MMH9762=8GB",
+      "shop_sku": "696113",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9762_8GB_6961130.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMH9762_8GB_6961130.webp",
+      "mpn": "MMH9762/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 97.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMH9762_8GB_6961130.webp"
+   },
+   {
+    "key": "mpn-mmhpddr300018gb",
+    "name": "CoreParts MMHP-DDR3-0001-8GB atmiņas modulis 1",
+    "offers": [
+     {
+      "title": "CoreParts MMHP-DDR3-0001-8GB atmiņas modulis 1",
+      "price": 64.0,
+      "url": "https://www.m79.lv/p/products/606759/Operativa+atmina+(RAM)/CoreParts/MMHP-DDR3-0001-8GB",
+      "shop_sku": "606759",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP-DDR3-0001-8GB_6067590.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP-DDR3-0001-8GB_6067590.webp",
+      "mpn": "MMHP-DDR3-0001-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 64.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP-DDR3-0001-8GB_6067590.webp"
+   },
+   {
+    "key": "mpn-mmhp0384gb",
+    "name": "CoreParts MMHP038-4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMHP038-4GB atmiņas modulis 1 x 4 GB",
+      "price": 72.0,
+      "url": "https://www.m79.lv/p/products/499049/Operativa+atmina+(RAM)/CoreParts/MMHP038-4GB",
+      "shop_sku": "499049",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP038-4GB_4990490.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP038-4GB_4990490.webp",
+      "mpn": "MMHP038-4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 72.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP038-4GB_4990490.webp"
+   },
+   {
+    "key": "mpn-mmhp0824gb",
+    "name": "CoreParts MMHP082-4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMHP082-4GB atmiņas modulis 1 x 4 GB",
+      "price": 54.0,
+      "url": "https://www.m79.lv/p/products/394953/Operativa+atmina+(RAM)/CoreParts/MMHP082-4GB",
+      "shop_sku": "394953",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP082-4GB_3949530.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP082-4GB_3949530.webp",
+      "mpn": "MMHP082-4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 54.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP082-4GB_3949530.webp"
+   },
+   {
+    "key": "mpn-mmhp11416gb",
+    "name": "CoreParts MMHP114-16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMHP114-16GB atmiņas modulis 1 x 16 G",
+      "price": 167.0,
+      "url": "https://www.m79.lv/p/products/689652/Operativa+atmina+(RAM)/CoreParts/MMHP114-16GB",
+      "shop_sku": "689652",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP114-16GB_6896520.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP114-16GB_6896520.webp",
+      "mpn": "MMHP114-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 167.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP114-16GB_6896520.webp"
+   },
+   {
+    "key": "mpn-mmhp1718gb",
+    "name": "CoreParts MMHP171-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMHP171-8GB atmiņas modulis 1 x 8 GB",
+      "price": 41.0,
+      "url": "https://www.m79.lv/p/products/209324/Operativa+atmina+(RAM)/CoreParts/MMHP171-8GB",
+      "shop_sku": "209324",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP171-8GB_2093240.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP171-8GB_2093240.webp",
+      "mpn": "MMHP171-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 41.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP171-8GB_2093240.webp"
+   },
+   {
+    "key": "mpn-mmhp1778gb",
+    "name": "CoreParts MMHP177-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMHP177-8GB atmiņas modulis 1 x 8 GB",
+      "price": 105.0,
+      "url": "https://www.m79.lv/p/products/693248/Operativa+atmina+(RAM)/CoreParts/MMHP177-8GB",
+      "shop_sku": "693248",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP177-8GB_6932480.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP177-8GB_6932480.webp",
+      "mpn": "MMHP177-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 105.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP177-8GB_6932480.webp"
+   },
+   {
+    "key": "mpn-mmhp1808gb",
+    "name": "CoreParts MMHP180-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMHP180-8GB atmiņas modulis 1 x 8 GB",
+      "price": 99.0,
+      "url": "https://www.m79.lv/p/products/265710/Operativa+atmina+(RAM)/CoreParts/MMHP180-8GB",
+      "shop_sku": "265710",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP180-8GB_2657100.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP180-8GB_2657100.webp",
+      "mpn": "MMHP180-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 99.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP180-8GB_2657100.webp"
+   },
+   {
+    "key": "mpn-mmhp1858gb",
+    "name": "CoreParts MMHP185-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMHP185-8GB atmiņas modulis 1 x 8 GB",
+      "price": 98.0,
+      "url": "https://www.m79.lv/p/products/198670/Operativa+atmina+(RAM)/CoreParts/MMHP185-8GB",
+      "shop_sku": "198670",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP185-8GB_1986700.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP185-8GB_1986700.webp",
+      "mpn": "MMHP185-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 98.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP185-8GB_1986700.webp"
+   },
+   {
+    "key": "mpn-mmhp18816gb",
+    "name": "CoreParts MMHP188-16 GB atmiņas modulis 1 x 16",
+    "offers": [
+     {
+      "title": "CoreParts MMHP188-16 GB atmiņas modulis 1 x 16",
+      "price": 177.0,
+      "url": "https://www.m79.lv/p/products/322104/Operativa+atmina+(RAM)/CoreParts/MMHP188-16GB",
+      "shop_sku": "322104",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP188-16GB_3221040.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP188-16GB_3221040.webp",
+      "mpn": "MMHP188-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 177.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP188-16GB_3221040.webp"
+   },
+   {
+    "key": "mpn-mmhp1958gb",
+    "name": "CoreParts MMHP195-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMHP195-8GB atmiņas modulis 1 x 8 GB",
+      "price": 103.0,
+      "url": "https://www.m79.lv/p/products/508086/Operativa+atmina+(RAM)/CoreParts/MMHP195-8GB",
+      "shop_sku": "508086",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP195-8GB_5080860.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP195-8GB_5080860.webp",
+      "mpn": "MMHP195-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 103.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP195-8GB_5080860.webp"
+   },
+   {
+    "key": "mpn-mmhp23616gb",
+    "name": "CoreParts MMHP236-16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMHP236-16GB atmiņas modulis 1 x 16 G",
+      "price": 387.0,
+      "url": "https://www.m79.lv/p/products/683238/Operativa+atmina+(RAM)/CoreParts/MMHP236-16GB",
+      "shop_sku": "683238",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP236-16GB_6832380.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMHP236-16GB_6832380.webp",
+      "mpn": "MMHP236-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 387.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMHP236-16GB_6832380.webp"
+   },
+   {
+    "key": "mpn-mmi03458gb",
+    "name": "CoreParts MMI0345/8GB atmiņas modulis 2 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMI0345/8GB atmiņas modulis 2 x 4 GB",
+      "price": 43.0,
+      "url": "https://www.m79.lv/p/products/214554/Operativa+atmina+(RAM)/CoreParts/MMI0345=8GB",
+      "shop_sku": "214554",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI0345_8GB_2145540.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMI0345_8GB_2145540.webp",
+      "mpn": "MMI0345/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 43.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI0345_8GB_2145540.webp"
+   },
+   {
+    "key": "mpn-mmi98424gb",
+    "name": "CoreParts MMI9842/4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMI9842/4GB atmiņas modulis 1 x 4 GB",
+      "price": 23.0,
+      "url": "https://www.m79.lv/p/products/688956/Operativa+atmina+(RAM)/CoreParts/MMI9842=4GB",
+      "shop_sku": "688956",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9842_4GB_6889560.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMI9842_4GB_6889560.webp",
+      "mpn": "MMI9842/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 23.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9842_4GB_6889560.webp"
+   },
+   {
+    "key": "mpn-mmi98704gb",
+    "name": "CoreParts MMI9870/4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMI9870/4GB atmiņas modulis 1 x 4 GB",
+      "price": 54.0,
+      "url": "https://www.m79.lv/p/products/298770/Operativa+atmina+(RAM)/CoreParts/MMI9870=4GB",
+      "shop_sku": "298770",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9870_4GB_2987700.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMI9870_4GB_2987700.webp",
+      "mpn": "MMI9870/4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 54.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9870_4GB_2987700.webp"
+   },
+   {
+    "key": "mpn-mmi988832gb",
+    "name": "CoreParts MMI9888/32GB atmiņas modulis DDR3L 10",
+    "offers": [
+     {
+      "title": "CoreParts MMI9888/32GB atmiņas modulis DDR3L 10",
+      "price": 273.0,
+      "url": "https://www.m79.lv/p/products/590363/Operativa+atmina+(RAM)/CoreParts/MMI9888=32GB",
+      "shop_sku": "590363",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9888_32GB_5903630.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMI9888_32GB_5903630.webp",
+      "mpn": "MMI9888/32GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 273.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9888_32GB_5903630.webp"
+   },
+   {
+    "key": "mpn-mmi99038gb",
+    "name": "CoreParts MMI9903/8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMI9903/8GB atmiņas modulis 1 x 8 GB",
+      "price": 55.0,
+      "url": "https://www.m79.lv/p/products/208826/Operativa+atmina+(RAM)/CoreParts/MMI9903=8GB",
+      "shop_sku": "208826",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9903_8GB_2088260.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMI9903_8GB_2088260.webp",
+      "mpn": "MMI9903/8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 55.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMI9903_8GB_2088260.webp"
+   },
+   {
+    "key": "mpn-mmkn0044gb",
+    "name": "CoreParts MMKN004-4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN004-4GB atmiņas modulis 1 x 4 GB",
+      "price": 26.0,
+      "url": "https://www.m79.lv/p/products/543119/Operativa+atmina+(RAM)/CoreParts/MMKN004-4GB",
+      "shop_sku": "543119",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN004-4GB_MMKN004-4GB_0_Img_26301052.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMKN004-4GB_MMKN004-4GB_0_Img_26301052.webp",
+      "mpn": "MMKN004-4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 26.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN004-4GB_MMKN004-4GB_0_Img_26301052.webp"
+   },
+   {
+    "key": "mpn-mmkn0058gb",
+    "name": "CoreParts MMKN005-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN005-8GB atmiņas modulis 1 x 8 GB",
+      "price": 37.0,
+      "url": "https://www.m79.lv/p/products/297078/Operativa+atmina+(RAM)/CoreParts/MMKN005-8GB",
+      "shop_sku": "297078",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN005-8GB_2970780.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN005-8GB_2970780.webp",
+      "mpn": "MMKN005-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 37.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN005-8GB_2970780.webp"
+   },
+   {
+    "key": "mpn-mmkn0074gb",
+    "name": "CoreParts MMKN007-4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN007-4GB atmiņas modulis 1 x 4 GB",
+      "price": 26.0,
+      "url": "https://www.m79.lv/p/products/338348/Operativa+atmina+(RAM)/CoreParts/MMKN007-4GB",
+      "shop_sku": "338348",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN007-4GB_MMKN007-4GB_0_Img_26301055.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMKN007-4GB_MMKN007-4GB_0_Img_26301055.webp",
+      "mpn": "MMKN007-4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 26.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN007-4GB_MMKN007-4GB_0_Img_26301055.webp"
+   },
+   {
+    "key": "mpn-mmkn0108gb",
+    "name": "CoreParts MMKN010-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN010-8GB atmiņas modulis 1 x 8 GB",
+      "price": 37.0,
+      "url": "https://www.m79.lv/p/products/396076/Operativa+atmina+(RAM)/CoreParts/MMKN010-8GB",
+      "shop_sku": "396076",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN010-8GB_3960760.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN010-8GB_3960760.webp",
+      "mpn": "MMKN010-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 37.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN010-8GB_3960760.webp"
+   },
+   {
+    "key": "mpn-mmkn0158gb",
+    "name": "CoreParts MMKN015-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN015-8GB atmiņas modulis 1 x 8 GB",
+      "price": 99.0,
+      "url": "https://www.m79.lv/p/products/508081/Operativa+atmina+(RAM)/CoreParts/MMKN015-8GB",
+      "shop_sku": "508081",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN015-8GB_5080810.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN015-8GB_5080810.webp",
+      "mpn": "MMKN015-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 99.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN015-8GB_5080810.webp"
+   },
+   {
+    "key": "mpn-mmkn0314gb",
+    "name": "CoreParts MMKN031-4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN031-4GB atmiņas modulis 1 x 4 GB",
+      "price": 70.0,
+      "url": "https://www.m79.lv/p/products/604441/Operativa+atmina+(RAM)/CoreParts/MMKN031-4GB",
+      "shop_sku": "604441",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN031-4GB_6044410.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN031-4GB_6044410.webp",
+      "mpn": "MMKN031-4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 70.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN031-4GB_6044410.webp"
+   },
+   {
+    "key": "mpn-mmkn0538gb",
+    "name": "CoreParts MMKN053-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN053-8GB atmiņas modulis 1 x 8 GB",
+      "price": 53.0,
+      "url": "https://www.m79.lv/p/products/395944/Operativa+atmina+(RAM)/CoreParts/MMKN053-8GB",
+      "shop_sku": "395944",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN053-8GB_3959440.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN053-8GB_3959440.webp",
+      "mpn": "MMKN053-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 53.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN053-8GB_3959440.webp"
+   },
+   {
+    "key": "mpn-mmkn0558gb",
+    "name": "CoreParts MMKN055-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN055-8GB atmiņas modulis 1 x 8 GB",
+      "price": 105.0,
+      "url": "https://www.m79.lv/p/products/501248/Operativa+atmina+(RAM)/CoreParts/MMKN055-8GB",
+      "shop_sku": "501248",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN055-8GB_5012480.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN055-8GB_5012480.webp",
+      "mpn": "MMKN055-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 105.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN055-8GB_5012480.webp"
+   },
+   {
+    "key": "mpn-mmkn0578gb",
+    "name": "CoreParts MMKN057-8GB atmiņas modulis DDR4 2400",
+    "offers": [
+     {
+      "title": "CoreParts MMKN057-8GB atmiņas modulis DDR4 2400",
+      "price": 67.0,
+      "url": "https://www.m79.lv/p/products/338343/Operativa+atmina+(RAM)/CoreParts/MMKN057-8GB",
+      "shop_sku": "338343",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN057-8GB_3383430.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN057-8GB_3383430.webp",
+      "mpn": "MMKN057-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 67.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN057-8GB_3383430.webp"
+   },
+   {
+    "key": "mpn-mmkn0648gb",
+    "name": "CoreParts MMKN064-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN064-8GB atmiņas modulis 1 x 8 GB",
+      "price": 104.0,
+      "url": "https://www.m79.lv/p/products/503016/Operativa+atmina+(RAM)/CoreParts/MMKN064-8GB",
+      "shop_sku": "503016",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN064-8GB_5030160.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN064-8GB_5030160.webp",
+      "mpn": "MMKN064-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 104.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN064-8GB_5030160.webp"
+   },
+   {
+    "key": "mpn-mmkn07816gb",
+    "name": "CoreParts MMKN078-16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMKN078-16GB atmiņas modulis 1 x 16 G",
+      "price": 273.0,
+      "url": "https://www.m79.lv/p/products/308437/Operativa+atmina+(RAM)/CoreParts/MMKN078-16GB",
+      "shop_sku": "308437",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN078-16GB_MMKN078-16GB_0_Img_26570196.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMKN078-16GB_MMKN078-16GB_0_Img_26570196.webp",
+      "mpn": "MMKN078-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 273.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN078-16GB_MMKN078-16GB_0_Img_26570196.webp"
+   },
+   {
+    "key": "mpn-mmkn09016gb",
+    "name": "CoreParts MMKN090-16 GB atmiņas modulis 1 x 16",
+    "offers": [
+     {
+      "title": "CoreParts MMKN090-16 GB atmiņas modulis 1 x 16",
+      "price": 273.0,
+      "url": "https://www.m79.lv/p/products/308610/Operativa+atmina+(RAM)/CoreParts/MMKN090-16GB",
+      "shop_sku": "308610",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN090-16GB_MMKN090-16GB_0_Img_26301124.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMKN090-16GB_MMKN090-16GB_0_Img_26301124.webp",
+      "mpn": "MMKN090-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 273.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN090-16GB_MMKN090-16GB_0_Img_26301124.webp"
+   },
+   {
+    "key": "mpn-mmkn1134gb",
+    "name": "CoreParts MMKN113-4GB atmiņas modulis 1 x 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMKN113-4GB atmiņas modulis 1 x 4 GB",
+      "price": 63.0,
+      "url": "https://www.m79.lv/p/products/600666/Operativa+atmina+(RAM)/CoreParts/MMKN113-4GB",
+      "shop_sku": "600666",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN113-4GB_MMKN113-4GB_0_Img_26570197.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMKN113-4GB_MMKN113-4GB_0_Img_26570197.webp",
+      "mpn": "MMKN113-4GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 63.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN113-4GB_MMKN113-4GB_0_Img_26570197.webp"
+   },
+   {
+    "key": "mpn-mmkn11516gb",
+    "name": "CoreParts MMKN115-16 GB atmiņas modulis 1 x 16",
+    "offers": [
+     {
+      "title": "CoreParts MMKN115-16 GB atmiņas modulis 1 x 16",
+      "price": 285.0,
+      "url": "https://www.m79.lv/p/products/697777/Operativa+atmina+(RAM)/CoreParts/MMKN115-16GB",
+      "shop_sku": "697777",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN115-16GB_W125824879_0_Img_26570198.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMKN115-16GB_W125824879_0_Img_26570198.webp",
+      "mpn": "MMKN115-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 285.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN115-16GB_W125824879_0_Img_26570198.webp"
+   },
+   {
+    "key": "mpn-mmkn13616gb",
+    "name": "CoreParts MMKN136-16GB atmiņas modulis",
+    "offers": [
+     {
+      "title": "CoreParts MMKN136-16GB atmiņas modulis",
+      "price": 165.0,
+      "url": "https://www.m79.lv/p/products/461768/Operativa+atmina+(RAM)/CoreParts/MMKN136-16GB",
+      "shop_sku": "461768",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN136-16GB_4617680.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMKN136-16GB_4617680.webp",
+      "mpn": "MMKN136-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 165.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMKN136-16GB_4617680.webp"
+   },
+   {
+    "key": "mpn-mmkn14716gb",
+    "name": "CoreParts MMKN147-16 GB atmiņas modulis 1 x 16",
+    "offers": [
+     {
+      "title": "CoreParts MMKN147-16 GB atmiņas modulis 1 x 16",
+      "price": 387.0,
+      "url": "https://www.m79.lv/p/products/492824/Operativa+atmina+(RAM)/CoreParts/MMKN147-16GB",
+      "shop_sku": "492824",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN147-16GB_W128445394_0_Img_32100314.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMKN147-16GB_W128445394_0_Img_32100314.webp",
+      "mpn": "MMKN147-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 387.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMKN147-16GB_W128445394_0_Img_32100314.webp"
+   },
+   {
+    "key": "mpn-mmle00116gb",
+    "name": "CoreParts MMLE001-16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMLE001-16GB atmiņas modulis 1 x 16 G",
+      "price": 76.0,
+      "url": "https://www.m79.lv/p/products/199434/Operativa+atmina+(RAM)/CoreParts/MMLE001-16GB",
+      "shop_sku": "199434",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMLE001-16GB_MMLE001-16GB_0_Img_26570147.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMLE001-16GB_MMLE001-16GB_0_Img_26570147.webp",
+      "mpn": "MMLE001-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 76.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMLE001-16GB_MMLE001-16GB_0_Img_26570147.webp"
+   },
+   {
+    "key": "mpn-mmle04016gb",
+    "name": "CoreParts MMLE040-16GB atmiņas modulis 1 x 16 G",
+    "offers": [
+     {
+      "title": "CoreParts MMLE040-16GB atmiņas modulis 1 x 16 G",
+      "price": 177.0,
+      "url": "https://www.m79.lv/p/products/597952/Operativa+atmina+(RAM)/CoreParts/MMLE040-16GB",
+      "shop_sku": "597952",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMLE040-16GB_5979520.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMLE040-16GB_5979520.webp",
+      "mpn": "MMLE040-16GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 177.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMLE040-16GB_5979520.webp"
+   },
+   {
+    "key": "mpn-mmle0818gb",
+    "name": "CoreParts MMLE081-8GB atmiņas modulis 1 x 8 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMLE081-8GB atmiņas modulis 1 x 8 GB",
+      "price": 105.0,
+      "url": "https://www.m79.lv/p/products/198676/Operativa+atmina+(RAM)/CoreParts/MMLE081-8GB",
+      "shop_sku": "198676",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMLE081-8GB_1986760.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMLE081-8GB_1986760.webp",
+      "mpn": "MMLE081-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 105.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMLE081-8GB_1986760.webp"
+   },
+   {
+    "key": "mpn-mmxapddr4sd0001",
+    "name": "CoreParts MMXAP-DDR4SD0001 atmiņas modulis 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXAP-DDR4SD0001 atmiņas modulis 4 GB",
+      "price": 100.0,
+      "url": "https://www.m79.lv/p/products/315519/Operativa+atmina+(RAM)/CoreParts/MMXAP-DDR4SD0001",
+      "shop_sku": "315519",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXAP-DDR4SD0001_3155190.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMXAP-DDR4SD0001_3155190.webp",
+      "mpn": "MMXAP-DDR4SD0001",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 100.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXAP-DDR4SD0001_3155190.webp"
+   },
+   {
+    "key": "mpn-mmxdeddr2d0001",
+    "name": "CoreParts MMXDE-DDR2D0001 atmiņas modulis 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXDE-DDR2D0001 atmiņas modulis 4 GB",
+      "price": 32.0,
+      "url": "https://www.m79.lv/p/products/497007/Operativa+atmina+(RAM)/CoreParts/MMXDE-DDR2D0001",
+      "shop_sku": "497007",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXDE-DDR2D0001_4970070.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMXDE-DDR2D0001_4970070.webp",
+      "mpn": "MMXDE-DDR2D0001",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 32.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXDE-DDR2D0001_4970070.webp"
+   },
+   {
+    "key": "mpn-mmxhpddr2d0003",
+    "name": "CoreParts MMXHP-DDR2D0003 atmiņas modulis 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXHP-DDR2D0003 atmiņas modulis 4 GB",
+      "price": 33.0,
+      "url": "https://www.m79.lv/p/products/208440/Operativa+atmina+(RAM)/CoreParts/MMXHP-DDR2D0003",
+      "shop_sku": "208440",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXHP-DDR2D0003_2084400.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMXHP-DDR2D0003_2084400.webp",
+      "mpn": "MMXHP-DDR2D0003",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 33.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXHP-DDR2D0003_2084400.webp"
+   },
+   {
+    "key": "mpn-mmxhpddr4d0009",
+    "name": "CoreParts MMXHP-DDR4D0009 atmiņas modulis 16 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXHP-DDR4D0009 atmiņas modulis 16 GB",
+      "price": 200.0,
+      "url": "https://www.m79.lv/p/products/601713/Operativa+atmina+(RAM)/CoreParts/MMXHP-DDR4D0009",
+      "shop_sku": "601713",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4D0009_MMXHP-DDR4D0009_0_Img_26570187.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMXHP-DDR4D0009_MMXHP-DDR4D0009_0_Img_26570187.webp",
+      "mpn": "MMXHP-DDR4D0009",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 200.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4D0009_MMXHP-DDR4D0009_0_Img_26570187.webp"
+   },
+   {
+    "key": "mpn-mmxhpddr4d0011",
+    "name": "CoreParts MMXHP-DDR4D0011 atmiņas modulis 16 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXHP-DDR4D0011 atmiņas modulis 16 GB",
+      "price": 272.0,
+      "url": "https://www.m79.lv/p/products/693725/Operativa+atmina+(RAM)/CoreParts/MMXHP-DDR4D0011",
+      "shop_sku": "693725",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4D0011_MMXHP-DDR4D0011_0_Img_26570196.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMXHP-DDR4D0011_MMXHP-DDR4D0011_0_Img_26570196.webp",
+      "mpn": "MMXHP-DDR4D0011",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 272.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4D0011_MMXHP-DDR4D0011_0_Img_26570196.webp"
+   },
+   {
+    "key": "mpn-mmxhpddr4d0013",
+    "name": "CoreParts MMXHP-DDR4D0013 atmiņas modulis 32 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXHP-DDR4D0013 atmiņas modulis 32 GB",
+      "price": 420.0,
+      "url": "https://www.m79.lv/p/products/695953/Operativa+atmina+(RAM)/CoreParts/MMXHP-DDR4D0013",
+      "shop_sku": "695953",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4D0013_MMXHP-DDR4D0013_0_Img_26301204.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMXHP-DDR4D0013_MMXHP-DDR4D0013_0_Img_26301204.webp",
+      "mpn": "MMXHP-DDR4D0013",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 420.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4D0013_MMXHP-DDR4D0013_0_Img_26301204.webp"
+   },
+   {
+    "key": "mpn-mmxhpddr4d0018",
+    "name": "CoreParts MMXHP-DDR4D0018 atmiņas modulis 16 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXHP-DDR4D0018 atmiņas modulis 16 GB",
+      "price": 273.0,
+      "url": "https://www.m79.lv/p/products/689442/Operativa+atmina+(RAM)/CoreParts/MMXHP-DDR4D0018",
+      "shop_sku": "689442",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXHP-DDR4D0018_6894420.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMXHP-DDR4D0018_6894420.webp",
+      "mpn": "MMXHP-DDR4D0018",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 273.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXHP-DDR4D0018_6894420.webp"
+   },
+   {
+    "key": "mpn-mmxhpddr4sd0004",
+    "name": "CoreParts MMXHP-DDR4SD0004 atmiņas modulis 4 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXHP-DDR4SD0004 atmiņas modulis 4 GB",
+      "price": 60.0,
+      "url": "https://www.m79.lv/p/products/498676/Operativa+atmina+(RAM)/CoreParts/MMXHP-DDR4SD0004",
+      "shop_sku": "498676",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4SD0004_MMXHP-DDR4SD0004_0_Img_26570197.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMXHP-DDR4SD0004_MMXHP-DDR4SD0004_0_Img_26570197.webp",
+      "mpn": "MMXHP-DDR4SD0004",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 60.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXHP-DDR4SD0004_MMXHP-DDR4SD0004_0_Img_26570197.webp"
+   },
+   {
+    "key": "mpn-mmxleddr4d0001",
+    "name": "CoreParts MMXLE-DDR4D0001 atmiņas modulis 16 GB",
+    "offers": [
+     {
+      "title": "CoreParts MMXLE-DDR4D0001 atmiņas modulis 16 GB",
+      "price": 201.0,
+      "url": "https://www.m79.lv/p/products/499055/Operativa+atmina+(RAM)/CoreParts/MMXLE-DDR4D0001",
+      "shop_sku": "499055",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXLE-DDR4D0001_MMXLE-DDR4D0001_0_Img_26301210.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_MMXLE-DDR4D0001_MMXLE-DDR4D0001_0_Img_26301210.webp",
+      "mpn": "MMXLE-DDR4D0001",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 201.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_MMXLE-DDR4D0001_MMXLE-DDR4D0001_0_Img_26301210.webp"
+   },
+   {
+    "key": "mpn-mmxsaddr400018gb",
+    "name": "CoreParts MMXSA-DDR4-0001-8GB atmiņas modulis 1",
+    "offers": [
+     {
+      "title": "CoreParts MMXSA-DDR4-0001-8GB atmiņas modulis 1",
+      "price": 97.0,
+      "url": "https://www.m79.lv/p/products/389173/Operativa+atmina+(RAM)/CoreParts/MMXSA-DDR4-0001-8GB",
+      "shop_sku": "389173",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXSA-DDR4-0001-8GB_3891730.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsMMXSA-DDR4-0001-8GB_3891730.webp",
+      "mpn": "MMXSA-DDR4-0001-8GB",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 97.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsMMXSA-DDR4-0001-8GB_3891730.webp"
+   },
+   {
+    "key": "mpn-p337nmm",
+    "name": "CoreParts P337N-MM atmiņas modulis 4 GB 1 x 4 G",
+    "offers": [
+     {
+      "title": "CoreParts P337N-MM atmiņas modulis 4 GB 1 x 4 G",
+      "price": 33.0,
+      "url": "https://www.m79.lv/p/products/299811/Operativa+atmina+(RAM)/CoreParts/P337N-MM",
+      "shop_sku": "299811",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsP337N-MM_2998110.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/CorePartsP337N-MM_2998110.webp",
+      "mpn": "P337N-MM",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 33.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/CorePartsP337N-MM_2998110.webp"
+   },
+   {
+    "key": "mpn-s26361f3781l515mm",
+    "name": "CoreParts S26361-F3781-L515-MM atmiņas modulis",
+    "offers": [
+     {
+      "title": "CoreParts S26361-F3781-L515-MM atmiņas modulis",
+      "price": 53.0,
+      "url": "https://www.m79.lv/p/products/690194/Operativa+atmina+(RAM)/CoreParts/S26361-F3781-L515-MM",
+      "shop_sku": "690194",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_S26361-F3781-L515-MM_S26361-F3781-L515-MM_0_Img_26571584.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/7dabe887_CoreParts_S26361-F3781-L515-MM_S26361-F3781-L515-MM_0_Img_26571584.webp",
+      "mpn": "S26361-F3781-L515-MM",
+      "shop": "m79",
+      "brand": "CoreParts"
+     }
+    ],
+    "min_price": 53.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_CoreParts_S26361-F3781-L515-MM_S26361-F3781-L515-MM_0_Img_26571584.webp"
    },
    {
     "key": "mpn-cmk16gx4m1d3000c16",
@@ -40465,6 +43111,174 @@
     "min_price": 376.34,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-do-laptopa-crucial-sodimm-ddr5-8-gb-5600-mhz-cl46-ct8g56c46s5.spm.5875361-m1C.jpeg"
+   },
+   {
+    "key": "mpn-1r8cr",
+    "name": "DELL 1R8CR atmiņas modulis 16 GB 1 x 16 GB DDR4",
+    "offers": [
+     {
+      "title": "DELL 1R8CR atmiņas modulis 16 GB 1 x 16 GB DDR4",
+      "price": 229.0,
+      "url": "https://www.m79.lv/p/products/581466/Operativa+atmina+(RAM)/DELL/1R8CR",
+      "shop_sku": "581466",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/DELL1R8CR_5814660.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/DELL1R8CR_5814660.webp",
+      "mpn": "1R8CR",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 229.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/DELL1R8CR_5814660.webp"
+   },
+   {
+    "key": "mpn-ac027075",
+    "name": "DELL AC027075 atmiņas modulis 16 GB 1 x 16 GB D",
+    "offers": [
+     {
+      "title": "DELL AC027075 atmiņas modulis 16 GB 1 x 16 GB D",
+      "price": 1205.0,
+      "url": "https://www.m79.lv/p/products/197516/Operativa+atmina+(RAM)/DELL/AC027075",
+      "shop_sku": "197516",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC027075_1975160.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/DELLAC027075_1975160.webp",
+      "mpn": "AC027075",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 1205.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC027075_1975160.webp"
+   },
+   {
+    "key": "mpn-ac239377",
+    "name": "DELL AC239377 atmiņas modulis 16 GB 1 x 16 GB D",
+    "offers": [
+     {
+      "title": "DELL AC239377 atmiņas modulis 16 GB 1 x 16 GB D",
+      "price": 845.0,
+      "url": "https://www.m79.lv/p/products/138977/Operativa+atmina+(RAM)/DELL/AC239377",
+      "shop_sku": "138977",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC239377_1389770.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/DELLAC239377_1389770.webp",
+      "mpn": "AC239377",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 845.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC239377_1389770.webp"
+   },
+   {
+    "key": "mpn-ac774047",
+    "name": "DELL AC774047 atmiņas modulis 8 GB 1 x 8 GB DDR",
+    "offers": [
+     {
+      "title": "DELL AC774047 atmiņas modulis 8 GB 1 x 8 GB DDR",
+      "price": 357.0,
+      "url": "https://www.m79.lv/p/products/315782/Operativa+atmina+(RAM)/DELL/AC774047",
+      "shop_sku": "315782",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC774047_3157820.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/DELLAC774047_3157820.webp",
+      "mpn": "AC774047",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 357.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC774047_3157820.webp"
+   },
+   {
+    "key": "mpn-ac830717",
+    "name": "DELL AC830717 atmiņas modulis 32 GB 1 x 32 GB D",
+    "offers": [
+     {
+      "title": "DELL AC830717 atmiņas modulis 32 GB 1 x 32 GB D",
+      "price": 2949.0,
+      "url": "https://www.m79.lv/p/products/151737/Operativa+atmina+(RAM)/DELL/AC830717",
+      "shop_sku": "151737",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC830717_1517370.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/DELLAC830717_1517370.webp",
+      "mpn": "AC830717",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 2949.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLAC830717_1517370.webp"
+   },
+   {
+    "key": "mpn-mkyf9",
+    "name": "DELL MKYF9 atmiņas modulis 8 GB 1 x 8 GB DDR4 2",
+    "offers": [
+     {
+      "title": "DELL MKYF9 atmiņas modulis 8 GB 1 x 8 GB DDR4 2",
+      "price": 187.0,
+      "url": "https://www.m79.lv/p/products/544429/Operativa+atmina+(RAM)/DELL/MKYF9",
+      "shop_sku": "544429",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLMKYF9_5444290.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/DELLMKYF9_5444290.webp",
+      "mpn": "MKYF9",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 187.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLMKYF9_5444290.webp"
+   },
+   {
+    "key": "mpn-snp1cxp8c16g",
+    "name": "DELL SNP1CXP8C/16G atmiņas modulis 16 GB 1 x 16",
+    "offers": [
+     {
+      "title": "DELL SNP1CXP8C/16G atmiņas modulis 16 GB 1 x 16",
+      "price": 259.0,
+      "url": "https://www.m79.lv/p/products/694051/Operativa+atmina+(RAM)/DELL/SNP1CXP8C=16G",
+      "shop_sku": "694051",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLSNP1CXP8C_16G_6940510.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/DELLSNP1CXP8C_16G_6940510.webp",
+      "mpn": "SNP1CXP8C/16G",
+      "shop": "m79",
+      "brand": "Dell"
+     }
+    ],
+    "min_price": 259.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/DELLSNP1CXP8C_16G_6940510.webp"
+   },
+   {
+    "key": "mpn-dhiddrc300s8g32",
+    "name": "Dahua Technology DDR-C300S8G32 atmiņas modulis",
+    "offers": [
+     {
+      "title": "Dahua Technology DDR-C300S8G32 atmiņas modulis",
+      "price": 62.0,
+      "url": "https://www.m79.lv/p/products/266875/Operativa+atmina+(RAM)/Dahua+Technology/DHI-DDR-C300S8G32",
+      "shop_sku": "266875",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Dahua_TechnologyDHI-DDR-C300S8G32_2668750.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Dahua_TechnologyDHI-DDR-C300S8G32_2668750.webp",
+      "mpn": "DHI-DDR-C300S8G32",
+      "shop": "m79",
+      "brand": "Dahua"
+     }
+    ],
+    "min_price": 62.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Dahua_TechnologyDHI-DDR-C300S8G32_2668750.webp"
    },
    {
     "key": "dell-ddr4-64-gb-2666-mhz-64gb-1-64gb-4rx4-serverim",
@@ -44757,6 +47571,17 @@
       "brand": "G.Skill"
      },
      {
+      "title": "G.SKILL Trident Z5 Neo RGB White, DDR5, 32GB, 6400MT/s, CL32, Kit of 2",
+      "price": 773.09,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/1002592-g-skill-trident-z5-neo-rgb-white-ddr5-32gb-6400mt-s-cl32-kit-of-2",
+      "shop_sku": "1002592",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/107/1543.jpg",
+      "mpn": "F5-6400J3239G16GX2-TZ5NRW",
+      "shop": "dateks",
+      "brand": "G.Skill"
+     },
+     {
       "title": "Operatīvā atmiņa G.Skill Trident Z5 Neo RGB 32GB",
       "price": 779.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-trident-z5-neo-rgb-32gb-f5-6400j3239g16gx2-tz5nrw",
@@ -44764,6 +47589,29 @@
       "in_stock": false,
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109661_1.png",
       "mpn": "F5-6400J3239G16GX2-TZ5NRW",
+      "shop": "balticdata",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "G.Skill Trident Z5 Neo RGB F5-6400J3239G16GX2-T",
+      "price": 943.0,
+      "url": "https://www.m79.lv/p/products/155746/Operativa+atmina+(RAM)/G.Skill/F5-6400J3239G16GX2-TZ5NR",
+      "shop_sku": "155746",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_G_SKILL_F5-6400J3239G16GX2-TZ5NR_M4713294234575_0_g.skill_trident_z5_rgb_f5-6400j3039g16gx2-tz5nr_memory_modul.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_G_SKILL_F5-6400J3239G16GX2-TZ5NR_M4713294234575_0_g.skill_trident_z5_rgb_f5-6400j3039g16gx2-tz5nr_memory_modul.webp",
+      "mpn": "F5-6400J3239G16GX2-TZ5NR",
+      "shop": "m79",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "Operatīvā atmiņa G.Skill Trident Z5 Neo RGB 32GB Black",
+      "price": 1280.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-trident-z5-neo-rgb-32gb-black-f5-6400j3239g16gx2-tz5nr",
+      "shop_sku": "109660",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109660_1.png",
+      "mpn": "F5-6400J3239G16GX2-TZ5NR",
       "shop": "balticdata",
       "brand": "G.Skill"
      }
@@ -45147,6 +47995,59 @@
     "min_price": 170.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_48212_1.jpg"
+   },
+   {
+    "key": "mpn-f310600cl9s8gbnt",
+    "name": "G.SKILL Value, 8GB, DDR3, 1333MHz, CL9, Single Stick",
+    "offers": [
+     {
+      "title": "G.Skill NT, DDR3, 8 GB, 1333MHz, CL9 (F310600CL9S8GBNT)",
+      "price": 39.28,
+      "url": "https://www.eltek.lv/pamiec-g-skill-nt-ddr3-8-gb-1333mhz-cl9-f310600cl9s8gbnt.1296880.p",
+      "shop_sku": "1296880",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7043490-m1C.jpeg",
+      "brand_hint": "G.SKILL",
+      "shop": "eltek",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "MEMORY DIMM 8GB PC10600 DDR3/F3-10600CL9S-8GBNT G.SKILL",
+      "price": 48.06,
+      "url": "https://multicore.lv/product/f3-10600cl9s-8gbnt_memory-dimm-8gb-pc10600-ddr3-1",
+      "shop_sku": "f3-10600cl9s-8gbnt_memory-dimm-8gb-pc10600-ddr3-1",
+      "in_stock": true,
+      "image": "https://multicore.lv/image/255786196/293a3e51-6dc0-4482-b22c-35e8c7849d65.Jpeg",
+      "mpn": "F3-10600CL9S-8GBNT",
+      "shop": "multicore",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "G.Skill 8GB F3-10600CL9S-8GBNT",
+      "price": 49.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-8gb-f3-10600cl9s-8gbnt",
+      "shop_sku": "26362",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_26362_1.jpeg",
+      "mpn": "F3-10600CL9S-8GBNT",
+      "shop": "balticdata",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "G.SKILL Value, 8GB, DDR3, 1333MHz, CL9, Single Stick",
+      "price": 52.51,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/150027-g-skill-value-8gb-ddr3-1333mhz-cl9-single-stick",
+      "shop_sku": "150027",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/492/128.jpg",
+      "mpn": "F3-10600CL9S-8GBNT",
+      "shop": "dateks",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 39.28,
+    "shop_count": 4,
+    "image": "https://www.eltek.lv/i/.spm.7043490-m1C.jpeg"
    },
    {
     "key": "mpn-f310600cl9s8gbnt",
@@ -48775,7 +51676,7 @@
       "url": "https://multicore.lv/product/ir-6000d564l30s-32gdc_memory-dimm-32gb-ddr5-6000-k2-ir-6000d564l30s-32gdc",
       "shop_sku": "ir-6000d564l30s-32gdc_memory-dimm-32gb-ddr5-6000-k2-ir-6000d564l30s-32gdc",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255687479/e4b0bfc7-bf99-4b6e-8215-80f3061664da.Jpeg",
+      "image": "https://multicore.lv/image/255885644/e4b0bfc7-bf99-4b6e-8215-80f3061664da.Jpeg",
       "mpn": "IR-6000D564L30S-32GDC",
       "shop": "multicore",
       "brand": "Goodram"
@@ -48859,7 +51760,7 @@
       "url": "https://multicore.lv/product/ir-6400d564l32s-32gdc_memory-dimm-32gb-ddr5-6400-k2-ir-6400d564l32s-32gdc",
       "shop_sku": "ir-6400d564l32s-32gdc_memory-dimm-32gb-ddr5-6400-k2-ir-6400d564l32s-32gdc",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255687477/a473ea10-8f7d-4be0-a903-32ba822617a0.Jpeg",
+      "image": "https://multicore.lv/image/255885637/a473ea10-8f7d-4be0-a903-32ba822617a0.Jpeg",
       "mpn": "IR-6400D564L32S-32GDC",
       "shop": "multicore",
       "brand": "Goodram"
@@ -48890,7 +51791,7 @@
       "url": "https://multicore.lv/product/ir-7200d564l34s-32gdc_memory-dimm-32gb-ddr5-7200-k2-2",
       "shop_sku": "ir-7200d564l34s-32gdc_memory-dimm-32gb-ddr5-7200-k2-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255688968/5ef9b860-e8c8-45aa-9c8e-725a045bd581.Jpeg",
+      "image": "https://multicore.lv/image/255887791/5ef9b860-e8c8-45aa-9c8e-725a045bd581.Jpeg",
       "mpn": "IR-7200D564L34S-32GDC",
       "shop": "multicore",
       "brand": "Goodram"
@@ -48921,7 +51822,7 @@
       "url": "https://multicore.lv/product/ir-7600d564l36s-32gdc_memory-dimm-32gb-ddr5-7600-k2",
       "shop_sku": "ir-7600d564l36s-32gdc_memory-dimm-32gb-ddr5-7600-k2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255688962/4a839f59-9a68-4db1-9ed0-db57169f8537.Jpeg",
+      "image": "https://multicore.lv/image/255887778/4a839f59-9a68-4db1-9ed0-db57169f8537.Jpeg",
       "mpn": "IR-7600D564L36S-32GDC",
       "shop": "multicore",
       "brand": "Goodram"
@@ -48952,7 +51853,7 @@
       "url": "https://multicore.lv/product/ir-8000d564l36s-32gdc_memory-dimm-32gb-ddr5-8000-k2",
       "shop_sku": "ir-8000d564l36s-32gdc_memory-dimm-32gb-ddr5-8000-k2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255688967/8dcffa97-7668-48d4-8c60-37b4a1c8df0a.Jpeg",
+      "image": "https://multicore.lv/image/255887785/8dcffa97-7668-48d4-8c60-37b4a1c8df0a.Jpeg",
       "mpn": "IR-8000D564L36S-32GDC",
       "shop": "multicore",
       "brand": "Goodram"
@@ -49236,6 +52137,26 @@
    {
     "key": "mpn-ggrrd432l16sa8g",
     "name": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
+    "offers": [
+     {
+      "title": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
+      "price": 87.06,
+      "url": "https://www.dateks.lv/cenas/atmina-ram/1429997-goodram-rival-radiant-ddr4-8gb-3200mhz-cl16-single-stick",
+      "shop_sku": "1429997",
+      "in_stock": false,
+      "image": "https://www.dateks.lv/images/pic/400/400/743/2387.jpg",
+      "mpn": "GGRRD4-32L16SA/8G",
+      "shop": "dateks",
+      "brand": "Goodram"
+     }
+    ],
+    "min_price": 87.06,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/743/2387.jpg"
+   },
+   {
+    "key": "mpn-scgodr2032321m1",
+    "name": "Goodram atmiņas modulis DRAM ECC UDIMM 32GB 320",
     "offers": [
      {
       "title": "Goodram Rival Radiant, DDR4, 8GB, 3200MHz, CL16, Single stick",
@@ -52776,22 +55697,10 @@
       "mpn": "KF552C40BB-16",
       "shop": "dateks",
       "brand": "Kingston"
-     },
-     {
-      "title": "Kingston Fury Beast 16GB Black",
-      "price": 341.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-16gb-black-kf552c40bb-16",
-      "shop_sku": "88091",
-      "in_stock": true,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_88091_1.png",
-      "mpn": "KF552C40BB-16",
-      "retail_only": true,
-      "shop": "balticdata",
-      "brand": "Kingston"
      }
     ],
     "min_price": 342.12,
-    "shop_count": 3,
+    "shop_count": 2,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-16-gb-5200mhz-cl40-kf552c40bb-16.spm.3733764-m1C.jpeg"
    },
    {
@@ -58773,6 +61682,27 @@
     "min_price": 1366.28,
     "shop_count": 1,
     "image": "https://multicore.lv/image/255696889/95254f9a-a937-42ed-9fc5-61f0e5656062.Jpeg"
+   },
+   {
+    "key": "mpn-mtc40f2046s1rc56br",
+    "name": "Micron 64GB DDR5-5600 RDIMM 2Rx4 CL46",
+    "offers": [
+     {
+      "title": "Micron 64GB DDR5-5600 RDIMM 2Rx4 CL46",
+      "price": 3565.0,
+      "url": "https://www.m79.lv/p/products/131336/Operativa+atmina+(RAM)/Micron/MTC40F2046S1RC56BR",
+      "shop_sku": "131336",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/MicronMTC40F2046S1RC56BR_1313360.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/MicronMTC40F2046S1RC56BR_1313360.webp",
+      "mpn": "MTC40F2046S1RC56BR",
+      "shop": "m79",
+      "brand": "Micron"
+     }
+    ],
+    "min_price": 3565.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/MicronMTC40F2046S1RC56BR_1313360.webp"
    },
    {
     "key": "mpn-mre4u320nnnf16g",
@@ -64873,6 +67803,18 @@
     "name": "Patriot Viper Elite 5 RGB TUF, DDR5, 32GB, 6000MHz, CL36, Kit of 2",
     "offers": [
      {
+      "title": "Patriot Memory Viper Elite 5 PVER532G60C36KT at",
+      "price": 619.0,
+      "url": "https://www.m79.lv/p/products/280900/Operativa+atmina+(RAM)/Patriot+Memory/PVER532G60C36KT",
+      "shop_sku": "280900",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Patriot_MemoryPVER532G60C36KT_2809000.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Patriot_MemoryPVER532G60C36KT_2809000.webp",
+      "mpn": "PVER532G60C36KT",
+      "shop": "m79",
+      "brand": "Patriot"
+     },
+     {
       "title": "Patriot Viper Elite 5 RGB TUF, DDR5, 32GB, 6000MHz, CL36, Kit of 2",
       "price": 709.58,
       "url": "https://www.dateks.lv/cenas/atmina-ram/1051311-patriot-viper-elite-5-rgb-tuf-ddr5-32gb-6000mhz-cl36-kit-of-2",
@@ -64884,9 +67826,9 @@
       "brand": "Patriot"
      }
     ],
-    "min_price": 709.58,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/999/1575.jpg"
+    "min_price": 619.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Patriot_MemoryPVER532G60C36KT_2809000.webp"
    },
    {
     "key": "mpn-veur532g6432k",
@@ -66491,7 +69433,7 @@
       "url": "https://multicore.lv/product/vv532g60c30ak_patriot-viper-venom-32gb-1",
       "shop_sku": "vv532g60c30ak_patriot-viper-venom-32gb-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255690961/18c6e1c4-2f9b-445c-a7ca-c54f866c7c1a.Jpeg",
+      "image": "https://multicore.lv/image/255889098/18c6e1c4-2f9b-445c-a7ca-c54f866c7c1a.Jpeg",
       "mpn": "VV532G60C30AK",
       "shop": "multicore",
       "brand": "Patriot"
@@ -66809,6 +69751,143 @@
     "min_price": 213.18,
     "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/937/2330.jpg"
+   },
+   {
+    "key": "mpn-m321r4ga3bb6cqk",
+    "name": "Samsung M321R4GA3BB6-CQK atmiņas modulis 32 GB",
+    "offers": [
+     {
+      "title": "Samsung M321R4GA3BB6-CQK atmiņas modulis 32 GB",
+      "price": 1604.0,
+      "url": "https://www.m79.lv/p/products/132479/Operativa+atmina+(RAM)/Samsung/M321R4GA3BB6-CQK",
+      "shop_sku": "132479",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungM321R4GA3BB6-CQK_1324790.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/SamsungM321R4GA3BB6-CQK_1324790.webp",
+      "mpn": "M321R4GA3BB6-CQK",
+      "shop": "m79",
+      "brand": "Samsung"
+     }
+    ],
+    "min_price": 1604.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungM321R4GA3BB6-CQK_1324790.webp"
+   },
+   {
+    "key": "mpn-m378a1k43eb2cwe",
+    "name": "Samsung M378A1K43EB2-CWE atmiņas modulis 8 GB 1",
+    "offers": [
+     {
+      "title": "Samsung M378A1K43EB2-CWE atmiņas modulis 8 GB 1",
+      "price": 275.0,
+      "url": "https://www.m79.lv/p/products/173530/Operativa+atmina+(RAM)/Samsung/M378A1K43EB2-CWE",
+      "shop_sku": "173530",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungM378A1K43EB2-CWE_1735300.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/SamsungM378A1K43EB2-CWE_1735300.webp",
+      "mpn": "M378A1K43EB2-CWE",
+      "shop": "m79",
+      "brand": "Samsung"
+     }
+    ],
+    "min_price": 275.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungM378A1K43EB2-CWE_1735300.webp"
+   },
+   {
+    "key": "mpn-7535802",
+    "name": "Samsung M391A4G43BB1-CWE atmiņas modulis 32 GB",
+    "offers": [
+     {
+      "title": "Samsung M391A4G43BB1-CWE atmiņas modulis 32 GB",
+      "price": 1188.0,
+      "url": "https://www.m79.lv/p/products/566246/Operativa+atmina+(RAM)/Samsung/7535802",
+      "shop_sku": "566246",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungM391A4G43BB1-CWE_5662460.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/SamsungM391A4G43BB1-CWE_5662460.webp",
+      "mpn": "7535802",
+      "shop": "m79",
+      "brand": "Samsung"
+     }
+    ],
+    "min_price": 1188.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungM391A4G43BB1-CWE_5662460.webp"
+   },
+   {
+    "key": "mpn-m393a8g40bb4cwe",
+    "name": "Samusng Origin Storage M393A8G40BB4-CWE atmiņas",
+    "offers": [
+     {
+      "title": "Samusng Origin Storage M393A8G40BB4-CWE atmiņas",
+      "price": 1021.0,
+      "url": "https://www.m79.lv/p/products/273667/Operativa+atmina+(RAM)/Samsung/M393A8G40BB4-CWE",
+      "shop_sku": "273667",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Origin_StorageM393A8G40BB4-CWE_2736670.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Origin_StorageM393A8G40BB4-CWE_2736670.webp",
+      "mpn": "M393A8G40BB4-CWE",
+      "shop": "m79",
+      "brand": "Origin Storage"
+     }
+    ],
+    "min_price": 1021.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Origin_StorageM393A8G40BB4-CWE_2736670.webp"
+   },
+   {
+    "key": "mpn-psd516g560081",
+    "name": "Signature Black 16GB DDR5 5600MHz UDIMM CL46 PS",
+    "offers": [
+     {
+      "title": "Signature Black 16GB DDR5 5600MHz UDIMM CL46 PS",
+      "price": 277.0,
+      "url": "https://www.m79.lv/p/products/131586/Operativa+atmina+(RAM)/Patriot+Memory/PSD516G560081",
+      "shop_sku": "131586",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Patriot_MemoryPSD516G560081_1315860.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Patriot_MemoryPSD516G560081_1315860.webp",
+      "mpn": "PSD516G560081",
+      "shop": "m79",
+      "brand": "Patriot"
+     }
+    ],
+    "min_price": 277.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Patriot_MemoryPSD516G560081_1315860.webp"
+   },
+   {
+    "key": "mpn-sp004gblfu266x02",
+    "name": "Silicon Power 4GB SP004GBLFU266X02",
+    "offers": [
+     {
+      "title": "Silicon Power DDR4, 4 GB, 2666MHz, CL19 (SP004GBLFU266X02)",
+      "price": 56.14,
+      "url": "https://www.eltek.lv/pamiec-silicon-power-ddr4-4-gb-2666mhz-cl19-sp004gblfu266x02.3285041.p",
+      "shop_sku": "3285041",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/.spm.7048449-m1a.jpeg",
+      "brand_hint": "SILICON POWER",
+      "shop": "eltek",
+      "brand": "Silicon Power"
+     },
+     {
+      "title": "Silicon Power 4GB SP004GBLFU266X02",
+      "price": 65.0,
+      "url": "https://www.m79.lv/p/products/157563/Operativa+atmina+(RAM)/Silicon+Power/SP004GBLFU266X02",
+      "shop_sku": "157563",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP004GBLFU266X02_1575630.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Silicon_PowerSP004GBLFU266X02_1575630.webp",
+      "mpn": "SP004GBLFU266X02",
+      "shop": "m79",
+      "brand": "Silicon Power"
+     }
+    ],
+    "min_price": 56.14,
+    "shop_count": 2,
+    "image": "https://www.eltek.lv/i/.spm.7048449-m1a.jpeg"
    },
    {
     "key": "mpn-sp008gbsfu320x02",
@@ -75771,7 +78850,7 @@
       "price": 67.0,
       "url": "https://www.m79.lv/p/products/169313/SSD+diski/Crucial/CT240BX500SSD1",
       "shop_sku": "169313",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/CrucialCT240BX500SSD1_1693130.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/CrucialCT240BX500SSD1_1693130.webp",
       "mpn": "CT240BX500SSD1",
@@ -75923,7 +79002,7 @@
       "price": 156.0,
       "url": "https://www.m79.lv/p/products/401890604/SSD+diski/Crucial/CT1000E100SSD8",
       "shop_sku": "401890604",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Crucial_CT1000E100SSD8_SSCC-119_0_SSCC-119_fdf5c7e7637bdd2aba85b41645a17eb44a7244fd.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Crucial_CT1000E100SSD8_SSCC-119_0_SSCC-119_fdf5c7e7637bdd2aba85b41645a17eb44a7244fd.webp",
       "mpn": "CT1000E100SSD8",
@@ -82739,6 +85818,18 @@
     "name": "Kingston A400 240 GB",
     "offers": [
      {
+      "title": "Kingston Technology A400 240 GB 2,5 collu seriā",
+      "price": 67.0,
+      "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
+      "shop_sku": "402721650",
+      "in_stock": true,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
+      "mpn": "SA400S37/240G",
+      "shop": "m79",
+      "brand": "Kingston"
+     },
+     {
       "title": "KINGSTON SSD A400 240GB 2.5\" SATA III SA400S37/240G",
       "price": 67.29,
       "url": "https://www.eltek.lv/kingston-ssd-a400-240gb-2-5-sata-iii-sa400s37-240g.2880781.p",
@@ -82747,18 +85838,6 @@
       "image": "https://www.eltek.lv/i/kingston-ssd-a400-240gb-2-5-sata-iii-sa400s37-240g.spm.5111419-m1Z.jpeg",
       "brand_hint": "KINGSTON",
       "shop": "eltek",
-      "brand": "Kingston"
-     },
-     {
-      "title": "Kingston Technology A400 240 GB 2,5 collu seriā",
-      "price": 68.0,
-      "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
-      "shop_sku": "402721650",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
-      "mpn": "SA400S37/240G",
-      "shop": "m79",
       "brand": "Kingston"
      },
      {
@@ -82806,9 +85885,9 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 67.29,
+    "min_price": 67.0,
     "shop_count": 5,
-    "image": "https://www.eltek.lv/i/kingston-ssd-a400-240gb-2-5-sata-iii-sa400s37-240g.spm.5111419-m1Z.jpeg"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp"
    },
    {
     "key": "st-kingston-a400-480",
@@ -95144,7 +98223,7 @@
      },
      {
       "title": "9100 PRO Heatsink 2TB MZ-VAP2T0CW",
-      "price": 525.0,
+      "price": 517.0,
       "url": "https://www.m79.lv/p/products/154308/SSD+diski/Samsung/MZ-VAP2T0CW",
       "shop_sku": "154308",
       "in_stock": true,
@@ -95330,10 +98409,10 @@
     "offers": [
      {
       "title": "Samsung 9100 PRO 8 TB M.2 PCI Express 5.0 NVMe",
-      "price": 2124.0,
+      "price": 2112.0,
       "url": "https://www.m79.lv/p/products/1961684/SSD+diski/Samsung/MZ-VAP8T0CW",
       "shop_sku": "1961684",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-VAP8T0CW_19616840.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SamsungMZ-VAP8T0CW_19616840.webp",
       "mpn": "MZ-VAP8T0CW",
@@ -95429,7 +98508,7 @@
       "brand": "Samsung"
      }
     ],
-    "min_price": 2124.0,
+    "min_price": 2112.0,
     "shop_count": 5,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/SamsungMZ-VAP8T0CW_19616840.webp"
    },
@@ -115933,7 +119012,7 @@
       "url": "https://multicore.lv/product/proartx870e-creatorwifi_mainboard-asus-amd-x870e-sam5",
       "shop_sku": "proartx870e-creatorwifi_mainboard-asus-amd-x870e-sam5",
       "in_stock": false,
-      "image": "https://multicore.lv/image/255688411/b815b712-cbfc-4fd4-8fa2-3f4e14e35302.Jpeg",
+      "image": "https://multicore.lv/image/255887006/b815b712-cbfc-4fd4-8fa2-3f4e14e35302.Jpeg",
       "mpn": "PROARTX870E-CREATORWIFI",
       "shop": "multicore",
       "brand": "ASUS"
@@ -122939,7 +126018,7 @@
       "price": 182.0,
       "url": "https://www.m79.lv/p/products/402728013/Matesplates/GIGABYTE/B650+A+ELITE+AX+ICE+1.1",
       "shop_sku": "402728013",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Gigabyte_B650_A_ELITE_AX_ICE_456090_0_ce8433b936a5c5456a38f252404770b77ad823fe.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Gigabyte_B650_A_ELITE_AX_ICE_456090_0_ce8433b936a5c5456a38f252404770b77ad823fe.webp",
       "mpn": "B650 A ELITE AX ICE 1.1",
@@ -129563,7 +132642,7 @@
       "url": "https://multicore.lv/product/x870e-a-master-x-ice_mainboard-gigabyte-amd-x870e-x870e-a-master-x-ice-2",
       "shop_sku": "x870e-a-master-x-ice_mainboard-gigabyte-amd-x870e-x870e-a-master-x-ice-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255687829/5f026a7b-eb60-4982-bac2-1cb7db30d029.Jpeg",
+      "image": "https://multicore.lv/image/255886422/5f026a7b-eb60-4982-bac2-1cb7db30d029.Jpeg",
       "mpn": "X870E-A-MASTER-X-ICE",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -129744,7 +132823,7 @@
       "url": "https://multicore.lv/product/x870e-a-master-x_mainboard-gigabyte-amd-x870e-x870e-a-master-x",
       "shop_sku": "x870e-a-master-x_mainboard-gigabyte-amd-x870e-x870e-a-master-x",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255688818/8cff62d9-eacd-48b5-b6f1-763d8ee2cf08.Jpeg",
+      "image": "https://multicore.lv/image/255887589/8cff62d9-eacd-48b5-b6f1-763d8ee2cf08.Jpeg",
       "mpn": "X870E-A-MASTER-X",
       "shop": "multicore",
       "brand": "Gigabyte"
@@ -132852,7 +135931,7 @@
      },
      {
       "title": "MSI MAG X870E TOMAHAWK MAX WIFI PZ, mātesplate",
-      "price": 424.0,
+      "price": 426.0,
       "url": "https://www.m79.lv/p/products/401893940/Matesplates/MSI/MAG+X870E+TOMAHAWK+MAX+WIFI+PZ",
       "shop_sku": "401893940",
       "in_stock": false,
@@ -137090,7 +140169,7 @@
      },
      {
       "title": "NITRO+ X870EA WIFI7 Polar white/black",
-      "price": 387.0,
+      "price": 384.0,
       "url": "https://www.m79.lv/p/products/401874708/Matesplates/Sapphire/52122-11-40G",
       "shop_sku": "401874708",
       "in_stock": false,
@@ -149533,7 +152612,7 @@
       "url": "https://multicore.lv/product/r-ps850p-fe0b-jgeu_deepcool-80-plus-gold-psu-2",
       "shop_sku": "r-ps850p-fe0b-jgeu_deepcool-80-plus-gold-psu-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255662332/original.png",
+      "image": "https://multicore.lv/image/255883231/original.png",
       "mpn": "R-PS850P-FE0B-JGEU",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -153318,7 +156397,7 @@
       "url": "https://multicore.lv/product/max-p550b_gamemax-psu-max-p550b-550-w",
       "shop_sku": "max-p550b_gamemax-psu-max-p550b-550-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255660100/original.png",
+      "image": "https://multicore.lv/image/255880994/original.png",
       "mpn": "MAX-P550B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -153337,7 +156416,7 @@
     ],
     "min_price": 42.58,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255660100/original.png"
+    "image": "https://multicore.lv/image/255880994/original.png"
    },
    {
     "key": "psu-gamemax-p650b",
@@ -153349,7 +156428,7 @@
       "url": "https://multicore.lv/product/max-p650b_gamemax-psu-max-p650b-650-w",
       "shop_sku": "max-p650b_gamemax-psu-max-p650b-650-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255660117/original.png",
+      "image": "https://multicore.lv/image/255881011/original.png",
       "mpn": "MAX-P650B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -153368,7 +156447,7 @@
     ],
     "min_price": 56.14,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255660117/original.png"
+    "image": "https://multicore.lv/image/255881011/original.png"
    },
    {
     "key": "psu-gamemax-p750b",
@@ -153380,7 +156459,7 @@
       "url": "https://multicore.lv/product/max-p750b_gamemax-psu-max-p750b-750-w",
       "shop_sku": "max-p750b_gamemax-psu-max-p750b-750-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255660124/original.png",
+      "image": "https://multicore.lv/image/255881018/original.png",
       "mpn": "MAX-P750B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -153399,7 +156478,7 @@
     ],
     "min_price": 51.52,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255660124/original.png"
+    "image": "https://multicore.lv/image/255881018/original.png"
    },
    {
     "key": "psu-gamemax-p850b",
@@ -153411,7 +156490,7 @@
       "url": "https://multicore.lv/product/max-p850b_gamemax-psu-max-p850b-850-w",
       "shop_sku": "max-p850b_gamemax-psu-max-p850b-850-w",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255660132/original.png",
+      "image": "https://multicore.lv/image/255881026/original.png",
       "mpn": "MAX-P850B",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -153430,7 +156509,7 @@
     ],
     "min_price": 55.19,
     "shop_count": 2,
-    "image": "https://multicore.lv/image/255660132/original.png"
+    "image": "https://multicore.lv/image/255881026/original.png"
    },
    {
     "key": "psu-gamemax-pro1050g",
@@ -163314,7 +166393,7 @@
       "url": "https://multicore.lv/product/prime-px-2200-atx30_power-supply-seasonic-prime-prime-px-2200-atx30",
       "shop_sku": "prime-px-2200-atx30_power-supply-seasonic-prime-prime-px-2200-atx30",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255685707/1d838830-ad0f-4add-90db-33df33912df3.Jpeg",
+      "image": "https://multicore.lv/image/255883619/1d838830-ad0f-4add-90db-33df33912df3.Jpeg",
       "mpn": "PRIME-PX-2200-ATX30",
       "shop": "multicore",
       "brand": "Seasonic"
@@ -172671,7 +175750,7 @@
       "url": "https://multicore.lv/product/bn332_power-supply-be-quiet-1600-1",
       "shop_sku": "bn332_power-supply-be-quiet-1600-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255685070/98d7ae51-271c-4227-a5dc-552b732b7439.Jpeg",
+      "image": "https://multicore.lv/image/255883080/98d7ae51-271c-4227-a5dc-552b732b7439.Jpeg",
       "mpn": "BN332",
       "shop": "multicore",
       "brand": "be quiet!"
@@ -172679,7 +175758,7 @@
     ],
     "min_price": 594.99,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255685070/98d7ae51-271c-4227-a5dc-552b732b7439.Jpeg"
+    "image": "https://multicore.lv/image/255883080/98d7ae51-271c-4227-a5dc-552b732b7439.Jpeg"
    },
    {
     "key": "psu-be-quiet-zone-2-1000",
@@ -185728,7 +188807,7 @@
       "url": "https://multicore.lv/product/r-cg530u-bkaga4-g_deepcool-case-cg530u-4f-black",
       "shop_sku": "r-cg530u-bkaga4-g_deepcool-case-cg530u-4f-black",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255662279/original.jpg",
+      "image": "https://multicore.lv/image/255883179/original.jpg",
       "mpn": "R-CG530U-BKAGA4-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -185750,7 +188829,7 @@
       "url": "https://multicore.lv/product/r-cg530u-whaga4-g_deepcool-case-cg530u-4f-wh",
       "shop_sku": "r-cg530u-whaga4-g_deepcool-case-cg530u-4f-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255663930/original.jpg",
+      "image": "https://multicore.lv/image/255884817/original.jpg",
       "mpn": "R-CG530U-WHAGA4-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -190086,6 +193165,26 @@
     "image": "https://www.eltek.lv/i/.spm.7042997-m1a.jpeg"
    },
    {
+    "key": "m-fractal-design-meshify2compact",
+    "name": "Fractal Design Meshify 2 Compact",
+    "offers": [
+     {
+      "title": "Fractal Design Meshify 2 Compact Black",
+      "price": 148.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/fractal-design-meshify-2-compact-black",
+      "shop_sku": "76640",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_76640_1.jpg",
+      "mpn": "FD-C-MES2C-01",
+      "shop": "balticdata",
+      "brand": "Fractal Design"
+     }
+    ],
+    "min_price": 148.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_76640_1.jpg"
+   },
+   {
     "key": "m-fractal-design-meshify2compactcleartempered",
     "name": "Fractal Design Meshify 2 Compact Clear Tempered",
     "offers": [
@@ -190110,18 +193209,6 @@
     "name": "Fractal Design Meshify 2 Compact Dark Tempered",
     "offers": [
      {
-      "title": "Fractal Design Meshify 2 Compact Tower Melns",
-      "price": 120.0,
-      "url": "https://www.m79.lv/p/products/103208/Datoru+korpusi/Fractal+Design/FD-C-MES2C-02",
-      "shop_sku": "103208",
-      "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-MES2C-02_1032080.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Fractal_DesignFD-C-MES2C-02_1032080.webp",
-      "mpn": "FD-C-MES2C-02",
-      "shop": "m79",
-      "brand": "Fractal Design"
-     },
-     {
       "title": "Fractal Design Meshify 2 Compact Dark Tempered Glass Black",
       "price": 123.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/fractal-design-meshify-2-compact-dark-tempered-glass-black",
@@ -190142,22 +193229,11 @@
       "mpn": "FD-C-MES2C-02",
       "shop": "multicore",
       "brand": "Fractal Design"
-     },
-     {
-      "title": "Fractal Design Meshify 2 Compact Black",
-      "price": 148.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/fractal-design-meshify-2-compact-black",
-      "shop_sku": "76640",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_76640_1.jpg",
-      "mpn": "FD-C-MES2C-01",
-      "shop": "balticdata",
-      "brand": "Fractal Design"
      }
     ],
-    "min_price": 120.0,
-    "shop_count": 3,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Fractal_DesignFD-C-MES2C-02_1032080.webp"
+    "min_price": 123.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_76632_1.jpg"
    },
    {
     "key": "m-fractal-design-meshify2compactsolid",
@@ -196579,7 +199655,7 @@
       "url": "https://multicore.lv/product/nfo-2401_fury-pc-case-shobo-sh8f-black",
       "shop_sku": "nfo-2401_fury-pc-case-shobo-sh8f-black",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255666492/original.png",
+      "image": "https://multicore.lv/image/255887383/original.png",
       "mpn": "NFO-2401",
       "shop": "multicore",
       "brand": "Kingston"
@@ -196590,7 +199666,7 @@
       "url": "https://multicore.lv/product/nfo-2402_fury-pc-case-shobo-sh8f-argb",
       "shop_sku": "nfo-2402_fury-pc-case-shobo-sh8f-argb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255666476/original.png",
+      "image": "https://multicore.lv/image/255887367/original.png",
       "mpn": "NFO-2402",
       "shop": "multicore",
       "brand": "Kingston"
@@ -196609,7 +199685,7 @@
     ],
     "min_price": 50.31,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255666492/original.png"
+    "image": "https://multicore.lv/image/255887383/original.png"
    },
    {
     "key": "m-kingston-furyshobosh4",
@@ -197025,7 +200101,7 @@
      },
      {
       "title": "Krux EXO (melns, rūdīts stikls x 2)",
-      "price": 78.0,
+      "price": 74.0,
       "url": "https://www.m79.lv/p/products/170692/Datoru+korpusi/Krux/KRXD004",
       "shop_sku": "170692",
       "in_stock": false,
@@ -199373,6 +202449,26 @@
     "min_price": 57.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/ChieftecCT-01B-OP_1516290.webp"
+   },
+   {
+    "key": "mpn-88881332",
+    "name": "MI-008 ITX Black",
+    "offers": [
+     {
+      "title": "MI-008 ITX Black",
+      "price": 49.0,
+      "url": "https://www.m79.lv/p/products/1076695/Datoru+korpusi/Inter-Tech/88881332",
+      "shop_sku": "1076695",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881332_10766950.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/Inter-Tech88881332_10766950.webp",
+      "mpn": "88881332",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 49.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Inter-Tech88881332_10766950.webp"
    },
    {
     "key": "mpn-mod5black",
@@ -228244,7 +231340,7 @@
       "url": "https://multicore.lv/product/r-ag400-bknpmg2-g_deepcool-cpu-cooler-ag400-g2",
       "shop_sku": "r-ag400-bknpmg2-g_deepcool-cpu-cooler-ag400-g2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255663921/original.jpg",
+      "image": "https://multicore.lv/image/255884807/original.jpg",
       "mpn": "R-AG400-BKNPMG2-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -228432,7 +231528,7 @@
       "url": "https://multicore.lv/product/r-ag620-bknpmg2-g_deepcool-cpu-cooler-ag620-g2-1",
       "shop_sku": "r-ag620-bknpmg2-g_deepcool-cpu-cooler-ag620-g2-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255662270/original.jpg",
+      "image": "https://multicore.lv/image/255883170/original.jpg",
       "mpn": "R-AG620-BKNPMG2-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -229906,7 +233002,7 @@
       "url": "https://multicore.lv/product/r-fd12v2-bknpn1-g_deepcool-cooling-fan-fd12-v2",
       "shop_sku": "r-fd12v2-bknpn1-g_deepcool-cooling-fan-fd12-v2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255662299/original.jpg",
+      "image": "https://multicore.lv/image/255883200/original.jpg",
       "mpn": "R-FD12V2-BKNPN1-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -229917,7 +233013,7 @@
       "url": "https://multicore.lv/product/r-fd12v2-whnpn1-g_deepcool-cooling-fan-fd12-wh",
       "shop_sku": "r-fd12v2-whnpn1-g_deepcool-cooling-fan-fd12-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255662312/original.jpg",
+      "image": "https://multicore.lv/image/255883212/original.jpg",
       "mpn": "R-FD12V2-WHNPN1-G",
       "shop": "multicore",
       "brand": "DeepCool"
@@ -234771,7 +237867,7 @@
       "url": "https://multicore.lv/product/gamma-90-digital-bk_gamemax-cpu-air-cooler-gamma",
       "shop_sku": "gamma-90-digital-bk_gamemax-cpu-air-cooler-gamma",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255671765/original.png",
+      "image": "https://multicore.lv/image/255892631/original.png",
       "mpn": "GAMMA-90-DIGITAL-BK",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -235109,7 +238205,7 @@
       "url": "https://multicore.lv/product/gamma-90-digital-wh_gamemax-gamma-90-digital-wh",
       "shop_sku": "gamma-90-digital-wh_gamemax-gamma-90-digital-wh",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255671771/original.png",
+      "image": "https://multicore.lv/image/255892636/original.png",
       "mpn": "GAMMA-90-DIGITAL-WH",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -235117,7 +238213,7 @@
     ],
     "min_price": 27.3,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255671771/original.png"
+    "image": "https://multicore.lv/image/255892636/original.png"
    },
    {
     "key": "m-gamemax-kf300wh",
@@ -235301,7 +238397,7 @@
       "url": "https://multicore.lv/product/iceburg-240-infinity_gamemax-cpu-liquid-cooler-iceburg-240-infinity",
       "shop_sku": "iceburg-240-infinity_gamemax-cpu-liquid-cooler-iceburg-240-infinity",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255671760/original.jpg",
+      "image": "https://multicore.lv/image/255892626/original.jpg",
       "mpn": "ICEBURG-240-INFINITY",
       "shop": "multicore",
       "brand": "Gamemax"
@@ -239459,7 +242555,7 @@
       "url": "https://multicore.lv/product/ngf-2410_fury-fan-sai-s12-argb-pwm",
       "shop_sku": "ngf-2410_fury-fan-sai-s12-argb-pwm",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255668219/original.png",
+      "image": "https://multicore.lv/image/255889127/original.png",
       "mpn": "NGF-2410",
       "shop": "multicore",
       "brand": "Kingston"
@@ -239467,7 +242563,7 @@
     ],
     "min_price": 12.18,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255668219/original.png"
+    "image": "https://multicore.lv/image/255889127/original.png"
    },
    {
     "key": "m-kingston-furysais12pwm3pack3gab",
@@ -239510,7 +242606,7 @@
       "url": "https://multicore.lv/product/ngf-2411_fury-fan-sai-s12-argb-pwm-2",
       "shop_sku": "ngf-2411_fury-fan-sai-s12-argb-pwm-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255668231/original.png",
+      "image": "https://multicore.lv/image/255889138/original.png",
       "mpn": "NGF-2411",
       "shop": "multicore",
       "brand": "Kingston"
@@ -239518,7 +242614,7 @@
     ],
     "min_price": 12.18,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255668231/original.png"
+    "image": "https://multicore.lv/image/255889138/original.png"
    },
    {
     "key": "m-kingston-furysais12pwm3gab",
@@ -239530,7 +242626,7 @@
       "url": "https://multicore.lv/product/ngf-2412_fury-fan-sai-s12-argb-pwm-1",
       "shop_sku": "ngf-2412_fury-fan-sai-s12-argb-pwm-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255668225/original.png",
+      "image": "https://multicore.lv/image/255889132/original.png",
       "mpn": "NGF-2412",
       "shop": "multicore",
       "brand": "Kingston"
@@ -239538,7 +242634,7 @@
     ],
     "min_price": 23.91,
     "shop_count": 1,
-    "image": "https://multicore.lv/image/255668225/original.png"
+    "image": "https://multicore.lv/image/255889132/original.png"
    },
    {
     "key": "m-kolink-umbra120",
@@ -260464,7 +263560,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -284898,7 +287994,7 @@
       "url": "https://multicore.lv/product/wd100efgx_wd-red-plus-10tb-sata-6gb-s-3",
       "shop_sku": "wd100efgx_wd-red-plus-10tb-sata-6gb-s-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255687822/3ef5459e-f7ab-4dcf-8867-3c92fe7374cd.Jpeg",
+      "image": "https://multicore.lv/image/255886415/3ef5459e-f7ab-4dcf-8867-3c92fe7374cd.Jpeg",
       "mpn": "WD100EFGX",
       "shop": "multicore",
       "brand": "Western Digital"
@@ -293330,26 +296426,6 @@
     "image": "https://www.eltek.lv/i/pasta-termoprzewodzaca-accura-heat-absorber-9-2x-gray-set-2g-acc-ha9xg2.spm.7205112-m1a.jpeg"
    },
    {
-    "key": "mpn-blackice4g00a",
-    "name": "Aisberga termopasta 3,5 g",
-    "offers": [
-     {
-      "title": "Aisberga termopasta 3,5 g",
-      "price": 4.2,
-      "url": "https://www.m79.lv/p/products/402538364/Termopasta+datoram/Iceberg/BLACKICE4G-00A",
-      "shop_sku": "402538364",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Iceberg_THERMAL_BLACKICE4G-00A_383114_0_FUZEIce_G01.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_Iceberg_THERMAL_BLACKICE4G-00A_383114_0_FUZEIce_G01.webp",
-      "mpn": "BLACKICE4G-00A",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 4.2,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_Iceberg_THERMAL_BLACKICE4G-00A_383114_0_FUZEIce_G01.webp"
-   },
-   {
     "key": "mpn-aktcw03",
     "name": "Akasa TIM Wipe Kit, Thermalpaste 5g + 5 TIM Wipes",
     "offers": [
@@ -295971,46 +299047,6 @@
     "min_price": 4.3,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Iceberg_ThermalDRIFTICE05-A0A_4447620.webp"
-   },
-   {
-    "key": "mpn-driftice05b0a",
-    "name": "Iceberg Thermal DRIFTIce siltuma izkliedētāja m",
-    "offers": [
-     {
-      "title": "Iceberg Thermal DRIFTIce siltuma izkliedētāja m",
-      "price": 4.5,
-      "url": "https://www.m79.lv/p/products/595364/Termopasta+datoram/Iceberg+Thermal/DRIFTICE05-B0A",
-      "shop_sku": "595364",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Iceberg_ThermalDRIFTICE05-B0A_5953640.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Iceberg_ThermalDRIFTICE05-B0A_5953640.webp",
-      "mpn": "DRIFTICE05-B0A",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 4.5,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Iceberg_ThermalDRIFTICE05-B0A_5953640.webp"
-   },
-   {
-    "key": "mpn-blackice8g00a",
-    "name": "Iceberg Thermal FUZE Ice siltuma izkliedētāja p",
-    "offers": [
-     {
-      "title": "Iceberg Thermal FUZE Ice siltuma izkliedētāja p",
-      "price": 4.9,
-      "url": "https://www.m79.lv/p/products/402141968/Termopasta+datoram/Iceberg+Thermal/BLACKICE8G-00A",
-      "shop_sku": "402141968",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Iceberg_Thermal_BLACKICE8G-00A_M1230000071703_0_iceberg_thermal_fuzeice_heat_sink_compound_thermal_paste_11..webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_Iceberg_Thermal_BLACKICE8G-00A_M1230000071703_0_iceberg_thermal_fuzeice_heat_sink_compound_thermal_paste_11..webp",
-      "mpn": "BLACKICE8G-00A",
-      "shop": "m79"
-     }
-    ],
-    "min_price": 4.9,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Iceberg_Thermal_BLACKICE8G-00A_M1230000071703_0_iceberg_thermal_fuzeice_heat_sink_compound_thermal_paste_11..webp"
    },
    {
     "key": "mpn-blackicep8g00a",
@@ -315381,7 +318417,7 @@
     "offers": [
      {
       "title": "Austiņas Razer BlackShark V2 Pro for PlayStation White",
-      "price": 242.95,
+      "price": 102.95,
       "url": "https://www.balticdata.lv/lv/spelu-zona/austinas-spelem/austinas-razer-blackshark-v2-pro-for-playstation-white",
       "shop_sku": "122135",
       "in_stock": false,
@@ -315391,7 +318427,7 @@
       "brand": "Razer"
      }
     ],
-    "min_price": 242.95,
+    "min_price": 102.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_122135_1.jpg"
    },
@@ -315561,7 +318597,7 @@
     "offers": [
      {
       "title": "Austiņas Razer BlackShark V3 X HyperSpeed for Xbox Black",
-      "price": 134.95,
+      "price": 108.95,
       "url": "https://www.balticdata.lv/lv/spelu-zona/austinas-spelem/austinas-razer-blackshark-v3-x-hyperspeed-for-xbox-black",
       "shop_sku": "130517",
       "in_stock": false,
@@ -315571,7 +318607,7 @@
       "brand": "Razer"
      }
     ],
-    "min_price": 134.95,
+    "min_price": 108.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_130517_1.jpg"
    },
@@ -318758,7 +321794,6 @@
       "shop_sku": "3213641",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/gaming-keyboard-genesis-rhod-300-rgb.spm.6933185-m1a.jpeg",
-      "brand_hint": "GENESIS",
       "shop": "eltek",
       "brand": "Genesis"
      }
@@ -319095,25 +322130,6 @@
     "min_price": 48.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_129884_1.png"
-   },
-   {
-    "key": "klaviat-ra-genesis-rhod-300-rgb-nkg-1528",
-    "name": "Klaviatūra GENESIS Rhod 300 RGB (NKG-1528)",
-    "offers": [
-     {
-      "title": "Klaviatūra GENESIS Rhod 300 RGB (NKG-1528)",
-      "price": 22.11,
-      "url": "https://www.eltek.lv/klawiatura-genesis-rhod-300-rgb-nkg-1528.3213641.p",
-      "shop_sku": "3213641",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/gaming-keyboard-genesis-rhod-300-rgb.spm.6933185-m1a.jpeg",
-      "shop": "eltek",
-      "brand": "Genesis"
-     }
-    ],
-    "min_price": 22.11,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/gaming-keyboard-genesis-rhod-300-rgb.spm.6933185-m1a.jpeg"
    },
    {
     "key": "klaviat-ra-genesis-rhod-300-rgb-nkg-1817",
@@ -362540,7 +365556,7 @@
       "price": 422.95,
       "url": "https://www.balticdata.lv/lv/datortehnika/portativie-datori/portativais-dators-blackview-acebook-5-n6000-8gb-256gb-w11p",
       "shop_sku": "134644",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_134644_1.webp?v=3769cbcacd46bf11567ce10b",
       "mpn": "BVAB615N60008SG256",
       "shop": "balticdata"
@@ -383416,7 +386432,6 @@
       "shop_sku": "3407377",
       "in_stock": true,
       "image": "https://www.eltek.lv/i/pendrive-inline-woodstick-8-gb-35061w.spm.3526082-m1e.jpeg",
-      "brand_hint": "INLINE",
       "shop": "eltek",
       "brand": "InLine"
      }
