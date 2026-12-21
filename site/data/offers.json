@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T00:02:45+00:00",
+ "updated_at": "2026-12-21T00:26:46+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -6289,7 +6289,7 @@
       "price": 1017.0,
       "url": "https://www.m79.lv/p/products/138380/Videokartes/ASUS/90YV0MH2-M0NA00",
       "shop_sku": "138380",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90YV0MH2-M0NA00_1383800.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/ASUS90YV0MH2-M0NA00_1383800.webp",
       "mpn": "90YV0MH2-M0NA00",
@@ -9541,7 +9541,7 @@
      },
      {
       "title": "MSI GeForce RTX 5080 Gaming Trio OC",
-      "price": 2443.95,
+      "price": 2442.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/videokartes/videokarte-msi-geforce-rtx-5080-gaming-trio-oc",
       "shop_sku": "124011",
       "in_stock": false,
@@ -43997,17 +43997,6 @@
     "name": "G.SKILL Aegis 5 (EXPO + XMP), DDR5, 32GB, 5600MT/s, CL36, Single stick",
     "offers": [
      {
-      "title": "Operatīvā atmiņa G.Skill Aegis 5 32GB Black",
-      "price": 687.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-aegis-5-32gb-black-f5-5600j3636d32gx1-is",
-      "shop_sku": "124282",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124282_1.webp",
-      "mpn": "F5-5600J3636D32GX1-IS",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     },
-     {
       "title": "G.SKILL Aegis 5 (EXPO + XMP), DDR5, 32GB, 5600MT/s, CL36, Single stick",
       "price": 724.6,
       "url": "https://www.dateks.lv/cenas/atmina-ram/1191979-g-skill-aegis-5-expo-xmp-ddr5-32gb-5600mt-s-cl36-single-stick",
@@ -44019,9 +44008,9 @@
       "brand": "G.Skill"
      }
     ],
-    "min_price": 687.95,
-    "shop_count": 2,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_124282_1.webp"
+    "min_price": 724.6,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/348/1880.jpg"
    },
    {
     "key": "mpn-f56000j3636f16gx2is",
@@ -60961,6 +60950,37 @@
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr4-64-gb-3600mhz-cl18-kf436c18bbk2-64.spm.3376241-m1f.jpeg"
    },
    {
+    "key": "mpn-kf552c40bbk264",
+    "name": "Kingston Fury Beast 2 x 32 GB Black",
+    "offers": [
+     {
+      "title": "Kingston Fury Beast 2 x 32 GB Black",
+      "price": 1544.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/kingston-fury-beast-2-32-gb-black-kf552c40bbk2-64",
+      "shop_sku": "90499",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg",
+      "mpn": "KF552C40BBK2-64",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     },
+     {
+      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
+      "price": 1575.22,
+      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
+      "shop_sku": "3487290",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
+      "brand_hint": "Urmet",
+      "shop": "eltek",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 1544.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_90499_1.jpg"
+   },
+   {
     "key": "mpn-kf436c18bb32",
     "name": "Kingston Fury Beast 32GB Black",
     "offers": [
@@ -61753,26 +61773,6 @@
     "min_price": 808.04,
     "shop_count": 1,
     "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-32-gb-6000mhz-cl30-kf560c30bwek2-32.spm.5886715-m1B.jpeg"
-   },
-   {
-    "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64",
-    "name": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
-    "offers": [
-     {
-      "title": "Kingston Fury Beast, DDR5, 64 GB, 5200MHz, CL40 (KF552C40BBK2-64)",
-      "price": 1575.22,
-      "url": "https://www.eltek.lv/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.3487290.p",
-      "shop_sku": "3487290",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg",
-      "brand_hint": "Urmet",
-      "shop": "eltek",
-      "brand": "Kingston"
-     }
-    ],
-    "min_price": 1575.22,
-    "shop_count": 1,
-    "image": "https://www.eltek.lv/i/pamiec-kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk2-64.spm.4036604-m1e.jpeg"
    },
    {
     "key": "kingston-fury-beast-ddr5-64-gb-5200mhz-cl40-kf552c40bbk4-64",
@@ -66717,26 +66717,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_109282_1.jpg"
    },
    {
-    "key": "mpn-f55600s4040a16gx1rs",
-    "name": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
-    "offers": [
-     {
-      "title": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
-      "price": 328.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-g-skill-ripjaws-16gb-f5-5600s4040a16gx1-rs",
-      "shop_sku": "118735",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_118735_1.jpg",
-      "mpn": "F5-5600S4040A16GX1-RS",
-      "shop": "balticdata",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 328.95,
-    "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_118735_1.jpg"
-   },
-   {
     "key": "mpn-f54800s3434a16gx1rs",
     "name": "Operatīvā atmiņa G.Skill Ripjaws 16GB",
     "offers": [
@@ -69250,7 +69230,7 @@
     "offers": [
      {
       "title": "Operatīvā atmiņa Kingston FURY Beast Black RGB 64GB Black",
-      "price": 1500.95,
+      "price": 1482.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-black-rgb-64gb-black",
       "shop_sku": "99719",
       "in_stock": false,
@@ -69271,7 +69251,7 @@
       "brand": "Kingston"
      }
     ],
-    "min_price": 1500.95,
+    "min_price": 1482.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_99719_1.jpg"
    },
@@ -69334,6 +69314,46 @@
     "min_price": 1470.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125939_1.jpg"
+   },
+   {
+    "key": "mpn-kf556c36bbe64",
+    "name": "Operatīvā atmiņa Kingston Fury Beast 64GB Black",
+    "offers": [
+     {
+      "title": "Operatīvā atmiņa Kingston Fury Beast 64GB Black",
+      "price": 1707.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-64gb-black-kf556c36bbe-64",
+      "shop_sku": "125940",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125940_1.jpg",
+      "mpn": "KF556C36BBE-64",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 1707.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_125940_1.jpg"
+   },
+   {
+    "key": "mpn-kf552c40bwk264",
+    "name": "Operatīvā atmiņa Kingston Fury Beast 64GB White",
+    "offers": [
+     {
+      "title": "Operatīvā atmiņa Kingston Fury Beast 64GB White",
+      "price": 2863.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/operativa-atmina-kingston-fury-beast-64gb-white-kf552c40bwk2-64",
+      "shop_sku": "107377",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_107377_1.jpg",
+      "mpn": "KF552C40BWK2-64",
+      "shop": "balticdata",
+      "brand": "Kingston"
+     }
+    ],
+    "min_price": 2863.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_107377_1.jpg"
    },
    {
     "key": "mpn-kf552c40bbak216",
@@ -79293,17 +79313,6 @@
       "brand": "ADATA"
      },
      {
-      "title": "SSD disks Adata Legend 710 M.2 256GB",
-      "price": 85.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-adata-legend-710-m2-256gb",
-      "shop_sku": "101652",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_101652_1.jpg",
-      "mpn": "ALEG-710-256GCS",
-      "shop": "balticdata",
-      "brand": "ADATA"
-     },
-     {
       "title": "Adata Legend 710 256GB M.2 2280 PCI-E x4 Gen3 NVMe (ALEG-710-256GCS)",
       "price": 89.71,
       "url": "https://www.eltek.lv/dysk-ssd-adata-legend-710-256gb-m-2-2280-pci-e-x4-gen3-nvme-aleg-710-256gcs.3682978.p",
@@ -79323,6 +79332,17 @@
       "image": "https://www.dateks.lv/images/pic/400/400/150/1181.jpg",
       "mpn": "ALEG-710-256GCS",
       "shop": "dateks",
+      "brand": "ADATA"
+     },
+     {
+      "title": "SSD disks Adata Legend 710 M.2 256GB",
+      "price": 100.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/ssd-diski/ssd-disks-adata-legend-710-m2-256gb",
+      "shop_sku": "101652",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_101652_1.jpg",
+      "mpn": "ALEG-710-256GCS",
+      "shop": "balticdata",
       "brand": "ADATA"
      }
     ],
@@ -124387,7 +124407,7 @@
      },
      {
       "title": "Pamatplate Asus ROG STRIX B550-F GAMING WIFI II",
-      "price": 199.95,
+      "price": 207.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/pamatplates/pamatplate-asus-rog-strix-b550-f-gaming-wifi-ii",
       "shop_sku": "102258",
       "in_stock": false,
@@ -131209,8 +131229,8 @@
       "url": "https://www.m79.lv/p/products/401898713/Matesplates/Gigabyte/B650M+A+ELITE+AX+ICE",
       "shop_sku": "401898713",
       "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/Gigabyte_B650M_A_ELITE_AX_ICE_G10_MBGB-604_0_MBGB-604_fc90bd5d4d3ee7abb841394b9dbf58c8955d5b68.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/Gigabyte_B650M_A_ELITE_AX_ICE_G10_MBGB-604_0_MBGB-604_fc90bd5d4d3ee7abb841394b9dbf58c8955d5b68.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp",
       "mpn": "B650M A ELITE AX ICE",
       "shop": "m79",
       "brand": "Gigabyte"
@@ -131240,7 +131260,7 @@
     ],
     "min_price": 167.0,
     "shop_count": 3,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/Gigabyte_B650M_A_ELITE_AX_ICE_G10_MBGB-604_0_MBGB-604_fc90bd5d4d3ee7abb841394b9dbf58c8955d5b68.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B650M_AORUS_ELITE_AX_ICE_M4719331859336_0_aorus_b650m_elite_ax_ice_motherboard_amd_b650_socket_am5_atx.webp"
    },
    {
     "key": "mb-gigabyte-b650md3hp",
@@ -135201,8 +135221,8 @@
       "url": "https://www.m79.lv/p/products/400008538/Matesplates/Gigabyte/B860ME",
       "shop_sku": "400008538",
       "in_stock": true,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Gigabyte_B860M_E_MBGB-683_0_MBGB-683_dd2db57a4b55e043b4238646c1b7aef5d57b9963.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/d877ebd3_Gigabyte_B860M_E_MBGB-683_0_MBGB-683_dd2db57a4b55e043b4238646c1b7aef5d57b9963.webp",
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B860M_E_M4719331868260_0_gigabyte_b860m_e_motherboard-intel_core_ultra_series_cpus_41.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_GIGABYTE_B860M_E_M4719331868260_0_gigabyte_b860m_e_motherboard-intel_core_ultra_series_cpus_41.webp",
       "mpn": "B860ME",
       "shop": "m79",
       "brand": "Gigabyte"
@@ -135210,7 +135230,7 @@
     ],
     "min_price": 98.53,
     "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/d877ebd3_Gigabyte_B860M_E_MBGB-683_0_MBGB-683_dd2db57a4b55e043b4238646c1b7aef5d57b9963.webp"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_GIGABYTE_B860M_E_M4719331868260_0_gigabyte_b860m_e_motherboard-intel_core_ultra_series_cpus_41.webp"
    },
    {
     "key": "mb-gigabyte-b860megen5",
@@ -141982,7 +142002,7 @@
       "price": 159.0,
       "url": "https://www.m79.lv/p/products/401894738/Matesplates/MSI/576230",
       "shop_sku": "401894738",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_MSI_7E93-001R_M4711377404167_0_msi_pro_b840-s_evo_wifi6e_amd_b840_socket_am5_atx.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/5f907c0e_MSI_7E93-001R_M4711377404167_0_msi_pro_b840-s_evo_wifi6e_amd_b840_socket_am5_atx.webp",
       "mpn": "576230",
@@ -166342,6 +166362,17 @@
     "name": "MSI A650BN",
     "offers": [
      {
+      "title": "MSI MAG A650BN",
+      "price": 65.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/msi-mag-a650bn",
+      "shop_sku": "84133",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_84133_1.png",
+      "mpn": "MAG A650BN",
+      "shop": "balticdata",
+      "brand": "MSI"
+     },
+     {
       "title": "MSI MAG A650BN 650W Power Supply",
       "price": 68.87,
       "url": "https://www.eltek.lv/msi-mag-a650bn-650w-power-supply.3427775.p",
@@ -166398,17 +166429,6 @@
       "brand": "MSI"
      },
      {
-      "title": "MSI MAG A650BN",
-      "price": 78.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/barosanas-bloki-psu/msi-mag-a650bn",
-      "shop_sku": "84133",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_84133_1.png",
-      "mpn": "MAG A650BN",
-      "shop": "balticdata",
-      "brand": "MSI"
-     },
-     {
       "title": "MSI MAG A650BN PCIE5 II, 650W, 80PLUS Bronze, ATX 3.1, PCIe 5.1",
       "price": 85.89,
       "url": "https://www.dateks.lv/cenas/psu-barosanas-bloki/1309644-microstar-mag-a650bn-pcie5-ii-650w-80plus-bronze-atx-3-1-pcie-5-1",
@@ -166431,9 +166451,9 @@
       "brand": "MSI"
      }
     ],
-    "min_price": 68.87,
+    "min_price": 65.95,
     "shop_count": 5,
-    "image": "https://www.eltek.lv/i/.spm.7047450-m1N.jpeg"
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_84133_1.png"
    },
    {
     "key": "psu-msi-a650bnl",
@@ -195705,7 +195725,7 @@
       "price": 78.0,
       "url": "https://www.m79.lv/p/products/667547/Datoru+korpusi/GENESIS/NPC-2172",
       "shop_sku": "667547",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/GENESISNPC-2172_6675470.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/GENESISNPC-2172_6675470.webp",
       "mpn": "NPC-2172",
@@ -204963,7 +204983,7 @@
      },
      {
       "title": "Datora korpuss Krux Vako Black",
-      "price": 38.95,
+      "price": 42.95,
       "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/datora-korpuss-krux-vako-black",
       "shop_sku": "103781",
       "in_stock": false,
@@ -268276,7 +268296,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -308331,17 +308351,6 @@
     "name": "Thermal Grizzly Hydronaut, 1g",
     "offers": [
      {
-      "title": "Thermal Grizzly Hydronaut 1g",
-      "price": 6.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/termopastas-un-termopaliktni-termopadi/thermal-grizzly-hydronaut-1g",
-      "shop_sku": "61536",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_61536_1.jpg",
-      "mpn": "TG-H-001-RS",
-      "shop": "balticdata",
-      "brand": "Thermal Grizzly"
-     },
-     {
       "title": "Thermal Grizzly Hydronaut 1gr / 0,27ml - 1017151",
       "price": 7.8,
       "url": "https://www.m79.lv/p/products/402077265/Termopasta+datoram/Thermal+Grizzly/TG-H-001-RS",
@@ -308351,6 +308360,17 @@
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermal_Grizzly_TG-H-001-RS_ZUWA-150_0_ZUWA-150_b127bba05695012baac968f2c2f1aa689b696582.webp",
       "mpn": "TG-H-001-RS",
       "shop": "m79",
+      "brand": "Thermal Grizzly"
+     },
+     {
+      "title": "Thermal Grizzly Hydronaut 1g",
+      "price": 7.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/termopastas-un-termopaliktni-termopadi/thermal-grizzly-hydronaut-1g",
+      "shop_sku": "61536",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_61536_1.jpg",
+      "mpn": "TG-H-001-RS",
+      "shop": "balticdata",
       "brand": "Thermal Grizzly"
      },
      {
@@ -308376,9 +308396,9 @@
       "brand": "Thermal Grizzly"
      }
     ],
-    "min_price": 6.95,
+    "min_price": 7.8,
     "shop_count": 4,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_61536_1.jpg"
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermal_Grizzly_TG-H-001-RS_ZUWA-150_0_ZUWA-150_b127bba05695012baac968f2c2f1aa689b696582.webp"
    },
    {
     "key": "mpn-tgh030r",
@@ -331472,26 +331492,6 @@
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_106132_1.jpg"
    },
    {
-    "key": "mpn-90mp02v0bmua00",
-    "name": "Datorpele Asus ROG Keris Black",
-    "offers": [
-     {
-      "title": "Datorpele Asus ROG Keris Black",
-      "price": 98.95,
-      "url": "https://www.balticdata.lv/lv/spelu-zona/datorpeles-spelem/datorpele-asus-rog-keris-black-90mp02v0-bmua00",
-      "shop_sku": "112095",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_112095_1.jpg",
-      "mpn": "90MP02V0-BMUA00",
-      "shop": "balticdata",
-      "brand": "ASUS"
-     }
-    ],
-    "min_price": 98.95,
-    "shop_count": 1,
-    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_112095_1.jpg"
-   },
-   {
     "key": "mpn-m4wrgbwhite",
     "name": "Datorpele Cherry XTRFY M4 RGB Wireless white",
     "offers": [
@@ -332778,6 +332778,26 @@
     "min_price": 72.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_123308_1.png"
+   },
+   {
+    "key": "mpn-versa300w",
+    "name": "Datorpele MSI VERSA 300 WIRELESS",
+    "offers": [
+     {
+      "title": "Datorpele MSI VERSA 300 WIRELESS",
+      "price": 40.95,
+      "url": "https://www.balticdata.lv/lv/spelu-zona/datorpeles-spelem/datorpele-msi-versa-300-wireless",
+      "shop_sku": "122807",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_122807_1.png",
+      "mpn": "VERSA 300 W",
+      "shop": "balticdata",
+      "brand": "MSI"
+     }
+    ],
+    "min_price": 40.95,
+    "shop_count": 1,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_122807_1.png"
    },
    {
     "key": "mpn-8r2e6aa",
@@ -337231,7 +337251,7 @@
     "offers": [
      {
       "title": "Peles paliktnis Genesis Carbon M Fire G2",
-      "price": 5.95,
+      "price": 7.95,
       "url": "https://www.balticdata.lv/lv/spelu-zona/pelu-paliktni-spelem/peles-paliktnis-genesis-carbon-m-fire-g2",
       "shop_sku": "111503",
       "in_stock": false,
@@ -337252,7 +337272,7 @@
       "brand": "Genesis"
      }
     ],
-    "min_price": 5.95,
+    "min_price": 7.95,
     "shop_count": 2,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_111503_1.jpg"
    },
