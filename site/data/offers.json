@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T05:42:14+00:00",
+ "updated_at": "2026-12-21T06:14:41+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -2690,7 +2690,7 @@
       "url": "https://multicore.lv/product/90yv0gb2-m0na10_asus-dual-rtx3060-oc-12gb",
       "shop_sku": "90yv0gb2-m0na10_asus-dual-rtx3060-oc-12gb",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255547891/original.png",
+      "image": "https://multicore.lv/image/255764095/original.png",
       "mpn": "90YV0GB2-M0NA10",
       "shop": "multicore",
       "vram": 12,
@@ -2871,7 +2871,7 @@
       "url": "https://multicore.lv/product/gv-n3060gaming-oc-12gd-2-0_gigabyte-gv-n3060gaming-oc-1",
       "shop_sku": "gv-n3060gaming-oc-12gd-2-0_gigabyte-gv-n3060gaming-oc-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255545474/original.png",
+      "image": "https://multicore.lv/image/255760880/original.png",
       "mpn": "GV-N3060GAMING-OC-12GD-2-0",
       "shop": "multicore",
       "vram": 12,
@@ -21626,7 +21626,7 @@
       "url": "https://multicore.lv/product/100-100000065box_cpu-amd-desktop-ryzen-5-5600x",
       "shop_sku": "100-100000065box_cpu-amd-desktop-ryzen-5-5600x",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255540362/original.jpg",
+      "image": "https://multicore.lv/image/255752873/original.jpg",
       "mpn": "100-100000065BOX",
       "shop": "multicore",
       "brand": "AMD"
@@ -23390,7 +23390,7 @@
       "url": "https://multicore.lv/product/100-100000063wof_cpu-amd-desktop-ryzen-7-5800x-1",
       "shop_sku": "100-100000063wof_cpu-amd-desktop-ryzen-7-5800x-1",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255542689/original.jpg",
+      "image": "https://multicore.lv/image/255756600/original.jpg",
       "mpn": "100-100000063WOF",
       "shop": "multicore",
       "brand": "AMD"
@@ -24828,7 +24828,7 @@
       "url": "https://multicore.lv/product/100-100000059wof_amd-cpu-desktop-ryzen-9-16c-2",
       "shop_sku": "100-100000059wof_amd-cpu-desktop-ryzen-9-16c-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255546360/original.jpg",
+      "image": "https://multicore.lv/image/255762098/original.jpg",
       "mpn": "100-100000059WOF",
       "shop": "multicore",
       "brand": "AMD"
@@ -46699,7 +46699,7 @@
       "url": "https://multicore.lv/product/f4-3200c16s-16gvk_memory-dimm-16gb-pc25600-ddr4-f4-3200c16s-16gvk-2",
       "shop_sku": "f4-3200c16s-16gvk_memory-dimm-16gb-pc25600-ddr4-f4-3200c16s-16gvk-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255535450/original.jpg",
+      "image": "https://multicore.lv/image/255744664/original.jpg",
       "mpn": "F4-3200C16S-16GVK",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -46850,7 +46850,7 @@
       "url": "https://multicore.lv/product/f4-3600c18d-16gvk_memory-dimm-16gb-pc28800-ddr4-3",
       "shop_sku": "f4-3600c18d-16gvk_memory-dimm-16gb-pc28800-ddr4-3",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255540024/original.png",
+      "image": "https://multicore.lv/image/255752347/original.png",
       "mpn": "F4-3600C18D-16GVK",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -47095,7 +47095,7 @@
       "url": "https://multicore.lv/product/f4-3600c18d-32gvk_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gvk-2",
       "shop_sku": "f4-3600c18d-32gvk_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gvk-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255535792/original.png",
+      "image": "https://multicore.lv/image/255745236/original.png",
       "mpn": "F4-3600C18D-32GVK",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -47753,7 +47753,7 @@
       "url": "https://multicore.lv/product/f4-3600c18d-32gtzn_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gtzn",
       "shop_sku": "f4-3600c18d-32gtzn_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gtzn",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255540037/original.png",
+      "image": "https://multicore.lv/image/255752368/original.png",
       "mpn": "F4-3600C18D-32GTZN",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -48156,7 +48156,7 @@
       "url": "https://multicore.lv/product/f4-3600c18d-32gtzr_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gtzr-2",
       "shop_sku": "f4-3600c18d-32gtzr_memory-dimm-32gb-pc28800-ddr4-f4-3600c18d-32gtzr-2",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255540799/original.jpg",
+      "image": "https://multicore.lv/image/255753619/original.jpg",
       "mpn": "F4-3600C18D-32GTZR",
       "shop": "multicore",
       "brand": "G.Skill"
@@ -51178,27 +51178,6 @@
     "image": "https://pictures.m79.lv/img/products/pic_500x500/G.SkillF3-1600C9D-16GRSL_1081040.webp"
    },
    {
-    "key": "mpn-f31600c9s8grsl",
-    "name": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-    "offers": [
-     {
-      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
-      "price": 48.0,
-      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
-      "shop_sku": "116356",
-      "in_stock": false,
-      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
-      "mpn": "F3-1600C9S-8GRSL",
-      "shop": "m79",
-      "brand": "G.Skill"
-     }
-    ],
-    "min_price": 48.0,
-    "shop_count": 1,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp"
-   },
-   {
     "key": "mpn-f42400c16s8grs",
     "name": "G.Skill Ripjaws F4-2400C16S-8GRS atmiņas moduli",
     "offers": [
@@ -52774,6 +52753,38 @@
     "min_price": 92.95,
     "shop_count": 1,
     "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_70998_1.jpg"
+   },
+   {
+    "key": "mpn-f31600c9s8grsl",
+    "name": "G.skill Ripjaws 8GB 1600 MHz",
+    "offers": [
+     {
+      "title": "G.Skill Ripjaws F3-1600C9S-8GRSL atmiņas moduli",
+      "price": 48.0,
+      "url": "https://www.m79.lv/p/products/116356/Operativa+atmina+(RAM)/G.Skill/F3-1600C9S-8GRSL",
+      "shop_sku": "116356",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/GSkillF3-1600C9S-8GRSL_1163560.webp",
+      "mpn": "F3-1600C9S-8GRSL",
+      "shop": "m79",
+      "brand": "G.Skill"
+     },
+     {
+      "title": "G.skill Ripjaws 8GB 1600 MHz",
+      "price": 48.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/g-skill-ripjaws-8gb-1600-mhz",
+      "shop_sku": "83341",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83341_1.png",
+      "mpn": "F3-1600C9S-8GRSL",
+      "shop": "balticdata",
+      "brand": "G.Skill"
+     }
+    ],
+    "min_price": 48.0,
+    "shop_count": 2,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/GSkillF3-1600C9S-8GRSL_1163560.webp"
    },
    {
     "key": "mpn-f43600c18q128gvk",
@@ -57409,7 +57420,7 @@
       "url": "https://multicore.lv/product/kf432c16bb-8_memory-dimm-8gb-pc25600-ddr4-kf432c16bb-8",
       "shop_sku": "kf432c16bb-8_memory-dimm-8gb-pc25600-ddr4-kf432c16bb-8",
       "in_stock": true,
-      "image": "https://multicore.lv/image/255547808/original.jpg",
+      "image": "https://multicore.lv/image/255763987/original.jpg",
       "mpn": "KF432C16BB-8",
       "shop": "multicore",
       "brand": "Kingston"
@@ -74789,7 +74800,7 @@
    },
    {
     "key": "mpn-sp008gbsfu266x02",
-    "name": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
+    "name": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
     "offers": [
      {
       "title": "Silicon Power SP008GBSFU266X02 atmiņas modulis",
@@ -74802,21 +74813,10 @@
       "mpn": "SP008GBSFU266X02",
       "shop": "m79",
       "brand": "Silicon Power"
-     },
-     {
-      "title": "Silicon Power SP008GBSFU266X02 8GB 2666 MHz",
-      "price": 68.95,
-      "url": "https://www.balticdata.lv/lv/datoru-komponentes/operativas-atminas-ram/silicon-power-sp008gbsfu266x02-8gb-2666-mhz",
-      "shop_sku": "83148",
-      "in_stock": false,
-      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_83148_1.png",
-      "mpn": "SP008GBSFU266X02",
-      "shop": "balticdata",
-      "brand": "Silicon Power"
      }
     ],
     "min_price": 65.0,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/Silicon_PowerSP008GBSFU266X02_1192000.webp"
    },
    {
@@ -90478,7 +90478,7 @@
       "price": 68.0,
       "url": "https://www.m79.lv/p/products/402721650/SSD+diski/Kingston+Technology/SA400S37=240G",
       "shop_sku": "402721650",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Kingston_SSKVSSA400S37240G_740617261219_0_26437b80517245796118de4fda5f20dc582cb8bbc229ef0aa0a12c848964.webp",
       "mpn": "SA400S37/240G",
@@ -94385,7 +94385,7 @@
       "price": 126.0,
       "url": "https://www.m79.lv/p/products/401896319/SSD+diski/Lexar+Media/LNM790X512G-RNNNG",
       "shop_sku": "401896319",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Lexar_LNM790X512G-RNNNG_843367130276_0_L6Q3s2l9j0H0r1m6K9P3d5Y2H7m7N0B4.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Lexar_LNM790X512G-RNNNG_843367130276_0_L6Q3s2l9j0H0r1m6K9P3d5Y2H7m7N0B4.webp",
       "mpn": "LNM790X512G-RNNNG",
@@ -287550,7 +287550,7 @@
      }
     ],
     "min_price": 248.0,
-    "shop_count": 4,
+    "shop_count": 3,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/5f907c0e_Seagate_ST4000NT001_M8719706432351_0_seagate_ironwolf_pro_st4000nt001_internal_hard_drive_3.5_400.webp"
    },
    {
@@ -296835,6 +296835,26 @@
     "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
+    "key": "mpn-90dt00205ua219kz",
+    "name": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
+    "offers": [
+     {
+      "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
+      "price": 121.0,
+      "url": "https://www.m79.lv/p/products/108049/Diskdzini+(Blu-Ray,+CD,+DVD)/ASUS/90-DT00205-UA219KZ",
+      "shop_sku": "108049",
+      "in_stock": true,
+      "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg",
+      "mpn": "SBC-06D2X-U",
+      "shop": "dateks",
+      "brand": "ASUS"
+     }
+    ],
+    "min_price": 121.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
+   },
+   {
     "key": "mpn-sbw06d2xublkgas",
     "name": "ASUS SBW-06D2X-U 6x Blu-Ray Writer",
     "offers": [
@@ -297861,7 +297881,7 @@
     "offers": [
      {
       "title": "DELL DW316 optiskā iekārta (CD, DVD-RW, Blu-Ray",
-      "price": 61.0,
+      "price": 60.0,
       "url": "https://www.m79.lv/p/products/402929242/Diskdzini+(Blu-Ray,+CD,+DVD)/DELL/DELL-DW316",
       "shop_sku": "402929242",
       "in_stock": false,
@@ -297884,7 +297904,7 @@
       "brand": "Dell"
      }
     ],
-    "min_price": 61.0,
+    "min_price": 60.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/7dabe887_Dell_DW316_W125900720_0_Img_27137872.webp"
    },
@@ -306469,7 +306489,7 @@
       "price": 3.6,
       "url": "https://www.m79.lv/p/products/605686/Termopasta+datoram/Savio/TG-01+4G",
       "shop_sku": "605686",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/SavioTG-01_4G_6056860.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/SavioTG-01_4G_6056860.webp",
       "mpn": "TG-01 4G",
