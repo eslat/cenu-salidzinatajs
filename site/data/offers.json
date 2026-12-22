@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T01:31:40+00:00",
+ "updated_at": "2026-12-22T01:57:24+00:00",
  "shops": {
   "rdveikals": {
    "name": "RD Electronics",
@@ -26944,22 +26944,10 @@
       "mpn": "100-000000722",
       "shop": "dateks",
       "brand": "AMD"
-     },
-     {
-      "title": "AMD Ryzen Threadripper PRO 9985WX servera proce",
-      "price": 10131.0,
-      "url": "https://www.m79.lv/p/products/401673888/Procesori/AMD/100-000000722",
-      "shop_sku": "401673888",
-      "in_stock": false,
-      "image": null,
-      "image_fb": null,
-      "mpn": "100-000000722",
-      "shop": "m79",
-      "brand": "AMD"
      }
     ],
     "min_price": 8719.17,
-    "shop_count": 2,
+    "shop_count": 1,
     "image": "https://www.dateks.lv/images/pic/400/400/250/2053.jpg"
    },
    {
@@ -83840,7 +83828,7 @@
       "price": 67.0,
       "url": "https://www.m79.lv/p/products/169313/SSD+diski/Crucial/CT240BX500SSD1",
       "shop_sku": "169313",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/CrucialCT240BX500SSD1_1693130.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/CrucialCT240BX500SSD1_1693130.webp",
       "mpn": "CT240BX500SSD1",
@@ -94677,7 +94665,7 @@
       "price": 126.0,
       "url": "https://www.m79.lv/p/products/401896319/SSD+diski/Lexar+Media/LNM790X512G-RNNNG",
       "shop_sku": "401896319",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/81af4049_Lexar_LNM790X512G-RNNNG_843367130276_0_L6Q3s2l9j0H0r1m6K9P3d5Y2H7m7N0B4.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/81af4049_Lexar_LNM790X512G-RNNNG_843367130276_0_L6Q3s2l9j0H0r1m6K9P3d5Y2H7m7N0B4.webp",
       "mpn": "LNM790X512G-RNNNG",
@@ -112846,7 +112834,7 @@
       "price": 102.0,
       "url": "https://www.m79.lv/p/products/401641268/Matesplates/Asrock/A620AM+PRO-A",
       "shop_sku": "401641268",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/14c2529e_ASRock_90-MXBSX0-A0UAYZ_549758_0_A620AM+Pro-A_1.webp",
       "mpn": "A620AM PRO-A",
@@ -219194,6 +219182,17 @@
     "name": "Thermaltake Versa H15",
     "offers": [
      {
+      "title": "Thermaltake Versa H15 Black",
+      "price": 49.95,
+      "url": "https://www.balticdata.lv/lv/datoru-komponentes/korpusi/thermaltake-versa-h15-black-ca-1d4-00s1nn-00",
+      "shop_sku": "64359",
+      "in_stock": false,
+      "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_64359_1.jpg",
+      "mpn": "CA-1D4-00S1NN-00",
+      "shop": "balticdata",
+      "brand": "Thermaltake"
+     },
+     {
       "title": "Thermaltake Versa H15, Black",
       "price": 57.73,
       "url": "https://www.dateks.lv/cenas/korpusi/129927-thermaltake-versa-h15-black",
@@ -219205,9 +219204,9 @@
       "brand": "Thermaltake"
      }
     ],
-    "min_price": 57.73,
-    "shop_count": 1,
-    "image": "https://www.dateks.lv/images/pic/400/400/189/106.jpg"
+    "min_price": 49.95,
+    "shop_count": 2,
+    "image": "https://www.balticdata.lv/Gfx/ProductImages/Info/Product_64359_1.jpg"
    },
    {
     "key": "m-thermaltake-versah15microatxusb30",
@@ -268575,7 +268574,7 @@
       "price": 108.0,
       "url": "https://www.m79.lv/p/products/120403/Datoru+dzesetaji/Thermalright/Frozen+Warframe+360+Black+Argb",
       "shop_sku": "120403",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Thermalright0814256017015_1204030.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Thermalright0814256017015_1204030.webp",
       "mpn": "Frozen Warframe 360 Black Argb",
@@ -297009,17 +297008,6 @@
     "name": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
     "offers": [
      {
-      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
-      "price": 120.63,
-      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
-      "shop_sku": "733172",
-      "in_stock": true,
-      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
-      "brand_hint": "ASUS",
-      "shop": "eltek",
-      "brand": "ASUS"
-     },
-     {
       "title": "ASUS SBC-06D2X-U Blu-ray Drive, Black",
       "price": 140.34,
       "url": "https://www.dateks.lv/cenas/external-dvd-rw/88092-asus-sbc-06d2x-u-blu-ray-drive-black",
@@ -297031,9 +297019,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 120.63,
-    "shop_count": 2,
-    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
+    "min_price": 140.34,
+    "shop_count": 1,
+    "image": "https://www.dateks.lv/images/pic/400/400/475/54.jpg"
    },
    {
     "key": "mpn-90dt20305ua199kz",
@@ -297472,6 +297460,17 @@
     "name": "Asus - DVD±RW (±R DL)/DVD-RAM/BD-ROM drive - Interface USB 2.0 - Disk drive - CD read speed 24x (CD) / 8x (DVD) / 6x (BD) x - CD write…",
     "offers": [
      {
+      "title": "Asus SBC-06D2X-U (90-DT00205-UA219KZ)",
+      "price": 120.63,
+      "url": "https://www.eltek.lv/asus-sbc-06d2x-u-90-dt00205-ua219kz.733172.p",
+      "shop_sku": "733172",
+      "in_stock": true,
+      "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg",
+      "brand_hint": "ASUS",
+      "shop": "eltek",
+      "brand": "ASUS"
+     },
+     {
       "title": "ASUS SBC-06D2X-U optiskais disku diskdzinis Blu",
       "price": 121.0,
       "url": "https://www.m79.lv/p/products/108049/Diskdzini+(Blu-Ray,+CD,+DVD)/ASUS/90-DT00205-UA219KZ",
@@ -297495,9 +297494,9 @@
       "brand": "ASUS"
      }
     ],
-    "min_price": 121.0,
-    "shop_count": 2,
-    "image": "https://pictures.m79.lv/img/products/pic_500x500/ASUS90-DT00205-UA151KZ_1080490.webp"
+    "min_price": 120.63,
+    "shop_count": 3,
+    "image": "https://www.eltek.lv/i/naped-asus-sbc-06d2x-u-czarny-90-dt00205-ua219kz.spm.1337420-m1Z.jpeg"
    },
    {
     "key": "mpn-90dd027xb10000",
@@ -298129,7 +298128,7 @@
       "price": 27.0,
       "url": "https://www.m79.lv/p/products/401470536/Diskdzini+(Blu-Ray,+CD,+DVD)/Gembird/DVD-SATA-01",
       "shop_sku": "401470536",
-      "in_stock": true,
+      "in_stock": false,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Gembird_DVD-SATA-01_55619793_0_dvd-rw-sata-525-int-ret-juodas-dvd-sata-01-570b6d1ae2.webp",
       "mpn": "DVD-SATA-01",
@@ -302474,7 +302473,7 @@
       "price": 10.2,
       "url": "https://www.m79.lv/p/products/402370704/Termopasta+datoram/ARCTIC/ACTPD00066A",
       "shop_sku": "402370704",
-      "in_stock": false,
+      "in_stock": true,
       "image": "https://pictures.m79.lv/img/products/pic_500x500/Arctic_ACTPD00066A_54961852_0_arctic-thermal-pad-tp-4-12020-mm-10-mm-8eba7507d5.webp",
       "image_fb": "https://pictures.m79.lv/img/products/original/Arctic_ACTPD00066A_54961852_0_arctic-thermal-pad-tp-4-12020-mm-10-mm-8eba7507d5.webp",
       "mpn": "ACTPD00066A",
@@ -469864,6 +469863,26 @@
     "min_price": 303.0,
     "shop_count": 1,
     "image": "https://pictures.m79.lv/img/products/pic_500x500/f790405f_Sharp_15587742_15587742_0_15587742_0_f.webp"
+   },
+   {
+    "key": "mpn-65jp7265e",
+    "name": "Televizors Sharp 4K Ultra HD QLED MiniLED televi",
+    "offers": [
+     {
+      "title": "Televizors Sharp 4K Ultra HD QLED MiniLED televi",
+      "price": 876.0,
+      "url": "https://www.m79.lv/p/products/401065301/Televizori/Sharp/65JP7265E",
+      "shop_sku": "401065301",
+      "in_stock": false,
+      "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Sharp_65JP7265E_8139807_0_19595098.webp",
+      "image_fb": "https://pictures.m79.lv/img/products/original/e1a123ad_Sharp_65JP7265E_8139807_0_19595098.webp",
+      "mpn": "65JP7265E",
+      "shop": "m79"
+     }
+    ],
+    "min_price": 876.0,
+    "shop_count": 1,
+    "image": "https://pictures.m79.lv/img/products/pic_500x500/e1a123ad_Sharp_65JP7265E_8139807_0_19595098.webp"
    },
    {
     "key": "televizors-sharp-jp7265e-qled-55-4k-ultra-hd-google-tv",
