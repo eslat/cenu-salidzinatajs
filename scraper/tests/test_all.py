@@ -352,3 +352,33 @@ def test_price_outliers():
           "d": {"name": "Apple iPhone 17", "offers": [o("d1", 900.0), o("d2", 950.0), o("d3", 19.0)]}}
     drop_price_outliers(ps)
     assert "a" not in ps and "b" in ps and [x["price"] for x in ps["d"]["offers"]] == [900.0, 950.0]
+
+
+def test_keep_missing_and_breaker():
+    import requests
+    from scraper import run
+    from scraper.shops import base
+    old = [{"title": f"Samsung 990 PRO {i}TB SSD NVMe", "url": f"https://x/{i}", "price": 100.0} for i in range(20)]
+    items = [dict(o) for o in old[:5]]
+    assert run.keep_missing("x", "ssd", items, old) == 15 and len(items) == 20 and items[-1]["miss"] == 1
+    items = [dict(o) for o in old[:18]]
+    assert run.keep_missing("x", "ssd", items, old) == 0
+    gone = [{**o, "miss": run.MAX_MISS} for o in old]
+    assert run.keep_missing("x", "ssd", [], gone) == 0
+
+    calls = []
+
+    class S:
+        headers = {}
+
+        def get(self, url, timeout=0):
+            calls.append(url)
+            raise requests.ConnectTimeout()
+    sh = base.Shop(S())
+    sh.allowed = lambda u: True
+    delay, base.DELAY_SECONDS = base.DELAY_SECONDS, 0
+    try:
+        assert [sh.fetch("https://x/") for _ in range(10)] == [None] * 10
+    finally:
+        base.DELAY_SECONDS = delay
+    assert len(calls) == 9  # 3 lapas x 3 mēģinājumi, tad veikalu vairs netraucē

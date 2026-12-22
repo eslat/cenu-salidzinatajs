@@ -24,6 +24,7 @@ class Shop:
         self.session = session or requests.Session()
         self.session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "lv,en;q=0.8"})
         self._robots = None
+        self._fails = 0  # neizdevušies pieprasījumi pēc kārtas
 
     # --- robots.txt ---
     def allowed(self, url: str) -> bool:
@@ -41,8 +42,22 @@ class Shop:
         if not self.allowed(url):
             print(f"  [{self.id}] robots.txt aizliedz: {url}")
             return None
-        time.sleep(DELAY_SECONDS)
-        r = self.session.get(url, timeout=30)
+        # īslaicīga kļūme (lēna atbilde, 5xx) nedrīkst apraut visu sarakstu; 403/404/429 neatkārtojam
+        if self._fails >= 3:  # veikals šobrīd neatbild – pārējās lapas netraucējam, preces paliek no iepriekšējās reizes
+            return None
+        r = None
+        for attempt in range(3):
+            time.sleep(DELAY_SECONDS * (1 + 3 * attempt))
+            try:
+                r = self.session.get(url, timeout=30)
+            except requests.RequestException as e:
+                print(f"  [{self.id}] {type(e).__name__}: {url}")
+                continue
+            if r.status_code < 500:
+                break
+        self._fails = self._fails + 1 if r is None or r.status_code >= 500 else 0
+        if r is None:
+            return None
         if r.status_code != 200:
             print(f"  [{self.id}] HTTP {r.status_code}: {url}")
             return None

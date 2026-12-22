@@ -7,6 +7,7 @@ import re
 import statistics
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
 from .normalize import _GPU_VRAM, MAX_PRICE, MIN_PRICE, MODEL_FNS, brand_of, is_accessory, is_junk, mpn_model
 from .details import update_details
@@ -421,7 +422,22 @@ ROTATION = [
     # elektronika atsevišķā grupā, lai katrs palaidiens paliek < 30 min
     {"telefoni", "plansetdatori", "televizori", "viedpulksteni", "austinas", "skalruni", "printeri", "fotokameras", "power-bank"},
 ]
-_CARRY_KEYS = ("title", "price", "url", "shop_sku", "in_stock", "image", "image_fb", "mpn", "shop", "retail_only")
+_CARRY_KEYS = ("title", "price", "url", "shop_sku", "in_stock", "image", "image_fb", "mpn", "shop", "retail_only", "miss")
+MAX_MISS = 4  # cik palaidienus pēc kārtas paturam veikala preces, ja tā saraksts atnāk tukšs vai aprauts
+
+
+def keep_missing(shop_id: str, cat: str, items: list[dict], before: list[dict]) -> int:
+    """Ja veikals atdod krietni mazāk preču nekā iepriekš (kļūme, aprauts saraksts), trūkstošās uz laiku patur.
+    Atgriež paturēto skaitu; items tiek papildināts."""
+    if len(before) < 10:
+        return 0
+    good = sum(1 for o in items if not is_junk(o["title"], cat))
+    if good >= 0.7 * len(before):
+        return 0
+    have = {o["url"] for o in items}
+    kept = [{**o, "miss": o.get("miss", 0) + 1} for o in before if o["url"] not in have and o.get("miss", 0) < MAX_MISS]
+    items.extend(kept)
+    return len(kept)
 
 
 def previous_offers(path: Path = OUT) -> tuple[int, dict]:
@@ -430,10 +446,16 @@ def previous_offers(path: Path = OUT) -> tuple[int, dict]:
         prev = json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return -1, {}
+    hosts = {c.id: urlparse(c.base_url).netloc.removeprefix("www.") for c in SHOPS}
     out: dict = {}
+    seen = set()
     for cat, products in prev.get("categories", {}).items():
         for p in products:
             for o in p["offers"]:
+                # sabojāts ieraksts (saite ved uz citu veikalu) vai dublikāts – nepaturam
+                if not urlparse(o["url"]).netloc.endswith(hosts.get(o.get("shop"), "?")) or (cat, o["url"]) in seen:
+                    continue
+                seen.add((cat, o["url"]))
                 out.setdefault((o.get("shop"), cat), []).append({k: o[k] for k in _CARRY_KEYS if k in o})
     return int(prev.get("rotation", -1)), out
 
@@ -466,10 +488,13 @@ def main():
                 items = shop.scrape_category(cat)
             except Exception as e:  # viens veikals nedrīkst salauzt visu
                 log.append(f"  KĻŪDA: {e}")
-                continue
+                items = []
             log.append(f"  atrasti {len(items)} piedāvājumi")
             for i in items:
                 i["shop"] = shop.id
+            kept = keep_missing(shop.id, cat, items, prev.get((shop.id, cat), []))
+            if kept:
+                log.append(f"  saraksts nepilnīgs – uz laiku paturēti {kept} iepriekšējie")
             got[cat] = items
         return got, log
 
