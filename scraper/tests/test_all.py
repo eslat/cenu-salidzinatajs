@@ -434,3 +434,13 @@ def test_more_junk_and_encoding():
     assert not is_junk("ASUS PRIME B850-PLUS WIFI", "matesplates")
     assert fix_encoding("HONOR 600 Pro BiaÅ‚e ZÅ‚oto") == "HONOR 600 Pro Białe Złoto"
     assert fix_encoding("Mātesplate – Ātra") == "Mātesplate – Ātra"
+
+
+def test_palit_code_names_the_ti():
+    offers = [
+        {"title": "Palit GeForce RTX 5070 GamingPro-S OC NVIDIA 16", "mpn": "NE7507TS19T2-GB2031U", "price": 1813.0, "url": "u1", "image": None, "shop": "m79"},
+        {"title": "Palit GeForce RTX 5070 Ti GamingPro 16GB", "mpn": "NE7507T019T2-GB2031A", "price": 1600.0, "url": "u2", "image": None, "shop": "eltek"},
+        {"title": "Palit GeForce RTX 5070 Infinity 3 12GB", "mpn": "NE75070019K9-GB2050S", "price": 1050.0, "url": "u3", "image": None, "shop": "eltek"},
+    ]
+    cards = {p["key"]: len(p["offers"]) for p in build({"videokartes": offers}, {})["categories"]["videokartes"]}
+    assert cards == {"rtx-5070-ti": 2, "rtx-5070": 1}

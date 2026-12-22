@@ -310,6 +310,9 @@ def fix_by_mpn(products: dict) -> None:
                 votes.setdefault(m, {}).setdefault(key, 0.0)
                 # "mpn-..." grupas (modelis nav atpazīts) nebalso - tās vienmēr pievienojas atpazītam modelim
                 votes[m][key] += 0.0 if key.startswith("mpn-") else 0.5 if o.get("_doubtful") else 1.0
+                ti = re.match(r"NE75(0[67])T", m)  # Palit kodā modelis ir ierakstīts: NE7507T... = RTX 5070 Ti
+                if ti and f"rtx-50{ti.group(1)[1]}0-ti" in products:
+                    votes[m][f"rtx-50{ti.group(1)[1]}0-ti"] = 100.0
     for key, p in list(products.items()):
         keep = []
         for o in p["offers"]:
