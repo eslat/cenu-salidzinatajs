@@ -106,22 +106,56 @@ def gpu_model(title: str) -> dict | None:
     return out
 
 
-_RYZEN_RE = re.compile(r"\bRyzen\s*(?:TM\s*)?(\d)\s+(?:PRO\s+)?(\d{4}[A-Z0-9]*)\b", re.I)
+_RYZEN_RE = re.compile(r"\bRyzen\s*(?:TM\s*)?(\d)\s+(?:\d+C/\d+T\s+|R\d-)?(PRO\s+)?(\d{4}[A-Z0-9]*)\b", re.I)
 _CORE_RE = re.compile(r"\bCore\s*(?:TM\s*)?(?:(i[3579])\s*-?\s*(\d{4,5}[A-Z]*)|Ultra\s*(\d)\s*(?:Processor\s*)?(\d{3}[A-Z]*))\b", re.I)
+_ULTRA_RE = re.compile(r"\bIntel\s+Ultra\s*(\d)\s+(\d{3}[A-Z]*)\b", re.I)
+_EPYC_RE = re.compile(r"\bepyc\b.*?\b([4789]\d(?!00)[0-9A-Z]\d(?:PX|P|F|X)?)\b(?!\s?(?:GHz|MB))", re.I)
+_XEON_RE = re.compile(r"\bxeon\b\W*(?:scalable\s+|6\s+|w\s+)?(?:(gold|silver|bronze|platinum)\s+(\d{4}[A-Z]{0,2}\+?)|(E|w[3579]|E[357])-\s?(\d{4}[A-Z]{0,2}(?:\s?v\d)?)\b|(6\d{3}[A-Z]{0,2})\b)", re.I)
+_CORE_BARE_RE = re.compile(r"\b(i[3579])\s?-\s?(\d{4,5}[A-Z]{0,2})\b", re.I)  # "Intel Core™ i9|i9-14900K"
+_TR_RE = re.compile(r"(?:thr[a-z]*pp?e?r|ryzpro|\bTR)\s*(?:PRO\s*)?(\d{4}W?X)\b", re.I)
+_INTEL_BOX_RE = re.compile(r"^BXC?80\d{3}(1[0-4]\d{3}[A-Z]{0,2})$", re.I)  # BX80715 + 14900K
 
 
-def cpu_model(title: str) -> dict | None:
+def cpu_model(title: str, mpn: str | None = None) -> dict | None:
+    if re.search(r"delid|TG-DEL|thermal grizzly", title, re.I):  # procesors ar noņemtu vāku - cita (dārgāka) prece
+        return None
+    box = _INTEL_BOX_RE.match(re.sub(r"[^A-Za-z0-9]", "", mpn or ""))
+    if box:  # Intel kastes kodā ir pats modelis, tas ir drošāks par veikala nosaukumu
+        num = box.group(1).upper()
+        tier = {"1": "i3", "3": "i3", "7": "i7", "8": "i9", "9": "i9"}.get(num[2], "i5")
+        return {"key": f"core-{tier}-{num.lower()}", "name": f"Intel Core {tier}-{num}"}
+    m = _TR_RE.search(title)
+    if m:
+        num = m.group(1).upper()
+        pro = "PRO " if num.endswith("WX") and num[0] >= "3" else ""
+        return {"key": "threadripper-" + ("pro-" if pro else "") + num.lower(), "name": f"AMD Ryzen Threadripper {pro}{num}"}
     m = _RYZEN_RE.search(title)
     if m:
-        tier, num = m.group(1), m.group(2).upper()
+        tier, pro, num = m.group(1), m.group(2), m.group(3).upper()
+        if pro:
+            return {"key": f"ryzen-{tier}-pro-{num.lower()}", "name": f"AMD Ryzen {tier} PRO {num}"}
         return {"key": f"ryzen-{tier}-{num.lower()}", "name": f"AMD Ryzen {tier} {num}"}
-    m = _CORE_RE.search(title)
+    m = _EPYC_RE.search(title)
+    if m and "epyc" in title.lower():
+        return {"key": "epyc-" + m.group(1).lower(), "name": f"AMD EPYC {m.group(1).upper()}"}
+    m = _XEON_RE.search(title)
+    # serveru ražotāju komplekti (HPE, Dell, Lenovo: procesors ar dzesētāju un stiprinājumu) ir cita prece
+    if m and brand_of(title) == "Intel" and not re.search(r"\bkit\b|komplekt|thinksystem|proliant|primergy", title, re.I):
+        fam = (m.group(1) or "").title() or (m.group(3) or "").upper().replace("W", "w")
+        num = re.sub(r"\s+", " ", (m.group(2) or m.group(4) or m.group(5)).upper()).replace("V", " v").replace("  ", " ")
+        name = f"Intel Xeon {fam}{' ' if m.group(1) else '-' if fam else ''}{num}"
+        return {"key": "xeon-" + slug(name[11:].replace("+", "plus")), "name": name}
+    m = _ULTRA_RE.search(title)
     if m:
-        if m.group(1):
-            tier, num = m.group(1).lower(), m.group(2).upper()
-            return {"key": f"core-{tier}-{num.lower()}", "name": f"Intel Core {tier}-{num}"}
+        return {"key": f"core-ultra-{m.group(1)}-{m.group(2).lower()}", "name": f"Intel Core Ultra {m.group(1)} {m.group(2).upper()}"}
+    m = _CORE_RE.search(title)
+    if m and not m.group(1):
         tier, num = m.group(3), m.group(4).upper()
         return {"key": f"core-ultra-{tier}-{num.lower()}", "name": f"Intel Core Ultra {tier} {num}"}
+    m = m or _CORE_BARE_RE.search(title)
+    if m:
+        tier, num = m.group(1).lower(), m.group(2).upper()
+        return {"key": f"core-{tier}-{num.lower()}", "name": f"Intel Core {tier}-{num}"}
     return None
 
 
@@ -139,7 +173,7 @@ def mpn_model(title: str, mpn: str | None = None) -> dict | None:
 
 # Preces, kas veikala kategorijā iemaldījušās, bet nav komponentes (piem. durvju zvans videokartēs)
 _JUNK_RE = re.compile(
-    r"door\s?bell|\bchime\b|modular\s+cable|\bcable-|kabelis|top\s?load|atjaunots|refurb|open-?box|atv\.\s?iepak|backpack|mugursoma|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
+    r"door\s?bell|\bchime\b|modular\s+cable|\bcable-|kabelis|top\s?load|atjaunots|refurb|tosteris|\brenew(?:ed)?\b|\bT1A\b|teqcycle|\blietot[sa]\b|bojāts iepak|\(demo\)|open-?box|atv\.\s?iepak|backpack|mugursoma|\bdock\b|charging|riser|bracket|turētāj|thermal\s?paste|termopasta",
     re.I,
 )
 
@@ -221,7 +255,7 @@ _DENY_RE = {"videokartes": re.compile(
     # servera platformas, barošanas bloki, sīkas plates un moduļi, kas nav mātesplates
     "matesplates": re.compile(
         r"komputer\b|\bshuttle\b|platform|barebone|barošanas bloks|\bpsu\b|sistēma\b|sistēmas audio|\bsystem\b|uzmava|administrēšanas modul|saskarnes plate"
-        r"|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b|mini component|skaļrun|speaker|tumba|\bMX[- ]ST\d|moduł|\bTPM\b|front\b.*panel|case acc|elitedesk",
+        r"|meitasplate|aizmugures panel|cipherlab|terminālim|\bmodulis\b|\buno r4\b|\blcd\b|mātes padome|c tipa kartes|\b[1-4]U\b|mini component|skaļrun|speaker|tumba|\bMX[- ]ST\d|moduł|\bTPM\b|front\b.*panel|case acc|elitedesk|^galven|\bTB128FU\b|monitoriem|videoconf",
         re.I),
     # rūpnieciskie / telekomunikāciju (DIN sliedes, 12/24/48 V) bloki, lādētāji u.c. nav datora barošanas bloki
     "barosanas-bloki": re.compile(r"przetwornic|buforow|impulsow|przetwornic|buforow|\bgan\b|swissten|pulsar|vidos|\bDRF-|\d+\s?V\s?\d+(?:[.,]\d)?\s?A\b|\b\d{1,2}V\d|\bdin\b|mean ?well|\b[NHESM]DR-\d|\bDR[CLPU]-|\bLRS-|\bDL2-|PWR-\d+-\d+|PWR-IE|industri|rūpniec|komutācijas barošanas|\bGPV\b|\b(?:12|24|48)\s?V\s*(?:\/|DC\b|līdzstrāv)|\b48V\b|charger|lādētāj|travel|PSC-12|cambium|\bPoE\b|kontaktligzd|montāžas kārba|shēmas plate|barošanas gals|\bhama\b|laskomex|schneider|ernitec|watercool|slēgšanas barošanas|\bCAC-\d"
@@ -236,7 +270,7 @@ _DENY_RE = {"videokartes": re.compile(
     "monitori": re.compile(r"neomounts|monitory|uchwyt|stiprinājum|kronšte|turētāj|holder|\bmount|\barm\b|\barms\b|statīv|\bstand\b(?!.*monitor)|kabelis|cable|privacy|privātum|filtr|tīrīš|clean|light ?bar|apgaismojum|lamp|soundbar|skaļrun|speaker|aizsarg|protector|adapter|\bdock|kvm|switch\b|projektor|projector|\btv\b|televiz|planšet|tablet|interaktīv|interactive|touch kiosk|signage", re.I),
     "portativie-datori": re.compile(r"klēpjdatoram|\b\d{2,3}\s?W,|\b\d{1,2}(?:[.,]\d{1,2})?\s?V\b|schutzhülle|track ?cap|atomic mass|star wars|\bEHS\b|warranty|garantij|\bNV\d{3}|taurus|\(GB\d{3}\)|\bsoma\b|\bbag\b|backpack|mugursom|sleeve|maciņ|\bcase\b|lādētāj|charger|adapter|\bpsu\b|barošanas|baterij|battery|akumul|\bdock|stacij|\bstand\b|statīv|paliktn|cooling pad|dzesēšanas paliktn|klaviat|keyboard|\bpele\b|\bmouse\b|aizsarg|protector|plēve|film\b|skin|uzlīm|vāciņ|\bcover\b|lock\b|slēdzen|ekrāna matrica|\blcd\b|displejs|matrica|atmiņ|\bram\b|\bssd\b|cietais|kabelis|cable|replicator|replikator|rezerves|spare", re.I),
     "spelu-datori": re.compile(r"hyperion|\bGR701\b|btf edition|monitor|laptop|notebook|portatīv|klēpjdator|klaviat|keyboard|\bpele\b|\bmouse\b|austiņ|headset|korpuss\b|\bcase\b(?!.*(?:rtx|ryzen|core))|videokarte$|\bkrēsl|chair", re.I),
-    "ruteri": re.compile(r"\bcrs\d|\bcss\d|access reader|\bdoor\b|keystone|patch|\bq?sfp|\bdac\b|\bnvr\b|cloudkey|display cast|poweramp|starter kit|vision|tray|rack|\bstand\b|montāžas|antena|antenna|kabelis|cable|stiprinājum|\bmount|barošanas|power supply|adapter(?!.*(?:router|rūter))|\bpoe\b injector|injektor|\bsfp\b|switch\b|komutator|\bcard\b|karte|usb wi-?fi|usb adapter|pcie|access point|piekļuves punkt|\bcpe\b|\bltu\b|powerline|range extender|pastiprinātāj|repeater", re.I),
+    "ruteri": re.compile(r"\bcrs\d|\bcss\d|access reader|\bdoor\b|keystone|patch|\bq?sfp|\bdac\b|\bnvr\b|cloudkey|display cast|poweramp|starter kit|vision|tray|rack|\bstand\b|montāžas|antena|antenna|kabelis|cable|stiprinājum|\bmount|barošanas|power supply|adapter(?!.*(?:router|rūter))|\bpoe\b injector|injektor|\bsfp\b|switch\b|komutator|\bcard\b|karte|usb wi-?fi|usb adapter|pcie|access point|piekļuves punkt|\bcpe\b|\bltu\b|replacement|repl\b|battery|powerline|range extender|pastiprinātāj|repeater", re.I),
     "arejie-diski": re.compile(r"enclosure|korpus|\bcase\b|maciņ|soma|kabelis|cable|\bdock|stacij|adapter|reader|lasītāj|\bnas\b|bez diska|without (?:hdd|disk)|\bmicro ?sd|\bsd card|atmiņas kart|zibatm|flash drive|pendrive", re.I),
     "usb-zibatmina": re.compile(r"micro ?sd|\bsd\b|\bsdxc\b|\bsdhc\b|memory card|atmiņas kart|lasītāj|reader|\bhub\b|centrmezgl|adapter|kabelis|cable|\bssd\b|\bhdd\b|lādētāj|charger|ventilator|\bfan\b|lamp|gaism|\blight\b|\bled\b|klaviat|\bpele\b|mouse|skaļrun|speaker|\bkey\b|yubi|security key|\bbluetooth\b|wi-?fi|dongle|ethernet|lan\b", re.I),
     "web-kameras": re.compile(r"statīv|tripod|\bstand\b|stiprinājum|\bmount|vāciņ|\bcover\b|privacy|ring ?light|gaismas gredz|lamp|\blight\b|kabelis|cable|adapter|drošības kamera|ip kamera|\bip cam|novērošan|surveillance|dashcam|videoreģistr|action cam|sporta kamera|gopro|insta360|dron", re.I),
@@ -245,12 +279,13 @@ _DENY_RE = {"videokartes": re.compile(
     "spelu-peles": re.compile(r"paliktn|mouse ?pad|mousepad|bungee|grip tape|skates|kājiņ|\bfeet\b|komplekt|\bset\b|\bcombo\b|klaviat|keyboard", re.I),
     "spelu-klaviaturas": re.compile(r"keycap|taustiņu vāciņ|wrist|plaukstas|ipad|planšet|tablet|\bfolio\b|\bcase\b|maciņ|kabelis|cable|switch(?:es)? (?:set|pack)|slēdži", re.I),
     "spelu-austinas": re.compile(r"ausu spilven|ear ?pads?|\bstand\b|statīv|turētāj|kabelis|cable|adapter|mikrofon(?!s?\b.*austiņ)", re.I),
-    "spelu-kresli": re.compile(r"floor pad|\bpad\b|grīdas|paklāj|\bmat\b|ritentiņ|\bwheels?\b|castor|kāju paliktn|footrest|cushion|spilven|pārvalk|cover|galda|desk\b", re.I),
+    "spelu-kresli": re.compile(r"floor ?(?:pad|mat)|\bmata\b|\bpad\b|grīdas|paklāj|\bmat\b|ritentiņ|\bwheels?\b|castor|kāju paliktn|footrest|cushion|spilven|pārvalk|cover|galda|desk\b", re.I),
     "vr-brilles": re.compile(r"\bcase\b|maciņ|soma|\bbag\b|kabelis|cable|lādē|charg|stand|statīv|turētāj|lens|lēca|facial|interface|siksn|strap|cover", re.I),
+    "konsolu-aksesuari": re.compile(r"mouse ?pad|peles palikt", re.I),
     "speles": re.compile(r"gift ?card|dāvanu kart|\bkarte\b.*(?:psn|xbox|nintendo)|subscription|abonement|\bmonths?\b|mēneš", re.I),
     "pelu-paliktni": re.compile(r"delnu balst|plaukstas balst|wrist", re.I),
     "spelu-pultis": re.compile(r"adapteris|quick release|lādē|charg|stacij|station|dock|etui|\bcase\b|maciņ|soma|uzlīm|skin|thumb ?grip|\bgrips?\b|kabelis|cable|turētāj|holder|stand\b|statīv|\bcover\b|vāciņ|baterij|battery|\bmAh\b|mount", re.I),
-    "hdd": re.compile(r"\bssd\b|nvme|external|ārēj|\busb\b|portable|enclosure|korpus|docking|\bdock|adapter|kabel|cable|my passport|elements|armor|\bHBA\b", re.I),
+    "hdd": re.compile(r"\bssd\b|nvme|external|ārēj|\busb\b|portable|enclosure|korpus|docking|\bdock|adapter|kabel|cable|my passport|elements|armor|\bHBA\b|laserjet|printerim", re.I),
     "skanas-kartes": re.compile(r"\b\d(?:[.,]\d)?\s?m\b|trrs|kabel|cable|austiņ|headset|mikrofon|microphone|skaļrun|speaker", re.I),
     "diskdzini": re.compile(r"adapter|zasilacz|bracket|brcket|atskaņotāj|player|\bdisc\b|\b(?:10|25|50|100)\s?(?:pcs|gab|pack)|spindle|cake ?box|matē|printable|tukš|blank", re.I),
     "termopasta": re.compile(r"deltamate|coolant|\b\d(?:[.,]\d)?\s?L\b|fitting|drożn|horizon|matrix|\baio\b|\b(?:240|280|360|420)\b(?!\s?x)|radiator|liqu|\bcl\d{3}|\brl\d{3}|\bfan\b|ventilator|cooler|dzesētāj|rāmi|frame|bracket|mounting|stiprinā|\bkit\b(?!.*past)", re.I),
@@ -260,16 +295,16 @@ _DENY_RE = {"videokartes": re.compile(
         r"|\bkarta\b|memory card|atmiņas kart|\bdock\b|steering|stūre|thrustmaster|hotas|t\.flight|shifter|pedals?\b|game\b.*(?:edition|deluxe)|\bspēle\b",
         re.I),
     # klēpjdatoru somas, maciņi u.c.
-    "korpusi": re.compile(r"maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ|zewnętrzn|pioneer|darbvirsma", re.I),
+    "korpusi": re.compile(r"maciņ|\bsleeve\b|\bpouch\b|soma\b|\bbag\b|telefona|planšet|\bhdd\b.*(?:enclosure|korpus)|ārēj\w* korpus|laptop|pavad|\blente\b|puzzl|briefcase|portfel|backpack|mugurso|shoulder strap|^already en|plaukta stiprinājums|rotaļ|zewnętrzn|pioneer|darbvirsma|cover lcd|lcd cover|ladeschrank", re.I),
     # elektronika: piederumi, kas iemaldās veikalu sadaļās
     "telefoni": re.compile(r"vāciņ|maciņ|\bcover\b|aizsargstikl|ekrāna aizsarg|screen protector|tempered|\bglass\b|lādētāj|charger|kabelis|\bcable\b|turētāj|holder|\bstand\b|statīv|siksniņ|\bstrap\b|selfie|power ?bank|adapter|sim kart|atmiņas kart|memory card|austiņ|earbuds|airpods|\bwatch\b|pulkstenis|tablet|planšet|\bpad\b|galaxy tab|\btab\b|magsafe|\bādas\b|\bvā$|velsa", re.I),
     "plansetdatori": re.compile(r"\bstand\b|statīv|holder|turētāj|halterung|riser|charger|lādēt|\bglass\b|stikl|vāciņ|maciņ|\bcover\b|^(?!.*(?:planšetdator|tablet|\bpad\b)).*(?:keyboard|klaviatūr|\bpen\b|pencil|pildspalv|stylus)|adapter|\bhub\b|replikator|\bkit\b|tape|\blto\b|charger box|mount|soma|\bbag\b|sleeve|futlār|grafikas|graphic|wacom|xp-pen|huion|kabelis|\bcable\b|aizsarg|etui|targus|rakstīšanai|writing|laptopa|laptop|flextop|bakker|compulocks|enclosure|kiosk", re.I),
     "televizori": re.compile(r"mount|stiprin|kronšt|bracket|wall|statīv|\bstand\b|pults|remote|kabelis|\bcable\b|antena|antenna|tv ?box|android box|uztvērēj|receiver|dekoder|\bstick\b|chromecast|fire tv|apple tv|projektor|projector|^(?!.*\btv\b).*monitor|ratiņ|prezentāciju|trolley|\bcart\b", re.I),
-    "viedpulksteni": re.compile(r"^(?:siksn|strap|band for|watch band)|siksniņa|replacement (?:strap|band)|rezerves|lādētāj|charger|kabelis|\bcable\b|aizsargstikl|screen protector|protective (?:case|film)|aizsargplēv|\bdock\b|turētāj|holder|rokaspulksten|rokas pulksten|(?:sieviešu|vīriešu) (?:hronogrāfa )?pulksten|kvarc|hronogrāf|paul lorens|casio(?!.*(?:smart|g-squad))|\bguess\b|pacific|zeppelin|bauhaus|testarossa|jordan kerr|g\.rossi|skmei|\bsoma\b|dry bag|vr glasses|milanese loop|^(?!.*\bwatch\b).*(?:band|loop)\s*-\s*(?:s/m|m/l)|jostas komplekt", re.I),
-    "austinas": re.compile(r"ausu spilven|ear ?pads?|spilventiņ|\bstand\b|statīv|turētāj|hanger|kabelis|\bcable\b|adapter|lādēt|charger|case for|maciņ|vāciņ|\btips\b|uzgaļ|skaļruņ|speaker|pebble", re.I),
-    "skalruni": re.compile(r"car speaker|automašīn|auto skaļ|\bkfc-|\bts-[a-z]\d|\bcs-[a-z]{2}\d|kabelis|\bcable\b|stiprin|mount|bracket|statīv|\bstand\b|turētāj|pults|remote|adapter|lādēt|charger|maciņ|\bcase\b|\bcover\b|vāciņ|microphone|mikrofons\b", re.I),
+    "viedpulksteni": re.compile(r"\brouter\b|^(?:siksn|strap|band for|watch band)|siksniņa|replacement (?:strap|band)|rezerves|lādētāj|charger|kabelis|\bcable\b|aizsargstikl|screen protector|protective (?:case|film)|aizsargplēv|\bdock\b|turētāj|holder|rokaspulksten|rokas pulksten|(?:sieviešu|vīriešu) (?:hronogrāfa )?pulksten|kvarc|hronogrāf|paul lorens|casio(?!.*(?:smart|g-squad))|\bguess\b|pacific|zeppelin|bauhaus|testarossa|jordan kerr|g\.rossi|skmei|\bsoma\b|dry bag|vr glasses|milanese loop|^(?!.*\bwatch\b).*(?:band|loop)\s*-\s*(?:s/m|m/l)|jostas komplekt", re.I),
+    "austinas": re.compile(r"ausu spilven|ear ?pads?|spilventiņ|\bstand\b|statīv|turētāj|hanger|kabelis|\bcable\b|adapter|lādēt|charger|case for|maciņ|vāciņ|\btips\b|uzgaļ|skaļruņ|speaker|pebble|klaviatūra|\blamp|sports kit", re.I),
+    "skalruni": re.compile(r"car speaker|automašīn|auto skaļ|\bkfc-|\bts-[a-z]\d|\bcs-[a-z]{2}\d|kabelis|\bcable\b|stiprin|mount|bracket|statīv|\bstand\b|turētāj|pults|remote|adapter|lādēt|charger|maciņ|\bcase\b|\bcover\b|vāciņ|microphone|mikrofons\b|headset|austiņ", re.I),
     "printeri": re.compile(r"^(?:tinte(?!s printer)|tusz|toner|kārtridž|cartridge|ink\b|papīr|paper|uzlīmes|labels?\b)|tonera kasete|tintes kasetne|ink cartridge|photo paper|fotopapīr|ribbon|\btze-|\bdk-\d|maintenance box|apkopes|drum unit|fuser|kabelis|\bcable\b|\btray\b|paplāt|\bstand\b|statīv|tape drive", re.I),
-    "fotokameras": re.compile(r"backup camera|atpakaļgaitas|dashcam|videoreģistr|\bip\b|novērošan|surveillance|web ?cam|webkamer|\bpaper\b|papīr|(?<!\+ )\bfilm\b|filma|kasetne|cartridge|^objektīv|^lens|soma|\bbag\b|statīv|tripod|stiprin|mount|akumulator|battery|lādēt|charger|kabelis|\bcable\b|atmiņas karte|memory card|siksn|\bstrap\b|filtr|\bcase\b|futlār|vāciņ|time-?lapse|timelapse|časosběr|tri-x|\b\d{3}tx\b|portra|colorplus|ultramax|\bhp5\b|\bfp4\b", re.I),
+    "fotokameras": re.compile(r"remote trigger|backup camera|atpakaļgaitas|dashcam|videoreģistr|\bip\b|novērošan|surveillance|web ?cam|webkamer|\bpaper\b|papīr|(?<!\+ )\bfilm\b|filma|kasetne|cartridge|^objektīv|^lens|soma|\bbag\b|statīv|tripod|stiprin|mount|akumulator|battery|lādēt|charger|kabelis|\bcable\b|atmiņas karte|memory card|siksn|\bstrap\b|filtr|\bcase\b|futlār|vāciņ|time-?lapse|timelapse|časosběr|tri-x|\b\d{3}tx\b|portra|colorplus|ultramax|\bhp5\b|\bfp4\b", re.I),
     "power-bank": re.compile(r"solar panel|saules panel|^(?!.*mah).*(?:lādētājs|charger|kabelis|\bcable\b)|adapter\b|vāciņ|maciņ|\bcase\b", re.I),
 }
 
@@ -393,17 +428,55 @@ def psu_model(title: str) -> dict | None:
 
 # ---------- mātesplates: ražotājs + sērija + čipsets + modelis, bez tehniskajiem aprakstiem ----------
 _MB_CHIP = re.compile(r"\b([ABHQWXZ]\d{3}[A-Z]{0,2}|TRX\d{2}|WRX\d{2})(?=[-\s/,]|$)", re.I)
-_MB_SERIES = {"mag", "mpg", "meg", "pro", "prime", "tuf", "rog", "strix", "proart", "crosshair", "maximus", "phantom", "steel", "legend", "taichi", "nova", "lightning", "livemixer", "challenger"}
+_MB_SERIES = {"mag", "mpg", "meg", "pro", "prime", "tuf", "rog", "strix", "proart", "crosshair", "maximus", "phantom", "steel", "legend", "taichi", "nova", "lightning", "livemixer", "challenger", "gaming"}
 _MB_STOP = re.compile(r"\b(?:ddr[345]|lga\s?\d+|am[45]\b|socket|ligzda|intel|amd|e-?atx|m-?atx|micro\s?atx|mini[-\s]?itx|\batx\b|\bitx\b|mātesplat|motherboard|płyta|mainboard|pamatplat|s\d{4}|\d+\s?gb|ar\b|with\b|procesor\w*|ražotāj\w*)|[,(|:]|\s[-–]\s", re.I)
-_MB_DROP = {"white", "balts", "balta", "black", "melns", "gaming", "edition"}
+_MB_DROP = {"white", "balts", "balta", "black", "melns", "edition"}
 
 
-def mobo_model(title: str) -> dict | None:
+_MB_SPLIT = re.compile(r"(?<=[A-Z0-9])(?=(?:WIFI|ICE\b|DDR4|TOMAHAWK|CHALLENGER|ROCK|GEN5|CREATOR|HERO|EXTREME|LIGHTNING|EAGLE|AORUS|GAMING)|(?<=[A-Z])[ABHXZ][5-8]\d0)")
+
+
+def _mobo_from_mpn(brand: str, mpn: str) -> str:
+    """Multicore plates nosaukums ir tikai tehnisks apraksts ("Mainboard|ASUS|Intel B760 Express|..."), modelis ir ražotāja kodā:
+    "PRIMEB760M-KD4" -> "ASUS PRIME B760M K DDR4", "B850-A-ELITE-WF7-ICE-1-1" -> "Gigabyte B850 AORUS ELITE WIFI7 ICE"."""
+    t = re.sub(r"[-_\s]+", " ", mpn.upper()).strip()
+    if brand in ("Gigabyte", "Biostar"):
+        t = re.sub(r"(?: REV)?\s?\d[ .]\d$", "", t)  # plates revīzija ("1.1") nosaukumos parasti nav
+    t = re.sub(r"\bWF(?=\d)", "WIFI", re.sub(r"(?<=[A-Z])WF(?=\d)", " WIFI", t))
+    if brand == "Gigabyte":
+        t = re.sub(r"(?<=[\dEM]) ?A ?(?=(?:ELITE|ELT|MASTER|PRO)\b|ELITE)", " AORUS ", t).replace(" ELT", " ELITE").replace(" G X", " GAMING X")
+    if brand == "ASUS":
+        t = re.sub(r"(?<!D)D4\b", " DDR4", t)
+        t = re.sub(r"^TUF ?GAM(?:ING)?", "TUF GAMING ", re.sub(r"^(?:ROG ?)?(?=STRIX|CROSSHAIR|MAXIMUS)", "ROG ", t))
+        t = re.sub(r"^(ROG (?:STRIX|CROSSHAIR|MAXIMUS)|PROART|PRIME)", r"\1 ", t)
+        t = re.sub(r"\bFGAM(?:ING)?", "F GAMING", t.replace("HGAM ", "H GAMING "))
+    if brand == "MSI":
+        t = re.sub(r"^(MAG|MPG|MEG|PRO) ?", r"\1 ", t)
+    t = re.sub(r"([ABHXZ]\d{3}M?)(?!(?:E|M|I|AM)(?:\s|$))(?=[A-Z])", r"\1 ", _MB_SPLIT.sub(" ", t))  # "B550PRO4" -> "B550 PRO4"
+    t = re.sub(r"\s+", " ", re.sub(r"WIFI(?=I+\b)", "WIFI ", t)).strip()
+    t = re.sub(r"\bM 2$", "M.2", re.sub(r"\bR(\d) (\d)$", r"R\1.\2", t))
+    if brand != "Gigabyte":
+        t = re.sub(r"([ABHXZ]\d{3}[EM]?) (?=(?:[A-Z]|PLUS|PII|HDV|HVS)\b)", r"\1-", t)
+    return f"{brand} {t}"
+
+
+def mobo_model(title: str, mpn: str | None = None) -> dict | None:
     """'MSI MAG B760M MORTAR WIFI II DDR5' un 'Mātesplate MSI MAG B760M MORTAR WIFI II (7D96-...)' -> viens produkts."""
+    if title.count("|") >= 3:
+        b = brand_of(title)
+        if not b or not mpn:
+            return None
+        title = _mobo_from_mpn(b, mpn)
     title = re.sub(r"\bD4\b", "DDR4", _strip_specs(title))  # ASUS "PRIME H610M-E D4-CSM" = DDR4 versija
     brand = brand_of(title)
     if not brand:  # M79 dažreiz nosaukumā nav ražotāja: "PRO H610M-E", "PRIME H610M-E DDR4 CSM"
         brand = "ASUS" if re.search(r"\b(?:prime|tuf|rog|strix|proart)\b", title, re.I) else "Gigabyte" if re.search(r"aorus", title, re.I) else None
+    if brand == "Gigabyte":  # saīsinājumi: "X870E A ELITE WF7 ICE" = "X870E AORUS ELITE WIFI7 ICE", "GAMING X B860M" = "B860M GAMING X"
+        title = re.sub(r"\bA (?=(?:ELITE|MASTER|PRO)\b)", "AORUS ", title)
+        title = re.sub(r"\bG X\b", "GAMING X", title)
+        title = re.sub(r"\b(GAMING X|EAGLE)\s+([ABHXZ]\d{3}[EM]?)\b", r"\2 \1", title, flags=re.I)
+        title = re.sub(r"\bICE\s+(W(?:I-?)?FI?\s?\d\w?)", r"\1 ICE", title, flags=re.I)
+        title = re.sub(r"(X870E? AORUS (?:ELITE|MASTER|PRO) X)(?=\s+ICE\b|\s*$|\s+-)", r"\g<1>3D", title, flags=re.I)
     m = _MB_CHIP.search(title)
     if not m or brand in ("AMD", "Intel", "NVIDIA"):
         return None
@@ -412,14 +485,21 @@ def mobo_model(title: str) -> dict | None:
     rest = title[m.start():]
     stop = _MB_STOP.search(rest, m.end() - m.start())
     rest = rest[:stop.start()] if stop else rest
-    words = [w for w in re.split(r"[\s/]+", rest) if w and w.lower() not in _MB_DROP][:6]
+    rest = re.sub(r"\bWF(?=\d)", "WIFI", rest)
+    if brand == "Gigabyte":
+        rest = re.sub(r"\s(?:\(?rev\.?\s*)?\d\.\d\)?\s*$", "", rest, flags=re.I)
+    words = [w for w in re.split(r"[\s/]+", rest) if w and w.lower() not in _MB_DROP][:7]
     name = " ".join([*(w.upper() for w in pre), *words]).strip()
     # Intel 600/700 sērijas platēm ir divas versijas: ar DDR4 (nosaukumā "DDR4"/"D4") un ar DDR5 (parasti bez norādes),
     # tāpēc "MSI PRO H610M-E" un "MSI PRO H610M-E DDR5" ir viena plate, bet "... DDR4" - cita
     name = re.sub(r"\s*\bDDR5\b", "", name, flags=re.I)
+    if re.search(r"\bDDR[45]\s+GEN\s?5\b", title, re.I) and not re.search(r"gen\s?5", name, re.I):
+        name += " GEN5"  # "B760M GAMING X DDR4 GEN5" ir cita plate nekā bez GEN5
     if re.search(r"\bDDR4\b", title, re.I) and not re.search(r"ddr4", name, re.I) and re.match(r"[BHZ][67]\d0", m.group(1), re.I):
         name += " DDR4"
-    key = re.sub(r"[^a-z0-9]", "", name.lower())
+    key = re.sub(r"[^a-z0-9]", "", name.lower()).replace("gaming", "")  # "TUF GAMING B650" = "TUF B650"
+    if brand == "ASRock":  # "X870 PG Riptide" = "Phantom Gaming X870 Riptide"
+        key = re.sub(r"phantom|(?<=\d)pg|(?<=\d[eim])pg", "", key)
     if len(key) < 4:
         return None
     return {"key": "mb-" + slug(brand) + "-" + key, "name": f"{brand} {name}".strip()}
@@ -427,20 +507,47 @@ def mobo_model(title: str) -> dict | None:
 
 # ---------- korpusi, dzesētāji u.c.: ražotājs + modeļa nosaukums (bez aprakstiem, krāsām, kodiem iekavās) ----------
 _GEN_STOP = re.compile(r"\s[-–—]\s|[,|(\[]|:", re.I)
-_GEN_SKIP = set("""datora korpuss korpusa korpusi korpus case computer pc chassis obudowa gehäuse midi full tower gaming atx matx itx e-atx eatx
+_GEN_SKIP = set("""datora korpuss korpusa korpusi korpus case computer pc chassis obudowa gehäuse midi mid mid-tower modular full tower gaming atx matx itx e-atx eatx
 dzesētājs dzesētāji ventilators ventilatori ventilatoru procesora cpu cooler fan fans chłodzenie wentylator lüfter kühler
 skaņas karte sound card ārējā ārējais iekšējais iekšējā external internal usb diskdzinis drive optiskais
 black white melns melna balts balta pelēks grey gray silver rgb argb a-rgb led with ar un and the new
 termopasta thermal paste grease pasta dzesēšanas sistēma sistēmas augstas veiktspējas kompakts""".split())
 
 
+_PIPE_KIND = re.compile(r"(?:case|korpuss|cpu cooler|case fan|fan|cooler)$", re.I)
+_PIPE_SPEC = re.compile(r"\b(?:(?:micro|mini|flex|e|m)?[ -]?(?:atx|dtx|itx)|btf|midi|(?:midi|mini|micro)?\s?tower|(?:colour|krāsa)\b.*|case product|not included|supported)\b|^pc$|^\d+\s?(?:mm|db|cfm)?$"
+                        r"|^(?:black|white|gr[ae]y|silver|pink)\b(?!.*\d)", re.I)
+
+
+def _pipe_title(t: str) -> str:
+    """Multicore: "CPU Cooler|CORSAIR|NAUTILUS II 240 RS LCD|All-in-one liquid cooler|120 mm|..." -> "CORSAIR NAUTILUS II 240 RS LCD".
+    Modelis mēdz būt arī beigās: "Case|OCYPUS|ATX/ITX|Black|Midi Tower|PC|Gamma C70 ARGB|GAMMA-C70-BKG400XX-GL"."""
+    segs = [x.strip() for x in t.split("|")]
+    if len(segs) < 5 or not _PIPE_KIND.match(segs[0]):
+        return t
+    brand = segs[1]
+    named = [re.sub(r"\s*\([^)]*\)", "", x).strip() for x in segs[2:]]
+    model = next((x for x in named if len(x) > 1 and (not _PIPE_SPEC.search(x) or x.lower().startswith(brand.lower() + " "))), None)
+    if not model or model != segs[2] and re.fullmatch(r"[A-Z0-9.]+(?:-[A-Z0-9.]+)*", model) and re.search(r"\d", model) and len(model) >= 6:  # tikai ražotāja kods
+        return t
+    model = re.sub(rf"^{re.escape(brand)}\s+", "", model, flags=re.I)
+    model = re.sub(r"\s+mid$", "", model, flags=re.I)
+    model = re.sub(r"\b011(?=\b|D)", "O11", model)  # Lian Li "011 Vision" = "O11 Vision"
+    if brand.upper() == "ADATA" and "xpg" not in model.lower():
+        model = "XPG " + model
+    if re.search(r"a-?rgb|illumination yes", t, re.I) and "rgb" not in model.lower():
+        model += " ARGB"
+    return f"{brand} {model}"
+
+
 def generic_model(title: str) -> dict | None:
     """'Arctic P12 Pro PST, Black' un 'ARCTIC P12 PRO PST melns | Korpusa ventilators' -> viens produkts."""
-    title = _strip_specs(title)
+    title = _pipe_title(_strip_specs(title))
     brand = brand_of(title)
     if not brand or title.count("|") >= 3 or brand in ("AMD", "Intel", "NVIDIA"):
         return None
     t = re.sub(r"\(.*?\)", " ", title)
+    t = re.sub(r"\b\d\s?-?(?:pack|in-?1)\b|\b(?:triple|dual|twin)[\s-]pack\b", " ", t, flags=re.I)  # gabalu skaitu pieliek zemāk
     bw = {w.lower() for w in re.findall(r"\w+", brand)} | {brand.lower(), brand.lower().replace(" ", "-")}
     toks = []
     for w in re.findall(r"[\w+.-]+|\S", t):
@@ -457,7 +564,7 @@ def generic_model(title: str) -> dict | None:
     if not toks:
         return None
     name = " ".join(toks)
-    pack = re.search(r"\b(\d)\s?(?:-?\s?pack|gab|gb\.|pcs|x\b)|\b(triple|tripl)", title, re.I)  # 3 gab. komplekts ≠ 1 ventilators
+    pack = re.search(r"\b(\d)\s?(?:-?\s?pack|gab|gb\.|pcs|x\b|in-?1\b)|\b(triple|tripl)", title, re.I)  # 3 gab. komplekts ≠ 1 ventilators
     if pack:
         name += f" ({pack.group(1) or 3} gab.)"
     key = re.sub(r"[^a-z0-9]", "", name.lower())
@@ -466,11 +573,24 @@ def generic_model(title: str) -> dict | None:
     return {"key": "m-" + slug(brand) + "-" + key, "name": f"{brand} {name}"}
 
 
+_COOL_DESC = re.compile(r"\b(?:CPU\s+)?(?:Air|Liquid|Water)\s+(?:CPU\s+)?Cool(?:er|ing)\b|\bLiquid\b(?!\s+Freezer)|\bWhite\s+Box\b|\bBox\b|\bAIO\b|\ball-in-one\b"
+                        r"|\bWater ?Cooling\b|\bšķidruma\b|\bšķidrumdzes\w*|\būdens\w*|\bgaisa\b|\bprocesor\w*|\buniversāl\w*|\bheat ?sink\b|\bradiator\w*|\bWH\b|\bBK\b", re.I)
+
+
+def cooler_model(title: str) -> dict | None:
+    """Dzesētājiem apraksta vārdi nav modelis: "Deepcool Liquid CPU cooler - LT240 ARGB" -> "DeepCool LT240"."""
+    t = re.sub(r"\s-\s(?=\d{2,3}\b)", " ", _COOL_DESC.sub(" ", _pipe_title(_strip_specs(title))))  # "Dynamic 3 - 12 Black" = "Dynamic 3 12 Black"
+    return generic_model(t)
+
+
 # ---------- SSD / HDD: ražotājs + sērija + apjoms (1 TB ≠ 2 TB) ----------
 _ST_CAP = re.compile(r"\b(\d+(?:[.,]\d+)?)\s?(TB|GB)\b", re.I)
 _ST_STOP = re.compile(r"^(?:m\.?2|nvme|pcie|pci|pci-?e|sata\w*|2[.,]5\W*|3[.,]5\W*|gen\d|ssd|hdd|internal|iekšēj\w*|cietais|disks?|drive|solid|state|"
-                      r"\d{4}|mb/s|read|cache|rpm|\d+rpm|nas|surveillance|interface|form|tlc|qlc|mlc|3d|nand|v-nand|u\.2|e1\.s|mm)$", re.I)
+                      r"22(?:30|42|60|80|110)|mb/s|read|cache|rpm|\d+rpm|nas|surveillance|interface|form|tlc|qlc|mlc|3d|nand|v-nand|u\.2|e1\.s|mm)$", re.I)
 _ST_SKIP = {"ssd", "disks", "disk", "cietais", "cietā", "diska", "drive", "western", "digital", "wd", "sandisk", "by", "the", "new"}
+
+
+_SERVER_BRANDS = {"HP", "Dell", "Lenovo", "Fujitsu", "Supermicro", "Synology", "CoreParts", "ProXtend", "Origin Storage"}
 
 
 def storage_model(title: str) -> dict | None:
@@ -483,6 +603,8 @@ def storage_model(title: str) -> dict | None:
     size = float(cap.group(1).replace(",", "."))
     gb = int(size * 1000) if cap.group(2).upper() == "TB" else int(size)
     t = _ST_CAP.sub(" ", re.sub(r"\(.*?\)", " ", title))
+    # apgriezieni un ātrumi nav modelis, bet "SanDisk Optimus GX PRO 8100", "Micron 5400 PRO" ir
+    t = re.sub(r"\b\d[\d ]{2,5}\s?(?:rpm|apgr\w*|MB/s|MBps)|\b(?:5400|5900|7200)\b" if brand != "Micron" else r"\b\d[\d ]{2,5}\s?(?:rpm|apgr\w*|MB/s|MBps)", " , ", t, flags=re.I)
     bw = {w.lower() for w in re.findall(r"\w+", brand)} | {brand.lower(), brand.lower().replace(" ", "-")}
     toks = []
     for w in re.findall(r"[\w+.\"-]+|[,|/(—–]", t):
@@ -493,10 +615,13 @@ def storage_model(title: str) -> dict | None:
             continue
         if not lw or lw in bw or lw in _ST_SKIP or lw in _GEN_SKIP:
             continue
-        toks.append(w.strip('"'))
-        if len(toks) == 3:
+        if len(toks) == 3 and not re.search(r"\d", lw):
             break
-    if not toks:
+        toks.append(w.strip('"'))
+        if len(toks) == 4:
+            break
+    # serveru disku nosaukumos ("HPE 6TB SAS 12G ...") modeļa nav - tos grupē pēc ražotāja koda
+    if not toks or (brand in _SERVER_BRANDS and not any(re.fullmatch(r"[A-Z]{1,3}\d{3,4}\w*", x, re.I) for x in toks)):
         return None
     cap_txt = f"{gb // 1000} TB" if gb >= 1000 and gb % 1000 == 0 else f"{gb} GB"
     name = " ".join(toks)
@@ -550,10 +675,15 @@ def game_model(title: str) -> dict | None:
     return {"key": "game-" + slug(t) + ("--" + slug(plat) if plat else ""), "name": name}
 
 
+from .phones import phone_model, tablet_model  # noqa: E402
+
 MODEL_FNS = {"videokartes": gpu_model, "procesori": cpu_model, "barosanas-bloki": psu_model, "matesplates": mobo_model,
-             "korpusi": generic_model, "dzesetaji": generic_model, "skanas-kartes": generic_model,
+             "korpusi": generic_model, "dzesetaji": cooler_model, "skanas-kartes": generic_model,
              "ssd": storage_model, "hdd": storage_model, "arejie-diski": storage_model, "usb-zibatmina": storage_model,
-             "vr-brilles": vr_model, "speles": game_model}
+             "vr-brilles": vr_model, "speles": game_model, "telefoni": phone_model, "plansetdatori": tablet_model}
+
+
+MPN_AWARE = {"procesori", "matesplates", "telefoni", "plansetdatori"}  # šīm funkcijām palīdz arī ražotāja kods
 
 
 # ---------- ražotājs (zīmols) ----------

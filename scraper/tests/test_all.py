@@ -1,5 +1,6 @@
-from scraper.normalize import gpu_model, is_junk, parse_price
-from scraper.run import build
+from scraper.normalize import cooler_model, cpu_model, generic_model, gpu_model, is_junk, mobo_model, parse_price
+from scraper.phones import phone_model, storage_of, tablet_model
+from scraper.run import build, fix_encoding
 from scraper.shops.dateks import Dateks
 from scraper.shops.rdveikals import RDVeikals
 
@@ -382,3 +383,54 @@ def test_keep_missing_and_breaker():
     finally:
         base.DELAY_SECONDS = delay
     assert len(calls) == 9  # 3 lapas x 3 mēģinājumi, tad veikalu vairs netraucē
+
+
+def test_cpu_versions():
+    key = lambda t, mpn=None: (cpu_model(t, mpn) or {}).get("key")
+    assert key("AMD Ryzen 5 PRO 8600G") == "ryzen-5-pro-8600g" != key("AMD Ryzen 5 8600G")
+    assert key("AMD Ryzen Threadripper 9970X") == "threadripper-9970x"
+    assert key("Intel Core i7-14700K", "BX8071514900K") == "core-i9-14900k"  # kastes kods ir precīzāks par nosaukumu
+    assert key("Intel Core i9-14900KS delidded Thermal Grizzly") is None
+
+
+def test_mobo_from_mpn():
+    long = mobo_model("Mainboard|ASUS|AMD B850|SAM5|ATX|Memory DDR5", "TUF GAMING B850-E WIFI")
+    assert long["key"] == mobo_model("ASUS TUF GAMING B850-E WIFI")["key"]
+
+
+def test_cooler_and_pipe_titles():
+    assert cooler_model("DeepCool Air Cooler AK400 Black")["key"] == cooler_model("DeepCool AK400")["key"]
+    assert cooler_model("DeepCool AK400")["key"] != cooler_model("DeepCool AK620")["key"]
+    end = "Case|OCYPUS|ATX/micro ATX/ITX|Black|Midi Tower|PC|Gamma C72|GAMMA-C72-BKD000XX-GL"
+    assert generic_model(end)["name"] == "Ocypus Gamma C72"
+    assert generic_model("Case|CHIEFTEC|ATX/micro ATX/Mini-ITX|White|Midi Tower|PC|GL-03W-OP") is None  # tikai kods
+
+
+def test_phone_and_tablet_models():
+    key = lambda t: phone_model(t, None)["key"]
+    assert key("Samsung Galaxy S26 Ultra 12/256GB Black") == key("Samsung Galaxy S26 Ultra 5G 256GB 12GB RAM White")
+    assert key("Samsung Galaxy S26 Ultra 512GB") != key("Samsung Galaxy S26 Ultra 256GB")
+    assert key("Samsung Galaxy A17 128GB Enterprise Edition") != key("Samsung Galaxy A17 128GB")
+    assert storage_of("Xiaomi Redmi Note 15 8/256GB", None) == (256, 8)
+    wifi, cell = (tablet_model(f"Apple iPad Air 11 (2026) {n}, 256GB, Blue", None)["key"] for n in ("Wi-Fi", "Wi-Fi + Cellular"))
+    assert wifi != cell
+
+
+def test_split_packs_and_images():
+    offers = [
+        {"title": "TP-Link Deco X50 (1-pack)", "price": 80.0, "url": "u1", "image": "https://x/comingsoon-square.png", "shop": "a"},
+        {"title": "TP-Link Deco X50 (3-pack)", "price": 210.0, "url": "u2", "image": None, "shop": "a"},
+        {"title": "TP-Link Deco X50 (3-pack)", "price": 199.0, "url": "u3", "image": "https://x/3.jpg", "shop": "b"},
+    ]
+    cards = build({"ruteri": offers}, {})["categories"]["ruteri"]
+    assert sorted(len(p["offers"]) for p in cards) == [1, 2]
+    assert {p["image"] for p in cards} == {None, "https://x/3.jpg"}  # "attēls drīzumā" nav bilde
+
+
+def test_more_junk_and_encoding():
+    assert is_junk("Pamatplate DELL OEM 7020 MT RENEW", "matesplates")
+    assert is_junk("Gorenje tosteris | T800DS", "korpusi")
+    assert is_junk("Beurer infrasarkanā lampa IL 35 (balta)", "austinas")
+    assert not is_junk("ASUS PRIME B850-PLUS WIFI", "matesplates")
+    assert fix_encoding("HONOR 600 Pro BiaÅ‚e ZÅ‚oto") == "HONOR 600 Pro Białe Złoto"
+    assert fix_encoding("Mātesplate – Ātra") == "Mātesplate – Ātra"

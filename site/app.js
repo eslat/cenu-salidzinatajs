@@ -2051,7 +2051,11 @@ function openPriceModal(cat, key, title, days = 90) {
 function viewProduct(cat, key, vram = 0) {
   nav(cat);
   const p0 = findProduct(cat, key);
-  if (!p0) { $app.innerHTML = `<p class="empty">Produkts nav atrasts.</p>`; return; }
+  if (!p0) { // veca saite: prece izpārdota vai tagad citā kartītē
+    const ok = Object.hasOwn(state.data.categories, cat);
+    $app.innerHTML = `<p class="empty">Šīs preces te vairs nav. Tā ir izpārdota vai pārcelta uz citu kartīti.</p><p><a class="btn" href="${ok ? `#/k/${cat}` : "#/"}">${ok ? "Skatīt visu kategoriju" : "Uz sākumlapu"}</a></p>`;
+    return;
+  }
   annotate(cat, p0);
   // kategorijas filtri attiecas arī uz šī modeļa piedāvājumiem; /16 adresē = atmiņas filtrs
   const f = getFilters(cat);

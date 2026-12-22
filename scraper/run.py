@@ -9,8 +9,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
-from .normalize import _GPU_VRAM, MAX_PRICE, MIN_PRICE, MODEL_FNS, brand_of, is_accessory, is_junk, mpn_model
+from .normalize import _GPU_VRAM, MAX_PRICE, MIN_PRICE, MODEL_FNS, MPN_AWARE, brand_of, is_accessory, is_junk, mpn_model
 from .details import update_details
+from .phones import place_unknown_storage, storage_of
 from .polish import de_pl
 from .shops.registry import SHOPS
 
@@ -213,9 +214,10 @@ def merge_loose(products: dict, cat: str) -> None:
             k = parent[k]
         return k
     gsig = {k: {sk: set(v) for sk, v in info[k][2].items()} for k in info}
+    shops = {k: len({o["shop"] for o in products[k]["offers"]}) for k in info}
 
     def clash(a, b):
-        if a.startswith("mb-") and b.startswith("mb-") and a.endswith("ddr4") != b.endswith("ddr4"):
+        if a.startswith(("mb-", "ph-")) and b.startswith(a[:3]) and (_other_version(a, b) or min(shops[a], shops[b]) >= 2):
             return True
         sa, sb = gsig[a], gsig[b]
         return any(sk in sb and not (sa[sk] & sb[sk]) for sk in sa)
@@ -242,6 +244,14 @@ def merge_platformless(products: dict) -> None:
             products[hits[0]]["offers"].extend(products.pop(key)["offers"])
 
 
+def _other_version(a: str, b: str) -> bool:
+    """Divi atpazīti modeļi noteikti nav viena prece: DDR4 un DDR5 plate, 256 GB un 512 GB telefons."""
+    if a.startswith("ph-"):
+        ga, gb = a.rsplit("-", 1)[1], b.rsplit("-", 1)[1]
+        return ga != gb and "0" not in (ga, gb)
+    return a.endswith("ddr4") != b.endswith("ddr4")
+
+
 def merge_brandless(products: dict) -> None:
     """Mātesplate bez ražotāja nosaukumā ("PRO H610M-G DDR4", key "mb--proh610mgddr4") pievienojas tai pašai platei ar ražotāju;
     ja tādas nav vai ir vairākas, tā paliek savā kartītē."""
@@ -262,6 +272,7 @@ def merge_shared_mpn(products: dict, keep_models: str | None = None) -> None:
             parent[k] = parent[parent[k]]
             k = parent[k]
         return k
+    shops = {k: len({o["shop"] for o in p["offers"]}) for k, p in products.items()}
     seen: dict[str, str] = {}
     for key, p in products.items():
         for o in p["offers"]:
@@ -271,7 +282,10 @@ def merge_shared_mpn(products: dict, keep_models: str | None = None) -> None:
             if m in seen:
                 a, b = find(seen[m]), find(key)
                 # DDR4 un DDR5 versija ir dažādas plates, pat ja veikals tām ierakstījis vienu kodu
-                if keep_models and a.startswith(keep_models) and b.startswith(keep_models) and a.endswith("ddr4") != b.endswith("ddr4"):
+                if keep_models and a.startswith(keep_models) and b.startswith(keep_models) and _other_version(a, b):
+                    continue
+                # divi atpazīti modeļi, katrs vismaz divos veikalos: viens veikals ierakstījis svešu kodu, preces ir dažādas
+                if keep_models and a.startswith(keep_models) and b.startswith(keep_models) and min(shops[a], shops[b]) >= 2:
                     continue
                 if a != b:
                     big, small = (a, b) if len(products[a]["offers"]) >= len(products[b]["offers"]) else (b, a)
@@ -312,6 +326,154 @@ def fix_by_mpn(products: dict) -> None:
     for p in products.values():
         for o in p["offers"]:
             o.pop("_doubtful", None)
+
+
+# ---------- viena kartīte = viena prece: izmērs, gabalu skaits, RGB, diska veids ----------
+_FAN_MM = {"40", "50", "60", "70", "80", "92", "120", "140", "160", "180", "200", "240", "280", "360", "420"}
+_MM_RE = re.compile(r"\b(\d{2,3})\s?(?:mm\b|x\s?\d{2,3}\s?x\s?\d{2}|x\s?\d{2,3}\s?mm)|\b(8|12|14|20)\s?cm\b|\b(240|280|360|420)\b", re.I)
+_PACK_RE = re.compile(r"\b([2-9]|10)\s?-?\s?(?:pack|pak\b|gab\b|gab\.|pcs|pc\b|in\s?1|kit)|\b(triple|dual|twin|tripl\w*)[\s-]?pack|\bpack\s?(?:of\s)?([2-9])\b|\((\d)-?pack\)|\b([2-9])\s?x\s?(?:fan|ventil)", re.I)
+
+
+def _v_size(t: str) -> str | None:
+    vals = [m.group(1) or m.group(3) or str(int(m.group(2)) * 10) for m in _MM_RE.finditer(t)]
+    vals = [int(v) for v in vals if v in _FAN_MM]
+    return str(max(vals)) if vals else None
+
+
+def _v_pack(t: str) -> str | None:
+    m = _PACK_RE.search(t)
+    if not m:
+        return None
+    word = (m.group(2) or "").lower()
+    return m.group(1) or m.group(3) or m.group(4) or m.group(5) or ("3" if word.startswith("tri") else "2")
+
+
+def _v_rgb(t: str) -> str | None:
+    return "RGB" if re.search(r"a-?rgb|\brgb\b", t, re.I) and not re.search(r"(?:non|bez|without|no)[\s-]?a?-?rgb", t, re.I) else None
+
+
+def _v_form(t: str) -> str | None:
+    return "mSATA" if re.search(r"\bmsata\b|KC600MS", t, re.I) else "U.2" if re.search(r"\bU\.[23]\b|\bMZ-?QL|\bMZ-?WL", t, re.I) \
+        else "M.2" if re.search(r"\bM\.?2\b|22(?:30|42|80|110)\b", t, re.I) else '2.5"' if re.search(r"\b2[.,]5\b", t) else None
+
+
+def _v_inch(t: str) -> str | None:
+    return '2.5"' if re.search(r"\b2[.,]5\s?(?:\"|''|”|collu|inch|in\b)|\bWD\d{2,3}SP|\bST\d+L[MX]\d", t, re.I) else None
+
+
+def _v_sas(t: str) -> str | None:
+    return "SAS" if re.search(r"\bSAS\b", t) else None
+
+
+def _v_cap(t: str) -> str | None:
+    m = re.search(r"\b(\d+(?:[.,]\d+)?)\s?(TB|GB)\b", t, re.I)
+    if not m:
+        return None
+    gb = float(m.group(1).replace(",", ".")) * (1000 if m.group(2).upper() == "TB" else 1)
+    return f"{round(gb / 1000, 1):g} TB" if gb >= 900 else None  # 1000 / 1020 / 1024 GB ir viens un tas pats
+
+
+def _v_ram(t: str) -> str | None:
+    if re.search(r"iphone|galaxy\s+[sz]\b", t, re.I):  # vienam apjomam vienmēr ir viena operatīvā atmiņa, atšķirības ir veikalu kļūdas
+        return None
+    ram = storage_of(t)[1]
+    return str(ram) if ram and ram >= 2 else None
+
+
+def _v_net(t: str) -> str | None:
+    if re.search(r"\b5G\b|\bSM-?A\d\d6", t, re.I):
+        return "5G"
+    # Redmi 15C / Note 15 ir gan 4G, gan 5G versija; bez norādes tā ir 4G
+    if re.search(r"\b4G\b|\bLTE\b|\bSM-?A\d\d5|\bredmi\b", t, re.I):
+        return "4G"
+    return "1" if re.search(r"nokia|my\s?phone|maxcom|\bhmd\b|\be-?star\b", t, re.I) else None  # pogu telefons bez 4G ("1" = bez piedēkļa)
+
+
+def _v_disk(t: str) -> str | None:
+    return "SSD" if re.search(r"\bssd\b|\bWDBAGF|solid state|cietvielu", t, re.I) else "HDD" if re.search(r"\bhdd\b|hard drive|cietais disks|\brpm\b", t, re.I) else None
+
+
+# kategorija -> [(kā nolasīt īpašību, vērtība, ja tā nekur nav minēta, nosaukuma piedēklis)]
+VARIANTS = {
+    "dzesetaji": [(_v_size, None, "{} mm"), (_v_pack, "1", "({} gab.)"), (_v_rgb, "", "{}")],
+    "korpusi": [(_v_rgb, "", "{}")],
+    "hdd": [(_v_pack, "1", "({} gab.)"), (_v_inch, "", "{}"), (_v_sas, "", "{}")],
+    "ssd": [(_v_form, None, "{}")],
+    "ruteri": [(_v_pack, "1", "({} gab.)")],
+    "telefoni": [(_v_net, None, "{}"), (_v_ram, None, "({} GB RAM)")],
+    "arejie-diski": [(_v_disk, None, "{}"), (_v_cap, None, "{}")],
+}
+
+
+def _clusters(offers: list[dict]) -> list[list[dict]]:
+    """Piedāvājumi ar vienu ražotāja kodu (arī ja tas ir tikai nosaukumā iekavās) ir viena un tā pati prece."""
+    norm = lambda x: re.sub(r"[^A-Z0-9]", "", (x or "").upper())
+    known = {norm(o.get("mpn")) for o in offers if len(norm(o.get("mpn"))) >= 4}
+    out: dict[str, list[dict]] = {}
+    for i, o in enumerate(offers):
+        m = norm(o.get("mpn"))
+        if len(m) < 4:
+            toks = [norm(x) for x in re.split(r"[\s,()\[\]|]+", o["title"])]
+            m = next((x for x in toks if x in known), f"#{i}")
+        out.setdefault(m, []).append(o)
+    return list(out.values())
+
+
+def _variant_text(o: dict, cat: str) -> str:
+    text = f'{o["title"]} {o.get("mpn") or ""}'
+    if cat == "ruteri" and o["shop"] == "eltek":  # Eltek nosaukumā nav, cik rūteru komplektā, bet ir bildes adresē ("...-3-pack-mesh...")
+        text += " " + re.sub(r"(\d)-(?:pack|pak|szt|pcs)\b", r"\1 pack", (o.get("image") or "").rsplit("/", 1)[-1])
+    return text
+
+
+def split_variants(products: dict, cat: str) -> None:
+    """Kartīti ar dažādām precēm (120 mm un 140 mm ventilators, 1 un 3 gab. komplekts, ar un bez RGB) sadala pa vienai precei.
+    Ja kādam piedāvājumam īpašība nav norādīta, to ņem no cita veikala ar to pašu ražotāja kodu, citādi - no lielākās grupas."""
+    from .normalize import slug
+    for attr, default, label in VARIANTS.get(cat, []):
+        for key in list(products):
+            p = products[key]
+            if len(p["offers"]) < 2:
+                continue
+            groups: dict[str | None, list[dict]] = {}
+            # apjoms: kodam nevar ticēt, ja veikals vienu kodu ierakstījis 6 TB un 22 TB diskam
+            for cl in [[o] for o in p["offers"]] if attr is _v_cap else _clusters(p["offers"]):
+                vals = [v for v in (attr(_variant_text(o, cat)) for o in cl) if v]
+                v = max(set(vals), key=lambda x: (vals.count(x), x)) if vals else default
+                groups.setdefault(v, []).extend(cl)
+            known = {v: g for v, g in groups.items() if v is not None}
+            if len(known) < 2:
+                continue
+            rest = groups.pop(None, [])
+            if rest:
+                top = sorted(known, key=lambda v: -len(known[v]))
+                if len(known[top[0]]) >= 3 * len(known[top[1]]):
+                    known[top[0]].extend(rest)
+                else:
+                    known[""] = rest
+            del products[key]
+            for v, g in known.items():
+                suffix = label.format(v) if v and v != "1" else ""
+                known_in_name = suffix in p["name"] or (attr is _v_size and v in p["name"].split())
+                name = p["name"] if not suffix or known_in_name else f'{p["name"]} {suffix}'
+                k = f"{key}-{slug(v)}" if v and v != "1" else key
+                if k in products:
+                    products[k]["offers"].extend(g)
+                else:
+                    products[k] = {**p, "key": k, "name": name, "offers": g}
+
+
+def fix_encoding(t: str) -> str:
+    """M79: "BiaÅ‚e ZÅ‚oto" -> "Białe Złoto" (UTF-8 teksts, kas nolasīts kā cp1252)."""
+    if not re.search(r"[ÃÄÅ][^\w\s]", t):
+        return t
+    try:
+        return t.encode("cp1252").decode("utf-8")
+    except UnicodeError:
+        return t
+
+
+_NO_IMAGE = re.compile(r"nofoto|no[-_]?(?:image|photo|picture)|coming[-_]?soon|placeholder", re.I)  # veikala "attēls drīzumā"
 
 
 def fill_vram(p: dict) -> None:
@@ -374,11 +536,17 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             # mātesplates: DDR4 versiju dažreiz norāda tikai ražotāja kods (MPN), piem. "PROH610M-GDDR4"
             if cat == "matesplates" and not re.search(r"ddr|\bD[45]\b", src, re.I) and re.search(r"DDR4|\bD4\b", o.get("mpn") or "", re.I):
                 src += " DDR4"
-            model = (fn(re.sub(r"[™®]", "", src)) if fn else None) or mpn_model(o["title"], o.get("mpn"))
+            src = re.sub(r"[™®]", "", src)
+            model = (fn(src, o.get("mpn")) if cat in MPN_AWARE else fn(src) if fn else None) or mpn_model(o["title"], o.get("mpn"))
             if not model:
                 continue
-            o["title"] = de_pl(o["title"])  # poļu vārdi -> latviski (neiztulkotie izmesti)
+            o["title"] = de_pl(fix_encoding(o["title"]))  # poļu vārdi -> latviski (neiztulkotie izmesti)
             p = products.setdefault(model["key"], {"key": model["key"], "name": de_pl(model["name"]), "offers": []})
+            if p["name"].count("|") < 3 and cat == "matesplates":  # kartītes nosaukums labāk no īsta nosaukuma, ne no koda
+                if o["title"].count("|") < 3 and p.pop("_from_code", None):
+                    p["name"] = de_pl(model["name"])
+                elif o["title"].count("|") >= 3 and not p["offers"]:
+                    p["_from_code"] = True
             if model.get("vram"):
                 o["vram"] = model["vram"]
             b = brand_of(o["title"], o.get("url"))
@@ -391,20 +559,28 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             merge_brandless(products)
         if cat == "speles":
             merge_platformless(products)
+        if cat == "telefoni":
+            place_unknown_storage(products)
         merge_by_title_mpn(products)
         if cat not in ("videokartes", "procesori"):  # tur modeli nosaka nosaukums, kodi mēdz būt kļūdaini
-            merge_shared_mpn(products, "mb-" if cat == "matesplates" else None)
+            merge_shared_mpn(products, {"matesplates": "mb-", "telefoni": "ph-", "plansetdatori": "ph-"}.get(cat))
         fix_by_mpn(products)
         merge_loose(products, cat)
+        split_variants(products, cat)
         if cat in ELEC_CATS:
             for t in drop_price_outliers(products):
                 print(f"  [{cat}] aizdomīgi lēts, izmests: {t}")
         for p in products.values():
+            p.pop("_from_code", None)
             # nenopērkamie (piem. "Pieejams tikai veikalā") aiz nopērkamajiem un "lētākajā" cenā neskaitās
             p["offers"].sort(key=lambda o: (bool(o.get("retail_only")), o["price"]))
             p["min_price"] = p["offers"][0]["price"]
             p["shop_count"] = len({o["shop"] for o in p["offers"]})
-            p["image"] = next((o["image"] for o in p["offers"] if o.get("image")), None)
+            p["image"] = next((o["image"] for o in p["offers"] if o.get("image") and not _NO_IMAGE.search(o["image"])), None)
+            # M79 nosaukumi ir apgriezti ("... Wi-Fi planšetdators 11" /") - ja citam veikalam ir pilns, kartītei ņem to
+            if len(p["name"]) >= 44 and any(o["title"] == p["name"] and o["shop"] == "m79" for o in p["offers"]):
+                full = [o["title"] for s in ("dateks", "balticdata", "eltek") for o in p["offers"] if o["shop"] == s and o["title"].count("|") < 3]
+                p["name"] = full[0] if full else p["name"]
             fill_vram(p)
         categories[cat] = sorted(products.values(), key=lambda p: p["name"])
     return {
