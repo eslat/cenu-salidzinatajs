@@ -341,3 +341,14 @@ def test_electronics_filters():
     assert is_junk("PIONEER TS-G1320F Automašīnas skaļrunis", "skalruni")
     assert not is_junk("Xiaomi 33W Power Bank (integrēts kabelis) 20000mAh", "power-bank")
     assert is_junk("Philips 32PFS6050/12, 32\", Openbox", "televizori")
+
+
+def test_price_outliers():
+    from scraper.run import drop_price_outliers
+    o = lambda t, pr: {"title": t, "price": pr, "shop": "x", "url": t}
+    ps = {"a": {"name": "Samsung Galaxy S26 Ultra", "offers": [o("Samsung Galaxy S26 Ultra", 16.0)]},
+          "b": {"name": "Samsung Galaxy S26 Ultra 12GB/256GB Black", "offers": [o("b", 1199.0)]},
+          "c": {"name": "Samsung Galaxy S26 Ultra 12GB/512GB Black", "offers": [o("c", 1399.0)]},
+          "d": {"name": "Apple iPhone 17", "offers": [o("d1", 900.0), o("d2", 950.0), o("d3", 19.0)]}}
+    drop_price_outliers(ps)
+    assert "a" not in ps and "b" in ps and [x["price"] for x in ps["d"]["offers"]] == [900.0, 950.0]

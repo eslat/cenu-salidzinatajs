@@ -4,6 +4,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
 import re
+import statistics
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -325,6 +326,36 @@ def fill_vram(p: dict) -> None:
         p["vrams"] = vals
 
 
+# elektronika: piederumi (aizsargstikli, maciņi) mēdz saukties tieši kā telefons, piem. "Samsung Galaxy S26 Ultra" par 16 €
+ELEC_CATS = {"telefoni", "plansetdatori", "televizori", "viedpulksteni", "austinas", "skalruni", "printeri", "fotokameras", "power-bank"}
+_TOK = re.compile(r"[a-z0-9]+")
+
+
+def drop_price_outliers(products: dict) -> list[str]:
+    """Izmet piedāvājumus, kas ir aizdomīgi lēti salīdzinājumā ar to pašu modeli (citiem veikaliem vai pilnāku nosaukumu)."""
+    dropped = []
+    # 1) vienā produktā: piedāvājums < 35% no mediānas (vismaz 3 piedāvājumi)
+    for p in products.values():
+        if len(p["offers"]) >= 3:
+            m = statistics.median(o["price"] for o in p["offers"])
+            keep = [o for o in p["offers"] if o["price"] >= 0.35 * m]
+            dropped += [f'{o["title"]} ({o["price"]})' for o in p["offers"] if o["price"] < 0.35 * m]
+            p["offers"] = keep
+    # 2) produkts, kura nosaukuma vārdi visi ir citos (pilnākos) nosaukumos, bet cena < 25% no to mediānas
+    toks = {k: set(_TOK.findall(p["name"].lower())) for k, p in products.items()}
+    low = {k: min(o["price"] for o in p["offers"]) for k, p in products.items() if p["offers"]}
+    for k, t in toks.items():
+        if len(t) < 3 or k not in low:
+            continue
+        sib = [low[q] for q, tq in toks.items() if q != k and q in low and t < tq]
+        if len(sib) >= 2 and low[k] < 0.25 * statistics.median(sib):
+            dropped += [f'{o["title"]} ({o["price"]})' for o in products[k]["offers"]]
+            products[k]["offers"] = []
+    for k in [k for k, p in products.items() if not p["offers"]]:
+        del products[k]
+    return dropped
+
+
 def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
     """raw: {kategorija: [piedāvājumi ar 'shop']} -> grupēts pēc modeļa."""
     categories = {}
@@ -364,6 +395,9 @@ def build(raw: dict[str, list[dict]], shops_meta: dict) -> dict:
             merge_shared_mpn(products, "mb-" if cat == "matesplates" else None)
         fix_by_mpn(products)
         merge_loose(products, cat)
+        if cat in ELEC_CATS:
+            for t in drop_price_outliers(products):
+                print(f"  [{cat}] aizdomīgi lēts, izmests: {t}")
         for p in products.values():
             # nenopērkamie (piem. "Pieejams tikai veikalā") aiz nopērkamajiem un "lētākajā" cenā neskaitās
             p["offers"].sort(key=lambda o: (bool(o.get("retail_only")), o["price"]))
